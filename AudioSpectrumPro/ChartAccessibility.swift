@@ -12,18 +12,26 @@ extension L10n {
     }
 
     func waveformValue(_ samples: [Float]) -> String {
-        chartExtrema(samples, digits: 2, unit: "")
+        chartExtrema(samples, unit: "") { amplitude in
+            // Preserve quiet signals without reading extra digits at normal levels.
+            if amplitude != 0 && abs(amplitude) < 0.01 {
+                return amplitude.formatted(.number.precision(.significantDigits(2)))
+            }
+            let value: Float = amplitude == 0 ? 0 : amplitude
+            return value.formatted(.number.precision(.fractionLength(2)))
+        }
     }
 
     func historyValue(_ history: [Float]) -> String {
-        chartExtrema(history, digits: 1, unit: " LUFS")
+        chartExtrema(history, unit: " LUFS") { level in
+            level.formatted(.number.precision(.fractionLength(1)))
+        }
     }
 
-    private func chartExtrema(_ values: [Float], digits: Int, unit: String) -> String {
+    private func chartExtrema(_ values: [Float], unit: String, format: (Float) -> String) -> String {
         guard let low = values.min(), let high = values.max() else { return noChartData }
-        let format = FloatingPointFormatStyle<Float>.number.precision(.fractionLength(digits))
-        let minimum = low.formatted(format)
-        let maximum = high.formatted(format)
+        let minimum = format(low)
+        let maximum = format(high)
         return (minimum == maximum ? minimum : chartRange(minimum, maximum)) + unit
     }
 

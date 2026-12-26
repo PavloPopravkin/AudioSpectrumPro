@@ -42,6 +42,15 @@ final class AudioSpectrumProTests: XCTestCase {
         XCTAssertEqual(L10n.ukrainian.historyValue([]), "Немає даних")
     }
 
+    func testQuietWaveformPreservesBothSidesOfZero() {
+        let low: Float = -0.0021
+        let high: Float = 0.0034
+        XCTAssertEqual(
+            L10n.russian.waveformValue([high, 0, low]),
+            "от \(low.formatted()) до \(high.formatted())")
+        XCTAssertEqual(L10n.english.waveformValue([-0.0, 0]), L10n.english.waveformValue([0, 0]))
+    }
+
     func testChartValuesDescribeMeasurements() {
         let strings = L10n.english
         let peak = FrequencyPeak(frequency: 440, magnitude: -12, prominence: 20)
