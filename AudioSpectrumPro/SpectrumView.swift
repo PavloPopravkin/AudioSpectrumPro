@@ -25,6 +25,8 @@ struct SpectrumView: View {
     private let holdDuration: TimeInterval = 2.5
     private let fadeDuration: TimeInterval = 0.5
 
+    @ScaledMetric(relativeTo: .caption2) private var axisHeight: CGFloat = 20
+
     var body: some View {
         TimelineView(.animation(minimumInterval: 0.05, paused: isSnapshot)) { timeline in
             Canvas { context, size in
@@ -70,7 +72,7 @@ struct SpectrumView: View {
                 binding.wrappedValue.toggle()
             } label: {
                 Text("HOLD")
-                    .font(.system(size: 10, weight: .semibold, design: .monospaced))
+                    .font(.system(.caption2, design: .monospaced).weight(.semibold))
                     .foregroundStyle(binding.wrappedValue ? Color.orange : Color.white.opacity(0.4))
                     .padding(.horizontal, 8)
                     .padding(.vertical, 5)
@@ -88,11 +90,11 @@ struct SpectrumView: View {
     private func drawGrid(context: GraphicsContext, size: CGSize) {
         let gridColor = Color.white.opacity(0.12)
         let labelColor = Color.white.opacity(0.5)
-        let font = Font.system(size: 10, weight: .regular, design: .monospaced)
+        let font = Font.system(.caption2, design: .monospaced)
 
         // Horizontal lines (dB levels)
         for db in gridDBLevels {
-            let y = yPos(db: db, height: size.height)
+            let y = yPos(db: db, height: max(0, size.height - axisHeight))
             var path = Path()
             path.move(to: CGPoint(x: 0, y: y))
             path.addLine(to: CGPoint(x: size.width, y: y))
@@ -101,23 +103,25 @@ struct SpectrumView: View {
             let label = db == 0 ? "0 dB" : "\(Int(db)) dB"
             context.draw(
                 Text(label).font(font).foregroundColor(labelColor),
-                at: CGPoint(x: 28, y: y - 6)
+                at: CGPoint(x: 4, y: max(axisHeight / 2, y - axisHeight / 2)), anchor: .leading
             )
         }
 
         // Vertical lines (frequencies)
+        var lastLabelEdge: CGFloat = 0
         for freq in gridFrequencies {
             let x = xPos(freq: freq, width: size.width)
             var path = Path()
             path.move(to: CGPoint(x: x, y: 0))
-            path.addLine(to: CGPoint(x: x, y: size.height - 18))
+            path.addLine(to: CGPoint(x: x, y: max(0, size.height - axisHeight)))
             context.stroke(path, with: .color(gridColor), lineWidth: 1)
 
             let label = freq >= 1000 ? "\(Int(freq / 1000))k" : "\(Int(freq))"
-            context.draw(
-                Text(label).font(font).foregroundColor(labelColor),
-                at: CGPoint(x: x, y: size.height - 8)
-            )
+            let text = context.resolve(Text(label).font(font).foregroundColor(labelColor))
+            let halfWidth = text.measure(in: size).width / 2
+            guard x - halfWidth >= lastLabelEdge, x + halfWidth <= size.width else { continue }
+            context.draw(text, at: CGPoint(x: x, y: size.height - axisHeight / 2))
+            lastLabelEdge = x + halfWidth + 4
         }
     }
 
@@ -127,7 +131,7 @@ struct SpectrumView: View {
         guard displayData.count > 1 else { return }
 
         let count = displayData.count
-        let chartHeight = size.height - 20 // leave room for freq labels
+        let chartHeight = max(0, size.height - axisHeight) // leave room for freq labels
 
         // Build filled path
         var fillPath = Path()
@@ -173,7 +177,7 @@ struct SpectrumView: View {
     private func drawHoldTrace(context: GraphicsContext, size: CGSize) {
         guard holdTrace.count > 1 else { return }
         let count = holdTrace.count
-        let chartHeight = size.height - 20
+        let chartHeight = max(0, size.height - axisHeight)
 
         var path = Path()
         for i in 0..<count {
@@ -191,8 +195,8 @@ struct SpectrumView: View {
                                 size: CGSize,
                                 heldPeaks: [(peak: FrequencyPeak, expiry: Date)],
                                 now: Date) {
-        let chartHeight = size.height - 20
-        let font = Font.system(size: 11, weight: .bold, design: .monospaced)
+        let chartHeight = max(0, size.height - axisHeight)
+        let font = Font.system(.caption2, design: .monospaced).weight(.bold)
 
         for entry in heldPeaks {
             let peak      = entry.peak
@@ -204,7 +208,7 @@ struct SpectrumView: View {
 
             let x      = CGFloat(FFTProcessor.normalizedX(for: peak.frequency)) * size.width
             let peakY  = yPos(db: peak.magnitude, height: chartHeight)
-            let labelY = max(peakY - 20, 8)
+            let labelY = max(peakY - axisHeight, axisHeight / 2)
 
             // Urgency-based colour
             let color: Color = peak.prominence >= 18 ? .red : .yellow
@@ -212,14 +216,14 @@ struct SpectrumView: View {
             // Tick mark
             var tick = Path()
             tick.move(to: CGPoint(x: x, y: peakY - 4))
-            tick.addLine(to: CGPoint(x: x, y: labelY + 12))
+            tick.addLine(to: CGPoint(x: x, y: labelY + axisHeight / 2))
             context.stroke(tick, with: .color(color.opacity(0.7 * opacity)), lineWidth: 1)
 
             // Frequency label
-            context.draw(
-                Text(peak.frequencyLabel).font(font).foregroundColor(color.opacity(opacity)),
-                at: CGPoint(x: x, y: labelY)
-            )
+            let label = context.resolve(Text(peak.frequencyLabel).font(font).foregroundColor(color.opacity(opacity)))
+            let halfWidth = label.measure(in: size).width / 2
+            let labelX = min(max(x, halfWidth), size.width - halfWidth)
+            context.draw(label, at: CGPoint(x: labelX, y: labelY))
         }
     }
 

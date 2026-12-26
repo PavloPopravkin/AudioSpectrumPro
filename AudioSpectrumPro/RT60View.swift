@@ -44,10 +44,10 @@ struct RT60View: View {
     private var idleView: some View {
         VStack(spacing: 14) {
             Image(systemName: "waveform.badge.microphone")
-                .font(.system(size: 48))
+                .font(.system(.largeTitle))
                 .foregroundStyle(Color.white.opacity(0.2))
             Text(langManager.l10n.rt60Idle)
-                .font(.system(size: 13, design: .monospaced))
+                .font(.system(.footnote, design: .monospaced))
                 .foregroundStyle(Color.white.opacity(0.4))
                 .multilineTextAlignment(.center)
                 .padding(.horizontal, 32)
@@ -57,15 +57,15 @@ struct RT60View: View {
     private var waitingView: some View {
         VStack(spacing: 20) {
             Image(systemName: "hand.tap")
-                .font(.system(size: 52))
+                .font(.system(.largeTitle))
                 .foregroundStyle(Color.yellow.opacity(0.7))
             Text(langManager.l10n.rt60WaitingForImpulse)
-                .font(.system(size: 14, weight: .medium, design: .monospaced))
+                .font(.system(.subheadline, design: .monospaced).weight(.medium))
                 .foregroundStyle(Color.yellow.opacity(0.9))
                 .multilineTextAlignment(.center)
                 .padding(.horizontal, 32)
             Text(langManager.l10n.rt60ImpulseTip)
-                .font(.system(size: 11, design: .monospaced))
+                .font(.system(.caption2, design: .monospaced))
                 .foregroundStyle(Color.white.opacity(0.35))
                 .multilineTextAlignment(.center)
                 .padding(.horizontal, 32)
@@ -76,10 +76,10 @@ struct RT60View: View {
         let progress = min(elapsed / 5.0, 1.0)
         return VStack(spacing: 20) {
             Image(systemName: "record.circle")
-                .font(.system(size: 44))
+                .font(.system(.largeTitle))
                 .foregroundStyle(Color.red.opacity(0.8))
             Text(langManager.l10n.rt60Recording)
-                .font(.system(size: 14, weight: .medium, design: .monospaced))
+                .font(.system(.subheadline, design: .monospaced).weight(.medium))
                 .foregroundStyle(Color.red.opacity(0.9))
             GeometryReader { geo in
                 ZStack(alignment: .leading) {
@@ -94,7 +94,7 @@ struct RT60View: View {
             .frame(height: 8)
             .padding(.horizontal, 32)
             Text(String(format: "%.1f / 5.0 s", elapsed))
-                .font(.system(size: 12, design: .monospaced))
+                .font(.system(.caption, design: .monospaced))
                 .foregroundStyle(Color.white.opacity(0.5))
         }
         .padding(.horizontal, 20)
@@ -107,26 +107,28 @@ struct RT60View: View {
                 .tint(.cyan)
                 .scaleEffect(1.4)
             Text(langManager.l10n.rt60Analyzing)
-                .font(.system(size: 13, design: .monospaced))
+                .font(.system(.footnote, design: .monospaced))
                 .foregroundStyle(Color.white.opacity(0.5))
         }
     }
+
+    @ScaledMetric(relativeTo: .largeTitle) private var resultSize: CGFloat = 56
 
     private func resultView(_ result: RT60Result) -> some View {
         VStack(spacing: 0) {
             // RT60 value
             HStack(alignment: .firstTextBaseline, spacing: 6) {
                 Text(String(format: "%.2f", result.rt60))
-                    .font(.system(size: 56, weight: .thin, design: .monospaced))
+                    .font(.system(size: resultSize, weight: .thin, design: .monospaced))
                     .foregroundStyle(rt60Color(result.rt60))
                 Text("s")
-                    .font(.system(size: 22, weight: .light, design: .monospaced))
+                    .font(.system(.title2, design: .monospaced).weight(.light))
                     .foregroundStyle(rt60Color(result.rt60).opacity(0.7))
             }
             .padding(.top, 12)
 
             Text(rt60Quality(result.rt60, l10n: langManager.l10n))
-                .font(.system(size: 12, weight: .medium, design: .monospaced))
+                .font(.system(.caption, design: .monospaced).weight(.medium))
                 .foregroundStyle(rt60Color(result.rt60))
                 .padding(.bottom, 16)
 
@@ -142,7 +144,7 @@ struct RT60View: View {
             HStack(spacing: 0) {
                 Spacer()
                 Text("T20 = \(String(format: "%.2f", result.t20)) s")
-                    .font(.system(size: 10, design: .monospaced))
+                    .font(.system(.caption2, design: .monospaced))
                     .foregroundStyle(Color.white.opacity(0.35))
                     .padding(.trailing, 20)
             }
@@ -157,22 +159,24 @@ struct RT60View: View {
         }
     }
 
+    @ScaledMetric(relativeTo: .footnote) private var bandWidth: CGFloat = 52
+
     private func octaveBandsView(_ bands: [RT60Band]) -> some View {
         VStack(alignment: .leading, spacing: 6) {
             Text(langManager.l10n.rt60OctaveBands)
-                .font(.system(size: 10, design: .monospaced))
+                .font(.system(.caption2, design: .monospaced))
                 .foregroundStyle(Color.white.opacity(0.35))
 
-            HStack(spacing: 6) {
+            LazyVGrid(columns: [GridItem(.adaptive(minimum: bandWidth))], spacing: 6) {
                 ForEach(bands) { band in
                     VStack(spacing: 3) {
                         Text(band.isValid ? String(format: "%.2f", band.rt60) : "—")
-                            .font(.system(size: 13, weight: .semibold, design: .monospaced))
+                            .font(.system(.footnote, design: .monospaced).weight(.semibold))
                             .foregroundStyle(band.isValid
                                              ? rt60Color(band.rt60)
                                              : Color.white.opacity(0.25))
                         Text("\(band.label) Hz")
-                            .font(.system(size: 9, design: .monospaced))
+                            .font(.system(.caption2, design: .monospaced))
                             .foregroundStyle(Color.white.opacity(0.4))
                     }
                     .frame(maxWidth: .infinity)
@@ -231,13 +235,13 @@ struct RT60View: View {
     private func failedView(reason: RT60Failure) -> some View {
         VStack(spacing: 14) {
             Image(systemName: "exclamationmark.triangle")
-                .font(.system(size: 40))
+                .font(.system(.largeTitle))
                 .foregroundStyle(Color.orange.opacity(0.7))
             Text(langManager.l10n.rt60Failed)
-                .font(.system(size: 14, weight: .medium, design: .monospaced))
+                .font(.system(.subheadline, design: .monospaced).weight(.medium))
                 .foregroundStyle(Color.orange.opacity(0.8))
             Text(failureDetail(reason))
-                .font(.system(size: 11, design: .monospaced))
+                .font(.system(.caption2, design: .monospaced))
                 .foregroundStyle(Color.white.opacity(0.35))
                 .multilineTextAlignment(.center)
                 .padding(.horizontal, 32)
@@ -283,11 +287,11 @@ struct RT60View: View {
                         .strokeBorder(isRunning ? Color.green : Color.white.opacity(0.2), lineWidth: 2)
                         .frame(width: 64, height: 64)
                     Image(systemName: "waveform.badge.microphone")
-                        .font(.system(size: 22))
+                        .font(.system(.title2))
                         .foregroundStyle(isRunning ? Color.green : Color.white.opacity(0.3))
                 }
                 Text(langManager.l10n.rt60Start)
-                    .font(.system(size: 12, weight: .medium, design: .monospaced))
+                    .font(.system(.caption, design: .monospaced).weight(.medium))
                     .foregroundStyle(isRunning ? Color.green : Color.white.opacity(0.3))
             }
         }
@@ -308,11 +312,11 @@ struct RT60View: View {
                         .strokeBorder(Color.red, lineWidth: 2)
                         .frame(width: 64, height: 64)
                     Image(systemName: "xmark")
-                        .font(.system(size: 22))
+                        .font(.system(.title2))
                         .foregroundStyle(Color.red)
                 }
                 Text(langManager.l10n.stop)
-                    .font(.system(size: 12, weight: .medium, design: .monospaced))
+                    .font(.system(.caption, design: .monospaced).weight(.medium))
                     .foregroundStyle(Color.red)
             }
         }
@@ -342,9 +346,9 @@ struct RT60View: View {
     private var microphoneOffBanner: some View {
         HStack(spacing: 8) {
             Image(systemName: "mic.slash")
-                .font(.system(size: 12))
+                .font(.system(.caption))
             Text(langManager.l10n.rt60NeedsMic)
-                .font(.system(size: 11, design: .monospaced))
+                .font(.system(.caption2, design: .monospaced))
         }
         .foregroundStyle(Color.orange.opacity(0.8))
         .frame(maxWidth: .infinity)

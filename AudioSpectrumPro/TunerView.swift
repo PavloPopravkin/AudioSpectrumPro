@@ -163,9 +163,9 @@ struct TunerView: View {
                     }) {
                         VStack(spacing: 3) {
                             Image(systemName: inst.systemImage)
-                                .font(.system(size: 14))
+                                .font(.system(.subheadline))
                             Text(inst.displayName(l10n: langManager.l10n))
-                                .font(.system(size: 11, weight: .medium))
+                                .font(.system(.caption2).weight(.medium))
                         }
                         .foregroundStyle(instrument == inst ? Color.black : Color.white.opacity(0.7))
                         .padding(.horizontal, 10)
@@ -183,13 +183,15 @@ struct TunerView: View {
 
     // MARK: - Tuning Selector
 
+    @ScaledMetric(relativeTo: .caption) private var tuningWidth: CGFloat = 98
+
     private var tuningSelector: some View {
         let tunings = instrument.tunings
-        return HStack(spacing: 6) {
+        return LazyVGrid(columns: [GridItem(.adaptive(minimum: tuningWidth))], spacing: 6) {
             ForEach(Array(tunings.enumerated()), id: \.offset) { idx, tuning in
                 Button(action: { tuningIndex = idx }) {
                     Text(tuning.name)
-                        .font(.system(size: 12, weight: .medium))
+                        .font(.system(.caption).weight(.medium))
                         .foregroundStyle(tuningIndex == idx ? Color.black : Color.white.opacity(0.7))
                         .padding(.horizontal, 10)
                         .padding(.vertical, 5)
@@ -223,10 +225,10 @@ struct TunerView: View {
                     Button(action: { audioPlayer.play(frequency: playFreq) }) {
                         HStack(spacing: 4) {
                             Text(str.name)
-                                .font(.system(size: 13, weight: .semibold, design: .monospaced))
+                                .font(.system(.footnote, design: .monospaced).weight(.semibold))
                             if isPlaying {
                                 Image(systemName: "speaker.wave.1.fill")
-                                    .font(.system(size: 9))
+                                    .font(.system(.caption2))
                             }
                         }
                         .foregroundStyle(isNearest || isPlaying ? Color.black : Color.white.opacity(0.6))
@@ -256,14 +258,14 @@ struct TunerView: View {
 
     // MARK: - Readout
 
+    @ScaledMetric(relativeTo: .largeTitle) private var noteSize: CGFloat = 52
+
     private var readoutArea: some View {
-        // Always render exactly 3 rows with the SAME font weight so row heights
-        // never change when a pitch is detected or lost.  The fixed frame is a
-        // second guard: even if text metrics wobble, the piano below stays put.
+        // Keep three rows when pitch is lost, allowing localized labels to wrap.
         let cents  = displayCents
         let isLandscape = verticalSizeClass == .compact
-        let noteFontSize: CGFloat = isLandscape ? 38 : 52
-        let fixedHeight: CGFloat  = isLandscape ? 72  : 108
+        let noteFontSize: CGFloat = isLandscape ? noteSize * 38 / 52 : noteSize
+        let minimumHeight: CGFloat  = isLandscape ? 72  : 108
 
         return VStack(spacing: 4) {
             // Row 1 — note name  (always .bold so line-height never changes)
@@ -276,7 +278,7 @@ struct TunerView: View {
             // Row 2 — frequency / listening label
             Text(reading.map { String(format: "%.1f Hz", $0.frequency) }
                  ?? langManager.l10n.tunerListening)
-                .font(.system(size: 14, weight: .regular, design: .monospaced))
+                .font(.system(.subheadline, design: .monospaced))
                 .foregroundStyle(Color.white.opacity(0.6))
 
             // Row 3 — cents / in-tune badge.
@@ -298,9 +300,9 @@ struct TunerView: View {
                         .foregroundStyle(Color.clear)   // invisible, same width/height
                 }
             }
-            .font(.system(size: 13, design: .monospaced))
+            .font(.system(.footnote, design: .monospaced))
         }
-        .frame(maxWidth: .infinity, minHeight: fixedHeight, maxHeight: fixedHeight)
+        .frame(maxWidth: .infinity, minHeight: minimumHeight)
     }
 
     // MARK: - Tuning Meter
@@ -426,12 +428,17 @@ struct TunerView: View {
 
     // MARK: - Quick Settings Bar
 
+    @Environment(\.dynamicTypeSize) private var textSize
+
     private var quickSettingsBar: some View {
-        HStack(spacing: 10) {
+        let layout = textSize >= .xLarge
+            ? AnyLayout(VStackLayout(spacing: 10))
+            : AnyLayout(HStackLayout(spacing: 10))
+        return layout {
             // A4 reference button
             Button(action: { showingSettings = true }) {
                 Text("A4: \(Int(referenceA4)) Hz")
-                    .font(.system(size: 12, weight: .medium, design: .monospaced))
+                    .font(.system(.caption, design: .monospaced).weight(.medium))
                     .foregroundStyle(Color.white.opacity(0.6))
                     .padding(.horizontal, 10)
                     .padding(.vertical, 5)
@@ -445,7 +452,7 @@ struct TunerView: View {
             if supportsCapo {
                 HStack(spacing: 6) {
                     Text("\(langManager.l10n.tunerCapo): \(capo)")
-                        .font(.system(size: 12, weight: .medium, design: .monospaced))
+                        .font(.system(.caption, design: .monospaced).weight(.medium))
                         .foregroundStyle(Color.white.opacity(0.6))
 
                     Stepper("", value: $capo, in: 0...7)
@@ -463,7 +470,7 @@ struct TunerView: View {
             // Playing indicator
             if audioPlayer.playingFrequency != nil {
                 Image(systemName: "speaker.wave.2.fill")
-                    .font(.system(size: 12))
+                    .font(.system(.caption))
                     .foregroundStyle(Color.cyan)
                     .transition(.opacity)
             }
@@ -473,7 +480,7 @@ struct TunerView: View {
             // Gear / settings button — moved here so it doesn't overlap the instrument row
             Button(action: { showingSettings = true }) {
                 Image(systemName: "gearshape.fill")
-                    .font(.system(size: 16))
+                    .font(.system(.callout))
                     .foregroundStyle(Color.white.opacity(0.5))
                     .padding(8)
                     .background(Color.white.opacity(0.06))
@@ -532,7 +539,7 @@ struct TunerSettingsView: View {
                                 let isSelected = Int(referenceA4) == preset
                                 Button(action: { referenceA4 = Double(preset) }) {
                                     Text("\(preset)")
-                                        .font(.system(size: 13, weight: .semibold))
+                                        .font(.system(.footnote).weight(.semibold))
                                         .foregroundStyle(isSelected ? Color.black : Color.primary)
                                         .padding(.horizontal, 10)
                                         .padding(.vertical, 6)

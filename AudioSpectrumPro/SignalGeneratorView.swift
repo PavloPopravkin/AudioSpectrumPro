@@ -43,9 +43,9 @@ struct SignalGeneratorView: View {
         } label: {
             VStack(spacing: 3) {
                 Image(systemName: type.systemImage)
-                    .font(.system(size: 16))
+                    .font(.system(.callout))
                 Text(type.title(l10n: langManager.l10n))
-                    .font(.system(size: 10, weight: .medium, design: .monospaced))
+                    .font(.system(.caption2, design: .monospaced).weight(.medium))
             }
             .foregroundStyle(selected ? Color.cyan : Color.white.opacity(0.4))
             .padding(.horizontal, 16)
@@ -72,17 +72,19 @@ struct SignalGeneratorView: View {
         }
     }
 
+    @ScaledMetric(relativeTo: .caption2) private var presetWidth: CGFloat = 42
+
     private var toneControls: some View {
         VStack(spacing: 16) {
             HStack {
                 Text(langManager.l10n.genFrequency)
-                    .font(.system(size: 12, weight: .medium, design: .monospaced))
+                    .font(.system(.caption, design: .monospaced).weight(.medium))
                     .foregroundStyle(Color.white.opacity(0.6))
                 Spacer()
                 Text(String(format: "%.0f Hz", generator.toneFrequency))
-                    .font(.system(size: 14, weight: .semibold, design: .monospaced))
+                    .font(.system(.subheadline, design: .monospaced).weight(.semibold))
                     .foregroundStyle(.cyan)
-                    .frame(width: 90, alignment: .trailing)
+                    .fixedSize()
             }
 
             // Logarithmic frequency slider 50 – 8000 Hz
@@ -95,7 +97,7 @@ struct SignalGeneratorView: View {
             .tint(.cyan)
 
             // Quick-tap frequency presets
-            HStack(spacing: 6) {
+            LazyVGrid(columns: [GridItem(.adaptive(minimum: presetWidth))], spacing: 6) {
                 ForEach([100, 440, 1000, 2000, 4000, 8000] as [Float], id: \.self) { f in
                     Button {
                         generator.toneFrequency = f
@@ -105,7 +107,7 @@ struct SignalGeneratorView: View {
                         }
                     } label: {
                         Text(f >= 1000 ? String(format: "%.0fk", f/1000) : String(format: "%.0f", f))
-                            .font(.system(size: 10, weight: .medium, design: .monospaced))
+                            .font(.system(.caption2, design: .monospaced).weight(.medium))
                             .foregroundStyle(generator.toneFrequency == f ? .cyan : Color.white.opacity(0.4))
                             .padding(.horizontal, 8)
                             .padding(.vertical, 4)
@@ -123,13 +125,13 @@ struct SignalGeneratorView: View {
         VStack(spacing: 16) {
             HStack {
                 Text(langManager.l10n.genDuration)
-                    .font(.system(size: 12, weight: .medium, design: .monospaced))
+                    .font(.system(.caption, design: .monospaced).weight(.medium))
                     .foregroundStyle(Color.white.opacity(0.6))
                 Spacer()
                 Text(String(format: "%.0f s", generator.sweepDuration))
-                    .font(.system(size: 14, weight: .semibold, design: .monospaced))
+                    .font(.system(.subheadline, design: .monospaced).weight(.semibold))
                     .foregroundStyle(.cyan)
-                    .frame(width: 50, alignment: .trailing)
+                    .fixedSize()
             }
 
             Slider(value: $generator.sweepDuration, in: 5...30, step: 5)
@@ -137,13 +139,13 @@ struct SignalGeneratorView: View {
 
             HStack(spacing: 6) {
                 Text("20 Hz")
-                    .font(.system(size: 10, design: .monospaced))
+                    .font(.system(.caption2, design: .monospaced))
                     .foregroundStyle(Color.white.opacity(0.35))
                 Image(systemName: "arrow.right")
-                    .font(.system(size: 10))
+                    .font(.system(.caption2))
                     .foregroundStyle(Color.white.opacity(0.35))
                 Text("20 kHz")
-                    .font(.system(size: 10, design: .monospaced))
+                    .font(.system(.caption2, design: .monospaced))
                     .foregroundStyle(Color.white.opacity(0.35))
                 Spacer()
             }
@@ -159,7 +161,7 @@ struct SignalGeneratorView: View {
 
     private var descriptionText: some View {
         Text(generator.signalType.description(l10n: langManager.l10n))
-            .font(.system(size: 11, design: .monospaced))
+            .font(.system(.caption2, design: .monospaced))
             .foregroundStyle(Color.white.opacity(0.35))
             .multilineTextAlignment(.center)
             .padding(.horizontal, 24)
@@ -183,13 +185,13 @@ struct SignalGeneratorView: View {
                         .strokeBorder(generator.isPlaying ? Color.red : Color.cyan, lineWidth: 2)
                         .frame(width: 64, height: 64)
                     Image(systemName: generator.isPlaying ? "stop.fill" : "play.fill")
-                        .font(.system(size: 24))
+                        .font(.system(.title))
                         .foregroundStyle(generator.isPlaying ? Color.red : Color.cyan)
                 }
                 Text(generator.isPlaying
                      ? langManager.l10n.stop
                      : langManager.l10n.genPlay)
-                    .font(.system(size: 12, weight: .medium, design: .monospaced))
+                    .font(.system(.caption, design: .monospaced).weight(.medium))
                     .foregroundStyle(generator.isPlaying ? Color.red : Color.cyan)
             }
         }

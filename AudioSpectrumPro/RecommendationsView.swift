@@ -18,7 +18,7 @@ struct RecommendationsView: View {
 
     private var header: some View {
         Text(langManager.l10n.eqRecommendations)
-            .font(.system(size: 13, weight: .semibold, design: .monospaced))
+            .font(.system(.footnote, design: .monospaced).weight(.semibold))
             .foregroundStyle(Color.white.opacity(0.7))
             .padding(.horizontal, 12)
             .padding(.vertical, 8)
@@ -66,13 +66,13 @@ struct RecommendationRowView: View {
 
     private var frequencyLabel: some View {
         Text(recommendation.urgency == .ok ? "OK" : recommendation.frequencyLabel)
-            .font(.system(size: 13, weight: .bold, design: .monospaced))
+            .font(.system(.footnote, design: .monospaced).weight(.bold))
             .foregroundStyle(urgencyColor)
     }
 
     private var cutLabel: some View {
         Text(recommendation.cutLabel)
-            .font(.system(size: 12, weight: .regular, design: .monospaced))
+            .font(.system(.caption, design: .monospaced))
             .foregroundStyle(Color.white.opacity(0.9))
             .padding(.horizontal, 6)
             .padding(.vertical, 1)
@@ -88,7 +88,7 @@ struct RecommendationRowView: View {
             : recommendation.band.description(in: l10n, cut: cut)
 
         return Text(text)
-            .font(.system(size: 11))
+            .font(.system(.caption2))
             .foregroundStyle(Color.white.opacity(0.5))
             .fixedSize(horizontal: false, vertical: true)
     }

@@ -15,15 +15,22 @@ struct LoudnessView: View {
         VStack(spacing: 0) {
             metersRow
             Divider().background(Color.white.opacity(0.1))
-            historyGraph
+            historyGraph.frame(minHeight: 120)
         }
         .background(Color.black)
     }
 
     // MARK: - Level Meters (ITU-R BS.1770: M = 400 ms, S = 3 s, I = gated session)
 
+    @Environment(\.dynamicTypeSize) private var textSize
+
+    private var meterColumns: [GridItem] {
+        let count = textSize >= .accessibility3 ? 1 : (textSize >= .xxLarge ? 2 : 4)
+        return Array(repeating: GridItem(.flexible(), spacing: 6), count: count)
+    }
+
     private var metersRow: some View {
-        HStack(spacing: 18) {
+        LazyVGrid(columns: meterColumns, spacing: 12) {
             LevelMeterView(
                 label: "M",
                 valueDB: lufsMomentary,
@@ -59,7 +66,7 @@ struct LoudnessView: View {
     private var historyGraph: some View {
         VStack(alignment: .leading, spacing: 4) {
             Text(langManager.l10n.loudnessHistory)
-                .font(.system(size: 11, weight: .regular, design: .monospaced))
+                .font(.system(.caption2, design: .monospaced))
                 .foregroundStyle(Color.white.opacity(0.4))
                 .padding(.horizontal, 12)
                 .padding(.top, 8)
@@ -129,9 +136,9 @@ struct LevelMeterView: View {
             Text(valueDB > minDB
                  ? "\(valueDB, format: .number.precision(.fractionLength(1))) \(unit)"
                  : "–∞")
-                .font(.system(size: 14, weight: .bold, design: .monospaced))
+                .font(.system(.subheadline, design: .monospaced).weight(.bold))
                 .foregroundStyle(color)
-                .frame(minWidth: 74)
+                .multilineTextAlignment(.center)
 
             // Vertical bar
             GeometryReader { geo in
@@ -159,7 +166,7 @@ struct LevelMeterView: View {
             .frame(width: 28, height: 120)
 
             Text(label)
-                .font(.system(size: 11, weight: .regular, design: .monospaced))
+                .font(.system(.caption2, design: .monospaced))
                 .foregroundStyle(Color.white.opacity(0.5))
         }
         .accessibilityElement(children: .ignore)

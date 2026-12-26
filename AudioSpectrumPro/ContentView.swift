@@ -14,6 +14,7 @@ struct ContentView: View {
     @EnvironmentObject private var langManager: LanguageManager
     @Environment(\.horizontalSizeClass) private var sizeClass
     @Environment(\.scenePhase) private var scenePhase
+    @Environment(\.dynamicTypeSize) private var textSize
     @State private var showingLanguagePicker = false
     @State private var displayMode: DisplayMode = .spectrum
     /// Sensitivity as it was before auto-boosting for the tuner, restored on exit.
@@ -26,8 +27,24 @@ struct ContentView: View {
     }
 
     var body: some View {
-        Group {
-            if sizeClass == .regular {
+        GeometryReader { proxy in
+            if textSize >= .xxLarge || proxy.size.height < 650 {
+                // Leave room for the plots even when the controls need several rows.
+                ScrollView {
+                    VStack(spacing: 0) {
+                        titleBar
+                        modeTabBar
+                        mainPanel
+                            .frame(minHeight: displayMode == .tuner ? 500 : 260)
+                        if displayMode == .spectrum {
+                            RecommendationsView(recommendations: viewModel.recommendations)
+                                .frame(height: 320)
+                        }
+                        bottomBar
+                    }
+                    .frame(minHeight: proxy.size.height)
+                }
+            } else if sizeClass == .regular {
                 iPadLayout
             } else {
                 iPhoneLayout
@@ -124,11 +141,14 @@ struct ContentView: View {
     // MARK: - Subviews
 
     private var titleBar: some View {
-        HStack(spacing: 10) {
+        let layout = textSize >= .xxLarge
+            ? AnyLayout(VStackLayout(spacing: 8))
+            : AnyLayout(HStackLayout(spacing: 10))
+        return layout {
             Text(langManager.l10n.appTitle)
-                .font(.system(size: 15, weight: .semibold, design: .monospaced))
+                .font(.system(.subheadline, design: .monospaced).weight(.semibold))
                 .foregroundStyle(.white)
-            Spacer()
+            if textSize < .xxLarge { Spacer() }
             if viewModel.isRunning {
                 sensitivityControl
             }
@@ -137,6 +157,7 @@ struct ContentView: View {
             }
             languageButton
         }
+        .frame(maxWidth: .infinity)
         .padding(.horizontal, 14)
         .padding(.vertical, 10)
         .background(Color(white: 0.06))
@@ -155,16 +176,16 @@ struct ContentView: View {
                 viewModel.sensitivity = max(0.1, viewModel.sensitivity / 1.26)
             }) {
                 Image(systemName: "minus")
-                    .font(.system(size: 11, weight: .semibold))
+                    .font(.system(.caption2).weight(.semibold))
                     .foregroundStyle(Color.white.opacity(0.7))
-                    .frame(width: 22, height: 22)
+                    .frame(minWidth: 22, minHeight: 22)
                     .background(Color.white.opacity(0.1))
                     .clipShape(RoundedRectangle(cornerRadius: 4))
             }
             .buttonStyle(.plain)
 
             Text("\(langManager.l10n.sensitivityLabel) \(viewModel.sensitivity, specifier: "%.1f")×")
-                .font(.system(size: 11, weight: .medium, design: .monospaced))
+                .font(.system(.caption2, design: .monospaced).weight(.medium))
                 .foregroundStyle(sensitivityColor)
                 .onTapGesture { viewModel.sensitivity = 1.0 }
 
@@ -172,9 +193,9 @@ struct ContentView: View {
                 viewModel.sensitivity = min(8.0, viewModel.sensitivity * 1.26)
             }) {
                 Image(systemName: "plus")
-                    .font(.system(size: 11, weight: .semibold))
+                    .font(.system(.caption2).weight(.semibold))
                     .foregroundStyle(Color.white.opacity(0.7))
-                    .frame(width: 22, height: 22)
+                    .frame(minWidth: 22, minHeight: 22)
                     .background(Color.white.opacity(0.1))
                     .clipShape(RoundedRectangle(cornerRadius: 4))
             }
@@ -242,9 +263,9 @@ struct ContentView: View {
     private var shareButton: some View {
         Button(action: shareSnapshot) {
             Image(systemName: "square.and.arrow.up")
-                .font(.system(size: 13))
+                .font(.system(.footnote))
                 .foregroundStyle(Color.white.opacity(0.5))
-                .frame(width: 22, height: 22)
+                .frame(minWidth: 22, minHeight: 22)
         }
         .buttonStyle(.plain)
         .accessibilityLabel(langManager.l10n.shareSnapshot)
@@ -262,11 +283,11 @@ struct ContentView: View {
         let card = VStack(spacing: 0) {
             HStack {
                 Text(langManager.l10n.appTitle)
-                    .font(.system(size: 15, weight: .semibold, design: .monospaced))
+                    .font(.system(.subheadline, design: .monospaced).weight(.semibold))
                     .foregroundStyle(.white)
                 Spacer()
                 Text("\(displayMode.title(l10n: langManager.l10n)) · \(timestamp)")
-                    .font(.system(size: 12, design: .monospaced))
+                    .font(.system(.caption, design: .monospaced))
                     .foregroundStyle(Color.white.opacity(0.5))
             }
             .padding(.horizontal, 16)
@@ -277,6 +298,7 @@ struct ContentView: View {
                 .frame(width: 900, height: 560)
         }
         .frame(width: 900)
+        .dynamicTypeSize(.large) // Fixed-size exported card.
         .background(Color.black)
         .environment(\.colorScheme, .dark)
         .environmentObject(langManager)
@@ -345,7 +367,7 @@ struct ContentView: View {
     private var languageButton: some View {
         Button(action: { showingLanguagePicker = true }) {
             Text(langManager.language.displayName)
-                .font(.system(size: 12, weight: .regular, design: .monospaced))
+                .font(.system(.caption, design: .monospaced))
                 .foregroundStyle(Color.white.opacity(0.5))
         }
         .buttonStyle(.plain)
@@ -385,11 +407,11 @@ struct StartStopButton: View {
                         .strokeBorder(isRunning ? Color.red : Color.green, lineWidth: 2)
                         .frame(width: 64, height: 64)
                     Image(systemName: isRunning ? "stop.fill" : "mic.fill")
-                        .font(.system(size: 24))
+                        .font(.system(.title))
                         .foregroundStyle(isRunning ? Color.red : Color.green)
                 }
                 Text(isRunning ? stopLabel : startLabel)
-                    .font(.system(size: 12, weight: .medium, design: .monospaced))
+                    .font(.system(.caption, design: .monospaced).weight(.medium))
                     .foregroundStyle(isRunning ? Color.red : Color.green)
             }
         }
@@ -411,9 +433,9 @@ struct ModeTabButton: View {
         Button(action: action) {
             VStack(spacing: 3) {
                 Image(systemName: mode.systemImage)
-                    .font(.system(size: 14))
+                    .font(.system(.subheadline))
                 Text(mode.title(l10n: l10n))
-                    .font(.system(size: 9, weight: .medium, design: .monospaced))
+                    .font(.system(.caption2, design: .monospaced).weight(.medium))
             }
             .foregroundStyle(isSelected ? Color.green : Color.white.opacity(0.4))
             .padding(.horizontal, 12)

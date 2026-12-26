@@ -8,6 +8,8 @@ struct SpectrographView: View {
 
     private let maxRows = 60
 
+    @ScaledMetric(relativeTo: .caption2) private var axisHeight: CGFloat = 20
+
     var body: some View {
         Canvas { context, size in
             guard !rows.isEmpty, let binCount = rows.first?.count, binCount > 0 else { return }
@@ -61,21 +63,23 @@ struct SpectrographView: View {
 
     private func drawFrequencyAxis(context: GraphicsContext, size: CGSize) {
         let gridFreqs: [Float] = [100, 500, 1000, 5000, 10000]
-        let font = Font.system(size: 9, weight: .regular, design: .monospaced)
+        let font = Font.system(.caption2, design: .monospaced)
         let color = Color.white.opacity(0.4)
 
+        var lastLabelEdge: CGFloat = 0
         for freq in gridFreqs {
             let x = CGFloat(FFTProcessor.normalizedX(for: freq)) * size.width
             var path = Path()
             path.move(to: CGPoint(x: x, y: 0))
-            path.addLine(to: CGPoint(x: x, y: size.height - 14))
+            path.addLine(to: CGPoint(x: x, y: max(0, size.height - axisHeight)))
             context.stroke(path, with: .color(color.opacity(0.3)), lineWidth: 0.5)
 
             let label = freq >= 1000 ? "\(Int(freq / 1000))k" : "\(Int(freq))"
-            context.draw(
-                Text(label).font(font).foregroundColor(color),
-                at: CGPoint(x: x, y: size.height - 6)
-            )
+            let text = context.resolve(Text(label).font(font).foregroundColor(color))
+            let halfWidth = text.measure(in: size).width / 2
+            guard x - halfWidth >= lastLabelEdge, x + halfWidth <= size.width else { continue }
+            context.draw(text, at: CGPoint(x: x, y: size.height - axisHeight / 2))
+            lastLabelEdge = x + halfWidth + 4
         }
     }
 }
