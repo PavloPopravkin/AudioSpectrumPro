@@ -67,11 +67,14 @@ final class AudioEngine {
         engine.inputNode.outputFormat(forBus: 0).sampleRate
     }
 
-    func stop() {
+    func stop(keepSessionActive: Bool = false) {
         engine.inputNode.removeTap(onBus: 0)
         engine.stop()
         continuation?.finish()
-        try? AVAudioSession.sharedInstance().setActive(false)
+        // Deactivating the shared session would also stop the signal generator.
+        if !keepSessionActive {
+            try? AVAudioSession.sharedInstance().setActive(false)
+        }
     }
 }
 

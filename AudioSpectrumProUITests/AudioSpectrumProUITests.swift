@@ -24,17 +24,28 @@ final class AudioSpectrumProUITests: XCTestCase {
 
     func testSweepContinuesAcrossTabsAndCanBeStoppedFromRT60() {
         let app = XCUIApplication()
+        app.launchArguments = ["-analytics_opt_out", "YES"]
         app.launch()
         app.buttons["mode.generator"].tap()
         app.buttons["signal.sweep"].tap()
-        app.buttons["generator.toggle"].tap()
+        let duration = app.sliders["generator.duration"]
+        duration.adjust(toNormalizedSliderPosition: 0.8)
+        let chosen = duration.normalizedSliderPosition
+        XCTAssertGreaterThan(chosen, 0.5)
+        let toggle = app.buttons["generator.toggle"]
+        let playLabel = toggle.label
+        toggle.tap()
+        XCTAssertNotEqual(toggle.label, playLabel)
         app.buttons["mode.rt60"].tap()
         let stop = app.buttons["generator.stop"]
         XCTAssertTrue(stop.waitForExistence(timeout: 3))
         stop.tap()
-        XCTAssertFalse(stop.exists)
+        let removed = XCTNSPredicateExpectation(predicate: NSPredicate(format: "exists == false"), object: stop)
+        wait(for: [removed], timeout: 3)
         app.buttons["mode.generator"].tap()
-        XCTAssertTrue(app.sliders.firstMatch.exists)
+        XCTAssertTrue(duration.waitForExistence(timeout: 3))
+        XCTAssertEqual(duration.normalizedSliderPosition, chosen, accuracy: 0.01)
+        XCTAssertEqual(toggle.label, playLabel)
     }
 
     func testModeTabsGrowWithDynamicType() {

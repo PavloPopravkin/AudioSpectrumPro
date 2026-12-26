@@ -2,6 +2,7 @@
 //  AudioSpectrumPro
 
 import AVFoundation
+import Combine
 
 enum SignalType: String, CaseIterable, Identifiable {
     case pinkNoise  = "pink"
@@ -124,7 +125,9 @@ final class SignalGenerator: ObservableObject {
                 }
                 while !Task.isCancelled {
                     await withCheckedContinuation { (c: CheckedContinuation<Void, Never>) in
-                        node.scheduleBuffer(buf, at: nil, options: []) { c.resume() }
+                        node.scheduleBuffer(buf, at: nil, options: [], completionCallbackType: .dataPlayedBack) { _ in
+                            c.resume()
+                        }
                     }
                     guard !Task.isCancelled else { break }
                     try? await Task.sleep(nanoseconds: 500_000_000)

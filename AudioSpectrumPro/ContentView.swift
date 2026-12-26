@@ -378,7 +378,7 @@ struct ContentView: View {
 
     private func toggleAnalysis() {
         if viewModel.isRunning {
-            viewModel.stop()
+            viewModel.stop(keepSessionActive: generator.isPlaying)
         } else {
             viewModel.start()
             Analytics.shared.event("analysis_start", ["mode": displayMode.rawValue])

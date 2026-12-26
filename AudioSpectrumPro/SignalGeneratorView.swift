@@ -135,6 +135,7 @@ struct SignalGeneratorView: View {
             }
 
             Slider(value: $generator.sweepDuration, in: 5...30, step: 5)
+                .accessibilityIdentifier("generator.duration")
                 .tint(.cyan)
 
             HStack(spacing: 6) {

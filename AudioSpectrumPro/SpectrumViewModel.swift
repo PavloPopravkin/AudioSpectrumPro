@@ -279,8 +279,8 @@ final class SpectrumViewModel: ObservableObject {
         }
     }
 
-    func stop() {
-        audioEngine.stop()
+    func stop(keepSessionActive: Bool = false) {
+        audioEngine.stop(keepSessionActive: keepSessionActive)
         processingTask?.cancel()
         processingTask = nil
         stopVolumeObservation()
