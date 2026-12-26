@@ -10,6 +10,7 @@ import MediaPlayer
 
 struct ContentView: View {
     @StateObject private var viewModel: SpectrumViewModel
+    @StateObject private var generator = SignalGenerator()
     @EnvironmentObject private var langManager: LanguageManager
     @Environment(\.horizontalSizeClass) private var sizeClass
     @Environment(\.scenePhase) private var scenePhase
@@ -71,8 +72,9 @@ struct ContentView: View {
         }
         .onChange(of: scenePhase) { phase in
             // Release the mic and re-enable the idle timer when backgrounded.
-            if phase == .background, viewModel.isRunning {
-                viewModel.stop()
+            if phase == .background {
+                generator.stopPlayback()
+                if viewModel.isRunning { viewModel.stop() }
             }
         }
     }
@@ -226,7 +228,7 @@ struct ContentView: View {
                     history: viewModel.loudnessHistory
                 )
             case .generator:
-                SignalGeneratorView()
+                SignalGeneratorView(generator: generator)
             case .rt60:
                 RT60View(analyzer: viewModel.rt60Analyzer,
                          isRunning: viewModel.isRunning)
@@ -317,6 +319,15 @@ struct ContentView: View {
     private var bottomBar: some View {
         HStack {
             Spacer()
+            if generator.isPlaying && displayMode != .generator {
+                Button(action: generator.stopPlayback) {
+                    Label(langManager.l10n.modeGenerator, systemImage: "stop.circle.fill")
+                        .foregroundStyle(.red)
+                }
+                .accessibilityLabel("\(langManager.l10n.stop) \(langManager.l10n.modeGenerator)")
+                .accessibilityIdentifier("generator.stop")
+                Spacer()
+            }
             StartStopButton(
                 isRunning: viewModel.isRunning,
                 startLabel: langManager.l10n.start,
@@ -411,6 +422,7 @@ struct ModeTabButton: View {
             .clipShape(RoundedRectangle(cornerRadius: 6))
         }
         .buttonStyle(.plain)
+        .accessibilityIdentifier("mode.\(mode.rawValue)")
         .animation(.easeInOut(duration: 0.15), value: isSelected)
     }
 }

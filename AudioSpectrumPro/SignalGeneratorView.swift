@@ -4,7 +4,7 @@
 import SwiftUI
 
 struct SignalGeneratorView: View {
-    @StateObject private var generator = SignalGenerator()
+    @ObservedObject var generator: SignalGenerator
     @EnvironmentObject private var langManager: LanguageManager
 
     var body: some View {
@@ -54,6 +54,7 @@ struct SignalGeneratorView: View {
             .clipShape(RoundedRectangle(cornerRadius: 8))
         }
         .buttonStyle(.plain)
+        .accessibilityIdentifier("signal.\(type.rawValue)")
         .animation(.easeInOut(duration: 0.15), value: selected)
     }
 
@@ -195,6 +196,7 @@ struct SignalGeneratorView: View {
         .buttonStyle(.plain)
         .padding(.vertical, 20)
         .animation(.easeInOut(duration: 0.2), value: generator.isPlaying)
+        .accessibilityIdentifier("generator.toggle")
         .accessibilityLabel(generator.isPlaying ? langManager.l10n.stop : langManager.l10n.genPlay)
     }
 
@@ -248,7 +250,7 @@ extension SignalType {
 
 struct SignalGeneratorView_Previews: PreviewProvider {
     static var previews: some View {
-        SignalGeneratorView()
+        SignalGeneratorView(generator: SignalGenerator())
             .environmentObject(LanguageManager())
             .background(Color.black)
             .preferredColorScheme(.dark)

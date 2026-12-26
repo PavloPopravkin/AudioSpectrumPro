@@ -22,6 +22,21 @@ final class AudioSpectrumProUITests: XCTestCase {
         // Put teardown code here. This method is called after the invocation of each test method in the class.
     }
 
+    func testSweepContinuesAcrossTabsAndCanBeStoppedFromRT60() {
+        let app = XCUIApplication()
+        app.launch()
+        app.buttons["mode.generator"].tap()
+        app.buttons["signal.sweep"].tap()
+        app.buttons["generator.toggle"].tap()
+        app.buttons["mode.rt60"].tap()
+        let stop = app.buttons["generator.stop"]
+        XCTAssertTrue(stop.waitForExistence(timeout: 3))
+        stop.tap()
+        XCTAssertFalse(stop.exists)
+        app.buttons["mode.generator"].tap()
+        XCTAssertTrue(app.sliders.firstMatch.exists)
+    }
+
     func testExample() throws {
         // UI tests must launch the application that they test.
         let app = XCUIApplication()

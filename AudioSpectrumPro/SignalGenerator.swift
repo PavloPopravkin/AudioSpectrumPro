@@ -23,7 +23,6 @@ final class SignalGenerator: ObservableObject {
     private var sweepTask  : Task<Void, Never>?
 
     init() {
-        setupEngine()
         NotificationCenter.default.addObserver(
             self, selector: #selector(handleConfigChange(_:)),
             name: .AVAudioEngineConfigurationChange, object: nil)
@@ -33,7 +32,10 @@ final class SignalGenerator: ObservableObject {
             object: AVAudioSession.sharedInstance())
     }
 
-    deinit { NotificationCenter.default.removeObserver(self) }
+    deinit {
+        sweepTask?.cancel()
+        NotificationCenter.default.removeObserver(self)
+    }
 
     // MARK: - Engine
 
@@ -65,21 +67,19 @@ final class SignalGenerator: ObservableObject {
     }
 
     @objc private nonisolated func handleConfigChange(_ n: Notification) {
-        Task { @MainActor [weak self] in self?.setupEngine() }
+        guard let changed = n.object as? AVAudioEngine else { return }
+        Task { @MainActor [weak self] in
+            guard let self, changed === self.engine else { return }
+            self.stopPlayback()
+        }
     }
 
     @objc private nonisolated func handleInterruption(_ n: Notification) {
         guard let info = n.userInfo,
               let raw  = info[AVAudioSessionInterruptionTypeKey] as? UInt,
               let type = AVAudioSession.InterruptionType(rawValue: raw) else { return }
-        if type == .ended {
-            try? AVAudioSession.sharedInstance().setActive(true)
-            Task { @MainActor [weak self] in self?.setupEngine() }
-        } else {
-            Task { @MainActor [weak self] in
-                self?.sweepTask?.cancel()
-                self?.isPlaying = false
-            }
+        if type == .began {
+            Task { @MainActor [weak self] in self?.stopPlayback() }
         }
     }
 
@@ -113,16 +113,22 @@ final class SignalGenerator: ObservableObject {
             let node = playerNode
             let dur  = sweepDuration
             node.play()
-            sweepTask = Task.detached(priority: .userInitiated) { [weak self] in
+            sweepTask = Task { [weak self] in
+                let buffer = await Task.detached(priority: .userInitiated) {
+                    Self.makeSweepBuffer(duration: dur, sampleRate: rate)
+                }.value
+                guard !Task.isCancelled else { return }
+                guard let buf = buffer else {
+                    self?.stopPlayback()
+                    return
+                }
                 while !Task.isCancelled {
-                    guard let buf = Self.makeSweepBuffer(duration: dur, sampleRate: rate) else { break }
                     await withCheckedContinuation { (c: CheckedContinuation<Void, Never>) in
                         node.scheduleBuffer(buf, at: nil, options: []) { c.resume() }
                     }
                     guard !Task.isCancelled else { break }
                     try? await Task.sleep(nanoseconds: 500_000_000)
                 }
-                await MainActor.run { [weak self] in self?.isPlaying = false }
             }
         }
     }
@@ -130,7 +136,8 @@ final class SignalGenerator: ObservableObject {
     func stopPlayback() {
         sweepTask?.cancel()
         sweepTask = nil
-        playerNode.stop()
+        if isPlaying { playerNode.stop() }
+        engine.stop()
         isPlaying = false
     }
 
