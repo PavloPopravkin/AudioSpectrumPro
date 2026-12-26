@@ -188,7 +188,7 @@ struct TunerView: View {
         return HStack(spacing: 6) {
             ForEach(Array(tunings.enumerated()), id: \.offset) { idx, tuning in
                 Button(action: { tuningIndex = idx }) {
-                    Text(tuning.name)
+                    Text(tuning.displayName(l10n: langManager.l10n))
                         .font(.system(size: 12, weight: .medium))
                         .foregroundStyle(tuningIndex == idx ? Color.black : Color.white.opacity(0.7))
                         .padding(.horizontal, 10)
