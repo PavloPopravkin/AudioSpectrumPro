@@ -5,13 +5,18 @@ import SwiftUI
 
 struct RecommendationsView: View {
     let recommendations: [EQRecommendation]
+    var scrolls = true
     @EnvironmentObject private var langManager: LanguageManager
 
     var body: some View {
         VStack(alignment: .leading, spacing: 0) {
             header
             Divider().background(Color.white.opacity(0.15))
-            recommendationList
+            if scrolls {
+                ScrollView { recommendationList }
+            } else {
+                recommendationList
+            }
         }
         .background(Color(white: 0.08))
     }
@@ -25,14 +30,12 @@ struct RecommendationsView: View {
     }
 
     private var recommendationList: some View {
-        ScrollView {
-            LazyVStack(alignment: .leading, spacing: 2) {
-                ForEach(recommendations) { rec in
-                    RecommendationRowView(recommendation: rec)
-                }
+        LazyVStack(alignment: .leading, spacing: 2) {
+            ForEach(recommendations) { rec in
+                RecommendationRowView(recommendation: rec)
             }
-            .padding(.vertical, 4)
         }
+        .padding(.vertical, 4)
     }
 }
 

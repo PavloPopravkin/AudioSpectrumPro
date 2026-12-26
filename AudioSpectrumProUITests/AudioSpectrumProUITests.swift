@@ -51,7 +51,7 @@ final class AudioSpectrumProUITests: XCTestCase {
     func testModeTabsGrowWithDynamicType() {
         let app = XCUIApplication()
         func tabHeight(_ category: String) -> CGFloat {
-            app.launchArguments = ["-UIPreferredContentSizeCategoryName", category]
+            app.launchArguments = ["-analytics_opt_out", "YES", "-UIPreferredContentSizeCategoryName", category]
             app.launch()
             let tab = app.buttons["mode.spectrum"]
             XCTAssertTrue(tab.waitForExistence(timeout: 3))

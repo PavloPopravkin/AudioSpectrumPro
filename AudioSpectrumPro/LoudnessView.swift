@@ -15,7 +15,7 @@ struct LoudnessView: View {
         VStack(spacing: 0) {
             metersRow
             Divider().background(Color.white.opacity(0.1))
-            historyGraph.frame(minHeight: 120)
+            historyGraph
         }
         .background(Color.black)
     }
@@ -107,7 +107,7 @@ struct LoudnessView: View {
                 context.fill(fill, with: .color(Color.green.opacity(0.2)))
                 context.stroke(line, with: .color(Color.green.opacity(0.8)), lineWidth: 1.2)
             }
-            .frame(maxWidth: .infinity, maxHeight: .infinity)
+            .frame(maxWidth: .infinity, minHeight: 120, maxHeight: .infinity)
             .padding(.horizontal, 8)
             .padding(.bottom, 8)
         }

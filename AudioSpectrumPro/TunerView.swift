@@ -101,39 +101,37 @@ struct TunerView: View {
     // MARK: - Body
 
     var body: some View {
-        ScrollView(.vertical, showsIndicators: false) {
-            VStack(spacing: 0) {
-                instrumentSelector
-                    .padding(.top, 12)
+        VStack(spacing: 0) {
+            instrumentSelector
+                .padding(.top, 12)
 
-                if instrument != .chromatic && instrument.tunings.count > 1 {
-                    tuningSelector
-                        .padding(.top, 8)
-                }
-
-                if instrument != .chromatic {
-                    stringIndicators
-                        .padding(.top, 10)
-                }
-
-                readoutArea
-                    .padding(.top, verticalSizeClass == .compact ? 4 : 10)
-
-                tuningMeter
-                    .padding(.vertical, verticalSizeClass == .compact ? 4 : 10)
-
-                if instrument == .chromatic {
-                    pianoKeyboard
-                        .frame(height: verticalSizeClass == .compact ? 60 : 90)
-                        .padding(.horizontal, 16)
-                }
-
-                quickSettingsBar
-                    .padding(.top, verticalSizeClass == .compact ? 4 : 8)
-                    .padding(.bottom, verticalSizeClass == .compact ? 6 : 12)
+            if instrument != .chromatic && instrument.tunings.count > 1 {
+                tuningSelector
+                    .padding(.top, 8)
             }
-            .frame(maxWidth: .infinity)
+
+            if instrument != .chromatic {
+                stringIndicators
+                    .padding(.top, 10)
+            }
+
+            readoutArea
+                .padding(.top, verticalSizeClass == .compact ? 4 : 10)
+
+            tuningMeter
+                .padding(.vertical, verticalSizeClass == .compact ? 4 : 10)
+
+            if instrument == .chromatic {
+                pianoKeyboard
+                    .frame(height: verticalSizeClass == .compact ? 60 : 90)
+                    .padding(.horizontal, 16)
+            }
+
+            quickSettingsBar
+                .padding(.top, verticalSizeClass == .compact ? 4 : 8)
+                .padding(.bottom, verticalSizeClass == .compact ? 6 : 12)
         }
+        .frame(maxWidth: .infinity)
         .background(Color.black)
         .sheet(isPresented: $showingSettings) {
             TunerSettingsView()

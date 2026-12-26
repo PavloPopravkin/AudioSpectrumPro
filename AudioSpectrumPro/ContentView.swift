@@ -34,11 +34,10 @@ struct ContentView: View {
                     VStack(spacing: 0) {
                         titleBar
                         modeTabBar
-                        mainPanel
-                            .frame(minHeight: displayMode == .tuner ? 500 : 260)
+                        panelContent
+                            .frame(minHeight: 260)
                         if displayMode == .spectrum {
-                            RecommendationsView(recommendations: viewModel.recommendations)
-                                .frame(height: 320)
+                            RecommendationsView(recommendations: viewModel.recommendations, scrolls: false)
                         }
                         bottomBar
                     }
@@ -141,21 +140,16 @@ struct ContentView: View {
     // MARK: - Subviews
 
     private var titleBar: some View {
-        let layout = textSize >= .xxLarge
-            ? AnyLayout(VStackLayout(spacing: 8))
-            : AnyLayout(HStackLayout(spacing: 10))
-        return layout {
-            Text(langManager.l10n.appTitle)
-                .font(.system(.subheadline, design: .monospaced).weight(.semibold))
-                .foregroundStyle(.white)
-            if textSize < .xxLarge { Spacer() }
-            if viewModel.isRunning {
-                sensitivityControl
+        ViewThatFits(in: .horizontal) {
+            HStack(spacing: 10) {
+                title
+                Spacer()
+                titleControls
             }
-            if displayMode != .generator {
-                shareButton
+            VStack(spacing: 8) {
+                title
+                titleControls
             }
-            languageButton
         }
         .frame(maxWidth: .infinity)
         .padding(.horizontal, 14)
@@ -168,6 +162,19 @@ struct ContentView: View {
                 .frame(width: 1, height: 1)
                 .opacity(0.001)
         )
+    }
+
+    private var title: some View {
+        Text(langManager.l10n.appTitle)
+            .font(.system(.subheadline, design: .monospaced).weight(.semibold))
+            .foregroundStyle(.white)
+    }
+
+    @ViewBuilder
+    private var titleControls: some View {
+        if viewModel.isRunning { sensitivityControl }
+        if displayMode != .generator { shareButton }
+        languageButton
     }
 
     private var sensitivityControl: some View {
@@ -226,7 +233,22 @@ struct ContentView: View {
         .background(Color(white: 0.05))
     }
 
+    @ViewBuilder
     private var mainPanel: some View {
+        // The short-screen layout already scrolls the entire page.
+        if displayMode == .tuner || displayMode == .rt60 || displayMode == .generator {
+            GeometryReader { proxy in
+                ScrollView(.vertical, showsIndicators: false) {
+                    panelContent.frame(minHeight: proxy.size.height)
+                }
+                .id(displayMode)
+            }
+        } else {
+            panelContent
+        }
+    }
+
+    private var panelContent: some View {
         Group {
             switch displayMode {
             case .spectrum:

@@ -125,6 +125,8 @@ struct RT60View: View {
                     .font(.system(.title2, design: .monospaced).weight(.light))
                     .foregroundStyle(rt60Color(result.rt60).opacity(0.7))
             }
+            .lineLimit(1)
+            .minimumScaleFactor(0.6)
             .padding(.top, 12)
 
             Text(rt60Quality(result.rt60, l10n: langManager.l10n))
