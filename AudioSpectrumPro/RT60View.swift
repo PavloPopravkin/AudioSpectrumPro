@@ -224,6 +224,9 @@ struct RT60View: View {
                 ctx.stroke(m25, with: .color(.orange.opacity(0.5)), lineWidth: 1)
             }
         }
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(langManager.l10n.decayCurve)
+        .accessibilityValue(Text(verbatim: langManager.l10n.decayValue(t20: result.t20)))
         .background(Color.white.opacity(0.04))
         .clipShape(RoundedRectangle(cornerRadius: 6))
     }

@@ -5,6 +5,7 @@ import SwiftUI
 
 struct OscilloscopeView: View {
     let samples: [Float]
+    @EnvironmentObject private var langManager: LanguageManager
 
     var body: some View {
         Canvas { context, size in
@@ -55,6 +56,10 @@ struct OscilloscopeView: View {
                 lineWidth: 1.2
             )
         }
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(langManager.l10n.modeOscilloscope)
+        .accessibilityValue(Text(verbatim: langManager.l10n.waveformValue(samples)))
+        .accessibilityAddTraits(.updatesFrequently)
         .background(Color.black)
     }
 }

@@ -210,8 +210,7 @@ struct ContentView: View {
                 SpectrumView(displayData: viewModel.displayData,
                              peaks: viewModel.peaks,
                              holdTrace: viewModel.peakHoldTrace,
-                             peakHoldEnabled: $viewModel.peakHoldEnabled,
-                             peakHoldAccessibilityLabel: langManager.l10n.peakHold)
+                             peakHoldEnabled: $viewModel.peakHoldEnabled)
             case .tuner:
                 TunerView(reading: viewModel.tunerReading)
                     .environmentObject(viewModel)

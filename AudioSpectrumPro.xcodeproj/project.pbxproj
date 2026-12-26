@@ -19,6 +19,7 @@
 		ED5028292F8AC36C00A843D9 /* SpectrumViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED5028172F8AC1DE00A843D9 /* SpectrumViewModel.swift */; };
 		ED50282A2F8AC36C00A843D9 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED5027EC2F8ABD6F00A843D9 /* ContentView.swift */; };
 		ED50282B2F8AC36C00A843D9 /* FrequencyPeak.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED50281B2F8AC1DE00A843D9 /* FrequencyPeak.swift */; };
+		B0D63F67E91845BC8996DCC1 /* ChartAccessibility.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0D63F67E91845BC8996DCC2 /* ChartAccessibility.swift */; };
 		ED50282C2F8AC36C00A843D9 /* FFTProcessor.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED50281C2F8AC1DE00A843D9 /* FFTProcessor.swift */; };
 		ED50282D2F8AC36C00A843D9 /* AudioSpectrumProApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED5027EA2F8ABD6F00A843D9 /* AudioSpectrumProApp.swift */; };
 		ED50282E2F8AC36C00A843D9 /* EQRecommendation.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED5028162F8AC1DE00A843D9 /* EQRecommendation.swift */; };
@@ -80,6 +81,7 @@
 		ED50FADE000000000000A002 /* LoudnessProcessor.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LoudnessProcessor.swift; sourceTree = "<group>"; };
 		ED50FADE000000000000A003 /* Analytics.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Analytics.swift; sourceTree = "<group>"; };
 		ED50281B2F8AC1DE00A843D9 /* FrequencyPeak.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FrequencyPeak.swift; sourceTree = "<group>"; };
+		B0D63F67E91845BC8996DCC2 /* ChartAccessibility.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ChartAccessibility.swift; sourceTree = "<group>"; };
 		ED50281C2F8AC1DE00A843D9 /* FFTProcessor.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FFTProcessor.swift; sourceTree = "<group>"; };
 		ED50282F2F8AC3DA00A843D9 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		ED5028302F8ACB0A00A843D9 /* Language.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Language.swift; sourceTree = "<group>"; };
@@ -165,6 +167,7 @@
 				ED5028372F8AD17C00A843D9 /* SpectrographView.swift */,
 				ED5028362F8AD17C00A843D9 /* TunerView.swift */,
 				ED50281B2F8AC1DE00A843D9 /* FrequencyPeak.swift */,
+				B0D63F67E91845BC8996DCC2 /* ChartAccessibility.swift */,
 				ED5028182F8AC1DE00A843D9 /* PeakDetector.swift */,
 				ED5028192F8AC1DE00A843D9 /* RecommendationsView.swift */,
 				ED5028152F8AC1DE00A843D9 /* SpectrumView.swift */,
@@ -352,6 +355,7 @@
 				ED50283C2F8AD17C00A843D9 /* SpectrographView.swift in Sources */,
 				ED50283F2F8AD17C00A843D9 /* LoudnessView.swift in Sources */,
 				ED50282B2F8AC36C00A843D9 /* FrequencyPeak.swift in Sources */,
+				B0D63F67E91845BC8996DCC1 /* ChartAccessibility.swift in Sources */,
 				ED50282D2F8AC36C00A843D9 /* AudioSpectrumProApp.swift in Sources */,
 				ED50283D2F8AD17C00A843D9 /* DisplayMode.swift in Sources */,
 				ED50282A2F8AC36C00A843D9 /* ContentView.swift in Sources */,

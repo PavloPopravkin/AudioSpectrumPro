@@ -104,6 +104,10 @@ struct LoudnessView: View {
             .padding(.horizontal, 8)
             .padding(.bottom, 8)
         }
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(langManager.l10n.loudnessHistory)
+        .accessibilityValue(Text(verbatim: langManager.l10n.historyValue(history)))
+        .accessibilityAddTraits(.updatesFrequently)
     }
 
     private func yPos(db: Float, height: CGFloat) -> CGFloat {

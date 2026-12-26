@@ -11,7 +11,7 @@ struct SpectrumView: View {
     var holdTrace: [Float] = []
     /// Present in the live view; nil hides the HOLD control (e.g. snapshots).
     var peakHoldEnabled: Binding<Bool>? = nil
-    var peakHoldAccessibilityLabel: String = "Peak hold"
+    @EnvironmentObject private var langManager: LanguageManager
     /// Snapshot rendering: draw current peak labels directly at full opacity
     /// (the timeline/fade state machine never runs inside ImageRenderer).
     var isSnapshot: Bool = false
@@ -43,6 +43,10 @@ struct SpectrumView: View {
             }
         }
         .background(Color.black)
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(langManager.l10n.modeSpectrum)
+        .accessibilityValue(Text(verbatim: langManager.l10n.spectrumValue(peaks)))
+        .accessibilityAddTraits(.updatesFrequently)
         .overlay(alignment: .topTrailing) { holdButton }
         .onChange(of: peaks) { newPeaks in
             guard !isSnapshot else { return }
@@ -78,7 +82,7 @@ struct SpectrumView: View {
                     .clipShape(RoundedRectangle(cornerRadius: 5))
             }
             .buttonStyle(.plain)
-            .accessibilityLabel(peakHoldAccessibilityLabel)
+            .accessibilityLabel(langManager.l10n.peakHold)
             .padding(8)
         }
     }
@@ -242,6 +246,7 @@ struct SpectrumView_Previews: PreviewProvider {
             displayData: Array(repeating: -40, count: FFTProcessor.displayBinCount),
             peaks: []
         )
+        .environmentObject(LanguageManager())
         .frame(height: 300)
         .background(Color.black)
     }
