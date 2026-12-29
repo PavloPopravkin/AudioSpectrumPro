@@ -27,6 +27,9 @@ struct Tuning: Equatable {
 
     /// "E A D G B E"
     var letters: String { strings.map { NoteName.letter($0, flats: usesFlats) }.joined(separator: " ") }
+
+    /// Players count from the other side: the string on the right is number 1, and the short fifth string of a banjo is 5.
+    static func number(at index: Int, of count: Int) -> Int { count - index }
 }
 
 /// The raw values are stored since version 1.

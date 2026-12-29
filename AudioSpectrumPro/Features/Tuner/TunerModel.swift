@@ -246,10 +246,17 @@ final class TunerAnalyzer: @unchecked Sendable {
     private func step() {
         guard let detector else { return }
         let time = Double(ring.latest(into: &window)) / rate
-        guard time > deafUntil else { return publish(nil) }
+        guard time > deafUntil else { return publishNothing() }
         var frame = detector.detect(window)
         frame.frequency = frame.frequency.map { $0 * demoShift }
-        publish(tracker.add(frame, at: time).map { judge.judge($0, at: time) })
+        guard let reading = tracker.add(frame, at: time) else { return publishNothing() }
+        publish(judge.judge(reading, at: time))
+    }
+
+    /// The next sound starts afresh; strings that are done stay done.
+    private func publishNothing() {
+        judge.startOver()
+        publish(nil)
     }
 
     private func publish(_ frame: TunerFrame?) {

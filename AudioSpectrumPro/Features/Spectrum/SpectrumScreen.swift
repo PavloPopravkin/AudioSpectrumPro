@@ -71,6 +71,7 @@ struct SpectrumScreen: View {
                     SpectrumReadout(model: model, readings: model.readings, isCompact: true).allowsHitTesting(model.cursor != nil)
                     Spacer(minLength: 0)
                     FullScreenFeedback(model: model, readings: model.readings)
+                    StopGeneratorButton()
                     SpectrumControls(model: model, isCompact: true)
                     Menu {
                         SpectrumModePicker(model: model).pickerStyle(.inline)
@@ -141,6 +142,20 @@ private struct SpectrumSide: View {
             .padding(Space.edge)
         }
         .background(palette.surface.ignoresSafeArea())
+    }
+}
+
+/// The full-screen chart hides the bar that has this button.
+private struct StopGeneratorButton: View {
+    @EnvironmentObject private var generator: GeneratorModel
+    @Environment(\.l10n) private var l10n
+
+    var body: some View {
+        if generator.isOn {
+            Button { generator.stop() } label: { Image(systemName: "speaker.wave.2.fill") }
+                .buttonStyle(.quiet)
+                .accessibilityLabel(l10n.app.stopGenerator)
+        }
     }
 }
 

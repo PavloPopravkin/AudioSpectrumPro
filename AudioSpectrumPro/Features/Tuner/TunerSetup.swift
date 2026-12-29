@@ -12,18 +12,25 @@ struct TunerSetup: View {
     @Environment(\.dismiss) private var dismiss
     @Environment(\.dynamicTypeSize) private var typeSize
 
+    private var isLarge: Bool { typeSize.isAccessibilitySize }
+
     var body: some View {
         NavigationStack {
             List {
                 Section {
-                    LazyVGrid(columns: [GridItem(.adaptive(minimum: typeSize.isAccessibilitySize ? 160 : 104), spacing: Space.s)], spacing: Space.s) {
+                    LazyVGrid(columns: [isLarge ? GridItem(.flexible()) : GridItem(.adaptive(minimum: 104), spacing: Space.s)], spacing: Space.s) {
                         ForEach(TunerInstrument.allCases) { instrument in
                             Button { Haptics.tick(); model.choose(instrument) } label: {
-                                Text(instrument.title(l10n)).frame(maxWidth: .infinity)
+                                Text(instrument.title(l10n))
+                                    .lineLimit(isLarge ? nil : 1)
+                                    .multilineTextAlignment(.center)
+                                    .padding(.horizontal, isLarge ? Space.s : 0)       // for the check mark
+                                    .frame(maxWidth: .infinity)
                             }
                             .buttonStyle(.quiet(isOn: model.instrument == instrument, isMarked: true))
                         }
                     }
+                    .padding(.top, 4)       // the row would cut the check mark off
                     .listRowInsets(EdgeInsets())
                     .listRowBackground(Color.clear)
                 }
@@ -103,7 +110,8 @@ struct TunerSetup: View {
             ForEach([415.0, 432, 440, 442, 443], id: \.self) { hz in
                 Button { Haptics.tick(); settings.a4 = hz } label: {
                     Text(l10n.fmt.number(hz)).font(.callout.monospacedDigit().weight(.medium)).frame(maxWidth: .infinity, minHeight: 44)
-                        .foregroundStyle(settings.a4 == hz ? palette.accent : palette.ink)
+                        .foregroundStyle(palette.ink)
+                        .background(palette.accent.opacity(settings.a4 == hz ? QuietButtonStyle.veil : 0), in: Capsule())
                         .background(palette.raised, in: Capsule())
                 }
                 .buttonStyle(.plain)

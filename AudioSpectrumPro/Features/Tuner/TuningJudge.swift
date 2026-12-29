@@ -61,7 +61,13 @@ struct TuningJudge {
         }
         let cents = (note - Double(chosen)) * 100
         let string = strings.firstIndex(of: chosen)
-        if !reading.isHeld { settle(cents, string: string, at: time) }
+        if reading.isHeld {
+            // Silence is not time on the note.
+            closeSince = nil
+            farSince = nil
+        } else {
+            settle(cents, string: string, at: time)
+        }
         return TunerFrame(target: chosen, string: string, cents: cents, frequency: reading.frequency,
                           isHeld: reading.isHeld, isInTune: isInTune)
     }

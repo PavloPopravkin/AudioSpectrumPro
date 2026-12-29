@@ -95,6 +95,17 @@ final class SpectrumLevelTests: XCTestCase {
         }
     }
 
+    /// The nearest bin lies outside the axis, the tone does not.
+    func testTonesAtBothEndsOfTheAxisAreFound() throws {
+        for (rate, hz) in [(48_000.0, 19_999.0), (44_100, 19_999), (48_000, 20), (44_100, 20.1)] {
+            let analyzer = SpectrumAnalyzer(sampleRate: rate)
+            play((0..<Int(rate)).map { Float(0.1 * sin(2 * .pi * hz * Double($0) / rate)) }, into: analyzer, hop: Int(rate / 60))
+            let line = SpectrumLine(analyzer: analyzer)
+            line.update(from: analyzer.fast)
+            XCTAssertEqual(try XCTUnwrap(PeakFinder.find(in: line).first, "\(hz) Hz at \(rate)").hz, hz, accuracy: hz * 0.005)
+        }
+    }
+
     func testOtherSampleRate() throws {
         let analyzer = SpectrumAnalyzer(sampleRate: 44_100)
         let sound = Sound.make(seconds: 1) { 0.1 * sin(2 * .pi * 1_000 * Double($0) / 44_100) }
@@ -293,6 +304,21 @@ final class SpectrumScopeTests: XCTestCase {
         for hz in [41.2, 82.41, 440, 1_000, 3_000] {
             let sound = Sound.make(seconds: 0.2) { 0.1 * Sound.sine(hz, $0) + 0.1 * Sound.sine(2 * hz, $0) }
             XCTAssertEqual(try XCTUnwrap(finder.frequency(of: sound, sampleRate: Sound.rate)), hz, accuracy: hz * 0.005)
+        }
+        for rate in [44_100.0, 48_000] {
+            for hz in [20, 27.5, 55, 440, 2_500, 7_350, 8_000, 11_025, 12_345, 16_000, 19_000, 20_000] {
+                let phases = (0..<9_600).map { 2 * .pi * hz * Double($0) / rate + 0.3 }
+                // A square without the partials that would fold back.
+                let square = phases.map { phase in
+                    stride(from: 1.0, to: 0.46 * rate / hz, by: 2).prefix(40).reduce(0) { $0 + 0.1 * sin($1 * phase) / $1 }
+                }
+                var random = Sound()
+                let noisy = phases.map { 0.1 * sin($0) + 0.036 * random.white() }        // 11 dB between them
+                for (name, sound, accuracy) in [("sine", phases.map { 0.1 * sin($0) }, 0.005), ("square", square, 0.005), ("noisy", noisy, 0.01)] {
+                    let found = try XCTUnwrap(finder.frequency(of: sound.map { Float($0) }, sampleRate: rate), "\(name) \(hz) Hz at \(rate)")
+                    XCTAssertEqual(found / hz, 1, accuracy: accuracy, "\(name) \(hz) Hz at \(rate)")
+                }
+            }
         }
         XCTAssertNil(finder.frequency(of: Sound.pinkNoise(seconds: 0.2), sampleRate: Sound.rate))
         XCTAssertNil(finder.frequency(of: [Float](repeating: 0, count: 8_192), sampleRate: Sound.rate))

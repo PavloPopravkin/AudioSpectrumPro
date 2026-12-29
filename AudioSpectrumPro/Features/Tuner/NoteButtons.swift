@@ -29,6 +29,7 @@ struct StringButtons: View {
     private func button(_ note: Int, _ index: Int) -> some View {
         let isLit = model.playing == note || (model.playing == nil && model.reading?.target == note)
         let isLocked = model.locked == note, isTuned = model.tuned.contains(index)
+        let number = Tuning.number(at: index, of: model.strings.count)
         return Button { model.tap(note) } label: {
             HStack(alignment: .firstTextBaseline, spacing: 2) {
                 Text(NoteName.letter(note, flats: model.usesFlats)).font(.system(.title, weight: .semibold).width(.condensed))
@@ -51,7 +52,7 @@ struct StringButtons: View {
             .animation(.easeOut(duration: 0.18), value: isLit)
         }
         .buttonStyle(.plain)
-        .accessibilityLabel(l10n.tuner.stringLabel(index + 1, NoteName.label(note, flats: model.usesFlats)))
+        .accessibilityLabel(l10n.tuner.stringLabel(number, NoteName.label(note, flats: model.usesFlats)))
         .accessibilityValue([isLocked ? l10n.tuner.locked : nil, isTuned ? l10n.tuner.inTune : nil].compactMap { $0 }.joined(separator: ", "))
         .accessibilityHint(l10n.tuner.stringHint)
         .accessibilityAddTraits(isLocked ? .isSelected : [])

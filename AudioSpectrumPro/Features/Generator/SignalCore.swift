@@ -12,22 +12,32 @@ protocol SignalCore: AnyObject {
     func fill(_ out: UnsafeMutablePointer<Float>, frames: Int, sampleRate: Double, frequency: Double) -> Bool
 }
 
-/// A periodic wave whose frequency glides.
+/// The highest frequency an output can play, a little under half of its rate. Anything above would come back as a lower,
+/// wrong tone. It is above 20 kHz except on a slow output, for example a headset during a call.
+enum OutputBand {
+    static func top(_ sampleRate: Double) -> Double { 0.46 * sampleRate }
+}
+
+/// A periodic wave whose frequency glides. A tone above the band of the output is silent.
 final class ToneCore: SignalCore {
     private let table: WaveTable?
     private var phase = 0.0          // 0..<1
     private var logFrequency: Double?
+    private var fade = Fade()
 
     init(shape: WaveShape) { table = shape == .sine ? nil : WaveTable(shape: shape) }
 
     func fill(_ out: UnsafeMutablePointer<Float>, frames: Int, sampleRate: Double, frequency: Double) -> Bool {
         let goal = log(frequency)
-        let glide = 1 - exp(-1 / (0.02 * sampleRate))
+        let glide = 1 - exp(-1 / (0.02 * sampleRate)), top = OutputBand.top(sampleRate)
         var current = logFrequency ?? goal
         for i in 0..<frames {
             current += glide * (goal - current)
-            let hz = exp(current)
-            out[i] = Float(table?.value(at: phase, frequency: hz) ?? sin(2 * .pi * phase))
+            let wanted = exp(current)
+            // A glide that leaves the band stays at its end while it fades.
+            let hz = min(wanted, top)
+            let gain = fade.next(isOpen: wanted <= top, sampleRate: sampleRate)
+            out[i] = Float(gain * (table?.value(at: phase, frequency: hz, top: top) ?? sin(2 * .pi * phase)))
             phase += hz / sampleRate
             if phase >= 1 { phase -= 1 }
         }
@@ -37,7 +47,7 @@ final class ToneCore: SignalCore {
     }
 }
 
-/// A sine that rises through the octaves at a constant pace.
+/// A sine that rises through the octaves at a constant pace and ends early where the band of the output ends.
 final class SweepCore: SignalCore {
     /// Silence between two passes, so that the ear hears where it starts again.
     static let pause = 0.3
@@ -56,22 +66,22 @@ final class SweepCore: SignalCore {
     }
 
     func fill(_ out: UnsafeMutablePointer<Float>, frames: Int, sampleRate: Double, frequency: Double) -> Bool {
-        if time >= duration && !repeats { return false }
-        let ratio = log(high / low)
-        let turns = low * duration / ratio
+        let pace = log(high / low) / duration
+        let end = min(duration, max(log(OutputBand.top(sampleRate) / low) / pace, 0))
+        if time >= end && !repeats { return false }
         for i in 0..<frames {
-            if time < duration {
+            if time < end {
                 // Phase in closed form: no error adds up over a long sweep.
-                let phase = turns * (exp(ratio * time / duration) - 1)
-                let edge = min(1, min(time, duration - time) / Fade.duration)
+                let phase = low / pace * (exp(pace * time) - 1)
+                let edge = min(1, min(time, end - time) / Fade.duration)
                 out[i] = Float(sin(2 * .pi * phase.truncatingRemainder(dividingBy: 1)) * (0.5 - 0.5 * cos(.pi * edge)))
             } else {
                 out[i] = 0
             }
             time += 1 / sampleRate
-            if repeats && time >= duration + Self.pause { time -= duration + Self.pause }
+            if repeats && time >= end + Self.pause { time -= end + Self.pause }
         }
-        current.value = low * exp(ratio * min(time / duration, 1))
+        current.value = low * exp(pace * min(time, end))
         return true
     }
 }
@@ -162,7 +172,7 @@ enum WaveShape: String, CaseIterable, Identifiable {
     }
 }
 
-/// A wave made of its partials below 20 kHz, four tables per octave: no aliasing at any frequency.
+/// A wave made of its partials below 20 kHz, or below the band of a slower output, four tables per octave: no aliasing at any frequency.
 final class WaveTable {
     private static let log2Size = 13
     private static let size = 1 << log2Size
@@ -209,7 +219,9 @@ final class WaveTable {
         return wave
     }
 
-    func value(at phase: Double, frequency: Double) -> Double {
+    func value(at phase: Double, frequency: Double, top: Double) -> Double {
+        // A lower band holds as few partials as a higher tone has below 20 kHz.
+        let frequency = frequency * max(1, Self.band / top)
         let place = min(max(Self.perOctave * log2(frequency / Self.lowest), 0), Double(Self.tables - 2))
         // Both tables hold only partials that fit; the mix between them keeps a glide smooth.
         let table = Int(place.rounded(.up))
