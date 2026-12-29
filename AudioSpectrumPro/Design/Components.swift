@@ -103,7 +103,10 @@ struct PrimaryButtonStyle: ButtonStyle {
 /// Everything else that can be pressed: neutral fill, accent text while it is switched on.
 struct QuietButtonStyle: ButtonStyle {
     @Environment(\.palette) private var palette
+    @Environment(\.accessibilityDifferentiateWithoutColor) private var needsMark
     var isOn = false
+    /// A check mark for a choice that nothing else on the button tells.
+    var isMarked = false
 
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
@@ -114,15 +117,26 @@ struct QuietButtonStyle: ButtonStyle {
             .padding(.horizontal, 14)
             .frame(minWidth: 44, minHeight: 44)
             .background(palette.raised, in: Capsule())
+            .overlay(alignment: .topTrailing) { if isOn && (isMarked || needsMark) { mark } }
             .opacity(configuration.isPressed ? 0.7 : 1)
             .animation(.easeOut(duration: 0.15), value: configuration.isPressed)
+            .accessibilityAddTraits(isOn ? .isSelected : [])
+    }
+
+    private var mark: some View {
+        Image(systemName: "checkmark.circle.fill")
+            .font(.system(size: 16, weight: .semibold))
+            .symbolRenderingMode(.palette)
+            .foregroundStyle(palette.onAccent, palette.accent)
+            .offset(x: 1, y: -3)
+            .accessibilityHidden(true)
     }
 }
 
 extension ButtonStyle where Self == PrimaryButtonStyle { static var primary: PrimaryButtonStyle { .init() } }
 extension ButtonStyle where Self == QuietButtonStyle {
     static var quiet: QuietButtonStyle { .init() }
-    static func quiet(isOn: Bool) -> QuietButtonStyle { .init(isOn: isOn) }
+    static func quiet(isOn: Bool, isMarked: Bool = false) -> QuietButtonStyle { .init(isOn: isOn, isMarked: isMarked) }
 }
 
 /// One line that explains a limit or a problem, with a symbol so that it does not depend on colour.

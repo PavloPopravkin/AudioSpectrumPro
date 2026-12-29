@@ -42,7 +42,7 @@ struct RoomResultView: View {
                 model.save(measurement, name: typed.isEmpty ? suggestedName : typed)
             }
         }
-        .sheet(isPresented: $isTargetOpen) { RoomTargetView(measured: measurement.seconds) }
+        .sheet(isPresented: $isTargetOpen) { RoomTargetView(measured: measurement.seconds).inSheet() }
         .onAppear {
             if DemoSignal.state == "target" { isTargetOpen = true }
             if DemoSignal.state == "saved" { compared = store.rooms.first { $0.id != room?.id } }
@@ -270,14 +270,12 @@ struct ComparisonLegend: View {
 
 extension L10n {
     /// The name of an octave band: 500 Hz, 2 kHz.
-    func band(_ hz: Double) -> String { hz < 1_000 ? fmt.hz(hz) : "\(fmt.number(hz / 1_000)) \(app.unitKHz)" }
+    func band(_ hz: Double) -> String { hz < 1_000 ? fmt.hz(hz) : "\(fmt.number(hz / 1_000))\u{A0}\(app.unitKHz)" }
 
     func reason(_ band: BandDecay) -> String {
-        /// A value stays on one line with its unit.
-        func whole(_ value: String) -> String { value.replacingOccurrences(of: " ", with: "\u{A0}") }
-        let name = whole(self.band(band.hz))
+        let name = self.band(band.hz)
         guard band.flaw == .tooQuiet else { return room.bandNotStraight(name) }
-        return room.bandTooQuiet(name, whole(fmt.db(band.range, digits: 0)), whole(fmt.db(DecayAnalysis.rangeT20, digits: 0)))
+        return room.bandTooQuiet(name, fmt.db(band.range, digits: 0), fmt.db(DecayAnalysis.rangeT20, digits: 0))
     }
 }
 

@@ -38,6 +38,12 @@ final class OutputSlot: @unchecked Sendable {
         }
     }
 
+    /// For an engine that stands still: nobody would play the fade.
+    func clear() {
+        put(nil)
+        state.withLockUnchecked { $0.leaving = nil }
+    }
+
     /// False = silence.
     func render(left: UnsafeMutablePointer<Float>, right: UnsafeMutablePointer<Float>, frames: Int, sampleRate: Double) -> Bool {
         left.update(repeating: 0, count: frames)
@@ -65,54 +71,5 @@ final class OutputSlot: @unchecked Sendable {
             }
             return audible
         }
-    }
-}
-
-/// A sine with continuous phase: frequency and level glide, start and stop fade, nothing clicks.
-final class ToneSource: OutputSource, @unchecked Sendable {
-    private struct Target {
-        var frequency: Double
-        var gain: Double
-        var finishing = false
-        var remaining: Double?      // seconds, nil = until stopped
-    }
-
-    private let target: OSAllocatedUnfairLock<Target>
-    private var phase = 0.0
-    private var logFrequency: Double
-    private var gain = 0.0
-
-    /// `gain` is the peak amplitude, 0...1. With `duration` the tone ends by itself.
-    init(frequency: Double, gain: Double = 0.4, duration: Double? = nil) {
-        target = OSAllocatedUnfairLock(initialState: Target(frequency: frequency, gain: gain, remaining: duration))
-        logFrequency = log(frequency)
-    }
-
-    func set(frequency: Double) { target.withLock { $0.frequency = frequency } }
-    func set(gain: Double) { target.withLock { $0.gain = gain } }
-    func finish() { target.withLock { $0.finishing = true } }
-
-    func render(left: UnsafeMutablePointer<Float>, right: UnsafeMutablePointer<Float>, frames: Int, sampleRate: Double) -> Bool {
-        let now = target.withLock { target -> Target in
-            if let rest = target.remaining {
-                target.remaining = rest - Double(frames) / sampleRate
-                if rest <= 0 { target.finishing = true }
-            }
-            return target
-        }
-        if now.finishing && gain < 1e-4 { return false }
-        let glide = 1 - exp(-1 / (0.008 * sampleRate))
-        let goal = now.finishing ? 0 : now.gain
-        let logGoal = log(now.frequency)
-        for i in 0..<frames {
-            gain += glide * (goal - gain)
-            logFrequency += glide * (logGoal - logFrequency)
-            phase += 2 * .pi * exp(logFrequency) / sampleRate
-            if phase > 2 * .pi { phase -= 2 * .pi }
-            let sample = Float(gain * sin(phase))
-            left[i] = sample
-            right[i] = sample
-        }
-        return true
     }
 }

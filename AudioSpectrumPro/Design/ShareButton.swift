@@ -10,6 +10,8 @@ struct ShareButton<Content: View>: View {
     @State private var picture: Picture?
     /// Heading of the picture and the "screen" of the `share` event.
     let title: String
+    /// When the result was measured, nil = now.
+    var date: Date?
     let screen: String
     /// Extra text or files, for example a table of the values.
     var extras: () -> [Any] = { [] }
@@ -33,7 +35,7 @@ struct ShareButton<Content: View>: View {
         let view = VStack(alignment: .leading, spacing: 16) {
             VStack(alignment: .leading, spacing: 2) {
                 Text(title).font(.title2.weight(.semibold)).foregroundStyle(palette.ink)
-                Text(l10n.fmt.date(Date())).font(.subheadline).foregroundStyle(palette.secondary)
+                Text(l10n.fmt.date(date ?? Date())).font(.subheadline).foregroundStyle(palette.secondary)
             }
             content()
             Text(verbatim: "Audio Spectrum Pro").font(.footnote.weight(.medium)).foregroundStyle(palette.secondary)

@@ -105,7 +105,7 @@ final class AudioHub: ObservableObject {
         }
     }
 
-    func stopPlaying() { slot.put(nil) }
+    func stopPlaying() { if engine.isRunning { slot.put(nil) } else { slot.clear() } }
 
     // MARK: - Engine
 
@@ -163,7 +163,7 @@ final class AudioHub: ObservableObject {
             }
         } catch {
             phase = wantsMicrophone ? .failed : phase
-            if slot.isActive && !wantsMicrophone { slot.put(nil) }
+            slot.clear()
         }
     }
 
@@ -229,7 +229,7 @@ final class AudioHub: ObservableObject {
         on(AVAudioSession.interruptionNotification) { hub, note in
             guard let raw = note.userInfo?[AVAudioSessionInterruptionTypeKey] as? UInt else { return }
             if raw == AVAudioSession.InterruptionType.began.rawValue {
-                hub.slot.put(nil)
+                hub.slot.clear()
                 if hub.wantsMicrophone { hub.phase = .interrupted }
             } else if hub.wantsMicrophone {
                 hub.scheduleRestart()

@@ -48,13 +48,14 @@ final class AudioCoreTests: XCTestCase {
 
     /// Two seconds of a tone must not contain a step larger than the tone itself makes.
     func testToneStartsPlaysAndEndsWithoutClicks() {
-        let tone = ToneSource(frequency: 440, gain: 0.5, duration: nil)
+        var settings = SignalSource.Settings(frequency: 440, level: 20 * log10(0.5))
+        let tone = SignalSource(core: ToneCore(shape: .sine), settings: settings)
         let slot = OutputSlot()
         slot.put(tone)
         var output: [Float] = []
         var left = [Float](repeating: 0, count: 480), right = left
         for block in 0..<200 {
-            if block == 100 { tone.set(frequency: 880) }
+            if block == 100 { settings.frequency = 880; tone.set(settings) }
             if block == 180 { slot.put(nil) }
             _ = slot.render(left: &left, right: &right, frames: 480, sampleRate: 48_000)
             output += left
@@ -65,12 +66,22 @@ final class AudioCoreTests: XCTestCase {
         XCTAssertFalse(slot.isActive)
         XCTAssertEqual(output.last, 0)
     }
+
+    /// A call stops the engine: the sound must not count as playing for ever because nobody renders its end.
+    func testAStoppedEngineLeavesNothingPlaying() {
+        let slot = OutputSlot()
+        slot.put(SignalSource(core: ToneCore(shape: .sine), settings: .init()))
+        slot.put(SignalSource(core: NoiseCore(isPink: true), settings: .init()))
+        XCTAssertTrue(slot.isActive)
+        slot.clear()
+        XCTAssertFalse(slot.isActive)
+    }
 }
 
 final class TextTests: XCTestCase {
     func testNumbersFollowTheLanguageButKeepLatinDigits() {
-        XCTAssertEqual(L10n(code: "en").fmt.hz(1250), "1.25 kHz")
-        XCTAssertEqual(L10n(code: "en").fmt.hz(82.41), "82.4 Hz")
+        XCTAssertEqual(L10n(code: "en").fmt.hz(1250), "1.25\u{A0}kHz")
+        XCTAssertEqual(L10n(code: "en").fmt.hz(82.41), "82.4\u{A0}Hz")
         XCTAssertEqual(L10n(code: "de").fmt.number(1.25, digits: 2), "1,25")
         XCTAssertEqual(L10n(code: "ar").fmt.number(125), "125")
         XCTAssertEqual(L10n(code: "en").fmt.signed(-0.01), "0.0")

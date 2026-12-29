@@ -4,7 +4,7 @@
 import UIKit
 
 /// A made-up room for the simulator, UI tests and store screenshots, which have no microphone.
-/// Launch argument `-demo music|tone|guitar|quiet`; it does nothing in a release build.
+/// Launch argument `-demo music|howl|tone|guitar|quiet`; it does nothing in a release build.
 final class DemoSignal: @unchecked Sendable {
     static let shared = DemoSignal()
 
@@ -74,11 +74,12 @@ final class DemoSignal: @unchecked Sendable {
         case "quiet":
             return bed * 0.004
         default:
-            // A band in a small hall: beat, a boomy 160 Hz, a harsh 2.5 kHz.
+            // A band in a small hall: beat, a boomy 160 Hz, a harsh 2.5 kHz. The harshness wavers like an instrument;
+            // in "howl" it stands still, as a loudspeaker does that begins to feed back.
             let beat = pow(max(0, 1 - (t * 2).truncatingRemainder(dividingBy: 1) * 2.2), 2)
             let swell = 0.75 + 0.25 * sin(2 * .pi * 0.31 * t)
             return bed * Float(0.22 + 0.30 * beat) + tone(55, 0.10 * beat) + tone(162, 0.075 * swell)
-                + tone(440, 0.020 * swell) + tone(2510, 0.022 * (0.8 + 0.2 * sin(2 * .pi * 0.7 * t)))
+                + tone(440, 0.020 * swell) + (name == "howl" ? tone(2510, 0.05) : Float(0.022 * sin(2 * .pi * 2510 * t + 2.6 * sin(2 * .pi * 5.3 * t))))
         }
     }
 }

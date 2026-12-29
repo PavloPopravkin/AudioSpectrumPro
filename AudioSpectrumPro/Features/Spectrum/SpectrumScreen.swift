@@ -31,10 +31,7 @@ struct SpectrumScreen: View {
         .toolbar { toolbar }
         .toolbar(isFullScreen ? .hidden : .automatic, for: .navigationBar, .tabBar)
         .whileListening(start: model.start, stop: model.stop)
-        .sheet(isPresented: $model.isAdviceOpen) { AdviceSheet(model: model) }
-        #if DEBUG
-        .task { await turnForDemo() }
-        #endif
+        .sheet(isPresented: $model.isAdviceOpen) { AdviceSheet(model: model).inSheet() }
     }
 
     // MARK: - Layouts
@@ -122,17 +119,6 @@ struct SpectrumScreen: View {
             return "\(l10n.fmt.hz(peak.hz))  \(note)  \(l10n.fmt.db(peak.level + model.gain))"
         }.joined(separator: "\n")
     }
-
-    #if DEBUG
-    /// `-demo_state landscape`: the simulator cannot be turned from outside.
-    private func turnForDemo() async {
-        guard DemoSignal.state == "landscape" else { return }
-        try? await Task.sleep(nanoseconds: 300_000_000)
-        for case let scene as UIWindowScene in UIApplication.shared.connectedScenes {
-            scene.requestGeometryUpdate(.iOS(interfaceOrientations: .landscapeRight))
-        }
-    }
-    #endif
 }
 
 /// Advice and peaks beside a wide chart.

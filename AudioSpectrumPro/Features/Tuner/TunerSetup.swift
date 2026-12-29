@@ -21,8 +21,7 @@ struct TunerSetup: View {
                             Button { Haptics.tick(); model.choose(instrument) } label: {
                                 Text(instrument.title(l10n)).frame(maxWidth: .infinity)
                             }
-                            .buttonStyle(.quiet(isOn: model.instrument == instrument))
-                            .accessibilityAddTraits(model.instrument == instrument ? .isSelected : [])
+                            .buttonStyle(.quiet(isOn: model.instrument == instrument, isMarked: true))
                         }
                     }
                     .listRowInsets(EdgeInsets())
@@ -70,9 +69,8 @@ struct TunerSetup: View {
             .navigationBarTitleDisplayMode(.inline)
             .toolbar { ToolbarItem(placement: .confirmationAction) { Button(l10n.app.done) { dismiss() } } }
         }
-        .tint(palette.accent)
-        .preferredColorScheme(settings.theme.colorScheme)
         .presentationDetents([.large])
+        .inSheet()
     }
 
     private func tuning(_ index: Int) -> some View {

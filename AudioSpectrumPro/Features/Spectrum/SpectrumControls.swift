@@ -64,34 +64,11 @@ struct SpectrumControls: View {
             ScopeMenus(model: model, width: width)
         } else {
             Button { model.holdsPeaks.toggle() } label: { Label(l10n.spectrum.hold, systemImage: "arrow.up.to.line").frame(maxWidth: width) }
-                .buttonStyle(.quiet(isOn: model.holdsPeaks))
-                .modifier(SwitchedOn(isOn: model.holdsPeaks))
+                .buttonStyle(.quiet(isOn: model.holdsPeaks, isMarked: true))
             Button { model.toggleCompare() } label: { Label(l10n.spectrum.compare, systemImage: "square.on.square").frame(maxWidth: width) }
-                .buttonStyle(.quiet(isOn: model.reference != nil))
-                .modifier(SwitchedOn(isOn: model.reference != nil))
+                .buttonStyle(.quiet(isOn: model.reference != nil, isMarked: true))
             OptionsMenu(model: model)
         }
-    }
-}
-
-/// A check mark on the corner of a button that is switched on, because colour alone does not say it to everyone.
-private struct SwitchedOn: ViewModifier {
-    @Environment(\.palette) private var palette
-    let isOn: Bool
-
-    func body(content: Content) -> some View {
-        content
-            .overlay(alignment: .topTrailing) {
-                if isOn {
-                    Image(systemName: "checkmark.circle.fill")
-                        .font(.system(size: 16, weight: .semibold))
-                        .symbolRenderingMode(.palette)
-                        .foregroundStyle(palette.onAccent, palette.accent)
-                        .offset(x: 1, y: -3)
-                        .accessibilityHidden(true)
-                }
-            }
-            .accessibilityAddTraits(isOn ? .isSelected : [])
     }
 }
 

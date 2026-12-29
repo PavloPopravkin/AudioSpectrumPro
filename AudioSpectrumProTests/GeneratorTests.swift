@@ -235,7 +235,7 @@ final class GeneratorModelTests: XCTestCase {
         model.kind = .white
         try await Task.sleep(nanoseconds: 200_000_000)
         XCTAssertTrue(model.isOn, "a change of the signal goes on playing")
-        model.hub.play(ToneSource(frequency: 440, gain: 0, duration: 0.1))
+        model.hub.play(SignalSource(core: ToneCore(shape: .sine), settings: .init(level: -200)))
         try await Task.sleep(nanoseconds: 200_000_000)
         XCTAssertFalse(model.isOn)
         model.toggle()

@@ -77,6 +77,7 @@ struct StringTable {
 }
 
 /// Numbers with units, in the way of the chosen language: 1,25 kHz in German, 1.25 kHz in English.
+/// The space between them does not break, so a value never loses its unit to the next line.
 /// Digits are always 0-9: a measuring instrument is read together with mixers and documents that use them.
 struct Fmt {
     let locale: Locale
@@ -118,13 +119,13 @@ struct Fmt {
         }
     }
 
-    func hz(_ hz: Double) -> String { let p = hzParts(hz); return "\(p.value) \(p.unit)" }
+    func hz(_ hz: Double) -> String { let p = hzParts(hz); return "\(p.value)\u{A0}\(p.unit)" }
 
     /// For chart axes: 50, 100, 1k, 10k.
     func axis(_ hz: Double) -> String { hz >= 1_000 ? "\(number(hz / 1_000, digits: hz.truncatingRemainder(dividingBy: 1_000) == 0 ? 0 : 1))k" : number(hz) }
 
-    func db(_ value: Double, digits: Int = 1) -> String { "\(number(value, digits: digits)) \(units.unitDB)" }
-    func seconds(_ value: Double, digits: Int = 2) -> String { "\(number(value, digits: digits)) \(units.unitSeconds)" }
+    func db(_ value: Double, digits: Int = 1) -> String { "\(number(value, digits: digits))\u{A0}\(units.unitDB)" }
+    func seconds(_ value: Double, digits: Int = 2) -> String { "\(number(value, digits: digits))\u{A0}\(units.unitSeconds)" }
     func percent(_ share: Double) -> String { share.formatted(.percent.precision(.fractionLength(0)).locale(locale)) }
 
     func date(_ date: Date) -> String {

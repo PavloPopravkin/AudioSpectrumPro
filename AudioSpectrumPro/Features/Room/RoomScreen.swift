@@ -68,6 +68,7 @@ struct RoomScreen: View {
         }
         .environmentObject(model.store)
         .presentationDetents([.medium, .large])
+        .inSheet()
     }
 
     // MARK: - Tools
@@ -81,7 +82,7 @@ struct RoomScreen: View {
     @ToolbarContentBuilder private var tools: some ToolbarContent {
         ToolbarItemGroup(placement: .navigationBarTrailing) {
             if let shown {
-                ShareButton(title: "RT60", screen: "room", extras: { [table(shown)].compactMap { $0 } }) {
+                ShareButton(title: "RT60", date: shown.date, screen: "room", extras: { [table(shown)].compactMap { $0 } }) {
                     RoomPicture(measurement: shown, room: model.opened, compared: compared)
                 }
             }

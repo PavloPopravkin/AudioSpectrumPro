@@ -231,7 +231,6 @@ private struct ToneControls: View {
                         Button { Haptics.tick(); model.setFrequency(hz) } label: { Text(hz == 31.5 ? l10n.fmt.number(hz, digits: 1) : l10n.fmt.axis(hz)).monospacedDigit() }
                             .buttonStyle(.quiet(isOn: model.frequency == hz))
                             .accessibilityLabel(l10n.fmt.hz(hz))
-                            .accessibilityAddTraits(model.frequency == hz ? .isSelected : [])
                     }
                 }
                 .padding(.horizontal, Space.edge)
