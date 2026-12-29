@@ -333,9 +333,11 @@ class Page:
     def f_screen(self, tab):
         """A real screenshot, only when the file is there: static/screens/<language>/<tab>.webp, English as the fallback."""
         for lang in (self.lang, "en"):
-            if (HERE / "static" / "screens" / lang / f"{tab}.webp").exists():
+            file = HERE / "static" / "screens" / lang / f"{tab}.webp"
+            if file.exists():
+                version = hashlib.sha256(file.read_bytes()).hexdigest()[:8]
                 name = html.escape(f"{self.t.plain('nav.' + tab)}, Audio Spectrum Pro")
-                return (f'<figure class="screen"><img src="/assets/screens/{lang}/{tab}.webp" width="1320" height="2868" '
+                return (f'<figure class="screen"><img src="/assets/screens/{lang}/{tab}.webp?v={version}" width="1320" height="2868" '
                         f'loading="lazy" decoding="async" alt="{name}"></figure>')
         return ""
 
