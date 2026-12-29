@@ -4,8 +4,8 @@
 //
 //  jobs.json: [{"raw": "in.png", "out": "out.png", "title": "See every frequency", "index": 0, "count": 6,
 //               "rtl": false, "language": "en"}]
-//  The canvas has the size of the screenshot. One spectrum runs behind the whole row of pictures, from 20 Hz red in the
-//  first to 20 kHz violet in the last, so that the gallery in the store reads as one band of sound.
+//  The canvas has the size of the screenshot. One spectrum of straight bars runs behind the whole row of pictures, from
+//  copper at 20 Hz in the first to steel at 20 kHz in the last, so that the gallery in the store reads as one band of sound.
 
 import AppKit
 import SwiftUI
@@ -16,11 +16,21 @@ struct Job: Decodable {
     let rtl: Bool
 }
 
-let fill: [UInt32] = [0xFC6568, 0xFE7551, 0xFB8D41, 0xF5A92D, 0xCCCD27, 0x35DCAB, 0x2AD5E5, 0x5CBEFE, 0x8EA5FE, 0xBF8BF7]
+/// `Palette.metal` of the app.
+let metal: [UInt32] = [0xCF8D65, 0xD39E79, 0xD6AD8D, 0xD5B9A0, 0xD0C1B2, 0xAFC7DB, 0xA1C4E0, 0x91BCE0, 0x7EB1DD, 0x6AA4D7]
 
 extension Color {
     init(_ hex: UInt32) {
         self.init(.sRGB, red: Double(hex >> 16 & 0xFF) / 255, green: Double(hex >> 8 & 0xFF) / 255, blue: Double(hex & 0xFF) / 255)
+    }
+
+    /// The colour at `place`, 0...1 of the whole row.
+    init(metal place: Double) {
+        let p = min(max(place, 0), 1) * Double(metal.count - 1), i = min(Int(p), metal.count - 2), t = p - Double(i)
+        func channel(_ shift: UInt32) -> Double {
+            (Double(metal[i] >> shift & 0xFF) * (1 - t) + Double(metal[i + 1] >> shift & 0xFF) * t) / 255
+        }
+        self.init(.sRGB, red: channel(16), green: channel(8), blue: channel(0))
     }
 }
 
@@ -33,18 +43,20 @@ func hill(_ x: Double) -> Double {
     return min(1, 0.16 + peaks.reduce(0) { $0 + $1.1 * 0.84 * exp(-pow((x - $1.0) / $1.2, 2)) })
 }
 
-struct Band: Shape {
-    let index: Int
-    func path(in rect: CGRect) -> Path {
-        var p = Path()
-        p.move(to: CGPoint(x: 0, y: rect.height))
-        for step in 0...400 {
-            let t = Double(step) / 400
-            p.addLine(to: CGPoint(x: rect.width * t, y: rect.height * (1 - hill(Double(index) + t))))
+/// The bars of one picture. `rise` is the part of the height where they differ, below it they stand side by side.
+struct Bars: View {
+    let index, count: Int
+    let rise: Double
+
+    var body: some View {
+        Canvas { context, area in
+            let bars = 7, step = area.width / Double(bars), gap = step * 0.22
+            for bar in 0..<bars {
+                let x = Double(index) + (Double(bar) + 0.5) / Double(bars), top = rise * (1 - hill(x))
+                let rect = CGRect(x: step * Double(bar) + gap / 2, y: top, width: step - gap, height: area.height - top)
+                context.fill(Path(rect), with: .color(Color(metal: x / Double(count))))
+            }
         }
-        p.addLine(to: CGPoint(x: rect.width, y: rect.height))
-        p.closeSubpath()
-        return p
     }
 }
 
@@ -60,21 +72,10 @@ struct Picture: View {
     private var deviceTop: Double { size.height * (tablet ? 0.215 : 0.243) }
     private var titleHeight: Double { deviceTop - size.height * (tablet ? 0.085 : 0.095) }
 
-    /// The part of the whole band of colours that belongs to this picture.
-    private var colours: LinearGradient {
-        let n = Double(max(job.count, 1)), i = Double(job.rtl ? job.count - 1 - job.index : job.index)
-        return LinearGradient(colors: fill.map(Color.init), startPoint: UnitPoint(x: -i, y: 0), endPoint: UnitPoint(x: n - i, y: 0))
-    }
-
     var body: some View {
         ZStack(alignment: .top) {
             Color(0x111214)
-            VStack(spacing: 0) {
-                Band(index: job.rtl ? job.count - 1 - job.index : job.index)
-                    .fill(colours)
-                    .frame(height: size.height * 0.26)
-                Rectangle().fill(colours)
-            }
+            Bars(index: job.rtl ? job.count - 1 - job.index : job.index, count: max(job.count, 1), rise: size.height * 0.26)
             .frame(height: size.height * 1.1 - deviceTop)
             .offset(y: deviceTop - size.height * 0.075)
             Text(job.title)
@@ -92,7 +93,7 @@ struct Picture: View {
                 .resizable()
                 .interpolation(.high)
                 .frame(width: deviceWidth, height: deviceWidth * size.height / size.width)
-                .clipShape(RoundedRectangle(cornerRadius: size.width * (tablet ? 0.022 : 0.075), style: .continuous))
+                .clipShape(RoundedRectangle(cornerRadius: size.width * (tablet ? 0.012 : 0.03), style: .continuous))
                 .shadow(color: .black.opacity(0.55), radius: size.width * 0.03, y: size.width * 0.01)
                 .offset(y: deviceTop)
         }
