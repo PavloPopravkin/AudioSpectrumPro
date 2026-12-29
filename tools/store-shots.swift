@@ -53,6 +53,8 @@ struct Picture: View {
     let image: NSImage
     let size: CGSize
 
+    /// Letters of these scripts hang far below the line: at the usual step the lines touch and the last one is cut.
+    private var tall: Bool { ["te", "kn", "ml", "or"].contains(job.language) }
     private var tablet: Bool { size.width / size.height > 0.6 }
     private var deviceWidth: Double { size.width * (tablet ? 0.80 : 0.835) }
     private var deviceTop: Double { size.height * (tablet ? 0.215 : 0.243) }
@@ -76,8 +78,9 @@ struct Picture: View {
             .frame(height: size.height * 1.1 - deviceTop)
             .offset(y: deviceTop - size.height * 0.075)
             Text(job.title)
-                .font(.system(size: size.width * (tablet ? 0.062 : 0.088), weight: .bold))
-                .lineSpacing(size.width * 0.002)
+                .font(.system(size: size.width * (tablet ? 0.062 : 0.088) * (tall ? 0.86 : 1), weight: .bold))
+                .typesettingLanguage(.init(identifier: job.language))
+                .lineSpacing(size.width * (tall ? 0.02 : 0.002))
                 .foregroundStyle(Color(0xF3F3F1))
                 .multilineTextAlignment(.center)
                 .lineLimit(2)
