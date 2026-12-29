@@ -207,8 +207,8 @@ private struct ToneControls: View {
         let count = typeSize.isAccessibilitySize ? 2 : 4
         return LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: Space.s), count: count), spacing: Space.s) {
             step(l10n.generator.thirdDown, l10n.generator.thirdDownSpoken) { $0 * pow(2, -1.0 / 3) }
-            step("−1 \(l10n.app.unitHz)") { $0 - 1 }
-            step("+1 \(l10n.app.unitHz)") { $0 + 1 }
+            step("\u{200E}−1 \(l10n.app.unitHz)") { $0 - 1 }
+            step("\u{200E}+1 \(l10n.app.unitHz)") { $0 + 1 }
             step(l10n.generator.thirdUp, l10n.generator.thirdUpSpoken) { $0 * pow(2, 1.0 / 3) }
         }
         .instrument()

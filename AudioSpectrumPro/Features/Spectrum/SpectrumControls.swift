@@ -46,7 +46,7 @@ struct SpectrumControls: View {
             ViewThatFits(in: .horizontal) {
                 HStack(spacing: Space.s) { buttons.labelStyle(.titleAndIcon) }
                 HStack(spacing: Space.s) { buttons.labelStyle(.titleOnly) }
-                HStack(spacing: Space.s) { buttons.labelStyle(.iconOnly) }
+                HStack(spacing: Space.s) { buttons.labelStyle(CaptionedLabelStyle()) }
             }
         }
     }
@@ -69,6 +69,19 @@ struct SpectrumControls: View {
                 .buttonStyle(.quiet(isOn: model.reference != nil, isMarked: true))
             OptionsMenu(model: model)
         }
+    }
+}
+
+/// A symbol over a small word, for languages whose words do not fit side by side: nobody has to guess what a symbol means.
+private struct CaptionedLabelStyle: LabelStyle {
+    func makeBody(configuration: Configuration) -> some View {
+        VStack(spacing: 2) {
+            configuration.icon.font(.footnote.weight(.semibold))
+            configuration.title.font(.caption2.weight(.medium)).lineLimit(1).minimumScaleFactor(0.7)
+        }
+        .padding(.vertical, 5)
+        // The words need the room that the style of the button keeps free at its ends.
+        .padding(.horizontal, -8)
     }
 }
 
