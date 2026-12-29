@@ -43,7 +43,7 @@
   "live.is_page": "Strongest in the sound of this page",
   "live.is_cursor": "Under the pointer",
   "live.quiet": "Quiet",
-  "live.chart": "Live spectrum from 20 Hz to 20 kHz. Low sounds are red, high sounds violet.",
+  "live.chart": "Live spectrum from 20 Hz to 20 kHz. Low sounds are copper, high sounds blue.",
   "live.denied": "The browser did not allow the microphone. Allow it for this site in the browser settings and try again.",
   "live.nomic": "There is no microphone, or another program is using it.",
   "live.unsupported": "This browser cannot use the microphone here.",
@@ -114,7 +114,7 @@
   "tuner.link": "More about the tuner",
 
   "gen.h2": "Every tone has its color",
-  "gen.p": "Drag from red to violet. The color stands for the frequency on every screen of the app. The tone starts quiet.",
+  "gen.p": "Drag from copper to blue. The color stands for the frequency on every screen of the app. The tone starts quiet.",
   "gen.freq": "Frequency",
   "gen.exact": "Exact frequency in Hz",
   "gen.play": "Play",

@@ -15,7 +15,7 @@ Python 3.9 or later, no packages.
 - `site.json`: address, App Store id, languages, the date for the sitemap.
 - `texts/<lang>.json`: all words. `en.json` is the source, every other file has the same keys.
 - `templates/`: one file per page, and the parts they share. `{{key}}` is a text, `{{=name}}` calls `f_name` in `build.py`, `{{>part}}` inserts a part.
-- `css/site.css`, `js/site.js`: styles and the instruments. The colors are those of the app, `Palette.swift`.
+- `css/site.css`, `js/site.js`: styles and the instruments. The colors are those of the app, `Palette.swift`. `--r0` to `--r9` are the frequency colors for text and thin lines, `--f0` to `--f9` for large areas.
 - `static/`: copied to `/assets` as it is: fonts, App Store badges, share images.
 - `tools/share-images.cjs`: draws the share images again after a change of the look (needs Node and Playwright).
 

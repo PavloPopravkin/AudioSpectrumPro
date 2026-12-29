@@ -14,17 +14,17 @@
   const SPAN = Math.log(1000);
   const place = hz => Math.log(hz / 20) / SPAN;
   const hzAt = x => 20 * Math.exp(x * SPAN);
-  let ramp = [], ink = "", soft = "", paper = "";
+  let ramp = [], fill = [], ink = "", soft = "", paper = "";
   const rgb = hex => [1, 3, 5].map(i => parseInt(hex.slice(i, i + 2), 16));
-  const DARK = ["#fc6568", "#fe7551", "#fb8d41", "#f5a92d", "#cccd27", "#35dcab", "#2ad5e5", "#5cbefe", "#8ea5fe", "#bf8bf7"].map(rgb);
   function readTheme() {
     const css = getComputedStyle(document.documentElement);
-    ramp = DARK.map((_, i) => rgb(css.getPropertyValue(`--r${i}`).trim()));
+    /* ramp for text and thin lines, fill for large areas */
+    [ramp, fill] = ["r", "f"].map(set => Array.from({ length: 10 }, (_, i) => rgb(css.getPropertyValue(`--${set}${i}`).trim())));
     ink = css.getPropertyValue("--ink"); soft = css.getPropertyValue("--third"); paper = css.getPropertyValue("--paper");
   }
-  function hue(hz, colours = ramp) {
+  function hue(hz) {
     const p = clamp(place(hz), 0, 1) * 9, i = Math.min(Math.floor(p), 8), k = p - i;
-    return `rgb(${colours[i].map((c, n) => Math.round(c * (1 - k) + colours[i + 1][n] * k)).join(" ")})`;
+    return `rgb(${ramp[i].map((c, n) => Math.round(c * (1 - k) + ramp[i + 1][n] * k)).join(" ")})`;
   }
   const NAMES = ["C", "C♯", "D", "D♯", "E", "F", "F♯", "G", "G♯", "A", "A♯", "B"];
   function noteOf(hz) {
@@ -190,8 +190,11 @@
       this.colours();
     }
     colours() {
-      this.fill = this.g.createLinearGradient(0, 0, this.w || 1, 0);
-      ramp.forEach((c, i) => this.fill.addColorStop(i / 9, `rgb(${c.join(" ")})`));
+      [this.edge, this.fill] = [ramp, fill].map(colours => {
+        const across = this.g.createLinearGradient(0, 0, this.w || 1, 0);
+        colours.forEach((c, i) => across.addColorStop(i / 9, `rgb(${c.join(" ")})`));
+        return across;
+      });
     }
     line(values) {
       const { g, w, h } = this;
@@ -204,10 +207,10 @@
       if (!this.w) return;
       const { g, w, h } = this;
       g.clearRect(0, 0, w, h);
-      g.fillStyle = g.strokeStyle = this.fill;
+      g.fillStyle = this.fill; g.strokeStyle = this.edge;
       g.beginPath(); g.moveTo(0, h); this.lineOn(spectrum.now); g.lineTo(w, h); g.closePath();
-      g.globalAlpha = 0.5; g.fill(); g.globalAlpha = 1;
-      g.lineJoin = "round"; g.lineWidth = 2;
+      g.globalAlpha = 0.4; g.fill(); g.globalAlpha = 1;
+      g.lineJoin = "bevel"; g.lineWidth = 2;
       g.beginPath(); this.line(spectrum.now); g.stroke();
       if (this.room < 1) {
         g.globalAlpha = 0.55; g.lineWidth = 1.25; g.beginPath(); this.line(spectrum.peak); g.stroke(); g.globalAlpha = 1;
@@ -378,7 +381,6 @@
     $("#weight-a").textContent = num(80 + weighting(hz, "A"), 1);
     $("#weight-c").textContent = num(80 + weighting(hz, "C"), 1);
     $("#weight-mark").setAttribute("d", `M${x * 1000} 0V300`);
-    weight.style.setProperty("--thumb", hue(hz));
     weight.setAttribute("aria-valuetext", hzText(hz));
   }
   if (weight) { weight.addEventListener("input", showWeight); showWeight(); }
@@ -574,7 +576,7 @@
     $("#gen-unit").textContent = noise ? texts["unit.hz"] : unit;
     const n = noteOf(tone);
     $("#gen-note").innerHTML = noise ? "" : `${noteHTML(n)} ${n.cents ? centsText(n.cents) : ""}`;
-    gen.style.setProperty("--c", hue(tone, DARK));
+    gen.style.setProperty("--c", hue(tone));
     gen.classList.toggle("is-noise", noise);
     freq.value = place(tone) * 1000;
     freq.setAttribute("aria-valuetext", `${hzText(tone)}, ${n.name}${n.octave}`);
@@ -593,9 +595,6 @@
       points.push(`${(x * 1000).toFixed(1)},${(100 - 78 * y).toFixed(1)}`);
     }
     $("#wave-line").setAttribute("points", points.join(" "));
-    /* The thumb of the slider rides on the wave. */
-    const width = freq.clientWidth, thumb = 44, x = (thumb / 2 + place(tone) * (width - thumb)) / width;
-    freq.style.setProperty("--ride", noise || turns > 25 ? 0 : (-0.39 * Math.sin(2 * Math.PI * x * turns - shift)).toFixed(3));
   }
   function noiseBuffer(ctx, pink) {
     const buffer = ctx.createBuffer(1, ctx.sampleRate * 4, ctx.sampleRate), out = buffer.getChannelData(0);
@@ -658,8 +657,14 @@
     showTone(440);
   }
 
+  /* ---- the filled part of the faders ---- */
+  $$(".volume input, .calc input").forEach(fader => {
+    const show = () => fader.style.setProperty("--at", (fader.value - fader.min) / (fader.max - fader.min));
+    fader.addEventListener("input", show); show();
+  });
+
   /* ---- theme changes, menu ---- */
-  light.addEventListener("change", () => { readTheme(); charts.forEach(c => c.colours()); wake(); });
+  light.addEventListener("change", () => { readTheme(); charts.forEach(c => c.colours()); readAt = 0; if (gen) showTone(tone); if (string && !audio.mic) showString(); wake(); });
   document.addEventListener("click", e => { const menu = $(".menu[open]"); if (menu && (!menu.contains(e.target) || e.target.closest("a"))) menu.open = false; });
   document.addEventListener("keydown", e => { const menu = $(".menu[open]"); if (e.key === "Escape" && menu) { menu.open = false; $("summary", menu).focus(); } });
 })();
