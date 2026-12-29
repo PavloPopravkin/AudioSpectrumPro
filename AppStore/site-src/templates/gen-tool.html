@@ -1,0 +1,26 @@
+<section class="gen" id="generator" style="--c:var(--d4)">
+  <div class="container gen-top">
+    <div class="head"><%tag%>{{%title%}}</%tag%><p class="lead">{{%lead%}}</p>%extra%</div>
+    <div class="gen-read" dir="ltr">
+      <p class="figure-xl num"><span id="gen-value">440</span><small id="gen-unit">{{unit.hz}}</small></p>
+      <p class="gen-note num" id="gen-note">A<sub>4</sub></p>
+    </div>
+  </div>
+  <div class="gen-field" dir="ltr">
+    <svg class="gen-wave" id="gen-wave" viewBox="0 0 1000 200" preserveAspectRatio="none" aria-hidden="true">{{=wave}}</svg>
+    <input class="needs-js" type="range" id="gen-freq" min="0" max="1000" step="1" value="447" aria-label="{{attr:gen.freq}}">
+    <div class="axis" aria-hidden="true">{{=axis}}</div>
+  </div>
+  <div class="container gen-tools needs-js">
+    <button type="button" class="button button-ink" id="gen-play" aria-pressed="false" data-umami-event="demo-tone">{{icon:play}}{{icon:stop}}<span>{{gen.play}}</span></button>
+    <fieldset class="kinds"><legend class="visually-hidden">{{gen.kind}}</legend>
+      <label><input type="radio" name="kind" value="tone" checked><span>{{gen.tone}}</span></label>
+      <label><input type="radio" name="kind" value="sweep"><span>{{gen.sweep}}</span></label>
+      <label><input type="radio" name="kind" value="pink"><span>{{gen.pink}}</span></label>
+      <label><input type="radio" name="kind" value="white"><span>{{gen.white}}</span></label>
+    </fieldset>
+    <label class="volume">{{icon:speaker-high}}<span class="visually-hidden">{{gen.volume}}</span><input type="range" id="gen-volume" min="0" max="100" value="30"></label>
+    <label class="exact"><span class="visually-hidden">{{gen.exact}}</span><input type="number" id="gen-exact" min="20" max="20000" step="any" value="440" inputmode="decimal"><span aria-hidden="true">{{unit.hz}}</span></label>
+  </div>
+  <div class="container">%foot%</div>
+</section>

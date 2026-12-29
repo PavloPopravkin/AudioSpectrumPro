@@ -1,0 +1,22 @@
+<section class="tuner section" id="tuner">
+  <div class="container tuner-top">
+    <div class="head"><%tag%>{{%title%}}</%tag%><p class="lead">{{%lead%}}</p>%extra%</div>
+    <div class="tuner-read">
+      <p class="figure-xl" dir="ltr" id="tuner-note" style="--c:{{=hue 82.4}}">E<sub>2</sub></p>
+      <div class="tuner-dial" dir="ltr">
+        <svg viewBox="88 8 224 146" role="img" aria-hidden="true">{{=dial}}<g id="needle"><path d="M200 20V150"/></g></svg>
+      </div>
+      <p class="tuner-word" role="status"><span class="ok" hidden>{{icon:check-circle}}</span><span id="tuner-word">{{tuner.flat}}</span> <span class="num" id="tuner-cents">{{=cents -23}}</span></p>
+      <label class="peg needs-js"><span>{{tuner.peg}}</span><input type="range" id="peg" min="-50" max="50" step="1" value="-23" dir="ltr"></label>
+      {{?full}}<div class="tuner-tools needs-js">
+        <label class="select"><span class="visually-hidden">{{tuner.instrument}}</span><select id="instrument"><option value="guitar">{{tuner.guitar}}</option><option value="bass5">{{tuner.bass}}</option><option value="ukulele">{{tuner.ukulele}}</option><option value="violin">{{tuner.violin}}</option></select></label>
+        <button type="button" class="button" id="tuner-mic" aria-pressed="false" data-umami-event="demo-mic">{{icon:microphone}}<span>{{tuner.listen}}</span></button>
+      </div><p class="note needs-js" id="tuner-mic-note" role="status">{{live.mic_note}}</p>{{/full}}
+    </div>
+  </div>
+  <div class="strings" dir="ltr" data-strings="guitar">{{=strings guitar}}</div>
+  {{?full}}<div class="strings" dir="ltr" data-strings="bass5" hidden>{{=strings bass5}}</div>
+  <div class="strings" dir="ltr" data-strings="ukulele" hidden>{{=strings ukulele}}</div>
+  <div class="strings" dir="ltr" data-strings="violin" hidden>{{=strings violin}}</div>{{/full}}
+  <div class="container">%foot%</div>
+</section>
