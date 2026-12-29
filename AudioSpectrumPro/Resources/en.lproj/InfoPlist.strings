@@ -1,0 +1,2 @@
+/* Shown by the system when it asks for the microphone. */
+"NSMicrophoneUsageDescription" = "The microphone is used to measure sound: spectrum, level, room echo and pitch. Sound is processed on this device, not recorded and not shared.";

@@ -3,43 +3,9 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 56;
+	objectVersion = 77;
 	objects = {
 
-/* Begin PBXBuildFile section */
-		ED5027EF2F8ABD7100A843D9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = ED5027EE2F8ABD7100A843D9 /* Assets.xcassets */; };
-		ED5027F32F8ABD7100A843D9 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = ED5027F22F8ABD7100A843D9 /* Preview Assets.xcassets */; };
-		ED5027FD2F8ABD7100A843D9 /* AudioSpectrumProTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED5027FC2F8ABD7100A843D9 /* AudioSpectrumProTests.swift */; };
-		ED5028072F8ABD7100A843D9 /* AudioSpectrumProUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED5028062F8ABD7100A843D9 /* AudioSpectrumProUITests.swift */; };
-		ED5028092F8ABD7100A843D9 /* AudioSpectrumProUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED5028082F8ABD7100A843D9 /* AudioSpectrumProUITestsLaunchTests.swift */; };
-		ED5028252F8AC36C00A843D9 /* SpectrumView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED5028152F8AC1DE00A843D9 /* SpectrumView.swift */; };
-		ED5028262F8AC36C00A843D9 /* RecommendationsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED5028192F8AC1DE00A843D9 /* RecommendationsView.swift */; };
-		ED5028272F8AC36C00A843D9 /* AudioEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED50281A2F8AC1DE00A843D9 /* AudioEngine.swift */; };
-		ED5028282F8AC36C00A843D9 /* PeakDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED5028182F8AC1DE00A843D9 /* PeakDetector.swift */; };
-		ED5028292F8AC36C00A843D9 /* SpectrumViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED5028172F8AC1DE00A843D9 /* SpectrumViewModel.swift */; };
-		ED50282A2F8AC36C00A843D9 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED5027EC2F8ABD6F00A843D9 /* ContentView.swift */; };
-		ED50282B2F8AC36C00A843D9 /* FrequencyPeak.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED50281B2F8AC1DE00A843D9 /* FrequencyPeak.swift */; };
-		ED50282C2F8AC36C00A843D9 /* FFTProcessor.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED50281C2F8AC1DE00A843D9 /* FFTProcessor.swift */; };
-		ED50282D2F8AC36C00A843D9 /* AudioSpectrumProApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED5027EA2F8ABD6F00A843D9 /* AudioSpectrumProApp.swift */; };
-		ED50282E2F8AC36C00A843D9 /* EQRecommendation.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED5028162F8AC1DE00A843D9 /* EQRecommendation.swift */; };
-		ED5028332F8ACB0A00A843D9 /* Language.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED5028302F8ACB0A00A843D9 /* Language.swift */; };
-		ED5028342F8ACB0A00A843D9 /* L10n.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED5028312F8ACB0A00A843D9 /* L10n.swift */; };
-		ED5028352F8ACB0A00A843D9 /* LanguageManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED5028322F8ACB0A00A843D9 /* LanguageManager.swift */; };
-		ED50283B2F8AD17C00A843D9 /* TunerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED5028362F8AD17C00A843D9 /* TunerView.swift */; };
-		ED50283C2F8AD17C00A843D9 /* SpectrographView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED5028372F8AD17C00A843D9 /* SpectrographView.swift */; };
-		ED50283D2F8AD17C00A843D9 /* DisplayMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED5028382F8AD17C00A843D9 /* DisplayMode.swift */; };
-		ED50283E2F8AD17C00A843D9 /* OscilloscopeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED5028392F8AD17C00A843D9 /* OscilloscopeView.swift */; };
-		ED50283F2F8AD17C00A843D9 /* LoudnessView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED50283A2F8AD17C00A843D9 /* LoudnessView.swift */; };
-		ED5028412F8AD35B00A843D9 /* TunerInstrument.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED5028402F8AD35B00A843D9 /* TunerInstrument.swift */; };
-		ED5028432F8AD35B00A843D9 /* ReferenceAudioPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED5028422F8AD35B00A843D9 /* ReferenceAudioPlayer.swift */; };
-		ED5028442F8B100000A843D9 /* SignalGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED5028452F8B100000A843D9 /* SignalGenerator.swift */; };
-		ED5028462F8B100000A843D9 /* SignalGeneratorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED5028472F8B100000A843D9 /* SignalGeneratorView.swift */; };
-		ED5028482F8B100000A843D9 /* RT60Analyzer.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED5028492F8B100000A843D9 /* RT60Analyzer.swift */; };
-		ED50284A2F8B100000A843D9 /* RT60View.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED50284B2F8B100000A843D9 /* RT60View.swift */; };
-		ED50FADE000000000000B001 /* PitchDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED50FADE000000000000A001 /* PitchDetector.swift */; };
-		ED50FADE000000000000B002 /* LoudnessProcessor.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED50FADE000000000000A002 /* LoudnessProcessor.swift */; };
-		ED50FADE000000000000B003 /* Analytics.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED50FADE000000000000A003 /* Analytics.swift */; };
-/* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
 		ED5027F92F8ABD7100A843D9 /* PBXContainerItemProxy */ = {
@@ -60,43 +26,40 @@
 
 /* Begin PBXFileReference section */
 		ED5027E72F8ABD6F00A843D9 /* AudioSpectrumPro.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AudioSpectrumPro.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		ED5027EA2F8ABD6F00A843D9 /* AudioSpectrumProApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioSpectrumProApp.swift; sourceTree = "<group>"; };
-		ED5027EC2F8ABD6F00A843D9 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
-		ED5027EE2F8ABD7100A843D9 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		ED5027F02F8ABD7100A843D9 /* AudioSpectrumPro.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = AudioSpectrumPro.entitlements; sourceTree = "<group>"; };
-		ED5027F22F8ABD7100A843D9 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		ED5027F82F8ABD7100A843D9 /* AudioSpectrumProTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AudioSpectrumProTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		ED5027FC2F8ABD7100A843D9 /* AudioSpectrumProTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioSpectrumProTests.swift; sourceTree = "<group>"; };
 		ED5028022F8ABD7100A843D9 /* AudioSpectrumProUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AudioSpectrumProUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		ED5028062F8ABD7100A843D9 /* AudioSpectrumProUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioSpectrumProUITests.swift; sourceTree = "<group>"; };
-		ED5028082F8ABD7100A843D9 /* AudioSpectrumProUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioSpectrumProUITestsLaunchTests.swift; sourceTree = "<group>"; };
-		ED5028152F8AC1DE00A843D9 /* SpectrumView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SpectrumView.swift; sourceTree = "<group>"; };
-		ED5028162F8AC1DE00A843D9 /* EQRecommendation.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = EQRecommendation.swift; sourceTree = "<group>"; };
-		ED5028172F8AC1DE00A843D9 /* SpectrumViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SpectrumViewModel.swift; sourceTree = "<group>"; };
-		ED5028182F8AC1DE00A843D9 /* PeakDetector.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PeakDetector.swift; sourceTree = "<group>"; };
-		ED5028192F8AC1DE00A843D9 /* RecommendationsView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RecommendationsView.swift; sourceTree = "<group>"; };
-		ED50281A2F8AC1DE00A843D9 /* AudioEngine.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AudioEngine.swift; sourceTree = "<group>"; };
-		ED50FADE000000000000A001 /* PitchDetector.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PitchDetector.swift; sourceTree = "<group>"; };
-		ED50FADE000000000000A002 /* LoudnessProcessor.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LoudnessProcessor.swift; sourceTree = "<group>"; };
-		ED50FADE000000000000A003 /* Analytics.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Analytics.swift; sourceTree = "<group>"; };
-		ED50281B2F8AC1DE00A843D9 /* FrequencyPeak.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FrequencyPeak.swift; sourceTree = "<group>"; };
-		ED50281C2F8AC1DE00A843D9 /* FFTProcessor.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FFTProcessor.swift; sourceTree = "<group>"; };
-		ED50282F2F8AC3DA00A843D9 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
-		ED5028302F8ACB0A00A843D9 /* Language.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Language.swift; sourceTree = "<group>"; };
-		ED5028312F8ACB0A00A843D9 /* L10n.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = L10n.swift; sourceTree = "<group>"; };
-		ED5028322F8ACB0A00A843D9 /* LanguageManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LanguageManager.swift; sourceTree = "<group>"; };
-		ED5028362F8AD17C00A843D9 /* TunerView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TunerView.swift; sourceTree = "<group>"; };
-		ED5028372F8AD17C00A843D9 /* SpectrographView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SpectrographView.swift; sourceTree = "<group>"; };
-		ED5028382F8AD17C00A843D9 /* DisplayMode.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DisplayMode.swift; sourceTree = "<group>"; };
-		ED5028392F8AD17C00A843D9 /* OscilloscopeView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = OscilloscopeView.swift; sourceTree = "<group>"; };
-		ED50283A2F8AD17C00A843D9 /* LoudnessView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LoudnessView.swift; sourceTree = "<group>"; };
-		ED5028402F8AD35B00A843D9 /* TunerInstrument.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TunerInstrument.swift; sourceTree = "<group>"; };
-		ED5028422F8AD35B00A843D9 /* ReferenceAudioPlayer.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ReferenceAudioPlayer.swift; sourceTree = "<group>"; };
-		ED5028452F8B100000A843D9 /* SignalGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignalGenerator.swift; sourceTree = "<group>"; };
-		ED5028472F8B100000A843D9 /* SignalGeneratorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignalGeneratorView.swift; sourceTree = "<group>"; };
-		ED5028492F8B100000A843D9 /* RT60Analyzer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RT60Analyzer.swift; sourceTree = "<group>"; };
-		ED50284B2F8B100000A843D9 /* RT60View.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RT60View.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		ED50AA000000000000000004 /* Exceptions for "AudioSpectrumPro" folder in "AudioSpectrumPro" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = ED5027E62F8ABD6F00A843D9 /* AudioSpectrumPro */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		ED50AA000000000000000001 /* AudioSpectrumPro */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				ED50AA000000000000000004 /* Exceptions for "AudioSpectrumPro" folder in "AudioSpectrumPro" target */,
+			);
+			path = AudioSpectrumPro;
+			sourceTree = "<group>";
+		};
+		ED50AA000000000000000002 /* AudioSpectrumProTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = AudioSpectrumProTests;
+			sourceTree = "<group>";
+		};
+		ED50AA000000000000000003 /* AudioSpectrumProUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = AudioSpectrumProUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		ED5027E42F8ABD6F00A843D9 /* Frameworks */ = {
@@ -126,9 +89,9 @@
 		ED5027DE2F8ABD6E00A843D9 = {
 			isa = PBXGroup;
 			children = (
-				ED5027E92F8ABD6F00A843D9 /* AudioSpectrumPro */,
-				ED5027FB2F8ABD7100A843D9 /* AudioSpectrumProTests */,
-				ED5028052F8ABD7100A843D9 /* AudioSpectrumProUITests */,
+				ED50AA000000000000000001 /* AudioSpectrumPro */,
+				ED50AA000000000000000002 /* AudioSpectrumProTests */,
+				ED50AA000000000000000003 /* AudioSpectrumProUITests */,
 				ED5027E82F8ABD6F00A843D9 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -141,69 +104,6 @@
 				ED5028022F8ABD7100A843D9 /* AudioSpectrumProUITests.xctest */,
 			);
 			name = Products;
-			sourceTree = "<group>";
-		};
-		ED5027E92F8ABD6F00A843D9 /* AudioSpectrumPro */ = {
-			isa = PBXGroup;
-			children = (
-				ED50282F2F8AC3DA00A843D9 /* Info.plist */,
-				ED50281A2F8AC1DE00A843D9 /* AudioEngine.swift */,
-				ED50FADE000000000000A001 /* PitchDetector.swift */,
-				ED50FADE000000000000A002 /* LoudnessProcessor.swift */,
-				ED50FADE000000000000A003 /* Analytics.swift */,
-				ED5028162F8AC1DE00A843D9 /* EQRecommendation.swift */,
-				ED50281C2F8AC1DE00A843D9 /* FFTProcessor.swift */,
-				ED5028382F8AD17C00A843D9 /* DisplayMode.swift */,
-				ED50283A2F8AD17C00A843D9 /* LoudnessView.swift */,
-				ED5028402F8AD35B00A843D9 /* TunerInstrument.swift */,
-				ED5028422F8AD35B00A843D9 /* ReferenceAudioPlayer.swift */,
-				ED5028452F8B100000A843D9 /* SignalGenerator.swift */,
-				ED5028472F8B100000A843D9 /* SignalGeneratorView.swift */,
-				ED5028492F8B100000A843D9 /* RT60Analyzer.swift */,
-				ED50284B2F8B100000A843D9 /* RT60View.swift */,
-				ED5028392F8AD17C00A843D9 /* OscilloscopeView.swift */,
-				ED5028372F8AD17C00A843D9 /* SpectrographView.swift */,
-				ED5028362F8AD17C00A843D9 /* TunerView.swift */,
-				ED50281B2F8AC1DE00A843D9 /* FrequencyPeak.swift */,
-				ED5028182F8AC1DE00A843D9 /* PeakDetector.swift */,
-				ED5028192F8AC1DE00A843D9 /* RecommendationsView.swift */,
-				ED5028152F8AC1DE00A843D9 /* SpectrumView.swift */,
-				ED5028172F8AC1DE00A843D9 /* SpectrumViewModel.swift */,
-				ED5027EA2F8ABD6F00A843D9 /* AudioSpectrumProApp.swift */,
-				ED5028312F8ACB0A00A843D9 /* L10n.swift */,
-				ED5028302F8ACB0A00A843D9 /* Language.swift */,
-				ED5028322F8ACB0A00A843D9 /* LanguageManager.swift */,
-				ED5027EC2F8ABD6F00A843D9 /* ContentView.swift */,
-				ED5027EE2F8ABD7100A843D9 /* Assets.xcassets */,
-				ED5027F02F8ABD7100A843D9 /* AudioSpectrumPro.entitlements */,
-				ED5027F12F8ABD7100A843D9 /* Preview Content */,
-			);
-			path = AudioSpectrumPro;
-			sourceTree = "<group>";
-		};
-		ED5027F12F8ABD7100A843D9 /* Preview Content */ = {
-			isa = PBXGroup;
-			children = (
-				ED5027F22F8ABD7100A843D9 /* Preview Assets.xcassets */,
-			);
-			path = "Preview Content";
-			sourceTree = "<group>";
-		};
-		ED5027FB2F8ABD7100A843D9 /* AudioSpectrumProTests */ = {
-			isa = PBXGroup;
-			children = (
-				ED5027FC2F8ABD7100A843D9 /* AudioSpectrumProTests.swift */,
-			);
-			path = AudioSpectrumProTests;
-			sourceTree = "<group>";
-		};
-		ED5028052F8ABD7100A843D9 /* AudioSpectrumProUITests */ = {
-			isa = PBXGroup;
-			children = (
-				ED5028062F8ABD7100A843D9 /* AudioSpectrumProUITests.swift */,
-				ED5028082F8ABD7100A843D9 /* AudioSpectrumProUITestsLaunchTests.swift */,
-			);
-			path = AudioSpectrumProUITests;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -220,6 +120,9 @@
 			buildRules = (
 			);
 			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				ED50AA000000000000000001 /* AudioSpectrumPro */,
 			);
 			name = AudioSpectrumPro;
 			productName = AudioSpectrumPro;
@@ -239,6 +142,9 @@
 			dependencies = (
 				ED5027FA2F8ABD7100A843D9 /* PBXTargetDependency */,
 			);
+			fileSystemSynchronizedGroups = (
+				ED50AA000000000000000002 /* AudioSpectrumProTests */,
+			);
 			name = AudioSpectrumProTests;
 			productName = AudioSpectrumProTests;
 			productReference = ED5027F82F8ABD7100A843D9 /* AudioSpectrumProTests.xctest */;
@@ -257,6 +163,9 @@
 			dependencies = (
 				ED5028042F8ABD7100A843D9 /* PBXTargetDependency */,
 			);
+			fileSystemSynchronizedGroups = (
+				ED50AA000000000000000003 /* AudioSpectrumProUITests */,
+			);
 			name = AudioSpectrumProUITests;
 			productName = AudioSpectrumProUITests;
 			productReference = ED5028022F8ABD7100A843D9 /* AudioSpectrumProUITests.xctest */;
@@ -270,7 +179,7 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1420;
-				LastUpgradeCheck = 1420;
+				LastUpgradeCheck = 2730;
 				TargetAttributes = {
 					ED5027E62F8ABD6F00A843D9 = {
 						CreatedOnToolsVersion = 14.2;
@@ -286,7 +195,7 @@
 				};
 			};
 			buildConfigurationList = ED5027E22F8ABD6E00A843D9 /* Build configuration list for PBXProject "AudioSpectrumPro" */;
-			compatibilityVersion = "Xcode 14.0";
+			preferredProjectObjectVersion = 77;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -310,8 +219,6 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				ED5027F32F8ABD7100A843D9 /* Preview Assets.xcassets in Resources */,
-				ED5027EF2F8ABD7100A843D9 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -336,33 +243,6 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				ED5028282F8AC36C00A843D9 /* PeakDetector.swift in Sources */,
-				ED5028352F8ACB0A00A843D9 /* LanguageManager.swift in Sources */,
-				ED5028272F8AC36C00A843D9 /* AudioEngine.swift in Sources */,
-				ED50FADE000000000000B001 /* PitchDetector.swift in Sources */,
-				ED50FADE000000000000B002 /* LoudnessProcessor.swift in Sources */,
-				ED50FADE000000000000B003 /* Analytics.swift in Sources */,
-				ED50282E2F8AC36C00A843D9 /* EQRecommendation.swift in Sources */,
-				ED5028412F8AD35B00A843D9 /* TunerInstrument.swift in Sources */,
-				ED5028432F8AD35B00A843D9 /* ReferenceAudioPlayer.swift in Sources */,
-				ED5028442F8B100000A843D9 /* SignalGenerator.swift in Sources */,
-				ED5028462F8B100000A843D9 /* SignalGeneratorView.swift in Sources */,
-				ED5028482F8B100000A843D9 /* RT60Analyzer.swift in Sources */,
-				ED50284A2F8B100000A843D9 /* RT60View.swift in Sources */,
-				ED50283C2F8AD17C00A843D9 /* SpectrographView.swift in Sources */,
-				ED50283F2F8AD17C00A843D9 /* LoudnessView.swift in Sources */,
-				ED50282B2F8AC36C00A843D9 /* FrequencyPeak.swift in Sources */,
-				ED50282D2F8AC36C00A843D9 /* AudioSpectrumProApp.swift in Sources */,
-				ED50283D2F8AD17C00A843D9 /* DisplayMode.swift in Sources */,
-				ED50282A2F8AC36C00A843D9 /* ContentView.swift in Sources */,
-				ED50283B2F8AD17C00A843D9 /* TunerView.swift in Sources */,
-				ED5028252F8AC36C00A843D9 /* SpectrumView.swift in Sources */,
-				ED50282C2F8AC36C00A843D9 /* FFTProcessor.swift in Sources */,
-				ED5028342F8ACB0A00A843D9 /* L10n.swift in Sources */,
-				ED5028292F8AC36C00A843D9 /* SpectrumViewModel.swift in Sources */,
-				ED5028262F8AC36C00A843D9 /* RecommendationsView.swift in Sources */,
-				ED50283E2F8AD17C00A843D9 /* OscilloscopeView.swift in Sources */,
-				ED5028332F8ACB0A00A843D9 /* Language.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -370,7 +250,6 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				ED5027FD2F8ABD7100A843D9 /* AudioSpectrumProTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -378,8 +257,6 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				ED5028092F8ABD7100A843D9 /* AudioSpectrumProUITestsLaunchTests.swift in Sources */,
-				ED5028072F8ABD7100A843D9 /* AudioSpectrumProUITests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -517,7 +394,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 4;
 				DEVELOPMENT_ASSET_PATHS = "\"AudioSpectrumPro/Preview Content\"";
-				DEVELOPMENT_TEAM = 82532N5BVJ;
+				DEVELOPMENT_TEAM = CYS83XVF42;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = AudioSpectrumPro/Info.plist;
@@ -535,7 +412,7 @@
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 12.7;
-				MARKETING_VERSION = 1.3;
+				MARKETING_VERSION = 2.0;
 				PRODUCT_BUNDLE_IDENTIFIER = croscor.AudioSpectrumPro;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = auto;
@@ -544,7 +421,7 @@
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = 1;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
@@ -557,7 +434,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 4;
 				DEVELOPMENT_ASSET_PATHS = "\"AudioSpectrumPro/Preview Content\"";
-				DEVELOPMENT_TEAM = 82532N5BVJ;
+				DEVELOPMENT_TEAM = CYS83XVF42;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = AudioSpectrumPro/Info.plist;
@@ -575,7 +452,7 @@
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 12.7;
-				MARKETING_VERSION = 1.3;
+				MARKETING_VERSION = 2.0;
 				PRODUCT_BUNDLE_IDENTIFIER = croscor.AudioSpectrumPro;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = auto;
@@ -584,7 +461,7 @@
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = 1;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
 		};
@@ -598,7 +475,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
 				MACOSX_DEPLOYMENT_TARGET = 12.7;
-				MARKETING_VERSION = 1.3;
+				MARKETING_VERSION = 2.0;
 				PRODUCT_BUNDLE_IDENTIFIER = croscor.AudioSpectrumProTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = auto;
@@ -620,7 +497,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
 				MACOSX_DEPLOYMENT_TARGET = 12.7;
-				MARKETING_VERSION = 1.3;
+				MARKETING_VERSION = 2.0;
 				PRODUCT_BUNDLE_IDENTIFIER = croscor.AudioSpectrumProTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = auto;
@@ -641,7 +518,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
 				MACOSX_DEPLOYMENT_TARGET = 12.7;
-				MARKETING_VERSION = 1.3;
+				MARKETING_VERSION = 2.0;
 				PRODUCT_BUNDLE_IDENTIFIER = croscor.AudioSpectrumProUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = auto;
@@ -662,7 +539,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
 				MACOSX_DEPLOYMENT_TARGET = 12.7;
-				MARKETING_VERSION = 1.3;
+				MARKETING_VERSION = 2.0;
 				PRODUCT_BUNDLE_IDENTIFIER = croscor.AudioSpectrumProUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = auto;

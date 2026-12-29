@@ -1,0 +1,50 @@
+/* Tab bar. One short word each. */
+"tabSpectrum" = "Spectrum";
+/* Tab bar. Sound level and loudness meters. */
+"tabLevels" = "Levels";
+/* Tab bar. Measures the reverberation of a room. */
+"tabRoom" = "Room";
+/* Tab bar. Tunes a musical instrument. */
+"tabTuner" = "Tuner";
+/* Tab bar. Plays test tones and noise. */
+"tabGenerator" = "Generator";
+"settings" = "Settings";
+"help" = "Help";
+"done" = "Done";
+"cancel" = "Cancel";
+"share" = "Share";
+"delete" = "Delete";
+"tryAgain" = "Try again";
+/* The button before the system asks for the microphone. */
+"continueButton" = "Continue";
+"micAskTitle" = "Let the phone listen";
+"micAskText" = "All meters work with sound from the microphone. It is measured on this phone, never recorded and never sent anywhere.";
+"micDeniedTitle" = "The microphone is off";
+"micDeniedText" = "Allow the microphone for Audio Spectrum Pro in the phone settings. The generator works without it.";
+"micFailedTitle" = "No sound from the microphone";
+"micFailedText" = "Another app may be using it. Close calls and recorders, then try again.";
+"openSettings" = "Open phone settings";
+/* Units after a number. Use the usual symbol in your language. */
+"unitHz" = "Hz";
+"unitKHz" = "kHz";
+"unitDB" = "dB";
+/* Seconds, short symbol. */
+"unitSeconds" = "s";
+"language" = "Language";
+/* The app uses the language of the phone. */
+"languageSystem" = "Same as phone";
+"theme" = "Theme";
+"themeSystem" = "Same as phone";
+"themeLight" = "Light";
+"themeDark" = "Dark";
+/* Dim red theme for dark concert venues, where a bright screen disturbs. "Stage" as in a theatre. */
+"themeStage" = "Stage";
+"themeStageNote" = "Stage is a dim red theme for dark venues: it does not light up your face or tire your eyes.";
+"statistics" = "Send anonymous statistics";
+"statisticsNote" = "Only which screens and functions are used. No sound, no names, no location, no advertising.";
+"rate" = "Rate the app";
+"recommend" = "Recommend to a friend";
+"support" = "Help and contact";
+"privacyPolicy" = "Privacy policy";
+/* Button that silences the generator while another screen is open. */
+"stopGenerator" = "Stop the generator";
