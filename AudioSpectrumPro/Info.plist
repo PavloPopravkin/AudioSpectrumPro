@@ -4,9 +4,16 @@
 <dict>
 	<key>CFBundleIconName</key>
 	<string>AppIcon</string>
+	<key>CFBundleDisplayName</key>
+	<string>Spectrum Pro</string>
+	<key>UILaunchScreen</key>
+	<dict>
+		<key>UIColorName</key>
+		<string>LaunchBackground</string>
+	</dict>
 	<key>ITSAppUsesNonExemptEncryption</key>
 	<false/>
 	<key>NSMicrophoneUsageDescription</key>
-	<string>Audio Spectrum Pro uses the microphone to analyze live sound in real time — spectrum, tuner, oscilloscope, loudness and RT60 measurements. Audio is processed on your device and is not recorded or shared.</string>
+	<string>The microphone is used to measure sound: spectrum, level, room echo and pitch. Sound is processed on this device, not recorded and not shared.</string>
 </dict>
 </plist>

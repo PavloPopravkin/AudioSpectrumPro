@@ -41,7 +41,10 @@ struct Palette: Equatable {
     var good: Color
     var warning: Color
     var bad: Color
+    /// Dark enough for text and thin lines on `background`.
     fileprivate var ramp: [UInt32]
+    /// For large areas, where a dark ramp would look muddy.
+    fileprivate var fill: [UInt32]
 
     /// The colour of a frequency, from deep red at 20 Hz to violet at 20 kHz.
     func hue(_ hz: Double) -> Color {
@@ -50,8 +53,11 @@ struct Palette: Equatable {
         return Color(mixing: ramp[index], ramp[index + 1], place - Double(index))
     }
 
-    /// The same colours along a frequency axis that fills its whole width.
-    var spectrum: Gradient { Gradient(colors: ramp.map { Color(hex: $0) }) }
+    /// The colours for filled areas, along a frequency axis that takes the whole width.
+    var spectrum: Gradient { Gradient(colors: fill.map { Color(hex: $0) }) }
+
+    private static let vivid: [UInt32] = [0xFC6568, 0xFE7551, 0xFB8D41, 0xF5A92D, 0xCCCD27, 0x35DCAB, 0x2AD5E5, 0x5CBEFE, 0x8EA5FE, 0xBF8BF7]
+    private static let ember: [UInt32] = [0xC23A2C, 0xCC4031, 0xD64736, 0xE04F3D, 0xEA5845, 0xF4614E, 0xFA6B58, 0xFF7664, 0xFF8472, 0xFF9484]
 
     static let dark = Palette(
         background: Color(hex: 0x111214), surface: Color(hex: 0x1B1D20), raised: Color(hex: 0x2A2C31),
@@ -59,7 +65,7 @@ struct Palette: Equatable {
         grid: Color(hex: 0xF3F3F1).opacity(0.10),
         accent: Color(hex: 0x35DCAB), onAccent: Color(hex: 0x06231A),
         good: Color(hex: 0x5EDB81), warning: Color(hex: 0xF5AF00), bad: Color(hex: 0xF66D67),
-        ramp: [0xFC6568, 0xFE7551, 0xFB8D41, 0xF5A92D, 0xCCCD27, 0x35DCAB, 0x2AD5E5, 0x5CBEFE, 0x8EA5FE, 0xBF8BF7])
+        ramp: vivid, fill: vivid)
 
     static let light = Palette(
         background: Color(hex: 0xF3F4F6), surface: Color(hex: 0xFFFFFF), raised: Color(hex: 0xE4E6EA),
@@ -67,7 +73,8 @@ struct Palette: Equatable {
         grid: Color(hex: 0x16171A).opacity(0.10),
         accent: Color(hex: 0x007E5E), onAccent: .white,
         good: Color(hex: 0x05803A), warning: Color(hex: 0x946900), bad: Color(hex: 0xC13C3B),
-        ramp: [0xBC484B, 0xBB4D2F, 0xB45600, 0x9D6802, 0x797A01, 0x008967, 0x09848F, 0x097CB6, 0x576BCB, 0x8959BA])
+        ramp: [0xBC484B, 0xBB4D2F, 0xB45600, 0x9D6802, 0x797A01, 0x008967, 0x09848F, 0x097CB6, 0x576BCB, 0x8959BA],
+        fill: vivid)
 
     static let stage = Palette(
         background: Color(hex: 0x0D0304), surface: Color(hex: 0x1C0708), raised: Color(hex: 0x331011),
@@ -75,9 +82,8 @@ struct Palette: Equatable {
         grid: Color(hex: 0xFF6A57).opacity(0.14),
         accent: Color(hex: 0xFF6A57), onAccent: Color(hex: 0x1C0708),
         good: Color(hex: 0xFF8A78), warning: Color(hex: 0xE65745), bad: Color(hex: 0xFFB0A3),
-        ramp: [0xC23A2C, 0xCC4031, 0xD64736, 0xE04F3D, 0xEA5845, 0xF4614E, 0xFA6B58, 0xFF7664, 0xFF8472, 0xFF9484])
+        ramp: ember, fill: ember)
 
-    /// Slot boundaries of `ramp`: ten colours spread evenly over the logarithmic axis.
     static func resolve(_ theme: Theme, _ system: ColorScheme) -> Palette {
         switch theme {
         case .stage:  return .stage

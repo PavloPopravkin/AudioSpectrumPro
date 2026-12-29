@@ -29,9 +29,9 @@ struct AppStrings {
     var tryAgain: String { table["tryAgain"] }
     /// Continue
     var continueButton: String { table["continueButton"] }
-    /// Let the phone listen
+    /// See the sound around you
     var micAskTitle: String { table["micAskTitle"] }
-    /// All meters work with sound from the microphone. It is measured on this phone, never recorded and never sent anywhere.
+    /// The app measures what the microphone hears. The sound stays on this phone: it is not recorded and not sent anywhere.
     var micAskText: String { table["micAskText"] }
     /// The microphone is off
     var micDeniedTitle: String { table["micDeniedTitle"] }

@@ -17,8 +17,10 @@
 "tryAgain" = "Try again";
 /* The button before the system asks for the microphone. */
 "continueButton" = "Continue";
-"micAskTitle" = "Let the phone listen";
-"micAskText" = "All meters work with sound from the microphone. It is measured on this phone, never recorded and never sent anywhere.";
+/* Large title of the very first screen. */
+"micAskTitle" = "See the sound around you";
+/* Shown before the system asks for permission to use the microphone. */
+"micAskText" = "The app measures what the microphone hears. The sound stays on this phone: it is not recorded and not sent anywhere.";
 "micDeniedTitle" = "The microphone is off";
 "micDeniedText" = "Allow the microphone for Audio Spectrum Pro in the phone settings. The generator works without it.";
 "micFailedTitle" = "No sound from the microphone";

@@ -48,7 +48,7 @@ struct RootView: View {
 
     /// A tab starts measuring by itself once the microphone is allowed: half of all visits are shorter than a minute.
     private func listen(in section: AppSection) {
-        guard section.needsMicrophone, !AudioHub.isPermissionUndetermined else { return }
+        guard section.needsMicrophone, !AudioHub.isPermissionUndetermined, DemoSignal.state != "welcome" else { return }
         Task { await hub.startListening() }
     }
 }
@@ -59,7 +59,7 @@ private struct SectionHost: View {
     @EnvironmentObject private var generator: GeneratorModel
     @Environment(\.l10n) private var l10n
     @Environment(\.palette) private var palette
-    @State private var isSettingsOpen = false
+    @State private var isSettingsOpen = DemoSignal.state == "settings"
     let section: AppSection
 
     var body: some View {
@@ -94,9 +94,8 @@ private struct SectionHost: View {
             case .failed:
                 Message(symbol: "exclamationmark.triangle", title: l10n.app.micFailedTitle, text: l10n.app.micFailedText,
                         action: (l10n.app.tryAgain, { Task { await hub.startListening() } }))
-            case .idle where AudioHub.isPermissionUndetermined:
-                Message(symbol: "mic", title: l10n.app.micAskTitle, text: l10n.app.micAskText,
-                        action: (l10n.app.continueButton, { Task { await hub.startListening() } }))
+            case .idle where AudioHub.isPermissionUndetermined || DemoSignal.state == "welcome":
+                WelcomeView { Task { await hub.startListening() } }
             default:
                 screen
             }
