@@ -1,6 +1,6 @@
 #!/bin/bash
 # take.sh DEVICE PART PARTS APP - screenshots of the demo states in every language, into raw/<device>/<language>/<name>.png.
-# The languages are dealt out over PARTS runs. Lines of <device>.txt: language<TAB>name<TAB>launch arguments.
+# The languages are dealt out over PARTS runs. LIST: another list than <device>.txt. Lines of <device>.txt: language<TAB>name<TAB>launch arguments.
 set -uo pipefail
 dev=$1 part=$2 parts=$3 app=$4 id=croscor.AudioSpectrumPro here=$(cd "$(dirname "$0")" && pwd)
 case $dev in iphone) name="iPhone 18 Pro Max" ;; ipad) name="iPad Pro 13-inch (M5)" ;; esac
@@ -23,6 +23,6 @@ while IFS=$'\t' read -r lang shot args; do
   xcrun simctl launch --terminate-running-process "$d" $id -app_language "$lang" $args </dev/null >/dev/null || bad=1
   sleep "${WAIT:-14}"
   xcrun simctl io "$d" screenshot "raw/$dev/$lang/$shot.png" </dev/null >/dev/null 2>&1 || { echo "no picture: $lang $shot"; bad=1; }
-done < "$here/$dev.txt"
+done < "${LIST:-$here/$dev.txt}"
 find raw -name '*.png' | wc -l
 exit $bad
