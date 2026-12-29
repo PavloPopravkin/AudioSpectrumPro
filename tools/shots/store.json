@@ -1,0 +1,6302 @@
+[
+{
+"raw": "raw/iphone/ar/spectrum.png",
+"out": "listing/ar-SA/iphone/01-spectrum.png",
+"title": "شاهد كل تردد",
+"index": 0,
+"count": 7,
+"rtl": true,
+"language": "ar"
+},
+{
+"raw": "raw/iphone/ar/advice.png",
+"out": "listing/ar-SA/iphone/02-advice.png",
+"title": "اعرف أي تردد تخفّضه",
+"index": 1,
+"count": 7,
+"rtl": true,
+"language": "ar"
+},
+{
+"raw": "raw/iphone/ar/level.png",
+"out": "listing/ar-SA/iphone/03-level.png",
+"title": "ما مستوى الصوت هنا؟",
+"index": 2,
+"count": 7,
+"rtl": true,
+"language": "ar"
+},
+{
+"raw": "raw/iphone/ar/tuner.png",
+"out": "listing/ar-SA/iphone/04-tuner.png",
+"title": "اضبط آلتك بالسمع والنظر",
+"index": 3,
+"count": 7,
+"rtl": true,
+"language": "ar"
+},
+{
+"raw": "raw/iphone/ar/result.png",
+"out": "listing/ar-SA/iphone/05-room.png",
+"title": "قِس صدى الغرفة",
+"index": 4,
+"count": 7,
+"rtl": true,
+"language": "ar"
+},
+{
+"raw": "raw/iphone/ar/generator.png",
+"out": "listing/ar-SA/iphone/06-generator.png",
+"title": "شغّل نغمة بتردد دقيق",
+"index": 5,
+"count": 7,
+"rtl": true,
+"language": "ar"
+},
+{
+"raw": "raw/iphone/ar/loudness.png",
+"out": "listing/ar-SA/iphone/07-loudness.png",
+"title": "تحقّق من الجهارة قبل النشر",
+"index": 6,
+"count": 7,
+"rtl": true,
+"language": "ar"
+},
+{
+"raw": "raw/ipad/ar/spectrum.png",
+"out": "listing/ar-SA/ipad/01-spectrum.png",
+"title": "شاهد كل تردد",
+"index": 0,
+"count": 7,
+"rtl": true,
+"language": "ar"
+},
+{
+"raw": "raw/ipad/ar/bars.png",
+"out": "listing/ar-SA/ipad/02-advice.png",
+"title": "اعرف أي تردد تخفّضه",
+"index": 1,
+"count": 7,
+"rtl": true,
+"language": "ar"
+},
+{
+"raw": "raw/ipad/ar/level.png",
+"out": "listing/ar-SA/ipad/03-level.png",
+"title": "ما مستوى الصوت هنا؟",
+"index": 2,
+"count": 7,
+"rtl": true,
+"language": "ar"
+},
+{
+"raw": "raw/ipad/ar/tuner.png",
+"out": "listing/ar-SA/ipad/04-tuner.png",
+"title": "اضبط آلتك بالسمع والنظر",
+"index": 3,
+"count": 7,
+"rtl": true,
+"language": "ar"
+},
+{
+"raw": "raw/ipad/ar/result.png",
+"out": "listing/ar-SA/ipad/05-room.png",
+"title": "قِس صدى الغرفة",
+"index": 4,
+"count": 7,
+"rtl": true,
+"language": "ar"
+},
+{
+"raw": "raw/ipad/ar/generator.png",
+"out": "listing/ar-SA/ipad/06-generator.png",
+"title": "شغّل نغمة بتردد دقيق",
+"index": 5,
+"count": 7,
+"rtl": true,
+"language": "ar"
+},
+{
+"raw": "raw/ipad/ar/loudness.png",
+"out": "listing/ar-SA/ipad/07-loudness.png",
+"title": "تحقّق من الجهارة قبل النشر",
+"index": 6,
+"count": 7,
+"rtl": true,
+"language": "ar"
+},
+{
+"raw": "raw/iphone/bn/spectrum.png",
+"out": "listing/bn-BD/iphone/01-spectrum.png",
+"title": "প্রতিটি ফ্রিকোয়েন্সি দেখুন",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "bn"
+},
+{
+"raw": "raw/iphone/bn/advice.png",
+"out": "listing/bn-BD/iphone/02-advice.png",
+"title": "জানুন কোন ফ্রিকোয়েন্সি কমাবেন",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "bn"
+},
+{
+"raw": "raw/iphone/bn/level.png",
+"out": "listing/bn-BD/iphone/03-level.png",
+"title": "এখানে কতটা শব্দ হচ্ছে?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "bn"
+},
+{
+"raw": "raw/iphone/bn/tuner.png",
+"out": "listing/bn-BD/iphone/04-tuner.png",
+"title": "শুনে আর দেখে সুর মেলান",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "bn"
+},
+{
+"raw": "raw/iphone/bn/result.png",
+"out": "listing/bn-BD/iphone/05-room.png",
+"title": "ঘরের প্রতিধ্বনি মাপুন",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "bn"
+},
+{
+"raw": "raw/iphone/bn/generator.png",
+"out": "listing/bn-BD/iphone/06-generator.png",
+"title": "নির্ভুল টোন বাজান",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "bn"
+},
+{
+"raw": "raw/iphone/bn/loudness.png",
+"out": "listing/bn-BD/iphone/07-loudness.png",
+"title": "প্রকাশের আগে লাউডনেস মাপুন",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "bn"
+},
+{
+"raw": "raw/ipad/bn/spectrum.png",
+"out": "listing/bn-BD/ipad/01-spectrum.png",
+"title": "প্রতিটি ফ্রিকোয়েন্সি দেখুন",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "bn"
+},
+{
+"raw": "raw/ipad/bn/bars.png",
+"out": "listing/bn-BD/ipad/02-advice.png",
+"title": "জানুন কোন ফ্রিকোয়েন্সি কমাবেন",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "bn"
+},
+{
+"raw": "raw/ipad/bn/level.png",
+"out": "listing/bn-BD/ipad/03-level.png",
+"title": "এখানে কতটা শব্দ হচ্ছে?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "bn"
+},
+{
+"raw": "raw/ipad/bn/tuner.png",
+"out": "listing/bn-BD/ipad/04-tuner.png",
+"title": "শুনে আর দেখে সুর মেলান",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "bn"
+},
+{
+"raw": "raw/ipad/bn/result.png",
+"out": "listing/bn-BD/ipad/05-room.png",
+"title": "ঘরের প্রতিধ্বনি মাপুন",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "bn"
+},
+{
+"raw": "raw/ipad/bn/generator.png",
+"out": "listing/bn-BD/ipad/06-generator.png",
+"title": "নির্ভুল টোন বাজান",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "bn"
+},
+{
+"raw": "raw/ipad/bn/loudness.png",
+"out": "listing/bn-BD/ipad/07-loudness.png",
+"title": "প্রকাশের আগে লাউডনেস মাপুন",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "bn"
+},
+{
+"raw": "raw/iphone/ca/spectrum.png",
+"out": "listing/ca/iphone/01-spectrum.png",
+"title": "Visualitza cada freqüència",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "ca"
+},
+{
+"raw": "raw/iphone/ca/advice.png",
+"out": "listing/ca/iphone/02-advice.png",
+"title": "Descobreix què cal atenuar",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "ca"
+},
+{
+"raw": "raw/iphone/ca/level.png",
+"out": "listing/ca/iphone/03-level.png",
+"title": "Quant soroll hi ha aquí?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "ca"
+},
+{
+"raw": "raw/iphone/ca/tuner.png",
+"out": "listing/ca/iphone/04-tuner.png",
+"title": "Afina d’oïda i a cop d’ull",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "ca"
+},
+{
+"raw": "raw/iphone/ca/result.png",
+"out": "listing/ca/iphone/05-room.png",
+"title": "Mesura l’eco d’una sala",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "ca"
+},
+{
+"raw": "raw/iphone/ca/generator.png",
+"out": "listing/ca/iphone/06-generator.png",
+"title": "Reprodueix un to exacte",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "ca"
+},
+{
+"raw": "raw/iphone/ca/loudness.png",
+"out": "listing/ca/iphone/07-loudness.png",
+"title": "Mesura en LUFS abans de publicar",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "ca"
+},
+{
+"raw": "raw/ipad/ca/spectrum.png",
+"out": "listing/ca/ipad/01-spectrum.png",
+"title": "Visualitza cada freqüència",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "ca"
+},
+{
+"raw": "raw/ipad/ca/bars.png",
+"out": "listing/ca/ipad/02-advice.png",
+"title": "Descobreix què cal atenuar",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "ca"
+},
+{
+"raw": "raw/ipad/ca/level.png",
+"out": "listing/ca/ipad/03-level.png",
+"title": "Quant soroll hi ha aquí?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "ca"
+},
+{
+"raw": "raw/ipad/ca/tuner.png",
+"out": "listing/ca/ipad/04-tuner.png",
+"title": "Afina d’oïda i a cop d’ull",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "ca"
+},
+{
+"raw": "raw/ipad/ca/result.png",
+"out": "listing/ca/ipad/05-room.png",
+"title": "Mesura l’eco d’una sala",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "ca"
+},
+{
+"raw": "raw/ipad/ca/generator.png",
+"out": "listing/ca/ipad/06-generator.png",
+"title": "Reprodueix un to exacte",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "ca"
+},
+{
+"raw": "raw/ipad/ca/loudness.png",
+"out": "listing/ca/ipad/07-loudness.png",
+"title": "Mesura en LUFS abans de publicar",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "ca"
+},
+{
+"raw": "raw/iphone/cs/spectrum.png",
+"out": "listing/cs/iphone/01-spectrum.png",
+"title": "Uvidíte každou frekvenci",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "cs"
+},
+{
+"raw": "raw/iphone/cs/advice.png",
+"out": "listing/cs/iphone/02-advice.png",
+"title": "Zjistěte, co ubrat",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "cs"
+},
+{
+"raw": "raw/iphone/cs/level.png",
+"out": "listing/cs/iphone/03-level.png",
+"title": "Jaký je tu hluk?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "cs"
+},
+{
+"raw": "raw/iphone/cs/tuner.png",
+"out": "listing/cs/iphone/04-tuner.png",
+"title": "Laďte podle sluchu i očima",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "cs"
+},
+{
+"raw": "raw/iphone/cs/result.png",
+"out": "listing/cs/iphone/05-room.png",
+"title": "Změřte dozvuk v místnosti",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "cs"
+},
+{
+"raw": "raw/iphone/cs/generator.png",
+"out": "listing/cs/iphone/06-generator.png",
+"title": "Pusťte si přesný tón",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "cs"
+},
+{
+"raw": "raw/iphone/cs/loudness.png",
+"out": "listing/cs/iphone/07-loudness.png",
+"title": "Před vydáním ověřte hlasitost",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "cs"
+},
+{
+"raw": "raw/ipad/cs/spectrum.png",
+"out": "listing/cs/ipad/01-spectrum.png",
+"title": "Uvidíte každou frekvenci",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "cs"
+},
+{
+"raw": "raw/ipad/cs/bars.png",
+"out": "listing/cs/ipad/02-advice.png",
+"title": "Zjistěte, co ubrat",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "cs"
+},
+{
+"raw": "raw/ipad/cs/level.png",
+"out": "listing/cs/ipad/03-level.png",
+"title": "Jaký je tu hluk?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "cs"
+},
+{
+"raw": "raw/ipad/cs/tuner.png",
+"out": "listing/cs/ipad/04-tuner.png",
+"title": "Laďte podle sluchu i očima",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "cs"
+},
+{
+"raw": "raw/ipad/cs/result.png",
+"out": "listing/cs/ipad/05-room.png",
+"title": "Změřte dozvuk v místnosti",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "cs"
+},
+{
+"raw": "raw/ipad/cs/generator.png",
+"out": "listing/cs/ipad/06-generator.png",
+"title": "Pusťte si přesný tón",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "cs"
+},
+{
+"raw": "raw/ipad/cs/loudness.png",
+"out": "listing/cs/ipad/07-loudness.png",
+"title": "Před vydáním ověřte hlasitost",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "cs"
+},
+{
+"raw": "raw/iphone/da/spectrum.png",
+"out": "listing/da/iphone/01-spectrum.png",
+"title": "Se hver enkelt frekvens",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "da"
+},
+{
+"raw": "raw/iphone/da/advice.png",
+"out": "listing/da/iphone/02-advice.png",
+"title": "Se, hvad du skal dæmpe",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "da"
+},
+{
+"raw": "raw/iphone/da/level.png",
+"out": "listing/da/iphone/03-level.png",
+"title": "Hvor højt er lydniveauet her?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "da"
+},
+{
+"raw": "raw/iphone/da/tuner.png",
+"out": "listing/da/iphone/04-tuner.png",
+"title": "Stem med øjne og ører",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "da"
+},
+{
+"raw": "raw/iphone/da/result.png",
+"out": "listing/da/iphone/05-room.png",
+"title": "Mål efterklangen i rummet",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "da"
+},
+{
+"raw": "raw/iphone/da/generator.png",
+"out": "listing/da/iphone/06-generator.png",
+"title": "Afspil en præcis tone",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "da"
+},
+{
+"raw": "raw/iphone/da/loudness.png",
+"out": "listing/da/iphone/07-loudness.png",
+"title": "Tjek loudness før udgivelse",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "da"
+},
+{
+"raw": "raw/ipad/da/spectrum.png",
+"out": "listing/da/ipad/01-spectrum.png",
+"title": "Se hver enkelt frekvens",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "da"
+},
+{
+"raw": "raw/ipad/da/bars.png",
+"out": "listing/da/ipad/02-advice.png",
+"title": "Se, hvad du skal dæmpe",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "da"
+},
+{
+"raw": "raw/ipad/da/level.png",
+"out": "listing/da/ipad/03-level.png",
+"title": "Hvor højt er lydniveauet her?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "da"
+},
+{
+"raw": "raw/ipad/da/tuner.png",
+"out": "listing/da/ipad/04-tuner.png",
+"title": "Stem med øjne og ører",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "da"
+},
+{
+"raw": "raw/ipad/da/result.png",
+"out": "listing/da/ipad/05-room.png",
+"title": "Mål efterklangen i rummet",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "da"
+},
+{
+"raw": "raw/ipad/da/generator.png",
+"out": "listing/da/ipad/06-generator.png",
+"title": "Afspil en præcis tone",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "da"
+},
+{
+"raw": "raw/ipad/da/loudness.png",
+"out": "listing/da/ipad/07-loudness.png",
+"title": "Tjek loudness før udgivelse",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "da"
+},
+{
+"raw": "raw/iphone/de/spectrum.png",
+"out": "listing/de-DE/iphone/01-spectrum.png",
+"title": "Sieh jede Frequenz",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "de"
+},
+{
+"raw": "raw/iphone/de/advice.png",
+"out": "listing/de-DE/iphone/02-advice.png",
+"title": "Was solltest du absenken?",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "de"
+},
+{
+"raw": "raw/iphone/de/level.png",
+"out": "listing/de-DE/iphone/03-level.png",
+"title": "Wie laut ist es hier?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "de"
+},
+{
+"raw": "raw/iphone/de/tuner.png",
+"out": "listing/de-DE/iphone/04-tuner.png",
+"title": "Stimme nach Gehör und Anzeige",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "de"
+},
+{
+"raw": "raw/iphone/de/result.png",
+"out": "listing/de-DE/iphone/05-room.png",
+"title": "Miss den Nachhall im Raum",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "de"
+},
+{
+"raw": "raw/iphone/de/generator.png",
+"out": "listing/de-DE/iphone/06-generator.png",
+"title": "Spiele einen exakten Ton ab",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "de"
+},
+{
+"raw": "raw/iphone/de/loudness.png",
+"out": "listing/de-DE/iphone/07-loudness.png",
+"title": "Prüfe die Lautheit vorm Release",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "de"
+},
+{
+"raw": "raw/ipad/de/spectrum.png",
+"out": "listing/de-DE/ipad/01-spectrum.png",
+"title": "Sieh jede Frequenz",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "de"
+},
+{
+"raw": "raw/ipad/de/bars.png",
+"out": "listing/de-DE/ipad/02-advice.png",
+"title": "Was solltest du absenken?",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "de"
+},
+{
+"raw": "raw/ipad/de/level.png",
+"out": "listing/de-DE/ipad/03-level.png",
+"title": "Wie laut ist es hier?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "de"
+},
+{
+"raw": "raw/ipad/de/tuner.png",
+"out": "listing/de-DE/ipad/04-tuner.png",
+"title": "Stimme nach Gehör und Anzeige",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "de"
+},
+{
+"raw": "raw/ipad/de/result.png",
+"out": "listing/de-DE/ipad/05-room.png",
+"title": "Miss den Nachhall im Raum",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "de"
+},
+{
+"raw": "raw/ipad/de/generator.png",
+"out": "listing/de-DE/ipad/06-generator.png",
+"title": "Spiele einen exakten Ton ab",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "de"
+},
+{
+"raw": "raw/ipad/de/loudness.png",
+"out": "listing/de-DE/ipad/07-loudness.png",
+"title": "Prüfe die Lautheit vorm Release",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "de"
+},
+{
+"raw": "raw/iphone/el/spectrum.png",
+"out": "listing/el/iphone/01-spectrum.png",
+"title": "Δείτε κάθε συχνότητα",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "el"
+},
+{
+"raw": "raw/iphone/el/advice.png",
+"out": "listing/el/iphone/02-advice.png",
+"title": "Δείτε τι να χαμηλώσετε",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "el"
+},
+{
+"raw": "raw/iphone/el/level.png",
+"out": "listing/el/iphone/03-level.png",
+"title": "Πόση φασαρία έχει εδώ;",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "el"
+},
+{
+"raw": "raw/iphone/el/tuner.png",
+"out": "listing/el/iphone/04-tuner.png",
+"title": "Κουρδίστε με το αυτί και το μάτι",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "el"
+},
+{
+"raw": "raw/iphone/el/result.png",
+"out": "listing/el/iphone/05-room.png",
+"title": "Μετρήστε την αντήχηση του χώρου",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "el"
+},
+{
+"raw": "raw/iphone/el/generator.png",
+"out": "listing/el/iphone/06-generator.png",
+"title": "Παίξτε τον τόνο που θέλετε",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "el"
+},
+{
+"raw": "raw/iphone/el/loudness.png",
+"out": "listing/el/iphone/07-loudness.png",
+"title": "Δείτε τα LUFS πριν τη δημοσίευση",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "el"
+},
+{
+"raw": "raw/ipad/el/spectrum.png",
+"out": "listing/el/ipad/01-spectrum.png",
+"title": "Δείτε κάθε συχνότητα",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "el"
+},
+{
+"raw": "raw/ipad/el/bars.png",
+"out": "listing/el/ipad/02-advice.png",
+"title": "Δείτε τι να χαμηλώσετε",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "el"
+},
+{
+"raw": "raw/ipad/el/level.png",
+"out": "listing/el/ipad/03-level.png",
+"title": "Πόση φασαρία έχει εδώ;",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "el"
+},
+{
+"raw": "raw/ipad/el/tuner.png",
+"out": "listing/el/ipad/04-tuner.png",
+"title": "Κουρδίστε με το αυτί και το μάτι",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "el"
+},
+{
+"raw": "raw/ipad/el/result.png",
+"out": "listing/el/ipad/05-room.png",
+"title": "Μετρήστε την αντήχηση του χώρου",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "el"
+},
+{
+"raw": "raw/ipad/el/generator.png",
+"out": "listing/el/ipad/06-generator.png",
+"title": "Παίξτε τον τόνο που θέλετε",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "el"
+},
+{
+"raw": "raw/ipad/el/loudness.png",
+"out": "listing/el/ipad/07-loudness.png",
+"title": "Δείτε τα LUFS πριν τη δημοσίευση",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "el"
+},
+{
+"raw": "raw/iphone/en/spectrum.png",
+"out": "listing/en-AU/iphone/01-spectrum.png",
+"title": "See every frequency",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/iphone/en/advice.png",
+"out": "listing/en-AU/iphone/02-advice.png",
+"title": "Know what to cut",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/iphone/en/level.png",
+"out": "listing/en-AU/iphone/03-level.png",
+"title": "How loud is it here?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/iphone/en/tuner.png",
+"out": "listing/en-AU/iphone/04-tuner.png",
+"title": "Tune by ear and eye",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/iphone/en/result.png",
+"out": "listing/en-AU/iphone/05-room.png",
+"title": "Measure the echo of a room",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/iphone/en/generator.png",
+"out": "listing/en-AU/iphone/06-generator.png",
+"title": "Play an exact tone",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/iphone/en/loudness.png",
+"out": "listing/en-AU/iphone/07-loudness.png",
+"title": "Check loudness before release",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/ipad/en/spectrum.png",
+"out": "listing/en-AU/ipad/01-spectrum.png",
+"title": "See every frequency",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/ipad/en/bars.png",
+"out": "listing/en-AU/ipad/02-advice.png",
+"title": "Know what to cut",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/ipad/en/level.png",
+"out": "listing/en-AU/ipad/03-level.png",
+"title": "How loud is it here?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/ipad/en/tuner.png",
+"out": "listing/en-AU/ipad/04-tuner.png",
+"title": "Tune by ear and eye",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/ipad/en/result.png",
+"out": "listing/en-AU/ipad/05-room.png",
+"title": "Measure the echo of a room",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/ipad/en/generator.png",
+"out": "listing/en-AU/ipad/06-generator.png",
+"title": "Play an exact tone",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/ipad/en/loudness.png",
+"out": "listing/en-AU/ipad/07-loudness.png",
+"title": "Check loudness before release",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/iphone/en/spectrum.png",
+"out": "listing/en-CA/iphone/01-spectrum.png",
+"title": "See every frequency",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/iphone/en/advice.png",
+"out": "listing/en-CA/iphone/02-advice.png",
+"title": "Know what to cut",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/iphone/en/level.png",
+"out": "listing/en-CA/iphone/03-level.png",
+"title": "How loud is it here?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/iphone/en/tuner.png",
+"out": "listing/en-CA/iphone/04-tuner.png",
+"title": "Tune by ear and eye",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/iphone/en/result.png",
+"out": "listing/en-CA/iphone/05-room.png",
+"title": "Measure the echo of a room",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/iphone/en/generator.png",
+"out": "listing/en-CA/iphone/06-generator.png",
+"title": "Play an exact tone",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/iphone/en/loudness.png",
+"out": "listing/en-CA/iphone/07-loudness.png",
+"title": "Check loudness before release",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/ipad/en/spectrum.png",
+"out": "listing/en-CA/ipad/01-spectrum.png",
+"title": "See every frequency",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/ipad/en/bars.png",
+"out": "listing/en-CA/ipad/02-advice.png",
+"title": "Know what to cut",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/ipad/en/level.png",
+"out": "listing/en-CA/ipad/03-level.png",
+"title": "How loud is it here?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/ipad/en/tuner.png",
+"out": "listing/en-CA/ipad/04-tuner.png",
+"title": "Tune by ear and eye",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/ipad/en/result.png",
+"out": "listing/en-CA/ipad/05-room.png",
+"title": "Measure the echo of a room",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/ipad/en/generator.png",
+"out": "listing/en-CA/ipad/06-generator.png",
+"title": "Play an exact tone",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/ipad/en/loudness.png",
+"out": "listing/en-CA/ipad/07-loudness.png",
+"title": "Check loudness before release",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/iphone/en/spectrum.png",
+"out": "listing/en-GB/iphone/01-spectrum.png",
+"title": "See every frequency",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/iphone/en/advice.png",
+"out": "listing/en-GB/iphone/02-advice.png",
+"title": "Know what to cut",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/iphone/en/level.png",
+"out": "listing/en-GB/iphone/03-level.png",
+"title": "How loud is it here?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/iphone/en/tuner.png",
+"out": "listing/en-GB/iphone/04-tuner.png",
+"title": "Tune by ear and eye",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/iphone/en/result.png",
+"out": "listing/en-GB/iphone/05-room.png",
+"title": "Measure the echo of a room",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/iphone/en/generator.png",
+"out": "listing/en-GB/iphone/06-generator.png",
+"title": "Play an exact tone",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/iphone/en/loudness.png",
+"out": "listing/en-GB/iphone/07-loudness.png",
+"title": "Check loudness before release",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/ipad/en/spectrum.png",
+"out": "listing/en-GB/ipad/01-spectrum.png",
+"title": "See every frequency",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/ipad/en/bars.png",
+"out": "listing/en-GB/ipad/02-advice.png",
+"title": "Know what to cut",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/ipad/en/level.png",
+"out": "listing/en-GB/ipad/03-level.png",
+"title": "How loud is it here?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/ipad/en/tuner.png",
+"out": "listing/en-GB/ipad/04-tuner.png",
+"title": "Tune by ear and eye",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/ipad/en/result.png",
+"out": "listing/en-GB/ipad/05-room.png",
+"title": "Measure the echo of a room",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/ipad/en/generator.png",
+"out": "listing/en-GB/ipad/06-generator.png",
+"title": "Play an exact tone",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/ipad/en/loudness.png",
+"out": "listing/en-GB/ipad/07-loudness.png",
+"title": "Check loudness before release",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/iphone/en/spectrum.png",
+"out": "listing/en-US/iphone/01-spectrum.png",
+"title": "See every frequency",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/iphone/en/advice.png",
+"out": "listing/en-US/iphone/02-advice.png",
+"title": "Know what to cut",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/iphone/en/level.png",
+"out": "listing/en-US/iphone/03-level.png",
+"title": "How loud is it here?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/iphone/en/tuner.png",
+"out": "listing/en-US/iphone/04-tuner.png",
+"title": "Tune by ear and eye",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/iphone/en/result.png",
+"out": "listing/en-US/iphone/05-room.png",
+"title": "Measure the echo of a room",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/iphone/en/generator.png",
+"out": "listing/en-US/iphone/06-generator.png",
+"title": "Play an exact tone",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/iphone/en/loudness.png",
+"out": "listing/en-US/iphone/07-loudness.png",
+"title": "Check loudness before release",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/ipad/en/spectrum.png",
+"out": "listing/en-US/ipad/01-spectrum.png",
+"title": "See every frequency",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/ipad/en/bars.png",
+"out": "listing/en-US/ipad/02-advice.png",
+"title": "Know what to cut",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/ipad/en/level.png",
+"out": "listing/en-US/ipad/03-level.png",
+"title": "How loud is it here?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/ipad/en/tuner.png",
+"out": "listing/en-US/ipad/04-tuner.png",
+"title": "Tune by ear and eye",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/ipad/en/result.png",
+"out": "listing/en-US/ipad/05-room.png",
+"title": "Measure the echo of a room",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/ipad/en/generator.png",
+"out": "listing/en-US/ipad/06-generator.png",
+"title": "Play an exact tone",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/ipad/en/loudness.png",
+"out": "listing/en-US/ipad/07-loudness.png",
+"title": "Check loudness before release",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "en"
+},
+{
+"raw": "raw/iphone/es/spectrum.png",
+"out": "listing/es-ES/iphone/01-spectrum.png",
+"title": "Visualiza cada frecuencia",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "es"
+},
+{
+"raw": "raw/iphone/es/advice.png",
+"out": "listing/es-ES/iphone/02-advice.png",
+"title": "Descubre qué frecuencias atenuar",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "es"
+},
+{
+"raw": "raw/iphone/es/level.png",
+"out": "listing/es-ES/iphone/03-level.png",
+"title": "¿Cuánto ruido hay aquí?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "es"
+},
+{
+"raw": "raw/iphone/es/tuner.png",
+"out": "listing/es-ES/iphone/04-tuner.png",
+"title": "Afina de oído y con la pantalla",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "es"
+},
+{
+"raw": "raw/iphone/es/result.png",
+"out": "listing/es-ES/iphone/05-room.png",
+"title": "Mide el eco de una sala",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "es"
+},
+{
+"raw": "raw/iphone/es/generator.png",
+"out": "listing/es-ES/iphone/06-generator.png",
+"title": "Reproduce un tono exacto",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "es"
+},
+{
+"raw": "raw/iphone/es/loudness.png",
+"out": "listing/es-ES/iphone/07-loudness.png",
+"title": "Mide en LUFS antes de publicar",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "es"
+},
+{
+"raw": "raw/ipad/es/spectrum.png",
+"out": "listing/es-ES/ipad/01-spectrum.png",
+"title": "Visualiza cada frecuencia",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "es"
+},
+{
+"raw": "raw/ipad/es/bars.png",
+"out": "listing/es-ES/ipad/02-advice.png",
+"title": "Descubre qué frecuencias atenuar",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "es"
+},
+{
+"raw": "raw/ipad/es/level.png",
+"out": "listing/es-ES/ipad/03-level.png",
+"title": "¿Cuánto ruido hay aquí?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "es"
+},
+{
+"raw": "raw/ipad/es/tuner.png",
+"out": "listing/es-ES/ipad/04-tuner.png",
+"title": "Afina de oído y con la pantalla",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "es"
+},
+{
+"raw": "raw/ipad/es/result.png",
+"out": "listing/es-ES/ipad/05-room.png",
+"title": "Mide el eco de una sala",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "es"
+},
+{
+"raw": "raw/ipad/es/generator.png",
+"out": "listing/es-ES/ipad/06-generator.png",
+"title": "Reproduce un tono exacto",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "es"
+},
+{
+"raw": "raw/ipad/es/loudness.png",
+"out": "listing/es-ES/ipad/07-loudness.png",
+"title": "Mide en LUFS antes de publicar",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "es"
+},
+{
+"raw": "raw/iphone/es-419/spectrum.png",
+"out": "listing/es-MX/iphone/01-spectrum.png",
+"title": "Visualiza cada frecuencia",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "es-419"
+},
+{
+"raw": "raw/iphone/es-419/advice.png",
+"out": "listing/es-MX/iphone/02-advice.png",
+"title": "Descubre qué frecuencias atenuar",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "es-419"
+},
+{
+"raw": "raw/iphone/es-419/level.png",
+"out": "listing/es-MX/iphone/03-level.png",
+"title": "¿Cuánto ruido hay aquí?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "es-419"
+},
+{
+"raw": "raw/iphone/es-419/tuner.png",
+"out": "listing/es-MX/iphone/04-tuner.png",
+"title": "Afina de oído y con la pantalla",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "es-419"
+},
+{
+"raw": "raw/iphone/es-419/result.png",
+"out": "listing/es-MX/iphone/05-room.png",
+"title": "Mide el eco de una sala",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "es-419"
+},
+{
+"raw": "raw/iphone/es-419/generator.png",
+"out": "listing/es-MX/iphone/06-generator.png",
+"title": "Reproduce un tono exacto",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "es-419"
+},
+{
+"raw": "raw/iphone/es-419/loudness.png",
+"out": "listing/es-MX/iphone/07-loudness.png",
+"title": "Mide en LUFS antes de publicar",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "es-419"
+},
+{
+"raw": "raw/ipad/es-419/spectrum.png",
+"out": "listing/es-MX/ipad/01-spectrum.png",
+"title": "Visualiza cada frecuencia",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "es-419"
+},
+{
+"raw": "raw/ipad/es-419/bars.png",
+"out": "listing/es-MX/ipad/02-advice.png",
+"title": "Descubre qué frecuencias atenuar",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "es-419"
+},
+{
+"raw": "raw/ipad/es-419/level.png",
+"out": "listing/es-MX/ipad/03-level.png",
+"title": "¿Cuánto ruido hay aquí?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "es-419"
+},
+{
+"raw": "raw/ipad/es-419/tuner.png",
+"out": "listing/es-MX/ipad/04-tuner.png",
+"title": "Afina de oído y con la pantalla",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "es-419"
+},
+{
+"raw": "raw/ipad/es-419/result.png",
+"out": "listing/es-MX/ipad/05-room.png",
+"title": "Mide el eco de una sala",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "es-419"
+},
+{
+"raw": "raw/ipad/es-419/generator.png",
+"out": "listing/es-MX/ipad/06-generator.png",
+"title": "Reproduce un tono exacto",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "es-419"
+},
+{
+"raw": "raw/ipad/es-419/loudness.png",
+"out": "listing/es-MX/ipad/07-loudness.png",
+"title": "Mide en LUFS antes de publicar",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "es-419"
+},
+{
+"raw": "raw/iphone/fi/spectrum.png",
+"out": "listing/fi/iphone/01-spectrum.png",
+"title": "Näe kaikki taajuudet",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "fi"
+},
+{
+"raw": "raw/iphone/fi/advice.png",
+"out": "listing/fi/iphone/02-advice.png",
+"title": "Näe, mitä taajuutta vaimentaa",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "fi"
+},
+{
+"raw": "raw/iphone/fi/level.png",
+"out": "listing/fi/iphone/03-level.png",
+"title": "Kuinka kova ääni täällä on?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "fi"
+},
+{
+"raw": "raw/iphone/fi/tuner.png",
+"out": "listing/fi/iphone/04-tuner.png",
+"title": "Viritä korvalla ja silmällä",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "fi"
+},
+{
+"raw": "raw/iphone/fi/result.png",
+"out": "listing/fi/iphone/05-room.png",
+"title": "Mittaa huoneen jälkikaiunta",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "fi"
+},
+{
+"raw": "raw/iphone/fi/generator.png",
+"out": "listing/fi/iphone/06-generator.png",
+"title": "Soita tarkka sävel",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "fi"
+},
+{
+"raw": "raw/iphone/fi/loudness.png",
+"out": "listing/fi/iphone/07-loudness.png",
+"title": "Mittaa äänekkyys ennen julkaisua",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "fi"
+},
+{
+"raw": "raw/ipad/fi/spectrum.png",
+"out": "listing/fi/ipad/01-spectrum.png",
+"title": "Näe kaikki taajuudet",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "fi"
+},
+{
+"raw": "raw/ipad/fi/bars.png",
+"out": "listing/fi/ipad/02-advice.png",
+"title": "Näe, mitä taajuutta vaimentaa",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "fi"
+},
+{
+"raw": "raw/ipad/fi/level.png",
+"out": "listing/fi/ipad/03-level.png",
+"title": "Kuinka kova ääni täällä on?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "fi"
+},
+{
+"raw": "raw/ipad/fi/tuner.png",
+"out": "listing/fi/ipad/04-tuner.png",
+"title": "Viritä korvalla ja silmällä",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "fi"
+},
+{
+"raw": "raw/ipad/fi/result.png",
+"out": "listing/fi/ipad/05-room.png",
+"title": "Mittaa huoneen jälkikaiunta",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "fi"
+},
+{
+"raw": "raw/ipad/fi/generator.png",
+"out": "listing/fi/ipad/06-generator.png",
+"title": "Soita tarkka sävel",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "fi"
+},
+{
+"raw": "raw/ipad/fi/loudness.png",
+"out": "listing/fi/ipad/07-loudness.png",
+"title": "Mittaa äänekkyys ennen julkaisua",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "fi"
+},
+{
+"raw": "raw/iphone/fr/spectrum.png",
+"out": "listing/fr-CA/iphone/01-spectrum.png",
+"title": "Voyez chaque fréquence",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "fr"
+},
+{
+"raw": "raw/iphone/fr/advice.png",
+"out": "listing/fr-CA/iphone/02-advice.png",
+"title": "Que faut-il atténuer?",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "fr"
+},
+{
+"raw": "raw/iphone/fr/level.png",
+"out": "listing/fr-CA/iphone/03-level.png",
+"title": "Quel est le niveau sonore ici?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "fr"
+},
+{
+"raw": "raw/iphone/fr/tuner.png",
+"out": "listing/fr-CA/iphone/04-tuner.png",
+"title": "Accordez à l’oreille et à l’œil",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "fr"
+},
+{
+"raw": "raw/iphone/fr/result.png",
+"out": "listing/fr-CA/iphone/05-room.png",
+"title": "Mesurez l’écho de la salle",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "fr"
+},
+{
+"raw": "raw/iphone/fr/generator.png",
+"out": "listing/fr-CA/iphone/06-generator.png",
+"title": "Générez un son précis",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "fr"
+},
+{
+"raw": "raw/iphone/fr/loudness.png",
+"out": "listing/fr-CA/iphone/07-loudness.png",
+"title": "Mesurez la sonie avant diffusion",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "fr"
+},
+{
+"raw": "raw/ipad/fr/spectrum.png",
+"out": "listing/fr-CA/ipad/01-spectrum.png",
+"title": "Voyez chaque fréquence",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "fr"
+},
+{
+"raw": "raw/ipad/fr/bars.png",
+"out": "listing/fr-CA/ipad/02-advice.png",
+"title": "Que faut-il atténuer?",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "fr"
+},
+{
+"raw": "raw/ipad/fr/level.png",
+"out": "listing/fr-CA/ipad/03-level.png",
+"title": "Quel est le niveau sonore ici?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "fr"
+},
+{
+"raw": "raw/ipad/fr/tuner.png",
+"out": "listing/fr-CA/ipad/04-tuner.png",
+"title": "Accordez à l’oreille et à l’œil",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "fr"
+},
+{
+"raw": "raw/ipad/fr/result.png",
+"out": "listing/fr-CA/ipad/05-room.png",
+"title": "Mesurez l’écho de la salle",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "fr"
+},
+{
+"raw": "raw/ipad/fr/generator.png",
+"out": "listing/fr-CA/ipad/06-generator.png",
+"title": "Générez un son précis",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "fr"
+},
+{
+"raw": "raw/ipad/fr/loudness.png",
+"out": "listing/fr-CA/ipad/07-loudness.png",
+"title": "Mesurez la sonie avant diffusion",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "fr"
+},
+{
+"raw": "raw/iphone/fr/spectrum.png",
+"out": "listing/fr-FR/iphone/01-spectrum.png",
+"title": "Voyez chaque fréquence",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "fr"
+},
+{
+"raw": "raw/iphone/fr/advice.png",
+"out": "listing/fr-FR/iphone/02-advice.png",
+"title": "Que faut-il atténuer ?",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "fr"
+},
+{
+"raw": "raw/iphone/fr/level.png",
+"out": "listing/fr-FR/iphone/03-level.png",
+"title": "Quel est le niveau sonore ici ?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "fr"
+},
+{
+"raw": "raw/iphone/fr/tuner.png",
+"out": "listing/fr-FR/iphone/04-tuner.png",
+"title": "Accordez à l’oreille et à l’œil",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "fr"
+},
+{
+"raw": "raw/iphone/fr/result.png",
+"out": "listing/fr-FR/iphone/05-room.png",
+"title": "Mesurez l’écho de la salle",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "fr"
+},
+{
+"raw": "raw/iphone/fr/generator.png",
+"out": "listing/fr-FR/iphone/06-generator.png",
+"title": "Générez un son précis",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "fr"
+},
+{
+"raw": "raw/iphone/fr/loudness.png",
+"out": "listing/fr-FR/iphone/07-loudness.png",
+"title": "Mesurez la sonie avant diffusion",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "fr"
+},
+{
+"raw": "raw/ipad/fr/spectrum.png",
+"out": "listing/fr-FR/ipad/01-spectrum.png",
+"title": "Voyez chaque fréquence",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "fr"
+},
+{
+"raw": "raw/ipad/fr/bars.png",
+"out": "listing/fr-FR/ipad/02-advice.png",
+"title": "Que faut-il atténuer ?",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "fr"
+},
+{
+"raw": "raw/ipad/fr/level.png",
+"out": "listing/fr-FR/ipad/03-level.png",
+"title": "Quel est le niveau sonore ici ?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "fr"
+},
+{
+"raw": "raw/ipad/fr/tuner.png",
+"out": "listing/fr-FR/ipad/04-tuner.png",
+"title": "Accordez à l’oreille et à l’œil",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "fr"
+},
+{
+"raw": "raw/ipad/fr/result.png",
+"out": "listing/fr-FR/ipad/05-room.png",
+"title": "Mesurez l’écho de la salle",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "fr"
+},
+{
+"raw": "raw/ipad/fr/generator.png",
+"out": "listing/fr-FR/ipad/06-generator.png",
+"title": "Générez un son précis",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "fr"
+},
+{
+"raw": "raw/ipad/fr/loudness.png",
+"out": "listing/fr-FR/ipad/07-loudness.png",
+"title": "Mesurez la sonie avant diffusion",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "fr"
+},
+{
+"raw": "raw/iphone/gu/spectrum.png",
+"out": "listing/gu-IN/iphone/01-spectrum.png",
+"title": "દરેક ફ્રીક્વન્સી જુઓ",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "gu"
+},
+{
+"raw": "raw/iphone/gu/advice.png",
+"out": "listing/gu-IN/iphone/02-advice.png",
+"title": "શું ઓછું કરવું એ જાણો",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "gu"
+},
+{
+"raw": "raw/iphone/gu/level.png",
+"out": "listing/gu-IN/iphone/03-level.png",
+"title": "અહીં કેટલો અવાજ છે?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "gu"
+},
+{
+"raw": "raw/iphone/gu/tuner.png",
+"out": "listing/gu-IN/iphone/04-tuner.png",
+"title": "સાંભળીને અને જોઈને સૂર મેળવો",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "gu"
+},
+{
+"raw": "raw/iphone/gu/result.png",
+"out": "listing/gu-IN/iphone/05-room.png",
+"title": "રૂમનો પડઘો માપો",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "gu"
+},
+{
+"raw": "raw/iphone/gu/generator.png",
+"out": "listing/gu-IN/iphone/06-generator.png",
+"title": "ચોક્કસ ટોન વગાડો",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "gu"
+},
+{
+"raw": "raw/iphone/gu/loudness.png",
+"out": "listing/gu-IN/iphone/07-loudness.png",
+"title": "રિલીઝ પહેલાં લાઉડનેસ ચકાસો",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "gu"
+},
+{
+"raw": "raw/ipad/gu/spectrum.png",
+"out": "listing/gu-IN/ipad/01-spectrum.png",
+"title": "દરેક ફ્રીક્વન્સી જુઓ",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "gu"
+},
+{
+"raw": "raw/ipad/gu/bars.png",
+"out": "listing/gu-IN/ipad/02-advice.png",
+"title": "શું ઓછું કરવું એ જાણો",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "gu"
+},
+{
+"raw": "raw/ipad/gu/level.png",
+"out": "listing/gu-IN/ipad/03-level.png",
+"title": "અહીં કેટલો અવાજ છે?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "gu"
+},
+{
+"raw": "raw/ipad/gu/tuner.png",
+"out": "listing/gu-IN/ipad/04-tuner.png",
+"title": "સાંભળીને અને જોઈને સૂર મેળવો",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "gu"
+},
+{
+"raw": "raw/ipad/gu/result.png",
+"out": "listing/gu-IN/ipad/05-room.png",
+"title": "રૂમનો પડઘો માપો",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "gu"
+},
+{
+"raw": "raw/ipad/gu/generator.png",
+"out": "listing/gu-IN/ipad/06-generator.png",
+"title": "ચોક્કસ ટોન વગાડો",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "gu"
+},
+{
+"raw": "raw/ipad/gu/loudness.png",
+"out": "listing/gu-IN/ipad/07-loudness.png",
+"title": "રિલીઝ પહેલાં લાઉડનેસ ચકાસો",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "gu"
+},
+{
+"raw": "raw/iphone/he/spectrum.png",
+"out": "listing/he/iphone/01-spectrum.png",
+"title": "רואים כל תדר",
+"index": 0,
+"count": 7,
+"rtl": true,
+"language": "he"
+},
+{
+"raw": "raw/iphone/he/advice.png",
+"out": "listing/he/iphone/02-advice.png",
+"title": "יודעים איזה תדר להנמיך",
+"index": 1,
+"count": 7,
+"rtl": true,
+"language": "he"
+},
+{
+"raw": "raw/iphone/he/level.png",
+"out": "listing/he/iphone/03-level.png",
+"title": "כמה רועש כאן?",
+"index": 2,
+"count": 7,
+"rtl": true,
+"language": "he"
+},
+{
+"raw": "raw/iphone/he/tuner.png",
+"out": "listing/he/iphone/04-tuner.png",
+"title": "מכוונים לפי האוזן והעין",
+"index": 3,
+"count": 7,
+"rtl": true,
+"language": "he"
+},
+{
+"raw": "raw/iphone/he/result.png",
+"out": "listing/he/iphone/05-room.png",
+"title": "מודדים את ההדהוד בחדר",
+"index": 4,
+"count": 7,
+"rtl": true,
+"language": "he"
+},
+{
+"raw": "raw/iphone/he/generator.png",
+"out": "listing/he/iphone/06-generator.png",
+"title": "משמיעים צליל בתדר מדויק",
+"index": 5,
+"count": 7,
+"rtl": true,
+"language": "he"
+},
+{
+"raw": "raw/iphone/he/loudness.png",
+"out": "listing/he/iphone/07-loudness.png",
+"title": "בודקים עוצמה נתפסת לפני הפרסום",
+"index": 6,
+"count": 7,
+"rtl": true,
+"language": "he"
+},
+{
+"raw": "raw/ipad/he/spectrum.png",
+"out": "listing/he/ipad/01-spectrum.png",
+"title": "רואים כל תדר",
+"index": 0,
+"count": 7,
+"rtl": true,
+"language": "he"
+},
+{
+"raw": "raw/ipad/he/bars.png",
+"out": "listing/he/ipad/02-advice.png",
+"title": "יודעים איזה תדר להנמיך",
+"index": 1,
+"count": 7,
+"rtl": true,
+"language": "he"
+},
+{
+"raw": "raw/ipad/he/level.png",
+"out": "listing/he/ipad/03-level.png",
+"title": "כמה רועש כאן?",
+"index": 2,
+"count": 7,
+"rtl": true,
+"language": "he"
+},
+{
+"raw": "raw/ipad/he/tuner.png",
+"out": "listing/he/ipad/04-tuner.png",
+"title": "מכוונים לפי האוזן והעין",
+"index": 3,
+"count": 7,
+"rtl": true,
+"language": "he"
+},
+{
+"raw": "raw/ipad/he/result.png",
+"out": "listing/he/ipad/05-room.png",
+"title": "מודדים את ההדהוד בחדר",
+"index": 4,
+"count": 7,
+"rtl": true,
+"language": "he"
+},
+{
+"raw": "raw/ipad/he/generator.png",
+"out": "listing/he/ipad/06-generator.png",
+"title": "משמיעים צליל בתדר מדויק",
+"index": 5,
+"count": 7,
+"rtl": true,
+"language": "he"
+},
+{
+"raw": "raw/ipad/he/loudness.png",
+"out": "listing/he/ipad/07-loudness.png",
+"title": "בודקים עוצמה נתפסת לפני הפרסום",
+"index": 6,
+"count": 7,
+"rtl": true,
+"language": "he"
+},
+{
+"raw": "raw/iphone/hi/spectrum.png",
+"out": "listing/hi/iphone/01-spectrum.png",
+"title": "हर फ़्रीक्वेंसी देखें",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "hi"
+},
+{
+"raw": "raw/iphone/hi/advice.png",
+"out": "listing/hi/iphone/02-advice.png",
+"title": "जानें कौन सी फ़्रीक्वेंसी घटाएँ",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "hi"
+},
+{
+"raw": "raw/iphone/hi/level.png",
+"out": "listing/hi/iphone/03-level.png",
+"title": "यहाँ कितना शोर है?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "hi"
+},
+{
+"raw": "raw/iphone/hi/tuner.png",
+"out": "listing/hi/iphone/04-tuner.png",
+"title": "सुनकर और देखकर सुर मिलाएँ",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "hi"
+},
+{
+"raw": "raw/iphone/hi/result.png",
+"out": "listing/hi/iphone/05-room.png",
+"title": "कमरे की गूँज मापें",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "hi"
+},
+{
+"raw": "raw/iphone/hi/generator.png",
+"out": "listing/hi/iphone/06-generator.png",
+"title": "बिल्कुल सही टोन बजाएँ",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "hi"
+},
+{
+"raw": "raw/iphone/hi/loudness.png",
+"out": "listing/hi/iphone/07-loudness.png",
+"title": "रिलीज़ से पहले लाउडनेस जाँचें",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "hi"
+},
+{
+"raw": "raw/ipad/hi/spectrum.png",
+"out": "listing/hi/ipad/01-spectrum.png",
+"title": "हर फ़्रीक्वेंसी देखें",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "hi"
+},
+{
+"raw": "raw/ipad/hi/bars.png",
+"out": "listing/hi/ipad/02-advice.png",
+"title": "जानें कौन सी फ़्रीक्वेंसी घटाएँ",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "hi"
+},
+{
+"raw": "raw/ipad/hi/level.png",
+"out": "listing/hi/ipad/03-level.png",
+"title": "यहाँ कितना शोर है?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "hi"
+},
+{
+"raw": "raw/ipad/hi/tuner.png",
+"out": "listing/hi/ipad/04-tuner.png",
+"title": "सुनकर और देखकर सुर मिलाएँ",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "hi"
+},
+{
+"raw": "raw/ipad/hi/result.png",
+"out": "listing/hi/ipad/05-room.png",
+"title": "कमरे की गूँज मापें",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "hi"
+},
+{
+"raw": "raw/ipad/hi/generator.png",
+"out": "listing/hi/ipad/06-generator.png",
+"title": "बिल्कुल सही टोन बजाएँ",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "hi"
+},
+{
+"raw": "raw/ipad/hi/loudness.png",
+"out": "listing/hi/ipad/07-loudness.png",
+"title": "रिलीज़ से पहले लाउडनेस जाँचें",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "hi"
+},
+{
+"raw": "raw/iphone/hr/spectrum.png",
+"out": "listing/hr/iphone/01-spectrum.png",
+"title": "Pratite svaku frekvenciju",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "hr"
+},
+{
+"raw": "raw/iphone/hr/advice.png",
+"out": "listing/hr/iphone/02-advice.png",
+"title": "Otkrijte što treba stišati",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "hr"
+},
+{
+"raw": "raw/iphone/hr/level.png",
+"out": "listing/hr/iphone/03-level.png",
+"title": "Koliko je ovdje glasno?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "hr"
+},
+{
+"raw": "raw/iphone/hr/tuner.png",
+"out": "listing/hr/iphone/04-tuner.png",
+"title": "Ugodite po sluhu i uz prikaz",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "hr"
+},
+{
+"raw": "raw/iphone/hr/result.png",
+"out": "listing/hr/iphone/05-room.png",
+"title": "Izmjerite odjek u prostoru",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "hr"
+},
+{
+"raw": "raw/iphone/hr/generator.png",
+"out": "listing/hr/iphone/06-generator.png",
+"title": "Pustite točan ton",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "hr"
+},
+{
+"raw": "raw/iphone/hr/loudness.png",
+"out": "listing/hr/iphone/07-loudness.png",
+"title": "Provjerite glasnoću prije objave",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "hr"
+},
+{
+"raw": "raw/ipad/hr/spectrum.png",
+"out": "listing/hr/ipad/01-spectrum.png",
+"title": "Pratite svaku frekvenciju",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "hr"
+},
+{
+"raw": "raw/ipad/hr/bars.png",
+"out": "listing/hr/ipad/02-advice.png",
+"title": "Otkrijte što treba stišati",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "hr"
+},
+{
+"raw": "raw/ipad/hr/level.png",
+"out": "listing/hr/ipad/03-level.png",
+"title": "Koliko je ovdje glasno?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "hr"
+},
+{
+"raw": "raw/ipad/hr/tuner.png",
+"out": "listing/hr/ipad/04-tuner.png",
+"title": "Ugodite po sluhu i uz prikaz",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "hr"
+},
+{
+"raw": "raw/ipad/hr/result.png",
+"out": "listing/hr/ipad/05-room.png",
+"title": "Izmjerite odjek u prostoru",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "hr"
+},
+{
+"raw": "raw/ipad/hr/generator.png",
+"out": "listing/hr/ipad/06-generator.png",
+"title": "Pustite točan ton",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "hr"
+},
+{
+"raw": "raw/ipad/hr/loudness.png",
+"out": "listing/hr/ipad/07-loudness.png",
+"title": "Provjerite glasnoću prije objave",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "hr"
+},
+{
+"raw": "raw/iphone/hu/spectrum.png",
+"out": "listing/hu/iphone/01-spectrum.png",
+"title": "Minden frekvencia látható",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "hu"
+},
+{
+"raw": "raw/iphone/hu/advice.png",
+"out": "listing/hu/iphone/02-advice.png",
+"title": "Melyik frekvenciát csökkentse?",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "hu"
+},
+{
+"raw": "raw/iphone/hu/level.png",
+"out": "listing/hu/iphone/03-level.png",
+"title": "Mekkora itt a zaj?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "hu"
+},
+{
+"raw": "raw/iphone/hu/tuner.png",
+"out": "listing/hu/iphone/04-tuner.png",
+"title": "Hangoljon fülre és szemre",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "hu"
+},
+{
+"raw": "raw/iphone/hu/result.png",
+"out": "listing/hu/iphone/05-room.png",
+"title": "Mérje meg a terem utózengését",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "hu"
+},
+{
+"raw": "raw/iphone/hu/generator.png",
+"out": "listing/hu/iphone/06-generator.png",
+"title": "Szólaltasson meg pontos hangot",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "hu"
+},
+{
+"raw": "raw/iphone/hu/loudness.png",
+"out": "listing/hu/iphone/07-loudness.png",
+"title": "Kiadás előtt mérjen hangosságot",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "hu"
+},
+{
+"raw": "raw/ipad/hu/spectrum.png",
+"out": "listing/hu/ipad/01-spectrum.png",
+"title": "Minden frekvencia látható",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "hu"
+},
+{
+"raw": "raw/ipad/hu/bars.png",
+"out": "listing/hu/ipad/02-advice.png",
+"title": "Melyik frekvenciát csökkentse?",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "hu"
+},
+{
+"raw": "raw/ipad/hu/level.png",
+"out": "listing/hu/ipad/03-level.png",
+"title": "Mekkora itt a zaj?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "hu"
+},
+{
+"raw": "raw/ipad/hu/tuner.png",
+"out": "listing/hu/ipad/04-tuner.png",
+"title": "Hangoljon fülre és szemre",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "hu"
+},
+{
+"raw": "raw/ipad/hu/result.png",
+"out": "listing/hu/ipad/05-room.png",
+"title": "Mérje meg a terem utózengését",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "hu"
+},
+{
+"raw": "raw/ipad/hu/generator.png",
+"out": "listing/hu/ipad/06-generator.png",
+"title": "Szólaltasson meg pontos hangot",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "hu"
+},
+{
+"raw": "raw/ipad/hu/loudness.png",
+"out": "listing/hu/ipad/07-loudness.png",
+"title": "Kiadás előtt mérjen hangosságot",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "hu"
+},
+{
+"raw": "raw/iphone/id/spectrum.png",
+"out": "listing/id/iphone/01-spectrum.png",
+"title": "Lihat setiap frekuensi",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "id"
+},
+{
+"raw": "raw/iphone/id/advice.png",
+"out": "listing/id/iphone/02-advice.png",
+"title": "Frekuensi mana perlu dikurangi?",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "id"
+},
+{
+"raw": "raw/iphone/id/level.png",
+"out": "listing/id/iphone/03-level.png",
+"title": "Seberapa bising di sini?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "id"
+},
+{
+"raw": "raw/iphone/id/tuner.png",
+"out": "listing/id/iphone/04-tuner.png",
+"title": "Stem dengan telinga dan mata",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "id"
+},
+{
+"raw": "raw/iphone/id/result.png",
+"out": "listing/id/iphone/05-room.png",
+"title": "Ukur dengung ruangan",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "id"
+},
+{
+"raw": "raw/iphone/id/generator.png",
+"out": "listing/id/iphone/06-generator.png",
+"title": "Putar nada yang tepat",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "id"
+},
+{
+"raw": "raw/iphone/id/loudness.png",
+"out": "listing/id/iphone/07-loudness.png",
+"title": "Cek loudness sebelum rilis",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "id"
+},
+{
+"raw": "raw/ipad/id/spectrum.png",
+"out": "listing/id/ipad/01-spectrum.png",
+"title": "Lihat setiap frekuensi",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "id"
+},
+{
+"raw": "raw/ipad/id/bars.png",
+"out": "listing/id/ipad/02-advice.png",
+"title": "Frekuensi mana perlu dikurangi?",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "id"
+},
+{
+"raw": "raw/ipad/id/level.png",
+"out": "listing/id/ipad/03-level.png",
+"title": "Seberapa bising di sini?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "id"
+},
+{
+"raw": "raw/ipad/id/tuner.png",
+"out": "listing/id/ipad/04-tuner.png",
+"title": "Stem dengan telinga dan mata",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "id"
+},
+{
+"raw": "raw/ipad/id/result.png",
+"out": "listing/id/ipad/05-room.png",
+"title": "Ukur dengung ruangan",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "id"
+},
+{
+"raw": "raw/ipad/id/generator.png",
+"out": "listing/id/ipad/06-generator.png",
+"title": "Putar nada yang tepat",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "id"
+},
+{
+"raw": "raw/ipad/id/loudness.png",
+"out": "listing/id/ipad/07-loudness.png",
+"title": "Cek loudness sebelum rilis",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "id"
+},
+{
+"raw": "raw/iphone/it/spectrum.png",
+"out": "listing/it/iphone/01-spectrum.png",
+"title": "Vedi ogni frequenza",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "it"
+},
+{
+"raw": "raw/iphone/it/advice.png",
+"out": "listing/it/iphone/02-advice.png",
+"title": "Scopri cosa attenuare",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "it"
+},
+{
+"raw": "raw/iphone/it/level.png",
+"out": "listing/it/iphone/03-level.png",
+"title": "Quanto rumore c’è qui?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "it"
+},
+{
+"raw": "raw/iphone/it/tuner.png",
+"out": "listing/it/iphone/04-tuner.png",
+"title": "Accorda a orecchio e a vista",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "it"
+},
+{
+"raw": "raw/iphone/it/result.png",
+"out": "listing/it/iphone/05-room.png",
+"title": "Misura il riverbero della sala",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "it"
+},
+{
+"raw": "raw/iphone/it/generator.png",
+"out": "listing/it/iphone/06-generator.png",
+"title": "Riproduci un tono preciso",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "it"
+},
+{
+"raw": "raw/iphone/it/loudness.png",
+"out": "listing/it/iphone/07-loudness.png",
+"title": "Misura i LUFS, poi pubblica",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "it"
+},
+{
+"raw": "raw/ipad/it/spectrum.png",
+"out": "listing/it/ipad/01-spectrum.png",
+"title": "Vedi ogni frequenza",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "it"
+},
+{
+"raw": "raw/ipad/it/bars.png",
+"out": "listing/it/ipad/02-advice.png",
+"title": "Scopri cosa attenuare",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "it"
+},
+{
+"raw": "raw/ipad/it/level.png",
+"out": "listing/it/ipad/03-level.png",
+"title": "Quanto rumore c’è qui?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "it"
+},
+{
+"raw": "raw/ipad/it/tuner.png",
+"out": "listing/it/ipad/04-tuner.png",
+"title": "Accorda a orecchio e a vista",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "it"
+},
+{
+"raw": "raw/ipad/it/result.png",
+"out": "listing/it/ipad/05-room.png",
+"title": "Misura il riverbero della sala",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "it"
+},
+{
+"raw": "raw/ipad/it/generator.png",
+"out": "listing/it/ipad/06-generator.png",
+"title": "Riproduci un tono preciso",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "it"
+},
+{
+"raw": "raw/ipad/it/loudness.png",
+"out": "listing/it/ipad/07-loudness.png",
+"title": "Misura i LUFS, poi pubblica",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "it"
+},
+{
+"raw": "raw/iphone/ja/spectrum.png",
+"out": "listing/ja/iphone/01-spectrum.png",
+"title": "すべての周波数が\nひと目でわかる",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "ja"
+},
+{
+"raw": "raw/iphone/ja/advice.png",
+"out": "listing/ja/iphone/02-advice.png",
+"title": "どの周波数を抑えれば\nいいかがわかる",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "ja"
+},
+{
+"raw": "raw/iphone/ja/level.png",
+"out": "listing/ja/iphone/03-level.png",
+"title": "ここはどれくらい\nうるさい？",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "ja"
+},
+{
+"raw": "raw/iphone/ja/tuner.png",
+"out": "listing/ja/iphone/04-tuner.png",
+"title": "耳と目でチューニング",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "ja"
+},
+{
+"raw": "raw/iphone/ja/result.png",
+"out": "listing/ja/iphone/05-room.png",
+"title": "部屋の響きを\n測ってみよう",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "ja"
+},
+{
+"raw": "raw/iphone/ja/generator.png",
+"out": "listing/ja/iphone/06-generator.png",
+"title": "正確な周波数で\n音を出せる",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "ja"
+},
+{
+"raw": "raw/iphone/ja/loudness.png",
+"out": "listing/ja/iphone/07-loudness.png",
+"title": "公開前に\nラウドネスをチェック",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "ja"
+},
+{
+"raw": "raw/ipad/ja/spectrum.png",
+"out": "listing/ja/ipad/01-spectrum.png",
+"title": "すべての周波数がひと目でわかる",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "ja"
+},
+{
+"raw": "raw/ipad/ja/bars.png",
+"out": "listing/ja/ipad/02-advice.png",
+"title": "どの周波数を抑えればいいかがわかる",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "ja"
+},
+{
+"raw": "raw/ipad/ja/level.png",
+"out": "listing/ja/ipad/03-level.png",
+"title": "ここはどれくらいうるさい？",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "ja"
+},
+{
+"raw": "raw/ipad/ja/tuner.png",
+"out": "listing/ja/ipad/04-tuner.png",
+"title": "耳と目でチューニング",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "ja"
+},
+{
+"raw": "raw/ipad/ja/result.png",
+"out": "listing/ja/ipad/05-room.png",
+"title": "部屋の響きを測ってみよう",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "ja"
+},
+{
+"raw": "raw/ipad/ja/generator.png",
+"out": "listing/ja/ipad/06-generator.png",
+"title": "正確な周波数で音を出せる",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "ja"
+},
+{
+"raw": "raw/ipad/ja/loudness.png",
+"out": "listing/ja/ipad/07-loudness.png",
+"title": "公開前にラウドネスをチェック",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "ja"
+},
+{
+"raw": "raw/iphone/kn/spectrum.png",
+"out": "listing/kn-IN/iphone/01-spectrum.png",
+"title": "ಪ್ರತಿ ಫ್ರೀಕ್ವೆನ್ಸಿಯನ್ನೂ ನೋಡಿ",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "kn"
+},
+{
+"raw": "raw/iphone/kn/advice.png",
+"out": "listing/kn-IN/iphone/02-advice.png",
+"title": "ಏನು ಕಡಿಮೆ ಮಾಡಬೇಕೆಂದು ತಿಳಿಯಿರಿ",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "kn"
+},
+{
+"raw": "raw/iphone/kn/level.png",
+"out": "listing/kn-IN/iphone/03-level.png",
+"title": "ಇಲ್ಲಿ ಶಬ್ದ ಎಷ್ಟಿದೆ?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "kn"
+},
+{
+"raw": "raw/iphone/kn/tuner.png",
+"out": "listing/kn-IN/iphone/04-tuner.png",
+"title": "ನೋಡಿ, ಕೇಳಿ ಶ್ರುತಿ ಹೊಂದಿಸಿ",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "kn"
+},
+{
+"raw": "raw/iphone/kn/result.png",
+"out": "listing/kn-IN/iphone/05-room.png",
+"title": "ಕೊಠಡಿಯ ಪ್ರತಿಧ್ವನಿ ಅಳೆಯಿರಿ",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "kn"
+},
+{
+"raw": "raw/iphone/kn/generator.png",
+"out": "listing/kn-IN/iphone/06-generator.png",
+"title": "ನಿಖರವಾದ ಸ್ವರ ಪ್ಲೇ ಮಾಡಿ",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "kn"
+},
+{
+"raw": "raw/iphone/kn/loudness.png",
+"out": "listing/kn-IN/iphone/07-loudness.png",
+"title": "ಬಿಡುಗಡೆಗೂ ಮುನ್ನ ಲೌಡ್‌ನೆಸ್ ನೋಡಿ",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "kn"
+},
+{
+"raw": "raw/ipad/kn/spectrum.png",
+"out": "listing/kn-IN/ipad/01-spectrum.png",
+"title": "ಪ್ರತಿ ಫ್ರೀಕ್ವೆನ್ಸಿಯನ್ನೂ ನೋಡಿ",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "kn"
+},
+{
+"raw": "raw/ipad/kn/bars.png",
+"out": "listing/kn-IN/ipad/02-advice.png",
+"title": "ಏನು ಕಡಿಮೆ ಮಾಡಬೇಕೆಂದು ತಿಳಿಯಿರಿ",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "kn"
+},
+{
+"raw": "raw/ipad/kn/level.png",
+"out": "listing/kn-IN/ipad/03-level.png",
+"title": "ಇಲ್ಲಿ ಶಬ್ದ ಎಷ್ಟಿದೆ?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "kn"
+},
+{
+"raw": "raw/ipad/kn/tuner.png",
+"out": "listing/kn-IN/ipad/04-tuner.png",
+"title": "ನೋಡಿ, ಕೇಳಿ ಶ್ರುತಿ ಹೊಂದಿಸಿ",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "kn"
+},
+{
+"raw": "raw/ipad/kn/result.png",
+"out": "listing/kn-IN/ipad/05-room.png",
+"title": "ಕೊಠಡಿಯ ಪ್ರತಿಧ್ವನಿ ಅಳೆಯಿರಿ",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "kn"
+},
+{
+"raw": "raw/ipad/kn/generator.png",
+"out": "listing/kn-IN/ipad/06-generator.png",
+"title": "ನಿಖರವಾದ ಸ್ವರ ಪ್ಲೇ ಮಾಡಿ",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "kn"
+},
+{
+"raw": "raw/ipad/kn/loudness.png",
+"out": "listing/kn-IN/ipad/07-loudness.png",
+"title": "ಬಿಡುಗಡೆಗೂ ಮುನ್ನ ಲೌಡ್‌ನೆಸ್ ನೋಡಿ",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "kn"
+},
+{
+"raw": "raw/iphone/ko/spectrum.png",
+"out": "listing/ko/iphone/01-spectrum.png",
+"title": "모든 주파수를 한눈에 확인하세요",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "ko"
+},
+{
+"raw": "raw/iphone/ko/advice.png",
+"out": "listing/ko/iphone/02-advice.png",
+"title": "어느 주파수를 줄일지 알아보세요",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "ko"
+},
+{
+"raw": "raw/iphone/ko/level.png",
+"out": "listing/ko/iphone/03-level.png",
+"title": "여기는 얼마나 시끄러울까요?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "ko"
+},
+{
+"raw": "raw/iphone/ko/tuner.png",
+"out": "listing/ko/iphone/04-tuner.png",
+"title": "눈과 귀로 음을 맞춰 보세요",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "ko"
+},
+{
+"raw": "raw/iphone/ko/result.png",
+"out": "listing/ko/iphone/05-room.png",
+"title": "실내 잔향을 측정해 보세요",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "ko"
+},
+{
+"raw": "raw/iphone/ko/generator.png",
+"out": "listing/ko/iphone/06-generator.png",
+"title": "정확한 주파수로 소리를 내 보세요",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "ko"
+},
+{
+"raw": "raw/iphone/ko/loudness.png",
+"out": "listing/ko/iphone/07-loudness.png",
+"title": "공개 전에 음량을 확인하세요",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "ko"
+},
+{
+"raw": "raw/ipad/ko/spectrum.png",
+"out": "listing/ko/ipad/01-spectrum.png",
+"title": "모든 주파수를 한눈에 확인하세요",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "ko"
+},
+{
+"raw": "raw/ipad/ko/bars.png",
+"out": "listing/ko/ipad/02-advice.png",
+"title": "어느 주파수를 줄일지 알아보세요",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "ko"
+},
+{
+"raw": "raw/ipad/ko/level.png",
+"out": "listing/ko/ipad/03-level.png",
+"title": "여기는 얼마나 시끄러울까요?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "ko"
+},
+{
+"raw": "raw/ipad/ko/tuner.png",
+"out": "listing/ko/ipad/04-tuner.png",
+"title": "눈과 귀로 음을 맞춰 보세요",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "ko"
+},
+{
+"raw": "raw/ipad/ko/result.png",
+"out": "listing/ko/ipad/05-room.png",
+"title": "실내 잔향을 측정해 보세요",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "ko"
+},
+{
+"raw": "raw/ipad/ko/generator.png",
+"out": "listing/ko/ipad/06-generator.png",
+"title": "정확한 주파수로 소리를 내 보세요",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "ko"
+},
+{
+"raw": "raw/ipad/ko/loudness.png",
+"out": "listing/ko/ipad/07-loudness.png",
+"title": "공개 전에 음량을 확인하세요",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "ko"
+},
+{
+"raw": "raw/iphone/ml/spectrum.png",
+"out": "listing/ml-IN/iphone/01-spectrum.png",
+"title": "ഓരോ ഫ്രീക്വൻസിയും കാണാം",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "ml"
+},
+{
+"raw": "raw/iphone/ml/advice.png",
+"out": "listing/ml-IN/iphone/02-advice.png",
+"title": "എന്താണ് കുറയ്ക്കേണ്ടത്?",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "ml"
+},
+{
+"raw": "raw/iphone/ml/level.png",
+"out": "listing/ml-IN/iphone/03-level.png",
+"title": "ഇവിടെ എത്ര ശബ്ദമുണ്ട്?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "ml"
+},
+{
+"raw": "raw/iphone/ml/tuner.png",
+"out": "listing/ml-IN/iphone/04-tuner.png",
+"title": "കണ്ടും കേട്ടും ശ്രുതി ചേർക്കാം",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "ml"
+},
+{
+"raw": "raw/iphone/ml/result.png",
+"out": "listing/ml-IN/iphone/05-room.png",
+"title": "മുറിയിലെ പ്രതിധ്വനി അളക്കാം",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "ml"
+},
+{
+"raw": "raw/iphone/ml/generator.png",
+"out": "listing/ml-IN/iphone/06-generator.png",
+"title": "കൃത്യമായ സ്വരം പ്ലേ ചെയ്യാം",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "ml"
+},
+{
+"raw": "raw/iphone/ml/loudness.png",
+"out": "listing/ml-IN/iphone/07-loudness.png",
+"title": "റിലീസിന് മുൻപ് ലൗഡ്‌നസ് നോക്കാം",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "ml"
+},
+{
+"raw": "raw/ipad/ml/spectrum.png",
+"out": "listing/ml-IN/ipad/01-spectrum.png",
+"title": "ഓരോ ഫ്രീക്വൻസിയും കാണാം",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "ml"
+},
+{
+"raw": "raw/ipad/ml/bars.png",
+"out": "listing/ml-IN/ipad/02-advice.png",
+"title": "എന്താണ് കുറയ്ക്കേണ്ടത്?",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "ml"
+},
+{
+"raw": "raw/ipad/ml/level.png",
+"out": "listing/ml-IN/ipad/03-level.png",
+"title": "ഇവിടെ എത്ര ശബ്ദമുണ്ട്?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "ml"
+},
+{
+"raw": "raw/ipad/ml/tuner.png",
+"out": "listing/ml-IN/ipad/04-tuner.png",
+"title": "കണ്ടും കേട്ടും ശ്രുതി ചേർക്കാം",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "ml"
+},
+{
+"raw": "raw/ipad/ml/result.png",
+"out": "listing/ml-IN/ipad/05-room.png",
+"title": "മുറിയിലെ പ്രതിധ്വനി അളക്കാം",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "ml"
+},
+{
+"raw": "raw/ipad/ml/generator.png",
+"out": "listing/ml-IN/ipad/06-generator.png",
+"title": "കൃത്യമായ സ്വരം പ്ലേ ചെയ്യാം",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "ml"
+},
+{
+"raw": "raw/ipad/ml/loudness.png",
+"out": "listing/ml-IN/ipad/07-loudness.png",
+"title": "റിലീസിന് മുൻപ് ലൗഡ്‌നസ് നോക്കാം",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "ml"
+},
+{
+"raw": "raw/iphone/mr/spectrum.png",
+"out": "listing/mr-IN/iphone/01-spectrum.png",
+"title": "प्रत्येक फ्रिक्वेन्सी पाहा",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "mr"
+},
+{
+"raw": "raw/iphone/mr/advice.png",
+"out": "listing/mr-IN/iphone/02-advice.png",
+"title": "काय कमी करायचे ते जाणून घ्या",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "mr"
+},
+{
+"raw": "raw/iphone/mr/level.png",
+"out": "listing/mr-IN/iphone/03-level.png",
+"title": "इथे किती आवाज आहे?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "mr"
+},
+{
+"raw": "raw/iphone/mr/tuner.png",
+"out": "listing/mr-IN/iphone/04-tuner.png",
+"title": "ऐकून आणि पाहून सूर लावा",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "mr"
+},
+{
+"raw": "raw/iphone/mr/result.png",
+"out": "listing/mr-IN/iphone/05-room.png",
+"title": "खोलीतील प्रतिध्वनी मोजा",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "mr"
+},
+{
+"raw": "raw/iphone/mr/generator.png",
+"out": "listing/mr-IN/iphone/06-generator.png",
+"title": "अचूक टोन वाजवा",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "mr"
+},
+{
+"raw": "raw/iphone/mr/loudness.png",
+"out": "listing/mr-IN/iphone/07-loudness.png",
+"title": "रिलीजपूर्वी लाउडनेस तपासा",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "mr"
+},
+{
+"raw": "raw/ipad/mr/spectrum.png",
+"out": "listing/mr-IN/ipad/01-spectrum.png",
+"title": "प्रत्येक फ्रिक्वेन्सी पाहा",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "mr"
+},
+{
+"raw": "raw/ipad/mr/bars.png",
+"out": "listing/mr-IN/ipad/02-advice.png",
+"title": "काय कमी करायचे ते जाणून घ्या",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "mr"
+},
+{
+"raw": "raw/ipad/mr/level.png",
+"out": "listing/mr-IN/ipad/03-level.png",
+"title": "इथे किती आवाज आहे?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "mr"
+},
+{
+"raw": "raw/ipad/mr/tuner.png",
+"out": "listing/mr-IN/ipad/04-tuner.png",
+"title": "ऐकून आणि पाहून सूर लावा",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "mr"
+},
+{
+"raw": "raw/ipad/mr/result.png",
+"out": "listing/mr-IN/ipad/05-room.png",
+"title": "खोलीतील प्रतिध्वनी मोजा",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "mr"
+},
+{
+"raw": "raw/ipad/mr/generator.png",
+"out": "listing/mr-IN/ipad/06-generator.png",
+"title": "अचूक टोन वाजवा",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "mr"
+},
+{
+"raw": "raw/ipad/mr/loudness.png",
+"out": "listing/mr-IN/ipad/07-loudness.png",
+"title": "रिलीजपूर्वी लाउडनेस तपासा",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "mr"
+},
+{
+"raw": "raw/iphone/ms/spectrum.png",
+"out": "listing/ms/iphone/01-spectrum.png",
+"title": "Lihat setiap frekuensi",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "ms"
+},
+{
+"raw": "raw/iphone/ms/advice.png",
+"out": "listing/ms/iphone/02-advice.png",
+"title": "Frekuensi mana perlu diturunkan?",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "ms"
+},
+{
+"raw": "raw/iphone/ms/level.png",
+"out": "listing/ms/iphone/03-level.png",
+"title": "Bisingkah di sini?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "ms"
+},
+{
+"raw": "raw/iphone/ms/tuner.png",
+"out": "listing/ms/iphone/04-tuner.png",
+"title": "Tala dengan telinga dan mata",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "ms"
+},
+{
+"raw": "raw/iphone/ms/result.png",
+"out": "listing/ms/iphone/05-room.png",
+"title": "Ukur masa dengung bilik",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "ms"
+},
+{
+"raw": "raw/iphone/ms/generator.png",
+"out": "listing/ms/iphone/06-generator.png",
+"title": "Mainkan nada yang tepat",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "ms"
+},
+{
+"raw": "raw/iphone/ms/loudness.png",
+"out": "listing/ms/iphone/07-loudness.png",
+"title": "Ukur kenyaringan sebelum terbit",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "ms"
+},
+{
+"raw": "raw/ipad/ms/spectrum.png",
+"out": "listing/ms/ipad/01-spectrum.png",
+"title": "Lihat setiap frekuensi",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "ms"
+},
+{
+"raw": "raw/ipad/ms/bars.png",
+"out": "listing/ms/ipad/02-advice.png",
+"title": "Frekuensi mana perlu diturunkan?",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "ms"
+},
+{
+"raw": "raw/ipad/ms/level.png",
+"out": "listing/ms/ipad/03-level.png",
+"title": "Bisingkah di sini?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "ms"
+},
+{
+"raw": "raw/ipad/ms/tuner.png",
+"out": "listing/ms/ipad/04-tuner.png",
+"title": "Tala dengan telinga dan mata",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "ms"
+},
+{
+"raw": "raw/ipad/ms/result.png",
+"out": "listing/ms/ipad/05-room.png",
+"title": "Ukur masa dengung bilik",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "ms"
+},
+{
+"raw": "raw/ipad/ms/generator.png",
+"out": "listing/ms/ipad/06-generator.png",
+"title": "Mainkan nada yang tepat",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "ms"
+},
+{
+"raw": "raw/ipad/ms/loudness.png",
+"out": "listing/ms/ipad/07-loudness.png",
+"title": "Ukur kenyaringan sebelum terbit",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "ms"
+},
+{
+"raw": "raw/iphone/nl/spectrum.png",
+"out": "listing/nl-NL/iphone/01-spectrum.png",
+"title": "Bekijk elke frequentie",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "nl"
+},
+{
+"raw": "raw/iphone/nl/advice.png",
+"out": "listing/nl-NL/iphone/02-advice.png",
+"title": "Welke frequentie moet zachter?",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "nl"
+},
+{
+"raw": "raw/iphone/nl/level.png",
+"out": "listing/nl-NL/iphone/03-level.png",
+"title": "Hoe hard klinkt het hier?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "nl"
+},
+{
+"raw": "raw/iphone/nl/tuner.png",
+"out": "listing/nl-NL/iphone/04-tuner.png",
+"title": "Stem met je oren en je ogen",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "nl"
+},
+{
+"raw": "raw/iphone/nl/result.png",
+"out": "listing/nl-NL/iphone/05-room.png",
+"title": "Meet de nagalm in een ruimte",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "nl"
+},
+{
+"raw": "raw/iphone/nl/generator.png",
+"out": "listing/nl-NL/iphone/06-generator.png",
+"title": "Speel een exacte toon af",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "nl"
+},
+{
+"raw": "raw/iphone/nl/loudness.png",
+"out": "listing/nl-NL/iphone/07-loudness.png",
+"title": "Meet de luidheid vóór publicatie",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "nl"
+},
+{
+"raw": "raw/ipad/nl/spectrum.png",
+"out": "listing/nl-NL/ipad/01-spectrum.png",
+"title": "Bekijk elke frequentie",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "nl"
+},
+{
+"raw": "raw/ipad/nl/bars.png",
+"out": "listing/nl-NL/ipad/02-advice.png",
+"title": "Welke frequentie moet zachter?",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "nl"
+},
+{
+"raw": "raw/ipad/nl/level.png",
+"out": "listing/nl-NL/ipad/03-level.png",
+"title": "Hoe hard klinkt het hier?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "nl"
+},
+{
+"raw": "raw/ipad/nl/tuner.png",
+"out": "listing/nl-NL/ipad/04-tuner.png",
+"title": "Stem met je oren en je ogen",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "nl"
+},
+{
+"raw": "raw/ipad/nl/result.png",
+"out": "listing/nl-NL/ipad/05-room.png",
+"title": "Meet de nagalm in een ruimte",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "nl"
+},
+{
+"raw": "raw/ipad/nl/generator.png",
+"out": "listing/nl-NL/ipad/06-generator.png",
+"title": "Speel een exacte toon af",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "nl"
+},
+{
+"raw": "raw/ipad/nl/loudness.png",
+"out": "listing/nl-NL/ipad/07-loudness.png",
+"title": "Meet de luidheid vóór publicatie",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "nl"
+},
+{
+"raw": "raw/iphone/nb/spectrum.png",
+"out": "listing/no/iphone/01-spectrum.png",
+"title": "Se hver enkelt frekvens",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "nb"
+},
+{
+"raw": "raw/iphone/nb/advice.png",
+"out": "listing/no/iphone/02-advice.png",
+"title": "Se hva du bør dempe",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "nb"
+},
+{
+"raw": "raw/iphone/nb/level.png",
+"out": "listing/no/iphone/03-level.png",
+"title": "Hvor høyt er lydnivået her?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "nb"
+},
+{
+"raw": "raw/iphone/nb/tuner.png",
+"out": "listing/no/iphone/04-tuner.png",
+"title": "Stem med øyne og ører",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "nb"
+},
+{
+"raw": "raw/iphone/nb/result.png",
+"out": "listing/no/iphone/05-room.png",
+"title": "Mål etterklangen i rommet",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "nb"
+},
+{
+"raw": "raw/iphone/nb/generator.png",
+"out": "listing/no/iphone/06-generator.png",
+"title": "Spill av en nøyaktig tone",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "nb"
+},
+{
+"raw": "raw/iphone/nb/loudness.png",
+"out": "listing/no/iphone/07-loudness.png",
+"title": "Sjekk loudness før utgivelse",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "nb"
+},
+{
+"raw": "raw/ipad/nb/spectrum.png",
+"out": "listing/no/ipad/01-spectrum.png",
+"title": "Se hver enkelt frekvens",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "nb"
+},
+{
+"raw": "raw/ipad/nb/bars.png",
+"out": "listing/no/ipad/02-advice.png",
+"title": "Se hva du bør dempe",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "nb"
+},
+{
+"raw": "raw/ipad/nb/level.png",
+"out": "listing/no/ipad/03-level.png",
+"title": "Hvor høyt er lydnivået her?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "nb"
+},
+{
+"raw": "raw/ipad/nb/tuner.png",
+"out": "listing/no/ipad/04-tuner.png",
+"title": "Stem med øyne og ører",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "nb"
+},
+{
+"raw": "raw/ipad/nb/result.png",
+"out": "listing/no/ipad/05-room.png",
+"title": "Mål etterklangen i rommet",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "nb"
+},
+{
+"raw": "raw/ipad/nb/generator.png",
+"out": "listing/no/ipad/06-generator.png",
+"title": "Spill av en nøyaktig tone",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "nb"
+},
+{
+"raw": "raw/ipad/nb/loudness.png",
+"out": "listing/no/ipad/07-loudness.png",
+"title": "Sjekk loudness før utgivelse",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "nb"
+},
+{
+"raw": "raw/iphone/or/spectrum.png",
+"out": "listing/or-IN/iphone/01-spectrum.png",
+"title": "ପ୍ରତି ଫ୍ରିକ୍ୱେନ୍ସି ଦେଖନ୍ତୁ",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "or"
+},
+{
+"raw": "raw/iphone/or/advice.png",
+"out": "listing/or-IN/iphone/02-advice.png",
+"title": "କେଉଁଟି କମାଇବେ ଜାଣନ୍ତୁ",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "or"
+},
+{
+"raw": "raw/iphone/or/level.png",
+"out": "listing/or-IN/iphone/03-level.png",
+"title": "ଏଠି ଶବ୍ଦ କେତେ ଜୋରରେ ହେଉଛି?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "or"
+},
+{
+"raw": "raw/iphone/or/tuner.png",
+"out": "listing/or-IN/iphone/04-tuner.png",
+"title": "ଦେଖି ଓ ଶୁଣି ସୁର ମିଳାନ୍ତୁ",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "or"
+},
+{
+"raw": "raw/iphone/or/result.png",
+"out": "listing/or-IN/iphone/05-room.png",
+"title": "କୋଠରିର ଗୁଞ୍ଜନ ମାପନ୍ତୁ",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "or"
+},
+{
+"raw": "raw/iphone/or/generator.png",
+"out": "listing/or-IN/iphone/06-generator.png",
+"title": "ଠିକ୍ ଟୋନ୍ ବଜାନ୍ତୁ",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "or"
+},
+{
+"raw": "raw/iphone/or/loudness.png",
+"out": "listing/or-IN/iphone/07-loudness.png",
+"title": "ରିଲିଜ୍ ଆଗରୁ ଲାଉଡ୍‌ନେସ୍ ଦେଖନ୍ତୁ",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "or"
+},
+{
+"raw": "raw/ipad/or/spectrum.png",
+"out": "listing/or-IN/ipad/01-spectrum.png",
+"title": "ପ୍ରତି ଫ୍ରିକ୍ୱେନ୍ସି ଦେଖନ୍ତୁ",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "or"
+},
+{
+"raw": "raw/ipad/or/bars.png",
+"out": "listing/or-IN/ipad/02-advice.png",
+"title": "କେଉଁଟି କମାଇବେ ଜାଣନ୍ତୁ",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "or"
+},
+{
+"raw": "raw/ipad/or/level.png",
+"out": "listing/or-IN/ipad/03-level.png",
+"title": "ଏଠି ଶବ୍ଦ କେତେ ଜୋରରେ ହେଉଛି?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "or"
+},
+{
+"raw": "raw/ipad/or/tuner.png",
+"out": "listing/or-IN/ipad/04-tuner.png",
+"title": "ଦେଖି ଓ ଶୁଣି ସୁର ମିଳାନ୍ତୁ",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "or"
+},
+{
+"raw": "raw/ipad/or/result.png",
+"out": "listing/or-IN/ipad/05-room.png",
+"title": "କୋଠରିର ଗୁଞ୍ଜନ ମାପନ୍ତୁ",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "or"
+},
+{
+"raw": "raw/ipad/or/generator.png",
+"out": "listing/or-IN/ipad/06-generator.png",
+"title": "ଠିକ୍ ଟୋନ୍ ବଜାନ୍ତୁ",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "or"
+},
+{
+"raw": "raw/ipad/or/loudness.png",
+"out": "listing/or-IN/ipad/07-loudness.png",
+"title": "ରିଲିଜ୍ ଆଗରୁ ଲାଉଡ୍‌ନେସ୍ ଦେଖନ୍ତୁ",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "or"
+},
+{
+"raw": "raw/iphone/pa/spectrum.png",
+"out": "listing/pa-IN/iphone/01-spectrum.png",
+"title": "ਹਰ ਫ੍ਰੀਕੁਐਂਸੀ ਵੇਖੋ",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "pa"
+},
+{
+"raw": "raw/iphone/pa/advice.png",
+"out": "listing/pa-IN/iphone/02-advice.png",
+"title": "ਜਾਣੋ ਕਿਹੜੀ ਫ੍ਰੀਕੁਐਂਸੀ ਘਟਾਉਣੀ ਹੈ",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "pa"
+},
+{
+"raw": "raw/iphone/pa/level.png",
+"out": "listing/pa-IN/iphone/03-level.png",
+"title": "ਇੱਥੇ ਆਵਾਜ਼ ਕਿੰਨੀ ਉੱਚੀ ਹੈ?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "pa"
+},
+{
+"raw": "raw/iphone/pa/tuner.png",
+"out": "listing/pa-IN/iphone/04-tuner.png",
+"title": "ਸੁਣ ਕੇ ਤੇ ਵੇਖ ਕੇ ਸੁਰ ਮਿਲਾਓ",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "pa"
+},
+{
+"raw": "raw/iphone/pa/result.png",
+"out": "listing/pa-IN/iphone/05-room.png",
+"title": "ਕਮਰੇ ਦੀ ਗੂੰਜ ਮਾਪੋ",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "pa"
+},
+{
+"raw": "raw/iphone/pa/generator.png",
+"out": "listing/pa-IN/iphone/06-generator.png",
+"title": "ਬਿਲਕੁਲ ਸਹੀ ਸੁਰ ਵਜਾਓ",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "pa"
+},
+{
+"raw": "raw/iphone/pa/loudness.png",
+"out": "listing/pa-IN/iphone/07-loudness.png",
+"title": "ਰਿਲੀਜ਼ ਤੋਂ ਪਹਿਲਾਂ ਲਾਊਡਨੈੱਸ ਜਾਂਚੋ",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "pa"
+},
+{
+"raw": "raw/ipad/pa/spectrum.png",
+"out": "listing/pa-IN/ipad/01-spectrum.png",
+"title": "ਹਰ ਫ੍ਰੀਕੁਐਂਸੀ ਵੇਖੋ",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "pa"
+},
+{
+"raw": "raw/ipad/pa/bars.png",
+"out": "listing/pa-IN/ipad/02-advice.png",
+"title": "ਜਾਣੋ ਕਿਹੜੀ ਫ੍ਰੀਕੁਐਂਸੀ ਘਟਾਉਣੀ ਹੈ",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "pa"
+},
+{
+"raw": "raw/ipad/pa/level.png",
+"out": "listing/pa-IN/ipad/03-level.png",
+"title": "ਇੱਥੇ ਆਵਾਜ਼ ਕਿੰਨੀ ਉੱਚੀ ਹੈ?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "pa"
+},
+{
+"raw": "raw/ipad/pa/tuner.png",
+"out": "listing/pa-IN/ipad/04-tuner.png",
+"title": "ਸੁਣ ਕੇ ਤੇ ਵੇਖ ਕੇ ਸੁਰ ਮਿਲਾਓ",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "pa"
+},
+{
+"raw": "raw/ipad/pa/result.png",
+"out": "listing/pa-IN/ipad/05-room.png",
+"title": "ਕਮਰੇ ਦੀ ਗੂੰਜ ਮਾਪੋ",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "pa"
+},
+{
+"raw": "raw/ipad/pa/generator.png",
+"out": "listing/pa-IN/ipad/06-generator.png",
+"title": "ਬਿਲਕੁਲ ਸਹੀ ਸੁਰ ਵਜਾਓ",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "pa"
+},
+{
+"raw": "raw/ipad/pa/loudness.png",
+"out": "listing/pa-IN/ipad/07-loudness.png",
+"title": "ਰਿਲੀਜ਼ ਤੋਂ ਪਹਿਲਾਂ ਲਾਊਡਨੈੱਸ ਜਾਂਚੋ",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "pa"
+},
+{
+"raw": "raw/iphone/pl/spectrum.png",
+"out": "listing/pl/iphone/01-spectrum.png",
+"title": "Zobacz każdą częstotliwość",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "pl"
+},
+{
+"raw": "raw/iphone/pl/advice.png",
+"out": "listing/pl/iphone/02-advice.png",
+"title": "Sprawdź, co warto stłumić",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "pl"
+},
+{
+"raw": "raw/iphone/pl/level.png",
+"out": "listing/pl/iphone/03-level.png",
+"title": "Jak głośno tu jest?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "pl"
+},
+{
+"raw": "raw/iphone/pl/tuner.png",
+"out": "listing/pl/iphone/04-tuner.png",
+"title": "Strój na słuch i według wskazań",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "pl"
+},
+{
+"raw": "raw/iphone/pl/result.png",
+"out": "listing/pl/iphone/05-room.png",
+"title": "Zmierz pogłos w pomieszczeniu",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "pl"
+},
+{
+"raw": "raw/iphone/pl/generator.png",
+"out": "listing/pl/iphone/06-generator.png",
+"title": "Odtwórz ton o zadanej wysokości",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "pl"
+},
+{
+"raw": "raw/iphone/pl/loudness.png",
+"out": "listing/pl/iphone/07-loudness.png",
+"title": "Zmierz głośność przed publikacją",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "pl"
+},
+{
+"raw": "raw/ipad/pl/spectrum.png",
+"out": "listing/pl/ipad/01-spectrum.png",
+"title": "Zobacz każdą częstotliwość",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "pl"
+},
+{
+"raw": "raw/ipad/pl/bars.png",
+"out": "listing/pl/ipad/02-advice.png",
+"title": "Sprawdź, co warto stłumić",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "pl"
+},
+{
+"raw": "raw/ipad/pl/level.png",
+"out": "listing/pl/ipad/03-level.png",
+"title": "Jak głośno tu jest?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "pl"
+},
+{
+"raw": "raw/ipad/pl/tuner.png",
+"out": "listing/pl/ipad/04-tuner.png",
+"title": "Strój na słuch i według wskazań",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "pl"
+},
+{
+"raw": "raw/ipad/pl/result.png",
+"out": "listing/pl/ipad/05-room.png",
+"title": "Zmierz pogłos w pomieszczeniu",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "pl"
+},
+{
+"raw": "raw/ipad/pl/generator.png",
+"out": "listing/pl/ipad/06-generator.png",
+"title": "Odtwórz ton o zadanej wysokości",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "pl"
+},
+{
+"raw": "raw/ipad/pl/loudness.png",
+"out": "listing/pl/ipad/07-loudness.png",
+"title": "Zmierz głośność przed publikacją",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "pl"
+},
+{
+"raw": "raw/iphone/pt-BR/spectrum.png",
+"out": "listing/pt-BR/iphone/01-spectrum.png",
+"title": "Veja cada frequência",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "pt-BR"
+},
+{
+"raw": "raw/iphone/pt-BR/advice.png",
+"out": "listing/pt-BR/iphone/02-advice.png",
+"title": "Saiba o que atenuar",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "pt-BR"
+},
+{
+"raw": "raw/iphone/pt-BR/level.png",
+"out": "listing/pt-BR/iphone/03-level.png",
+"title": "Quanto barulho tem aqui?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "pt-BR"
+},
+{
+"raw": "raw/iphone/pt-BR/tuner.png",
+"out": "listing/pt-BR/iphone/04-tuner.png",
+"title": "Afine de ouvido e pela tela",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "pt-BR"
+},
+{
+"raw": "raw/iphone/pt-BR/result.png",
+"out": "listing/pt-BR/iphone/05-room.png",
+"title": "Meça o eco da sala",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "pt-BR"
+},
+{
+"raw": "raw/iphone/pt-BR/generator.png",
+"out": "listing/pt-BR/iphone/06-generator.png",
+"title": "Gere um tom preciso",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "pt-BR"
+},
+{
+"raw": "raw/iphone/pt-BR/loudness.png",
+"out": "listing/pt-BR/iphone/07-loudness.png",
+"title": "Meça o loudness antes de lançar",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "pt-BR"
+},
+{
+"raw": "raw/ipad/pt-BR/spectrum.png",
+"out": "listing/pt-BR/ipad/01-spectrum.png",
+"title": "Veja cada frequência",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "pt-BR"
+},
+{
+"raw": "raw/ipad/pt-BR/bars.png",
+"out": "listing/pt-BR/ipad/02-advice.png",
+"title": "Saiba o que atenuar",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "pt-BR"
+},
+{
+"raw": "raw/ipad/pt-BR/level.png",
+"out": "listing/pt-BR/ipad/03-level.png",
+"title": "Quanto barulho tem aqui?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "pt-BR"
+},
+{
+"raw": "raw/ipad/pt-BR/tuner.png",
+"out": "listing/pt-BR/ipad/04-tuner.png",
+"title": "Afine de ouvido e pela tela",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "pt-BR"
+},
+{
+"raw": "raw/ipad/pt-BR/result.png",
+"out": "listing/pt-BR/ipad/05-room.png",
+"title": "Meça o eco da sala",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "pt-BR"
+},
+{
+"raw": "raw/ipad/pt-BR/generator.png",
+"out": "listing/pt-BR/ipad/06-generator.png",
+"title": "Gere um tom preciso",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "pt-BR"
+},
+{
+"raw": "raw/ipad/pt-BR/loudness.png",
+"out": "listing/pt-BR/ipad/07-loudness.png",
+"title": "Meça o loudness antes de lançar",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "pt-BR"
+},
+{
+"raw": "raw/iphone/pt-PT/spectrum.png",
+"out": "listing/pt-PT/iphone/01-spectrum.png",
+"title": "Veja cada frequência",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "pt-PT"
+},
+{
+"raw": "raw/iphone/pt-PT/advice.png",
+"out": "listing/pt-PT/iphone/02-advice.png",
+"title": "Saiba o que atenuar",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "pt-PT"
+},
+{
+"raw": "raw/iphone/pt-PT/level.png",
+"out": "listing/pt-PT/iphone/03-level.png",
+"title": "Quanto ruído há aqui?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "pt-PT"
+},
+{
+"raw": "raw/iphone/pt-PT/tuner.png",
+"out": "listing/pt-PT/iphone/04-tuner.png",
+"title": "Afine de ouvido e pelo ecrã",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "pt-PT"
+},
+{
+"raw": "raw/iphone/pt-PT/result.png",
+"out": "listing/pt-PT/iphone/05-room.png",
+"title": "Meça o eco da sala",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "pt-PT"
+},
+{
+"raw": "raw/iphone/pt-PT/generator.png",
+"out": "listing/pt-PT/iphone/06-generator.png",
+"title": "Gere um tom preciso",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "pt-PT"
+},
+{
+"raw": "raw/iphone/pt-PT/loudness.png",
+"out": "listing/pt-PT/iphone/07-loudness.png",
+"title": "Meça o loudness antes de lançar",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "pt-PT"
+},
+{
+"raw": "raw/ipad/pt-PT/spectrum.png",
+"out": "listing/pt-PT/ipad/01-spectrum.png",
+"title": "Veja cada frequência",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "pt-PT"
+},
+{
+"raw": "raw/ipad/pt-PT/bars.png",
+"out": "listing/pt-PT/ipad/02-advice.png",
+"title": "Saiba o que atenuar",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "pt-PT"
+},
+{
+"raw": "raw/ipad/pt-PT/level.png",
+"out": "listing/pt-PT/ipad/03-level.png",
+"title": "Quanto ruído há aqui?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "pt-PT"
+},
+{
+"raw": "raw/ipad/pt-PT/tuner.png",
+"out": "listing/pt-PT/ipad/04-tuner.png",
+"title": "Afine de ouvido e pelo ecrã",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "pt-PT"
+},
+{
+"raw": "raw/ipad/pt-PT/result.png",
+"out": "listing/pt-PT/ipad/05-room.png",
+"title": "Meça o eco da sala",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "pt-PT"
+},
+{
+"raw": "raw/ipad/pt-PT/generator.png",
+"out": "listing/pt-PT/ipad/06-generator.png",
+"title": "Gere um tom preciso",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "pt-PT"
+},
+{
+"raw": "raw/ipad/pt-PT/loudness.png",
+"out": "listing/pt-PT/ipad/07-loudness.png",
+"title": "Meça o loudness antes de lançar",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "pt-PT"
+},
+{
+"raw": "raw/iphone/ro/spectrum.png",
+"out": "listing/ro/iphone/01-spectrum.png",
+"title": "Vedeți fiecare frecvență",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "ro"
+},
+{
+"raw": "raw/iphone/ro/advice.png",
+"out": "listing/ro/iphone/02-advice.png",
+"title": "Aflați ce să atenuați",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "ro"
+},
+{
+"raw": "raw/iphone/ro/level.png",
+"out": "listing/ro/iphone/03-level.png",
+"title": "Cât zgomot e aici?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "ro"
+},
+{
+"raw": "raw/iphone/ro/tuner.png",
+"out": "listing/ro/iphone/04-tuner.png",
+"title": "Acordați după auz și imagine",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "ro"
+},
+{
+"raw": "raw/iphone/ro/result.png",
+"out": "listing/ro/iphone/05-room.png",
+"title": "Măsurați ecoul sălii",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "ro"
+},
+{
+"raw": "raw/iphone/ro/generator.png",
+"out": "listing/ro/iphone/06-generator.png",
+"title": "Redați un ton precis",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "ro"
+},
+{
+"raw": "raw/iphone/ro/loudness.png",
+"out": "listing/ro/iphone/07-loudness.png",
+"title": "Măsurați LUFS înainte de lansare",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "ro"
+},
+{
+"raw": "raw/ipad/ro/spectrum.png",
+"out": "listing/ro/ipad/01-spectrum.png",
+"title": "Vedeți fiecare frecvență",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "ro"
+},
+{
+"raw": "raw/ipad/ro/bars.png",
+"out": "listing/ro/ipad/02-advice.png",
+"title": "Aflați ce să atenuați",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "ro"
+},
+{
+"raw": "raw/ipad/ro/level.png",
+"out": "listing/ro/ipad/03-level.png",
+"title": "Cât zgomot e aici?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "ro"
+},
+{
+"raw": "raw/ipad/ro/tuner.png",
+"out": "listing/ro/ipad/04-tuner.png",
+"title": "Acordați după auz și imagine",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "ro"
+},
+{
+"raw": "raw/ipad/ro/result.png",
+"out": "listing/ro/ipad/05-room.png",
+"title": "Măsurați ecoul sălii",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "ro"
+},
+{
+"raw": "raw/ipad/ro/generator.png",
+"out": "listing/ro/ipad/06-generator.png",
+"title": "Redați un ton precis",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "ro"
+},
+{
+"raw": "raw/ipad/ro/loudness.png",
+"out": "listing/ro/ipad/07-loudness.png",
+"title": "Măsurați LUFS înainte de lansare",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "ro"
+},
+{
+"raw": "raw/iphone/ru/spectrum.png",
+"out": "listing/ru/iphone/01-spectrum.png",
+"title": "Следите за каждой частотой",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "ru"
+},
+{
+"raw": "raw/iphone/ru/advice.png",
+"out": "listing/ru/iphone/02-advice.png",
+"title": "Какие частоты приглушить?",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "ru"
+},
+{
+"raw": "raw/iphone/ru/level.png",
+"out": "listing/ru/iphone/03-level.png",
+"title": "Насколько здесь шумно?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "ru"
+},
+{
+"raw": "raw/iphone/ru/tuner.png",
+"out": "listing/ru/iphone/04-tuner.png",
+"title": "Настройте по шкале и на слух",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "ru"
+},
+{
+"raw": "raw/iphone/ru/result.png",
+"out": "listing/ru/iphone/05-room.png",
+"title": "Измерьте, как затихает звук",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "ru"
+},
+{
+"raw": "raw/iphone/ru/generator.png",
+"out": "listing/ru/iphone/06-generator.png",
+"title": "Задайте точную частоту тона",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "ru"
+},
+{
+"raw": "raw/iphone/ru/loudness.png",
+"out": "listing/ru/iphone/07-loudness.png",
+"title": "Проверьте громкость до релиза",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "ru"
+},
+{
+"raw": "raw/ipad/ru/spectrum.png",
+"out": "listing/ru/ipad/01-spectrum.png",
+"title": "Следите за каждой частотой",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "ru"
+},
+{
+"raw": "raw/ipad/ru/bars.png",
+"out": "listing/ru/ipad/02-advice.png",
+"title": "Какие частоты приглушить?",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "ru"
+},
+{
+"raw": "raw/ipad/ru/level.png",
+"out": "listing/ru/ipad/03-level.png",
+"title": "Насколько здесь шумно?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "ru"
+},
+{
+"raw": "raw/ipad/ru/tuner.png",
+"out": "listing/ru/ipad/04-tuner.png",
+"title": "Настройте по шкале и на слух",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "ru"
+},
+{
+"raw": "raw/ipad/ru/result.png",
+"out": "listing/ru/ipad/05-room.png",
+"title": "Измерьте, как затихает звук",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "ru"
+},
+{
+"raw": "raw/ipad/ru/generator.png",
+"out": "listing/ru/ipad/06-generator.png",
+"title": "Задайте точную частоту тона",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "ru"
+},
+{
+"raw": "raw/ipad/ru/loudness.png",
+"out": "listing/ru/ipad/07-loudness.png",
+"title": "Проверьте громкость до релиза",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "ru"
+},
+{
+"raw": "raw/iphone/sk/spectrum.png",
+"out": "listing/sk/iphone/01-spectrum.png",
+"title": "Uvidíte každú frekvenciu",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "sk"
+},
+{
+"raw": "raw/iphone/sk/advice.png",
+"out": "listing/sk/iphone/02-advice.png",
+"title": "Zistite, čo ubrať",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "sk"
+},
+{
+"raw": "raw/iphone/sk/level.png",
+"out": "listing/sk/iphone/03-level.png",
+"title": "Aký je tu hluk?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "sk"
+},
+{
+"raw": "raw/iphone/sk/tuner.png",
+"out": "listing/sk/iphone/04-tuner.png",
+"title": "Laďte podľa sluchu aj očami",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "sk"
+},
+{
+"raw": "raw/iphone/sk/result.png",
+"out": "listing/sk/iphone/05-room.png",
+"title": "Zmerajte dozvuk v miestnosti",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "sk"
+},
+{
+"raw": "raw/iphone/sk/generator.png",
+"out": "listing/sk/iphone/06-generator.png",
+"title": "Pustite si presný tón",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "sk"
+},
+{
+"raw": "raw/iphone/sk/loudness.png",
+"out": "listing/sk/iphone/07-loudness.png",
+"title": "Pred vydaním overte hlasitosť",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "sk"
+},
+{
+"raw": "raw/ipad/sk/spectrum.png",
+"out": "listing/sk/ipad/01-spectrum.png",
+"title": "Uvidíte každú frekvenciu",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "sk"
+},
+{
+"raw": "raw/ipad/sk/bars.png",
+"out": "listing/sk/ipad/02-advice.png",
+"title": "Zistite, čo ubrať",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "sk"
+},
+{
+"raw": "raw/ipad/sk/level.png",
+"out": "listing/sk/ipad/03-level.png",
+"title": "Aký je tu hluk?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "sk"
+},
+{
+"raw": "raw/ipad/sk/tuner.png",
+"out": "listing/sk/ipad/04-tuner.png",
+"title": "Laďte podľa sluchu aj očami",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "sk"
+},
+{
+"raw": "raw/ipad/sk/result.png",
+"out": "listing/sk/ipad/05-room.png",
+"title": "Zmerajte dozvuk v miestnosti",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "sk"
+},
+{
+"raw": "raw/ipad/sk/generator.png",
+"out": "listing/sk/ipad/06-generator.png",
+"title": "Pustite si presný tón",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "sk"
+},
+{
+"raw": "raw/ipad/sk/loudness.png",
+"out": "listing/sk/ipad/07-loudness.png",
+"title": "Pred vydaním overte hlasitosť",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "sk"
+},
+{
+"raw": "raw/iphone/sl/spectrum.png",
+"out": "listing/sl-SI/iphone/01-spectrum.png",
+"title": "Spremljajte vsako frekvenco",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "sl"
+},
+{
+"raw": "raw/iphone/sl/advice.png",
+"out": "listing/sl-SI/iphone/02-advice.png",
+"title": "Ugotovite, kaj utišati",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "sl"
+},
+{
+"raw": "raw/iphone/sl/level.png",
+"out": "listing/sl-SI/iphone/03-level.png",
+"title": "Kako glasno je tukaj?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "sl"
+},
+{
+"raw": "raw/iphone/sl/tuner.png",
+"out": "listing/sl-SI/iphone/04-tuner.png",
+"title": "Uglasite na sluh in na pogled",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "sl"
+},
+{
+"raw": "raw/iphone/sl/result.png",
+"out": "listing/sl-SI/iphone/05-room.png",
+"title": "Izmerite odmev v prostoru",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "sl"
+},
+{
+"raw": "raw/iphone/sl/generator.png",
+"out": "listing/sl-SI/iphone/06-generator.png",
+"title": "Predvajajte točen ton",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "sl"
+},
+{
+"raw": "raw/iphone/sl/loudness.png",
+"out": "listing/sl-SI/iphone/07-loudness.png",
+"title": "Preverite glasnost pred objavo",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "sl"
+},
+{
+"raw": "raw/ipad/sl/spectrum.png",
+"out": "listing/sl-SI/ipad/01-spectrum.png",
+"title": "Spremljajte vsako frekvenco",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "sl"
+},
+{
+"raw": "raw/ipad/sl/bars.png",
+"out": "listing/sl-SI/ipad/02-advice.png",
+"title": "Ugotovite, kaj utišati",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "sl"
+},
+{
+"raw": "raw/ipad/sl/level.png",
+"out": "listing/sl-SI/ipad/03-level.png",
+"title": "Kako glasno je tukaj?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "sl"
+},
+{
+"raw": "raw/ipad/sl/tuner.png",
+"out": "listing/sl-SI/ipad/04-tuner.png",
+"title": "Uglasite na sluh in na pogled",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "sl"
+},
+{
+"raw": "raw/ipad/sl/result.png",
+"out": "listing/sl-SI/ipad/05-room.png",
+"title": "Izmerite odmev v prostoru",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "sl"
+},
+{
+"raw": "raw/ipad/sl/generator.png",
+"out": "listing/sl-SI/ipad/06-generator.png",
+"title": "Predvajajte točen ton",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "sl"
+},
+{
+"raw": "raw/ipad/sl/loudness.png",
+"out": "listing/sl-SI/ipad/07-loudness.png",
+"title": "Preverite glasnost pred objavo",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "sl"
+},
+{
+"raw": "raw/iphone/sv/spectrum.png",
+"out": "listing/sv/iphone/01-spectrum.png",
+"title": "Se alla frekvenser",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "sv"
+},
+{
+"raw": "raw/iphone/sv/advice.png",
+"out": "listing/sv/iphone/02-advice.png",
+"title": "Se vilka frekvenser du kan dämpa",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "sv"
+},
+{
+"raw": "raw/iphone/sv/level.png",
+"out": "listing/sv/iphone/03-level.png",
+"title": "Hur högt låter det här?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "sv"
+},
+{
+"raw": "raw/iphone/sv/tuner.png",
+"out": "listing/sv/iphone/04-tuner.png",
+"title": "Stäm med ögon och öron",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "sv"
+},
+{
+"raw": "raw/iphone/sv/result.png",
+"out": "listing/sv/iphone/05-room.png",
+"title": "Mät rummets efterklang",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "sv"
+},
+{
+"raw": "raw/iphone/sv/generator.png",
+"out": "listing/sv/iphone/06-generator.png",
+"title": "Spela upp en exakt ton",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "sv"
+},
+{
+"raw": "raw/iphone/sv/loudness.png",
+"out": "listing/sv/iphone/07-loudness.png",
+"title": "Mät loudness före publicering",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "sv"
+},
+{
+"raw": "raw/ipad/sv/spectrum.png",
+"out": "listing/sv/ipad/01-spectrum.png",
+"title": "Se alla frekvenser",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "sv"
+},
+{
+"raw": "raw/ipad/sv/bars.png",
+"out": "listing/sv/ipad/02-advice.png",
+"title": "Se vilka frekvenser du kan dämpa",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "sv"
+},
+{
+"raw": "raw/ipad/sv/level.png",
+"out": "listing/sv/ipad/03-level.png",
+"title": "Hur högt låter det här?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "sv"
+},
+{
+"raw": "raw/ipad/sv/tuner.png",
+"out": "listing/sv/ipad/04-tuner.png",
+"title": "Stäm med ögon och öron",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "sv"
+},
+{
+"raw": "raw/ipad/sv/result.png",
+"out": "listing/sv/ipad/05-room.png",
+"title": "Mät rummets efterklang",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "sv"
+},
+{
+"raw": "raw/ipad/sv/generator.png",
+"out": "listing/sv/ipad/06-generator.png",
+"title": "Spela upp en exakt ton",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "sv"
+},
+{
+"raw": "raw/ipad/sv/loudness.png",
+"out": "listing/sv/ipad/07-loudness.png",
+"title": "Mät loudness före publicering",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "sv"
+},
+{
+"raw": "raw/iphone/ta/spectrum.png",
+"out": "listing/ta-IN/iphone/01-spectrum.png",
+"title": "எல்லா அதிர்வெண்களையும் காணுங்கள்",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "ta"
+},
+{
+"raw": "raw/iphone/ta/advice.png",
+"out": "listing/ta-IN/iphone/02-advice.png",
+"title": "எதைக் குறைக்கலாம் என அறியுங்கள்",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "ta"
+},
+{
+"raw": "raw/iphone/ta/level.png",
+"out": "listing/ta-IN/iphone/03-level.png",
+"title": "இங்கே எவ்வளவு சத்தம்?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "ta"
+},
+{
+"raw": "raw/iphone/ta/tuner.png",
+"out": "listing/ta-IN/iphone/04-tuner.png",
+"title": "பார்த்து கேட்டு ஸ்ருதி சேருங்கள்",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "ta"
+},
+{
+"raw": "raw/iphone/ta/result.png",
+"out": "listing/ta-IN/iphone/05-room.png",
+"title": "அறையின் எதிரொலியை அளவிடுங்கள்",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "ta"
+},
+{
+"raw": "raw/iphone/ta/generator.png",
+"out": "listing/ta-IN/iphone/06-generator.png",
+"title": "துல்லியமான சுரத்தை இயக்குங்கள்",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "ta"
+},
+{
+"raw": "raw/iphone/ta/loudness.png",
+"out": "listing/ta-IN/iphone/07-loudness.png",
+"title": "வெளியிடுமுன் லவுட்னஸை அளவிடுக",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "ta"
+},
+{
+"raw": "raw/ipad/ta/spectrum.png",
+"out": "listing/ta-IN/ipad/01-spectrum.png",
+"title": "எல்லா அதிர்வெண்களையும் காணுங்கள்",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "ta"
+},
+{
+"raw": "raw/ipad/ta/bars.png",
+"out": "listing/ta-IN/ipad/02-advice.png",
+"title": "எதைக் குறைக்கலாம் என அறியுங்கள்",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "ta"
+},
+{
+"raw": "raw/ipad/ta/level.png",
+"out": "listing/ta-IN/ipad/03-level.png",
+"title": "இங்கே எவ்வளவு சத்தம்?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "ta"
+},
+{
+"raw": "raw/ipad/ta/tuner.png",
+"out": "listing/ta-IN/ipad/04-tuner.png",
+"title": "பார்த்து கேட்டு ஸ்ருதி சேருங்கள்",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "ta"
+},
+{
+"raw": "raw/ipad/ta/result.png",
+"out": "listing/ta-IN/ipad/05-room.png",
+"title": "அறையின் எதிரொலியை அளவிடுங்கள்",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "ta"
+},
+{
+"raw": "raw/ipad/ta/generator.png",
+"out": "listing/ta-IN/ipad/06-generator.png",
+"title": "துல்லியமான சுரத்தை இயக்குங்கள்",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "ta"
+},
+{
+"raw": "raw/ipad/ta/loudness.png",
+"out": "listing/ta-IN/ipad/07-loudness.png",
+"title": "வெளியிடுமுன் லவுட்னஸை அளவிடுக",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "ta"
+},
+{
+"raw": "raw/iphone/te/spectrum.png",
+"out": "listing/te-IN/iphone/01-spectrum.png",
+"title": "ప్రతి ఫ్రీక్వెన్సీని చూడండి",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "te"
+},
+{
+"raw": "raw/iphone/te/advice.png",
+"out": "listing/te-IN/iphone/02-advice.png",
+"title": "ఏది తగ్గించాలో తెలుసుకోండి",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "te"
+},
+{
+"raw": "raw/iphone/te/level.png",
+"out": "listing/te-IN/iphone/03-level.png",
+"title": "ఇక్కడ శబ్దం ఎంత గట్టిగా ఉంది?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "te"
+},
+{
+"raw": "raw/iphone/te/tuner.png",
+"out": "listing/te-IN/iphone/04-tuner.png",
+"title": "వింటూ చూస్తూ శ్రుతి సరిచేయండి",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "te"
+},
+{
+"raw": "raw/iphone/te/result.png",
+"out": "listing/te-IN/iphone/05-room.png",
+"title": "గది ప్రతిధ్వనిని కొలవండి",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "te"
+},
+{
+"raw": "raw/iphone/te/generator.png",
+"out": "listing/te-IN/iphone/06-generator.png",
+"title": "కచ్చితమైన టోన్ ప్లే చేయండి",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "te"
+},
+{
+"raw": "raw/iphone/te/loudness.png",
+"out": "listing/te-IN/iphone/07-loudness.png",
+"title": "విడుదలకు ముందు లౌడ్‌నెస్ చూడండి",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "te"
+},
+{
+"raw": "raw/ipad/te/spectrum.png",
+"out": "listing/te-IN/ipad/01-spectrum.png",
+"title": "ప్రతి ఫ్రీక్వెన్సీని చూడండి",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "te"
+},
+{
+"raw": "raw/ipad/te/bars.png",
+"out": "listing/te-IN/ipad/02-advice.png",
+"title": "ఏది తగ్గించాలో తెలుసుకోండి",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "te"
+},
+{
+"raw": "raw/ipad/te/level.png",
+"out": "listing/te-IN/ipad/03-level.png",
+"title": "ఇక్కడ శబ్దం ఎంత గట్టిగా ఉంది?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "te"
+},
+{
+"raw": "raw/ipad/te/tuner.png",
+"out": "listing/te-IN/ipad/04-tuner.png",
+"title": "వింటూ చూస్తూ శ్రుతి సరిచేయండి",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "te"
+},
+{
+"raw": "raw/ipad/te/result.png",
+"out": "listing/te-IN/ipad/05-room.png",
+"title": "గది ప్రతిధ్వనిని కొలవండి",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "te"
+},
+{
+"raw": "raw/ipad/te/generator.png",
+"out": "listing/te-IN/ipad/06-generator.png",
+"title": "కచ్చితమైన టోన్ ప్లే చేయండి",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "te"
+},
+{
+"raw": "raw/ipad/te/loudness.png",
+"out": "listing/te-IN/ipad/07-loudness.png",
+"title": "విడుదలకు ముందు లౌడ్‌నెస్ చూడండి",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "te"
+},
+{
+"raw": "raw/iphone/th/spectrum.png",
+"out": "listing/th/iphone/01-spectrum.png",
+"title": "เห็นครบทุกความถี่",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "th"
+},
+{
+"raw": "raw/iphone/th/advice.png",
+"out": "listing/th/iphone/02-advice.png",
+"title": "รู้ว่าควรลดย่านไหน",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "th"
+},
+{
+"raw": "raw/iphone/th/level.png",
+"out": "listing/th/iphone/03-level.png",
+"title": "ที่นี่ดังแค่ไหน",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "th"
+},
+{
+"raw": "raw/iphone/th/tuner.png",
+"out": "listing/th/iphone/04-tuner.png",
+"title": "ตั้งสายด้วยตาและหู",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "th"
+},
+{
+"raw": "raw/iphone/th/result.png",
+"out": "listing/th/iphone/05-room.png",
+"title": "วัดเสียงก้องในห้อง",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "th"
+},
+{
+"raw": "raw/iphone/th/generator.png",
+"out": "listing/th/iphone/06-generator.png",
+"title": "เล่นโทนตรงความถี่ที่ต้องการ",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "th"
+},
+{
+"raw": "raw/iphone/th/loudness.png",
+"out": "listing/th/iphone/07-loudness.png",
+"title": "เช็กความดังก่อนเผยแพร่",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "th"
+},
+{
+"raw": "raw/ipad/th/spectrum.png",
+"out": "listing/th/ipad/01-spectrum.png",
+"title": "เห็นครบทุกความถี่",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "th"
+},
+{
+"raw": "raw/ipad/th/bars.png",
+"out": "listing/th/ipad/02-advice.png",
+"title": "รู้ว่าควรลดย่านไหน",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "th"
+},
+{
+"raw": "raw/ipad/th/level.png",
+"out": "listing/th/ipad/03-level.png",
+"title": "ที่นี่ดังแค่ไหน",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "th"
+},
+{
+"raw": "raw/ipad/th/tuner.png",
+"out": "listing/th/ipad/04-tuner.png",
+"title": "ตั้งสายด้วยตาและหู",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "th"
+},
+{
+"raw": "raw/ipad/th/result.png",
+"out": "listing/th/ipad/05-room.png",
+"title": "วัดเสียงก้องในห้อง",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "th"
+},
+{
+"raw": "raw/ipad/th/generator.png",
+"out": "listing/th/ipad/06-generator.png",
+"title": "เล่นโทนตรงความถี่ที่ต้องการ",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "th"
+},
+{
+"raw": "raw/ipad/th/loudness.png",
+"out": "listing/th/ipad/07-loudness.png",
+"title": "เช็กความดังก่อนเผยแพร่",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "th"
+},
+{
+"raw": "raw/iphone/tr/spectrum.png",
+"out": "listing/tr/iphone/01-spectrum.png",
+"title": "Her frekansı görün",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "tr"
+},
+{
+"raw": "raw/iphone/tr/advice.png",
+"out": "listing/tr/iphone/02-advice.png",
+"title": "Neyi kısacağınızı öğrenin",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "tr"
+},
+{
+"raw": "raw/iphone/tr/level.png",
+"out": "listing/tr/iphone/03-level.png",
+"title": "Burası ne kadar gürültülü?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "tr"
+},
+{
+"raw": "raw/iphone/tr/tuner.png",
+"out": "listing/tr/iphone/04-tuner.png",
+"title": "Bakarak ve dinleyerek akort edin",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "tr"
+},
+{
+"raw": "raw/iphone/tr/result.png",
+"out": "listing/tr/iphone/05-room.png",
+"title": "Odanın çınlama süresini ölçün",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "tr"
+},
+{
+"raw": "raw/iphone/tr/generator.png",
+"out": "listing/tr/iphone/06-generator.png",
+"title": "Tam istediğiniz tonu çalın",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "tr"
+},
+{
+"raw": "raw/iphone/tr/loudness.png",
+"out": "listing/tr/iphone/07-loudness.png",
+"title": "Yayından önce gürlüğü ölçün",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "tr"
+},
+{
+"raw": "raw/ipad/tr/spectrum.png",
+"out": "listing/tr/ipad/01-spectrum.png",
+"title": "Her frekansı görün",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "tr"
+},
+{
+"raw": "raw/ipad/tr/bars.png",
+"out": "listing/tr/ipad/02-advice.png",
+"title": "Neyi kısacağınızı öğrenin",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "tr"
+},
+{
+"raw": "raw/ipad/tr/level.png",
+"out": "listing/tr/ipad/03-level.png",
+"title": "Burası ne kadar gürültülü?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "tr"
+},
+{
+"raw": "raw/ipad/tr/tuner.png",
+"out": "listing/tr/ipad/04-tuner.png",
+"title": "Bakarak ve dinleyerek akort edin",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "tr"
+},
+{
+"raw": "raw/ipad/tr/result.png",
+"out": "listing/tr/ipad/05-room.png",
+"title": "Odanın çınlama süresini ölçün",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "tr"
+},
+{
+"raw": "raw/ipad/tr/generator.png",
+"out": "listing/tr/ipad/06-generator.png",
+"title": "Tam istediğiniz tonu çalın",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "tr"
+},
+{
+"raw": "raw/ipad/tr/loudness.png",
+"out": "listing/tr/ipad/07-loudness.png",
+"title": "Yayından önce gürlüğü ölçün",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "tr"
+},
+{
+"raw": "raw/iphone/uk/spectrum.png",
+"out": "listing/uk/iphone/01-spectrum.png",
+"title": "Стежте за кожною частотою",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "uk"
+},
+{
+"raw": "raw/iphone/uk/advice.png",
+"out": "listing/uk/iphone/02-advice.png",
+"title": "Які частоти приглушити?",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "uk"
+},
+{
+"raw": "raw/iphone/uk/level.png",
+"out": "listing/uk/iphone/03-level.png",
+"title": "Тут шумно?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "uk"
+},
+{
+"raw": "raw/iphone/uk/tuner.png",
+"out": "listing/uk/iphone/04-tuner.png",
+"title": "Налаштуйте за шкалою й на слух",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "uk"
+},
+{
+"raw": "raw/iphone/uk/result.png",
+"out": "listing/uk/iphone/05-room.png",
+"title": "Виміряйте, як стихає звук",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "uk"
+},
+{
+"raw": "raw/iphone/uk/generator.png",
+"out": "listing/uk/iphone/06-generator.png",
+"title": "Задайте точну частоту тону",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "uk"
+},
+{
+"raw": "raw/iphone/uk/loudness.png",
+"out": "listing/uk/iphone/07-loudness.png",
+"title": "Перевірте гучність до релізу",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "uk"
+},
+{
+"raw": "raw/ipad/uk/spectrum.png",
+"out": "listing/uk/ipad/01-spectrum.png",
+"title": "Стежте за кожною частотою",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "uk"
+},
+{
+"raw": "raw/ipad/uk/bars.png",
+"out": "listing/uk/ipad/02-advice.png",
+"title": "Які частоти приглушити?",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "uk"
+},
+{
+"raw": "raw/ipad/uk/level.png",
+"out": "listing/uk/ipad/03-level.png",
+"title": "Тут шумно?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "uk"
+},
+{
+"raw": "raw/ipad/uk/tuner.png",
+"out": "listing/uk/ipad/04-tuner.png",
+"title": "Налаштуйте за шкалою й на слух",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "uk"
+},
+{
+"raw": "raw/ipad/uk/result.png",
+"out": "listing/uk/ipad/05-room.png",
+"title": "Виміряйте, як стихає звук",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "uk"
+},
+{
+"raw": "raw/ipad/uk/generator.png",
+"out": "listing/uk/ipad/06-generator.png",
+"title": "Задайте точну частоту тону",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "uk"
+},
+{
+"raw": "raw/ipad/uk/loudness.png",
+"out": "listing/uk/ipad/07-loudness.png",
+"title": "Перевірте гучність до релізу",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "uk"
+},
+{
+"raw": "raw/iphone/ur/spectrum.png",
+"out": "listing/ur-PK/iphone/01-spectrum.png",
+"title": "ہر فریکوئنسی دیکھیں",
+"index": 0,
+"count": 7,
+"rtl": true,
+"language": "ur"
+},
+{
+"raw": "raw/iphone/ur/advice.png",
+"out": "listing/ur-PK/iphone/02-advice.png",
+"title": "جانیں کون سی فریکوئنسی کم کریں",
+"index": 1,
+"count": 7,
+"rtl": true,
+"language": "ur"
+},
+{
+"raw": "raw/iphone/ur/level.png",
+"out": "listing/ur-PK/iphone/03-level.png",
+"title": "یہاں آواز کتنی تیز ہے؟",
+"index": 2,
+"count": 7,
+"rtl": true,
+"language": "ur"
+},
+{
+"raw": "raw/iphone/ur/tuner.png",
+"out": "listing/ur-PK/iphone/04-tuner.png",
+"title": "سن کر اور دیکھ کر سُر ملائیں",
+"index": 3,
+"count": 7,
+"rtl": true,
+"language": "ur"
+},
+{
+"raw": "raw/iphone/ur/result.png",
+"out": "listing/ur-PK/iphone/05-room.png",
+"title": "کمرے کی گونج ماپیں",
+"index": 4,
+"count": 7,
+"rtl": true,
+"language": "ur"
+},
+{
+"raw": "raw/iphone/ur/generator.png",
+"out": "listing/ur-PK/iphone/06-generator.png",
+"title": "بالکل درست سُر بجائیں",
+"index": 5,
+"count": 7,
+"rtl": true,
+"language": "ur"
+},
+{
+"raw": "raw/iphone/ur/loudness.png",
+"out": "listing/ur-PK/iphone/07-loudness.png",
+"title": "ریلیز سے پہلے لاؤڈنیس جانچیں",
+"index": 6,
+"count": 7,
+"rtl": true,
+"language": "ur"
+},
+{
+"raw": "raw/ipad/ur/spectrum.png",
+"out": "listing/ur-PK/ipad/01-spectrum.png",
+"title": "ہر فریکوئنسی دیکھیں",
+"index": 0,
+"count": 7,
+"rtl": true,
+"language": "ur"
+},
+{
+"raw": "raw/ipad/ur/bars.png",
+"out": "listing/ur-PK/ipad/02-advice.png",
+"title": "جانیں کون سی فریکوئنسی کم کریں",
+"index": 1,
+"count": 7,
+"rtl": true,
+"language": "ur"
+},
+{
+"raw": "raw/ipad/ur/level.png",
+"out": "listing/ur-PK/ipad/03-level.png",
+"title": "یہاں آواز کتنی تیز ہے؟",
+"index": 2,
+"count": 7,
+"rtl": true,
+"language": "ur"
+},
+{
+"raw": "raw/ipad/ur/tuner.png",
+"out": "listing/ur-PK/ipad/04-tuner.png",
+"title": "سن کر اور دیکھ کر سُر ملائیں",
+"index": 3,
+"count": 7,
+"rtl": true,
+"language": "ur"
+},
+{
+"raw": "raw/ipad/ur/result.png",
+"out": "listing/ur-PK/ipad/05-room.png",
+"title": "کمرے کی گونج ماپیں",
+"index": 4,
+"count": 7,
+"rtl": true,
+"language": "ur"
+},
+{
+"raw": "raw/ipad/ur/generator.png",
+"out": "listing/ur-PK/ipad/06-generator.png",
+"title": "بالکل درست سُر بجائیں",
+"index": 5,
+"count": 7,
+"rtl": true,
+"language": "ur"
+},
+{
+"raw": "raw/ipad/ur/loudness.png",
+"out": "listing/ur-PK/ipad/07-loudness.png",
+"title": "ریلیز سے پہلے لاؤڈنیس جانچیں",
+"index": 6,
+"count": 7,
+"rtl": true,
+"language": "ur"
+},
+{
+"raw": "raw/iphone/vi/spectrum.png",
+"out": "listing/vi/iphone/01-spectrum.png",
+"title": "Xem từng tần số",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "vi"
+},
+{
+"raw": "raw/iphone/vi/advice.png",
+"out": "listing/vi/iphone/02-advice.png",
+"title": "Biết nên giảm tần số nào",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "vi"
+},
+{
+"raw": "raw/iphone/vi/level.png",
+"out": "listing/vi/iphone/03-level.png",
+"title": "Ở đây ồn đến mức nào?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "vi"
+},
+{
+"raw": "raw/iphone/vi/tuner.png",
+"out": "listing/vi/iphone/04-tuner.png",
+"title": "Vừa nghe vừa nhìn để lên dây",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "vi"
+},
+{
+"raw": "raw/iphone/vi/result.png",
+"out": "listing/vi/iphone/05-room.png",
+"title": "Đo độ vang của phòng",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "vi"
+},
+{
+"raw": "raw/iphone/vi/generator.png",
+"out": "listing/vi/iphone/06-generator.png",
+"title": "Phát đúng tần số bạn chọn",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "vi"
+},
+{
+"raw": "raw/iphone/vi/loudness.png",
+"out": "listing/vi/iphone/07-loudness.png",
+"title": "Đo độ to trước khi phát hành",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "vi"
+},
+{
+"raw": "raw/ipad/vi/spectrum.png",
+"out": "listing/vi/ipad/01-spectrum.png",
+"title": "Xem từng tần số",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "vi"
+},
+{
+"raw": "raw/ipad/vi/bars.png",
+"out": "listing/vi/ipad/02-advice.png",
+"title": "Biết nên giảm tần số nào",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "vi"
+},
+{
+"raw": "raw/ipad/vi/level.png",
+"out": "listing/vi/ipad/03-level.png",
+"title": "Ở đây ồn đến mức nào?",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "vi"
+},
+{
+"raw": "raw/ipad/vi/tuner.png",
+"out": "listing/vi/ipad/04-tuner.png",
+"title": "Vừa nghe vừa nhìn để lên dây",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "vi"
+},
+{
+"raw": "raw/ipad/vi/result.png",
+"out": "listing/vi/ipad/05-room.png",
+"title": "Đo độ vang của phòng",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "vi"
+},
+{
+"raw": "raw/ipad/vi/generator.png",
+"out": "listing/vi/ipad/06-generator.png",
+"title": "Phát đúng tần số bạn chọn",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "vi"
+},
+{
+"raw": "raw/ipad/vi/loudness.png",
+"out": "listing/vi/ipad/07-loudness.png",
+"title": "Đo độ to trước khi phát hành",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "vi"
+},
+{
+"raw": "raw/iphone/zh-Hans/spectrum.png",
+"out": "listing/zh-Hans/iphone/01-spectrum.png",
+"title": "看清每个频率",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "zh-Hans"
+},
+{
+"raw": "raw/iphone/zh-Hans/advice.png",
+"out": "listing/zh-Hans/iphone/02-advice.png",
+"title": "该削减哪个频段？",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "zh-Hans"
+},
+{
+"raw": "raw/iphone/zh-Hans/level.png",
+"out": "listing/zh-Hans/iphone/03-level.png",
+"title": "这里有多响？",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "zh-Hans"
+},
+{
+"raw": "raw/iphone/zh-Hans/tuner.png",
+"out": "listing/zh-Hans/iphone/04-tuner.png",
+"title": "边听边看，调准音高",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "zh-Hans"
+},
+{
+"raw": "raw/iphone/zh-Hans/result.png",
+"out": "listing/zh-Hans/iphone/05-room.png",
+"title": "测测房间的混响时间",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "zh-Hans"
+},
+{
+"raw": "raw/iphone/zh-Hans/generator.png",
+"out": "listing/zh-Hans/iphone/06-generator.png",
+"title": "播放指定频率的纯音",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "zh-Hans"
+},
+{
+"raw": "raw/iphone/zh-Hans/loudness.png",
+"out": "listing/zh-Hans/iphone/07-loudness.png",
+"title": "发布前先测测响度",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "zh-Hans"
+},
+{
+"raw": "raw/ipad/zh-Hans/spectrum.png",
+"out": "listing/zh-Hans/ipad/01-spectrum.png",
+"title": "看清每个频率",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "zh-Hans"
+},
+{
+"raw": "raw/ipad/zh-Hans/bars.png",
+"out": "listing/zh-Hans/ipad/02-advice.png",
+"title": "该削减哪个频段？",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "zh-Hans"
+},
+{
+"raw": "raw/ipad/zh-Hans/level.png",
+"out": "listing/zh-Hans/ipad/03-level.png",
+"title": "这里有多响？",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "zh-Hans"
+},
+{
+"raw": "raw/ipad/zh-Hans/tuner.png",
+"out": "listing/zh-Hans/ipad/04-tuner.png",
+"title": "边听边看，调准音高",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "zh-Hans"
+},
+{
+"raw": "raw/ipad/zh-Hans/result.png",
+"out": "listing/zh-Hans/ipad/05-room.png",
+"title": "测测房间的混响时间",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "zh-Hans"
+},
+{
+"raw": "raw/ipad/zh-Hans/generator.png",
+"out": "listing/zh-Hans/ipad/06-generator.png",
+"title": "播放指定频率的纯音",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "zh-Hans"
+},
+{
+"raw": "raw/ipad/zh-Hans/loudness.png",
+"out": "listing/zh-Hans/ipad/07-loudness.png",
+"title": "发布前先测测响度",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "zh-Hans"
+},
+{
+"raw": "raw/iphone/zh-Hant/spectrum.png",
+"out": "listing/zh-Hant/iphone/01-spectrum.png",
+"title": "看清每個頻率",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "zh-Hant"
+},
+{
+"raw": "raw/iphone/zh-Hant/advice.png",
+"out": "listing/zh-Hant/iphone/02-advice.png",
+"title": "該降低哪個頻段？",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "zh-Hant"
+},
+{
+"raw": "raw/iphone/zh-Hant/level.png",
+"out": "listing/zh-Hant/iphone/03-level.png",
+"title": "這裡有多大聲？",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "zh-Hant"
+},
+{
+"raw": "raw/iphone/zh-Hant/tuner.png",
+"out": "listing/zh-Hant/iphone/04-tuner.png",
+"title": "邊聽邊看，調準音高",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "zh-Hant"
+},
+{
+"raw": "raw/iphone/zh-Hant/result.png",
+"out": "listing/zh-Hant/iphone/05-room.png",
+"title": "測測房間的殘響時間",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "zh-Hant"
+},
+{
+"raw": "raw/iphone/zh-Hant/generator.png",
+"out": "listing/zh-Hant/iphone/06-generator.png",
+"title": "播放指定頻率的純音",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "zh-Hant"
+},
+{
+"raw": "raw/iphone/zh-Hant/loudness.png",
+"out": "listing/zh-Hant/iphone/07-loudness.png",
+"title": "發布前先測量響度",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "zh-Hant"
+},
+{
+"raw": "raw/ipad/zh-Hant/spectrum.png",
+"out": "listing/zh-Hant/ipad/01-spectrum.png",
+"title": "看清每個頻率",
+"index": 0,
+"count": 7,
+"rtl": false,
+"language": "zh-Hant"
+},
+{
+"raw": "raw/ipad/zh-Hant/bars.png",
+"out": "listing/zh-Hant/ipad/02-advice.png",
+"title": "該降低哪個頻段？",
+"index": 1,
+"count": 7,
+"rtl": false,
+"language": "zh-Hant"
+},
+{
+"raw": "raw/ipad/zh-Hant/level.png",
+"out": "listing/zh-Hant/ipad/03-level.png",
+"title": "這裡有多大聲？",
+"index": 2,
+"count": 7,
+"rtl": false,
+"language": "zh-Hant"
+},
+{
+"raw": "raw/ipad/zh-Hant/tuner.png",
+"out": "listing/zh-Hant/ipad/04-tuner.png",
+"title": "邊聽邊看，調準音高",
+"index": 3,
+"count": 7,
+"rtl": false,
+"language": "zh-Hant"
+},
+{
+"raw": "raw/ipad/zh-Hant/result.png",
+"out": "listing/zh-Hant/ipad/05-room.png",
+"title": "測測房間的殘響時間",
+"index": 4,
+"count": 7,
+"rtl": false,
+"language": "zh-Hant"
+},
+{
+"raw": "raw/ipad/zh-Hant/generator.png",
+"out": "listing/zh-Hant/ipad/06-generator.png",
+"title": "播放指定頻率的純音",
+"index": 5,
+"count": 7,
+"rtl": false,
+"language": "zh-Hant"
+},
+{
+"raw": "raw/ipad/zh-Hant/loudness.png",
+"out": "listing/zh-Hant/ipad/07-loudness.png",
+"title": "發布前先測量響度",
+"index": 6,
+"count": 7,
+"rtl": false,
+"language": "zh-Hant"
+}
+]

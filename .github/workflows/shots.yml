@@ -1,0 +1,58 @@
+# Screenshots for the App Store and the site, on GitHub's Macs. Runs on a push to a branch shots/<version>. No secrets, no signing.
+name: Store pictures
+on:
+  push:
+    branches: ['shots/**']
+permissions:
+  contents: read
+concurrency:
+  group: ${{ github.ref }}
+  cancel-in-progress: true
+env:
+  DEVELOPER_DIR: /Applications/Xcode_27.3.app/Contents/Developer
+jobs:
+  build:
+    runs-on: xcode-27
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - run: |
+          xcodebuild -project AudioSpectrumPro.xcodeproj -scheme AudioSpectrumPro -configuration Debug \
+            -destination 'generic/platform=iOS Simulator' -derivedDataPath dd CODE_SIGNING_ALLOWED=NO ARCHS=arm64 -quiet build
+          tar -C dd/Build/Products/Debug-iphonesimulator -czf app.tgz AudioSpectrumPro.app
+          swiftc -O -parse-as-library tools/store-shots.swift -o store-shots
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with: { name: app, path: "app.tgz\nstore-shots", retention-days: 3 }
+  take:
+    needs: build
+    runs-on: xcode-27
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        device: [iphone, ipad]
+        part: [0, 1, 2, 3, 4]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with: { name: app }
+      - run: tar xzf app.tgz && bash tools/shots/take.sh ${{ matrix.device }} ${{ matrix.part }} 5 "$PWD/AudioSpectrumPro.app"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with: { name: "raw-${{ matrix.device }}-${{ matrix.part }}", path: raw, retention-days: 3, compression-level: 0 }
+  render:
+    needs: take
+    runs-on: xcode-27
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with: { name: app }
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with: { pattern: raw-*, path: raw, merge-multiple: true }
+      - run: chmod +x store-shots && ./store-shots tools/shots/store.json && find listing -name '*.png' | wc -l
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with: { name: listing, path: listing, retention-days: 3, compression-level: 0 }
