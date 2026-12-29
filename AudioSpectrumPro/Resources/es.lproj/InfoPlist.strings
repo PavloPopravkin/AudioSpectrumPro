@@ -1,0 +1,1 @@
+"NSMicrophoneUsageDescription" = "La app usa el micrófono para medir el espectro y el nivel del sonido, la reverberación de la sala y el tono. El audio se procesa en este dispositivo y no se graba ni se comparte.";
