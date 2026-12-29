@@ -32,7 +32,8 @@
     return { name: NAMES[((midi % 12) + 12) % 12], octave: Math.floor(midi / 12) - 1, cents: Math.round((exact - midi) * 100) };
   }
   const noteHTML = n => `${n.name}<sub>${n.octave}</sub>`;
-  const signed = c => (c > 0 ? "+" : c < 0 ? "−" : "") + num(Math.abs(c));
+  // The mark keeps the sign on the left of the number in Arabic, Hebrew and Urdu.
+  const signed = c => (c > 0 ? "\u200e+" : c < 0 ? "\u200e−" : "") + num(Math.abs(c));
   /* value and unit of a frequency */
   const hzParts = hz => hz >= 9999.5 ? [num(hz / 1000, 1), texts["unit.khz"]] : hz >= 1000 ? [num(hz / 1000, 2), texts["unit.khz"]] : [num(hz, hz < 100 ? 1 : 0), texts["unit.hz"]];
   const hzText = hz => hzParts(hz).join("\u00a0");

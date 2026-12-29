@@ -97,6 +97,10 @@ def demo_levels(t, count):
 
 # ---- texts ----
 
+# Languages that write 0,4 and not 0.4, the same choice as Intl.NumberFormat makes in the browser.
+COMMA = set("ca cs da de el es fi fr hr hu id it nl no pl pt-BR pt-PT ro ru sk sl sv tr uk vi".split())
+
+
 class Texts:
     def __init__(self, lang, english):
         path = HERE / "texts" / f"{lang}.json"
@@ -174,7 +178,7 @@ class Page:
     def number(self, value, digits=None):
         """A number in the decimal style of the language, for text that is there before the script runs."""
         s = f"{value:.{digits}f}" if digits is not None else f"{value:g}"
-        return s.replace(".", ",") if self.lang not in ("en", "zh-Hans", "zh-Hant", "ja", "ko", "th", "he", "hi", "ar", "ms", "es-MX") else s
+        return s.replace(".", ",") if self.lang in COMMA else s
 
     def hz(self, value):
         t = self.t
@@ -409,7 +413,7 @@ class Page:
     def f_cents(self, value):
         """Forms of the word are "one|few|many" or "one|many" in the texts; site.js picks the exact one."""
         forms, n = self.t.raw("unit.cents").split("|"), int(value)
-        return f'{"\u2212" if n < 0 else ""}{abs(n)}\u00a0{forms[-2] if len(forms) > 2 else forms[-1]}'
+        return f'{"\u200e\u2212" if n < 0 else ""}{abs(n)}\u00a0{forms[-2] if len(forms) > 2 else forms[-1]}'
 
     def f_wave(self):
         line = " ".join(f"{i * 2.5:.1f},{100 - 78 * math.sin(i * 2.5 / 1000 * 2 * math.pi * 5.4):.1f}" for i in range(401))
