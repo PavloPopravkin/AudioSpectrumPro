@@ -137,9 +137,12 @@ struct RoomResultView: View {
     }
 
     private var buttons: some View {
-        ViewThatFits(in: .horizontal) {
-            HStack(spacing: Space.s) { quietButton.fixedSize(); mainButton }
-            VStack(spacing: Space.s) { mainButton; quietButton }
+        VStack(alignment: .leading, spacing: Space.s) {
+            if model.isSaveFailed && room == nil { Notice(text: l10n.room.saveFailed, tone: .bad) }
+            ViewThatFits(in: .horizontal) {
+                HStack(spacing: Space.s) { quietButton.fixedSize(); mainButton }
+                VStack(spacing: Space.s) { mainButton; quietButton }
+            }
         }
         .padding(.horizontal, Space.edge)
         .padding(.vertical, Space.s)

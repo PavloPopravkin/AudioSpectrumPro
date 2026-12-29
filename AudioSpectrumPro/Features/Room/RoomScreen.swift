@@ -40,7 +40,7 @@ struct RoomScreen: View {
         } else {
             switch model.stage {
             case .ready, .measuring:
-                RoomMeasureView()
+                MicrophoneGate { RoomMeasureView() }
             case .result(let measurement):
                 RoomResultView(measurement: measurement, room: nil, compared: $compared)
             case .failed(let reason, let method):

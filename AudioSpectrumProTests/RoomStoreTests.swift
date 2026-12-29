@@ -38,6 +38,23 @@ final class RoomStoreTests: XCTestCase {
         XCTAssertEqual(RoomStore(file: file).rooms.count, 1)
     }
 
+    /// A folder that cannot be written to stands in for a full phone.
+    func testARoomThatCouldNotBeWrittenIsNotInTheList() throws {
+        try FileManager.default.createDirectory(at: file.deletingLastPathComponent(), withIntermediateDirectories: true)
+        let store = RoomStore(file: file.appending(path: "rooms.json"))
+        try Data().write(to: file)
+        XCTAssertFalse(store.add(SavedRoom(name: "Main hall", measurement: measurement)))
+        XCTAssertTrue(store.rooms.isEmpty)
+    }
+
+    func testAVeryLongNameStillMakesATable() throws {
+        for name in [String(repeating: "a", count: 300), String(repeating: "👨‍👩‍👧‍👦", count: 80)] {
+            let url = try XCTUnwrap(RoomTable.file(measurement, name: name))
+            XCTAssertLessThan(url.lastPathComponent.utf8.count, 255)
+            try FileManager.default.removeItem(at: url)
+        }
+    }
+
     func testTheSingleNumberIsTheAverageOf500And1000() throws {
         XCTAssertEqual(try XCTUnwrap(measurement.seconds), 1.1, accuracy: 1e-9)
         XCTAssertTrue(measurement.isReliable)

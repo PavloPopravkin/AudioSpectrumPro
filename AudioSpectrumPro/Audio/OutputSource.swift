@@ -19,6 +19,8 @@ final class OutputSlot: @unchecked Sendable {
     private struct State {
         var current: OutputSource?
         var leaving: OutputSource?
+        /// Came to their end on the audio thread and wait here: memory is given back on another thread.
+        var spent: (OutputSource?, OutputSource?) = (nil, nil)
     }
 
     private let state = OSAllocatedUnfairLock(uncheckedState: State())
@@ -27,21 +29,34 @@ final class OutputSlot: @unchecked Sendable {
 
     deinit { scratch.deallocate() }
 
-    var isActive: Bool { state.withLockUnchecked { $0.current != nil || $0.leaving != nil } }
-
-    func put(_ source: OutputSource?) {
-        state.withLockUnchecked { state in
-            guard state.current !== source else { return }
-            state.current?.finish()
-            if state.current != nil { state.leaving = state.current }
-            state.current = source
+    var isActive: Bool {
+        let (isActive, spent) = state.withLockUnchecked { state in
+            defer { state.spent = (nil, nil) }
+            return (state.current != nil || state.leaving != nil, state.spent)
         }
+        _ = spent
+        return isActive
+    }
+
+    /// What is taken out leaves the lock before it is told to finish and before it is freed: the audio thread waits for this lock.
+    func put(_ source: OutputSource?) {
+        let (old, _) = state.withLockUnchecked { state -> (OutputSource?, OutputSource?) in
+            guard state.current !== source else { return (nil, nil) }
+            let old = state.current, dropped = old == nil ? nil : state.leaving
+            if old != nil { state.leaving = old }
+            state.current = source
+            return (old, dropped)
+        }
+        old?.finish()
     }
 
     /// For an engine that stands still: nobody would play the fade.
     func clear() {
         put(nil)
-        state.withLockUnchecked { $0.leaving = nil }
+        _ = state.withLockUnchecked { state -> OutputSource? in
+            defer { state.leaving = nil }
+            return state.leaving
+        }
     }
 
     /// False = silence.
@@ -55,6 +70,7 @@ final class OutputSlot: @unchecked Sendable {
                 if source.render(left: left, right: right, frames: frames, sampleRate: sampleRate) {
                     audible = true
                 } else {
+                    state.spent.0 = source
                     state.current = nil
                 }
             }
@@ -66,6 +82,7 @@ final class OutputSlot: @unchecked Sendable {
                     for i in 0..<frames { left[i] += l[i]; right[i] += r[i] }
                     audible = true
                 } else {
+                    state.spent.1 = source
                     state.leaving = nil
                 }
             }

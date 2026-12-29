@@ -43,7 +43,7 @@
 "themeStage" = "Stage";
 "themeStageNote" = "Stage is a dim red theme for dark venues: it does not light up your face or tire your eyes.";
 "statistics" = "Send anonymous statistics";
-"statisticsNote" = "Only which screens and functions are used. No sound, no names, no location, no advertising.";
+"statisticsNote" = "Which screens and functions are used, the language, and the kind of device. No sound, no names, no location, no advertising.";
 "rate" = "Rate the app";
 "recommend" = "Recommend to a friend";
 "support" = "Help and contact";

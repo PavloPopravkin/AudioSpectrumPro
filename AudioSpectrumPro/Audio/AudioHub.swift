@@ -7,6 +7,8 @@ import UIKit
 /// What the phone listens with and plays through right now.
 struct AudioRoute: Equatable {
     var input = ""
+    /// Tells two microphones of the same name apart.
+    var inputID = ""
     var output = ""
     var isBuiltInMicrophone = true
     var isBuiltInSpeaker = true
@@ -32,11 +34,15 @@ final class AudioHub: ObservableObject {
     @Published private(set) var phase: Phase = .idle
     @Published private(set) var route = AudioRoute()
     @Published private(set) var isPlaying = false
+    /// Grows with every new start of the microphone. The clock and the number of channels may be others after it.
+    @Published private(set) var capture = 0
 
     /// About 21 seconds at 48 kHz.
     nonisolated let ring = SampleRing(capacity: 1 << 20)
     nonisolated let rate = LiveBox<Double>(48_000)
     nonisolated var sampleRate: Double { rate.value }
+    /// 1, or 2 when a stereo interface is connected.
+    nonisolated let channels = LiveBox<Int>(1)
 
     private var engine = AVAudioEngine()
     private let slot = OutputSlot()
@@ -147,6 +153,7 @@ final class AudioHub: ObservableObject {
                 // A dead audio stack reports 0 Hz; connecting it would raise an exception Swift cannot catch.
                 guard inputFormat.sampleRate > 0, inputFormat.channelCount > 0 else { throw HubError.noInput }
                 rate.value = inputFormat.sampleRate
+                channels.value = min(Int(inputFormat.channelCount), 2)
                 let sink = Self.makeSink(ring: ring)
                 engine.attach(sink)
                 engine.connect(input, to: sink, format: inputFormat)
@@ -156,6 +163,7 @@ final class AudioHub: ObservableObject {
             readRoute()
             if wantsMicrophone {
                 if demo { DemoSignal.shared.start(into: ring, rate: rate.value) }
+                capture += 1
                 phase = .listening
                 if microphone { watchForSilence() }
             } else if phase != .denied {
@@ -186,8 +194,11 @@ final class AudioHub: ObservableObject {
 
     nonisolated private static func makeSink(ring: SampleRing) -> AVAudioSinkNode {
         AVAudioSinkNode { _, frames, list in
-            if let data = list.pointee.mBuffers.mData {
-                ring.write(data.assumingMemoryBound(to: Float.self), count: Int(frames))
+            let buffers = UnsafeMutableAudioBufferListPointer(UnsafeMutablePointer(mutating: list))
+            if let first = buffers.first?.mData {
+                let second = buffers.count > 1 ? buffers[1].mData : nil
+                ring.write(first.assumingMemoryBound(to: Float.self), second: second?.assumingMemoryBound(to: Float.self),
+                           count: Int(frames))
             }
             return noErr
         }
@@ -195,7 +206,9 @@ final class AudioHub: ObservableObject {
 
     nonisolated private static func installTap(on node: AVAudioNode, format: AVAudioFormat, ring: SampleRing) {
         node.installTap(onBus: 0, bufferSize: 1024, format: format) { buffer, _ in
-            if let data = buffer.floatChannelData { ring.write(data[0], count: Int(buffer.frameLength)) }
+            if let data = buffer.floatChannelData {
+                ring.write(data[0], second: buffer.format.channelCount > 1 ? data[1] : nil, count: Int(buffer.frameLength))
+            }
         }
     }
 
@@ -225,7 +238,16 @@ final class AudioHub: ObservableObject {
             hub.scheduleRestart()
         }
         on(AVAudioSession.mediaServicesWereResetNotification) { hub, _ in hub.scheduleRestart() }
-        on(AVAudioSession.routeChangeNotification) { hub, _ in hub.readRoute() }
+        on(AVAudioSession.routeChangeNotification) { hub, note in
+            // Headphones were pulled out: what played in them must not go on through the loudspeaker.
+            let reason = note.userInfo?[AVAudioSessionRouteChangeReasonKey] as? UInt
+            let before = note.userInfo?[AVAudioSessionRouteChangePreviousRouteKey] as? AVAudioSessionRouteDescription
+            if reason == AVAudioSession.RouteChangeReason.oldDeviceUnavailable.rawValue,
+               before?.outputs.contains(where: { $0.portType != .builtInSpeaker }) == true {
+                hub.slot.clear()
+            }
+            hub.readRoute()
+        }
         on(AVAudioSession.interruptionNotification) { hub, note in
             guard let raw = note.userInfo?[AVAudioSessionInterruptionTypeKey] as? UInt else { return }
             if raw == AVAudioSession.InterruptionType.began.rawValue {
@@ -252,6 +274,7 @@ final class AudioHub: ObservableObject {
         let input = current.inputs.first, output = current.outputs.first
         let wireless: [AVAudioSession.Port] = [.bluetoothA2DP, .bluetoothHFP, .bluetoothLE, .airPlay, .carAudio]
         let new = AudioRoute(input: input?.portName ?? "",
+                             inputID: input?.uid ?? "",
                              output: output?.portName ?? "",
                              isBuiltInMicrophone: input.map { $0.portType == .builtInMic } ?? true,
                              isBuiltInSpeaker: output.map { $0.portType == .builtInSpeaker } ?? true,

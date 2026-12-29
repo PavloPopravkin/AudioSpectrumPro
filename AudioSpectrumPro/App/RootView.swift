@@ -9,6 +9,7 @@ struct RootView: View {
     @Environment(\.colorScheme) private var systemScheme
     @Environment(\.scenePhase) private var scenePhase
     @AppStorage("last_section") private var section: AppSection = .spectrum
+    @AppStorage("levels_mode") private var levelsMode: LevelsMode = .level
     @State private var hasListened = false
 
     private var palette: Palette { .resolve(settings.theme, systemScheme) }
@@ -27,29 +28,51 @@ struct RootView: View {
         .environment(\.locale, Locale(identifier: settings.l10n.code))
         .environment(\.layoutDirection, settings.l10n.layoutDirection)
         .preferredColorScheme(settings.theme.colorScheme)
-        .onChange(of: section) { listen(in: $0); Analytics.shared.screen($0.route) }
+        .onChange(of: section) { listen(in: $0, levelsMode); Analytics.shared.screen($0.route) }
+        .onChange(of: levelsMode) { listen(in: section, $0) }
+        .task(id: Self.needsMicrophone(section, levelsMode)) { await restMicrophone() }
         .onChange(of: scenePhase) { phase in
             switch phase {
-            case .active: listen(in: section)
+            case .active: listen(in: section, levelsMode)
             case .background: hub.stopListening()
             default: break
             }
         }
         .onChange(of: hub.phase) { phase in
-            UIApplication.shared.isIdleTimerDisabled = phase == .listening
+            keepAwake()
             if phase == .denied { Analytics.shared.event("microphone_denied") }
             if phase == .listening && !hasListened {
                 hasListened = true
                 Analytics.shared.event("analysis_start", ["mode": section.rawValue])
             }
         }
+        .onChange(of: hub.isPlaying) { _ in keepAwake() }
         .task { Analytics.shared.screen(section.route); await DemoSignal.turnIfAsked() }
     }
 
+    /// A phone that locks itself stops listening and falls silent.
+    private func keepAwake() { UIApplication.shared.isIdleTimerDisabled = hub.phase == .listening || hub.isPlaying }
+
     /// A tab starts measuring by itself once the microphone is allowed: half of all visits are shorter than a minute.
-    private func listen(in section: AppSection) {
-        guard section.needsMicrophone, !AudioHub.isPermissionUndetermined, DemoSignal.state != "welcome" else { return }
+    private func listen(in section: AppSection, _ mode: LevelsMode) {
+        guard Self.needsMicrophone(section, mode), !AudioHub.isPermissionUndetermined, DemoSignal.state != "welcome" else { return }
         Task { await hub.startListening() }
+    }
+
+    /// Neither the generator nor the loudness of a file listens: opening them must not ask for the microphone.
+    private static func needsMicrophone(_ section: AppSection, _ mode: LevelsMode) -> Bool {
+        section != .generator && !(section == .levels && mode == .file)
+    }
+
+    /// Lets go of the microphone where nothing uses it. Not at once, so that a short look into another tab does not restart
+    /// the engine, and not while something plays, because that would cut the sound.
+    private func restMicrophone() async {
+        guard !Self.needsMicrophone(section, levelsMode) else { return }
+        repeat {
+            try? await Task.sleep(nanoseconds: 5_000_000_000)
+            if Task.isCancelled { return }
+        } while hub.isPlaying
+        hub.stopListening()
     }
 }
 
@@ -86,7 +109,7 @@ private struct SectionHost: View {
         switch section {
         case .spectrum:  MicrophoneGate { SpectrumScreen() }
         case .levels:    LevelsScreen()      // has a part that works without the microphone
-        case .room:      MicrophoneGate { RoomScreen() }
+        case .room:      RoomScreen()        // saved rooms can be read without it
         case .tuner:     MicrophoneGate { TunerScreen() }
         case .generator: GeneratorScreen()
         }

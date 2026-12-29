@@ -35,8 +35,8 @@ struct SettingsView: View {
                 Section {
                     Link(l10n.app.rate, destination: Self.review)
                     ShareLink(item: Self.site) { Text(l10n.app.recommend) }
-                    Link(l10n.app.support, destination: Self.site.appendingPathComponent("support/"))
-                    Link(l10n.app.privacyPolicy, destination: Self.site.appendingPathComponent("privacy/"))
+                    Link(l10n.app.support, destination: Self.site.appendingPathComponent("support"))
+                    Link(l10n.app.privacyPolicy, destination: Self.site.appendingPathComponent("privacy"))
                 } footer: {
                     Text(verbatim: "Audio Spectrum Pro \(Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "")")
                 }

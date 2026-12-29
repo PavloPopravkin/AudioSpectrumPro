@@ -29,6 +29,17 @@ final class AudioCoreTests: XCTestCase {
         XCTAssertEqual(position, ring.end)
     }
 
+    func testRingKeepsTheSecondChannelBesideTheFirst() {
+        let ring = SampleRing(capacity: 1 << 4)
+        var position = ring.end
+        var left: [Float] = [], right: [Float] = []
+        let ten = (0..<10).map(Float.init), minus = ten.map { -$0 }
+        for _ in 0..<2 { ring.write(ten, second: minus, count: 10) }
+        XCTAssertEqual(ring.read(from: &position, into: &left, second: &right), 4)
+        XCTAssertEqual(left, Array((ten + ten).suffix(16)))
+        XCTAssertEqual(right, left.map { -$0 })
+    }
+
     func testPitchNamesAndOctaves() throws {
         let lowE = try XCTUnwrap(Pitch(frequency: 82.41))
         XCTAssertEqual(lowE.label, "E2")

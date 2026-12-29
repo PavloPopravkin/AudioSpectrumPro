@@ -79,6 +79,7 @@
 
 "save" = "Save";
 "saveTitle" = "Name this room";
+"saveFailed" = "The room was not saved. The phone may be full: free some space and try again.";
 "roomName" = "Room name";
 /* Suggested name of a saved room, %d is a running number. */
 "suggestedName" = "Room %d";

@@ -17,7 +17,9 @@ enum RoomTable {
     }
 
     static func file(_ measurement: RoomMeasurement, name: String) -> URL? {
-        let safe = name.components(separatedBy: CharacterSet(charactersIn: "/\\:?%*|\"<>").union(.newlines)).joined(separator: "-")
+        var safe = name.components(separatedBy: CharacterSet(charactersIn: "/\\:?%*|\"<>").union(.newlines)).joined(separator: "-")
+        // A file name may take 255 bytes; one emoji alone can take 25.
+        while safe.utf8.count > 200 { safe.removeLast() }
         let url = URL.temporaryDirectory.appending(path: "RT60 \(safe).csv")
         do { try Data(csv(measurement).utf8).write(to: url, options: .atomic) } catch { return nil }
         return url

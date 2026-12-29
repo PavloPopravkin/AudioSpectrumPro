@@ -28,6 +28,8 @@ final class RoomModel: ObservableObject {
     @Published private(set) var isLoud = false
     /// A saved room that is being looked at; what was measured last waits underneath.
     @Published var opened: SavedRoom?
+    /// The last result is still only on the screen.
+    @Published private(set) var isSaveFailed = false
 
     static let enoughVolume = 0.8
     /// Background noise in dBFS above which a phone can hardly measure.
@@ -75,6 +77,7 @@ final class RoomModel: ObservableObject {
         self.method = method
         opened = nil
         interruption = nil
+        isSaveFailed = false
         stage = .measuring
         progress = Progress()
         trace.value = LevelTrace()
@@ -190,7 +193,8 @@ final class RoomModel: ObservableObject {
 
     func save(_ measurement: RoomMeasurement, name: String) {
         let room = SavedRoom(name: name, measurement: measurement)
-        store.add(room)
+        isSaveFailed = !store.add(room)
+        guard !isSaveFailed else { return Haptics.failure() }
         opened = room
         stage = .ready
         Haptics.success()

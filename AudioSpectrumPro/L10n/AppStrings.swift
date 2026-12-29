@@ -69,7 +69,7 @@ struct AppStrings {
     var themeStageNote: String { table["themeStageNote"] }
     /// Send anonymous statistics
     var statistics: String { table["statistics"] }
-    /// Only which screens and functions are used. No sound, no names, no location, no advertising.
+    /// Which screens and functions are used, the language, and the kind of device. No sound, no names, no location, no advertising.
     var statisticsNote: String { table["statisticsNote"] }
     /// Rate the app
     var rate: String { table["rate"] }

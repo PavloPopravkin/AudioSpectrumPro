@@ -28,16 +28,21 @@ final class RoomStore: ObservableObject {
         }
     }
 
-    func add(_ room: SavedRoom) { rooms.insert(room, at: 0); write() }
+    @discardableResult
+    func add(_ room: SavedRoom) -> Bool { keep([room] + rooms) }
 
-    func delete(_ room: SavedRoom) { rooms.removeAll { $0.id == room.id }; write() }
+    @discardableResult
+    func delete(_ room: SavedRoom) -> Bool { keep(rooms.filter { $0.id != room.id }) }
 
-    private func write() {
+    /// The list shows only what is really on the disk. False when the phone is full.
+    private func keep(_ new: [SavedRoom]) -> Bool {
         do {
             try FileManager.default.createDirectory(at: file.deletingLastPathComponent(), withIntermediateDirectories: true)
-            try JSONEncoder().encode(rooms).write(to: file, options: .atomic)
+            try JSONEncoder().encode(new).write(to: file, options: .atomic)
         } catch {
-            assertionFailure("rooms.json: \(error)")
+            return false
         }
+        rooms = new
+        return true
     }
 }

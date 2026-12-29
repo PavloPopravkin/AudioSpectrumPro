@@ -105,6 +105,8 @@ struct RoomStrings {
     var save: String { table["save"] }
     /// Name this room
     var saveTitle: String { table["saveTitle"] }
+    /// The room was not saved. The phone may be full: free some space and try again.
+    var saveFailed: String { table["saveFailed"] }
     /// Room name
     var roomName: String { table["roomName"] }
     /// Room %d

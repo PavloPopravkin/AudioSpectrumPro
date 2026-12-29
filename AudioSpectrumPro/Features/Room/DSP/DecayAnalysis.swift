@@ -44,8 +44,8 @@ enum DecayAnalysis {
     /// Up to this bend a decay counts as straight; above `crooked` it gives no number at all.
     static let straight = 10.0
     private static let crooked = 50.0
-    /// Resolution of the integrated decay.
-    private static let step = 0.001
+    /// Resolution of the integrated decay: about a millisecond, in whole samples.
+    private static func block(at rate: Double) -> Int { max(1, Int(0.001 * rate)) }
 
     /// `signal` begins with the decay and ends well inside the noise.
     static func measure(_ signal: [Double], hz: Double, rate: Double) -> BandDecay {
@@ -58,7 +58,7 @@ enum DecayAnalysis {
         guard range >= rangeT10 else { result.flaw = .tooQuiet; return result }
         guard let end = truncation(of: power, noise: noise, rate: rate) else { result.flaw = .notStraight; return result }
 
-        let decay = integrate(power, until: end, rate: rate)
+        let decay = integrate(power, until: end, rate: rate), step = Double(block(at: rate)) / rate
         result.curve = stride(from: 0, to: decay.count, by: max(1, decay.count / 120)).map { Float((decay[$0] * 10).rounded() / 10) }
         result.step = Double(max(1, decay.count / 120)) * step
 
@@ -83,7 +83,7 @@ enum DecayAnalysis {
         var time = line.time(at: 10 * log10(noise))
         for _ in 0..<6 {
             // Five blocks for every 10 dB of decay.
-            let block = min(max(Int(2 / -line.slope * rate), Int(step * rate)), power.count / 20)
+            let block = min(max(Int(2 / -line.slope * rate), block(at: rate)), power.count / 20)
             let start = min(max(Int((time - 10 / line.slope) * rate), 0), tail)
             noise = vDSP.mean(power[start...])
             guard noise > 0, let next = lateLine(power, block: block, noise: noise, above: 30, rate: rate) else { break }
@@ -111,7 +111,7 @@ enum DecayAnalysis {
     /// Energy still to come at every moment, in dB of the energy at the start. The noise is taken out, and what lies
     /// behind the end is replaced by the rest of an even decay.
     private static func integrate(_ power: [Double], until end: End, rate: Double) -> [Double] {
-        let block = max(1, Int(step * rate))
+        let block = block(at: rate)
         let count = max(1, min(Int(end.time * rate), power.count) / block)
         var rest = end.noise * rate * 10 / (log(10) * -end.slope)
         var energy = [Double](repeating: 0, count: count)

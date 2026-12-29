@@ -29,9 +29,6 @@ enum AppSection: String, CaseIterable, Identifiable {
         }
     }
 
-    /// The generator works without a microphone, so opening it must not ask for one.
-    var needsMicrophone: Bool { self != .generator }
-
     /// Route names in the usage statistics, the same as in version 1 so that the two can be compared.
     var route: String {
         switch self {
