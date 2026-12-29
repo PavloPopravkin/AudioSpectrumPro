@@ -40,7 +40,7 @@ struct StringButtons: View {
             .frame(maxWidth: .infinity, minHeight: 64)
             .overlay(alignment: .topTrailing) {
                 if isLocked || isTuned {
-                    Image(systemName: isLocked ? "lock.fill" : "checkmark.circle.fill")
+                    Image(systemName: isLocked ? "lock.fill" : "checkmark")
                         .font(.footnote.weight(.bold))
                         .foregroundStyle(isLit ? palette.onAccent : isLocked ? palette.accent : palette.good)
                         .padding(Space.s)
@@ -48,7 +48,7 @@ struct StringButtons: View {
             }
             .foregroundStyle(isLit ? palette.onAccent : palette.ink)
             .background(isLit ? palette.hue(Pitch.frequency(midi: note, a4: settings.a4)) : palette.raised,
-                        in: RoundedRectangle(cornerRadius: Space.corner, style: .continuous))
+                        in: .block)
             .animation(.easeOut(duration: 0.18), value: isLit)
         }
         .buttonStyle(.plain)
@@ -116,7 +116,7 @@ struct NoteKeyboard: View {
         let isLocked = model.locked == note
         let color = isLit ? palette.hue(Pitch.frequency(midi: note, a4: settings.a4)) : isBlack ? palette.background : palette.raised
         return Button { model.tap(note) } label: {
-            RoundedRectangle(cornerRadius: isBlack ? 7 : 10, style: .continuous)
+            RoundedRectangle(cornerRadius: Space.corner)
                 .fill(color)
                 .overlay(alignment: .bottom) {
                     VStack(spacing: Space.xs) {

@@ -95,7 +95,7 @@ struct SpectrumReadout: View {
             Button { model.cursor = nil } label: {
                 Image(systemName: "xmark").font(.footnote.weight(.semibold)).foregroundStyle(palette.secondary)
                     .frame(width: 32, height: 32)
-                    .background(palette.raised, in: Circle())
+                    .background(palette.raised, in: .block)
                     .frame(width: 44, height: 44)
                     .contentShape(Rectangle())
             }

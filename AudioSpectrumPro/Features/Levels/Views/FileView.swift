@@ -56,11 +56,13 @@ private struct FileProgress: View {
     var body: some View {
         VStack(spacing: Space.l) {
             Readout(value: l10n.fmt.percent(progress), size: 96)
-            ProgressView(value: progress) {
+            VStack(alignment: .leading, spacing: Space.s) {
                 Text(name).font(.body).foregroundStyle(palette.secondary).lineLimit(2).truncationMode(.middle)
+                Rectangle().fill(palette.raised)
+                    .overlay { Rectangle().fill(palette.accent).scaleEffect(x: progress, anchor: .leading) }
+                    .frame(height: 6)
+                    .animation(.linear(duration: 0.15), value: progress)
             }
-            .tint(palette.accent)
-            .animation(.linear(duration: 0.15), value: progress)
             Button(l10n.app.cancel, action: cancel).buttonStyle(.quiet)
         }
         .frame(maxWidth: 420)

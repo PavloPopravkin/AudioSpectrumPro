@@ -116,16 +116,8 @@ private struct LevelControls: View {
     }
 
     @ViewBuilder private var switches: some View {
-        Picker(l10n.levels.frequencyWeighting, selection: $weighting) {
-            ForEach(Weighting.allCases) { Text(verbatim: $0.rawValue).tag($0) }
-        }
-        .pickerStyle(.segmented)
-        .frame(minWidth: 120)
-        Picker(l10n.levels.timeWeighting, selection: $speed) {
-            ForEach(TimeWeighting.allCases) { Text(l10n.name($0)).tag($0) }
-        }
-        .pickerStyle(.segmented)
-        .frame(minWidth: 130)
+        Segments(l10n.levels.frequencyWeighting, selection: $weighting, choices: Weighting.allCases) { $0.rawValue }.frame(minWidth: 120)
+        Segments(l10n.levels.timeWeighting, selection: $speed, choices: TimeWeighting.allCases) { l10n.name($0) }.frame(minWidth: 130)
     }
 
     private var restart: some View {

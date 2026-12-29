@@ -24,6 +24,7 @@ struct SavedRoomsList: View {
                 }
                 .onDelete { places in places.map { store.rooms[$0] }.forEach(model.delete) }
             }
+            .listStyle(.plain)
             .scrollContentBackground(.hidden)
         }
     }

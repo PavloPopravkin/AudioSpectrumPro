@@ -83,9 +83,9 @@ private struct AdviceChip: View {
     var body: some View {
         Button { action(advice.hz) } label: {
             HStack(spacing: 6) {
-                Circle().fill(palette.hue(advice.hz)).frame(width: 9, height: 9)
+                Rectangle().fill(palette.hue(advice.hz)).frame(width: 9, height: 9)
                 Text(l10n.fmt.hz(advice.hz)).monospacedDigit()
-                Text(advice.region.name(l10n)).foregroundStyle(palette.secondary)
+                Text(advice.region.name(l10n)).foregroundStyle(isChosen ? palette.onAccent.opacity(0.75) : palette.secondary)
             }
         }
         .buttonStyle(.quiet(isOn: isChosen))
@@ -159,9 +159,8 @@ struct AdviceSheet: View {
                 .frame(maxWidth: .infinity)
             }
             .background(palette.background)
-            .navigationTitle(l10n.spectrum.advice)
-            .navigationBarTitleDisplayMode(.inline)
-            .toolbar { ToolbarItem(placement: .confirmationAction) { Button(l10n.app.done) { model.isAdviceOpen = false } } }
+            .screenTitle(l10n.spectrum.advice)
+            .toolbar { DoneItem(title: l10n.app.done) { model.isAdviceOpen = false } }
         }
         .presentationDetents([.medium, .large])
     }
@@ -185,7 +184,7 @@ struct PeakTable: View {
             let peak = peaks[index]
             Button { choose?(peak.hz) } label: {
                 HStack(spacing: Space.s) {
-                    Circle().fill(palette.hue(peak.hz)).frame(width: 9, height: 9)
+                    Rectangle().fill(palette.hue(peak.hz)).frame(width: 9, height: 9)
                     Text(l10n.fmt.hz(peak.hz)).fontWeight(.semibold).foregroundStyle(palette.ink)
                     Text(verbatim: Pitch(frequency: peak.hz, a4: settings.a4)?.label ?? "").foregroundStyle(palette.secondary)
                     Spacer(minLength: 0)

@@ -289,8 +289,7 @@ final class QuietButtonTests: XCTestCase {
     /// WCAG 2: 4.5:1 for text.
     func testASwitchedOnButtonIsReadableInEveryTheme() {
         for (name, palette) in [("light", Palette.light), ("dark", .dark), ("stage", .stage)] {
-            let fill = zip(channels(palette.accent), channels(palette.raised)).map { $0 * QuietButtonStyle.veil + $1 * (1 - QuietButtonStyle.veil) }
-            let a = luminance(channels(palette.ink)), b = luminance(fill)
+            let a = luminance(channels(palette.onAccent)), b = luminance(channels(palette.accent))
             XCTAssertGreaterThanOrEqual((max(a, b) + 0.05) / (min(a, b) + 0.05), 4.5, name)
         }
     }

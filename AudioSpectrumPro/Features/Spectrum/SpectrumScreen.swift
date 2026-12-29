@@ -29,16 +29,20 @@ struct SpectrumScreen: View {
             }
         }
         .toolbar { toolbar }
-        .toolbar(isFullScreen ? .hidden : .automatic, for: .navigationBar, .tabBar)
+        .toolbar(isFullScreen ? .hidden : .automatic, for: .navigationBar)
         .whileListening(start: model.start, stop: model.stop)
         .sheet(isPresented: $model.isAdviceOpen) { AdviceSheet(model: model).inSheet() }
     }
 
     // MARK: - Layouts
 
+    private var modes: some View {
+        Segments(l10n.spectrum.mode, selection: $model.mode, choices: SpectrumMode.allCases) { $0.title(l10n) }
+    }
+
     private func tall(chartHeight: CGFloat?) -> some View {
         VStack(spacing: Space.m) {
-            SpectrumModePicker(model: model).pickerStyle(.segmented).padding(.horizontal, Space.edge)
+            modes.padding(.horizontal, Space.edge)
             SpectrumReadout(model: model, readings: model.readings).padding(.horizontal, Space.edge)
             SpectrumChart(model: model, readings: model.readings).frame(height: chartHeight)
             AdviceStrip(model: model, readings: model.readings)
@@ -51,7 +55,7 @@ struct SpectrumScreen: View {
         HStack(spacing: 0) {
             VStack(spacing: Space.m) {
                 HStack(spacing: Space.l) {
-                    SpectrumModePicker(model: model).pickerStyle(.segmented).frame(maxWidth: 420)
+                    modes.frame(maxWidth: 420)
                     Spacer(minLength: 0)
                 }
                 .padding(.horizontal, Space.edge)
@@ -101,6 +105,7 @@ struct SpectrumScreen: View {
             ])
             ShareButton(title: model.mode.title(l10n), screen: "spectrum", extras: { [peakText] }) { picture }
         }
+        .flat()
     }
 
     private var picture: some View {

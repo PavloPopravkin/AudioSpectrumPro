@@ -62,9 +62,8 @@ struct RoomScreen: View {
         NavigationStack {
             SavedRoomsList { model.opened = $0; isListOpen = false }
                 .background(palette.background)
-                .navigationTitle(l10n.room.savedRooms)
-                .navigationBarTitleDisplayMode(.inline)
-                .toolbar { ToolbarItem(placement: .confirmationAction) { Button(l10n.app.done) { isListOpen = false } } }
+                .screenTitle(l10n.room.savedRooms)
+                .toolbar { DoneItem(title: l10n.app.done) { isListOpen = false } }
         }
         .environmentObject(model.store)
         .presentationDetents([.medium, .large])
@@ -99,6 +98,7 @@ struct RoomScreen: View {
                 ("info.circle", l10n.room.helpLimitsTitle, l10n.room.helpLimits),
             ])
         }
+        .flat()
     }
 
     private func table(_ measurement: RoomMeasurement) -> URL? {

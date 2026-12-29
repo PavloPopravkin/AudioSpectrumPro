@@ -44,10 +44,9 @@ struct CalibrationSheet: View {
             }
             .scrollDismissesKeyboard(.interactively)
             .background(palette.background)
-            .navigationTitle(l10n.levels.calibrateTitle)
-            .navigationBarTitleDisplayMode(.inline)
+            .screenTitle(l10n.levels.calibrateTitle)
             .toolbar {
-                ToolbarItem(placement: .cancellationAction) { Button(l10n.app.cancel) { dismiss() } }
+                ToolbarItem(placement: .navigationBarLeading) { Button(l10n.app.cancel) { dismiss() } }.flat()
                 ToolbarItemGroup(placement: .keyboard) { Spacer(); Button(l10n.app.done) { isTyping = false } }
             }
         }
@@ -89,8 +88,8 @@ struct CalibrationSheet: View {
                     .foregroundStyle(palette.ink)
                     .padding(.horizontal, Space.m)
                     .frame(minHeight: 56)
-                    .background(palette.raised, in: RoundedRectangle(cornerRadius: Space.m, style: .continuous))
-                Stepper(l10n.levels.meterShows, onIncrement: { step(by: 0.1) }, onDecrement: { step(by: -0.1) }).labelsHidden()
+                    .background(palette.raised, in: .block)
+                StepButtons(title: l10n.levels.meterShows, spoken: typed) { step(by: 0.1 * $0) }
             }
         }
     }

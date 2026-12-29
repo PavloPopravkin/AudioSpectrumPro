@@ -72,7 +72,7 @@ struct TunerDial: View {
                 path.addLine(to: point(Double(mark), radius - Self.thickness - (isLong ? 20 : 13)))
             }
             context.stroke(line, with: .color(isLong ? palette.secondary : palette.tertiary),
-                           style: StrokeStyle(lineWidth: isLong ? 2.5 : 1.5, lineCap: .round))
+                           style: StrokeStyle(lineWidth: isLong ? 2.5 : 1.5))
         }
         for mark in [-50, 50] {
             let label = Text(l10n.fmt.signed(Double(mark), digits: 0)).font(.system(size: 13).monospacedDigit()).foregroundColor(palette.tertiary)

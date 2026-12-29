@@ -96,10 +96,7 @@ struct RoomResultView: View {
         if let band = bands.first(where: { $0.hz == decayHz }) ?? bands.first {
             DisclosureGroup(isExpanded: $isDecayOpen) {
                 VStack(alignment: .leading, spacing: Space.m) {
-                    Picker(l10n.room.decay, selection: $decayHz) {
-                        ForEach(bands) { Text(l10n.fmt.axis($0.hz)).tag($0.hz) }
-                    }
-                    .pickerStyle(.segmented)
+                    Segments(l10n.room.decay, selection: $decayHz, choices: bands.map(\.hz)) { l10n.fmt.axis($0) }
                     .instrument()
                     DecayChart(band: band).frame(height: 200)
                     HStack(alignment: .top, spacing: Space.m) {
@@ -265,7 +262,7 @@ struct ComparisonLegend: View {
 
     private func row(_ name: String, isOther: Bool) -> some View {
         HStack(spacing: Space.s) {
-            RoundedRectangle(cornerRadius: 3).fill(palette.ink.opacity(isOther ? 0.4 : 1)).frame(width: 12, height: 12)
+            Rectangle().fill(palette.ink.opacity(isOther ? 0.4 : 1)).frame(width: 12, height: 12)
             Text(name).foregroundStyle(isOther ? palette.secondary : palette.ink)
         }
     }

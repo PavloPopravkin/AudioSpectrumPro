@@ -36,8 +36,8 @@ struct LevelsScreen: View {
             }
         }
         .toolbar {
-            if height == .compact { ToolbarItem(placement: .principal) { modePicker.frame(width: 360) } }
-            ToolbarItem(placement: .navigationBarTrailing) { HelpButton(title: l10n.levels.helpTitle, topics: topics) }
+            if height == .compact { ToolbarItem(placement: .principal) { modePicker.frame(width: 360) }.flat() }
+            ToolbarItem(placement: .navigationBarTrailing) { HelpButton(title: l10n.levels.helpTitle, topics: topics) }.flat()
         }
         .onChange(of: mode) { Analytics.shared.event("levels_mode", ["mode": $0.rawValue]) }
         .onAppear {
@@ -47,10 +47,7 @@ struct LevelsScreen: View {
     }
 
     private var modePicker: some View {
-        Picker(l10n.app.tabLevels, selection: $mode) {
-            ForEach(LevelsMode.allCases) { Text($0.title(l10n)).tag($0) }
-        }
-        .pickerStyle(.segmented)
+        Segments(l10n.app.tabLevels, selection: $mode, choices: LevelsMode.allCases) { $0.title(l10n) }
     }
 
     private var topics: [(symbol: String, title: String, text: String)] {
