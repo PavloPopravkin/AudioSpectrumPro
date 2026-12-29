@@ -9,10 +9,10 @@ final class GeneratorSourceTests: XCTestCase {
     private let rate = 48_000.0
     private typealias Stereo = (left: [Float], right: [Float])
 
-    private func play(_ source: SignalSource, seconds: Double, onBlock: (Int) -> Void = { _ in }) -> Stereo {
+    private func play(_ source: SignalSource, seconds: Double, rate: Double = 48_000, onBlock: (Int) -> Void = { _ in }) -> Stereo {
         var left = [Float](repeating: 0, count: 480), right = left
         var all: Stereo = ([], [])
-        for block in 0..<Int(seconds * 100) {
+        for block in 0..<Int(seconds * rate / 480) {
             onBlock(block)
             guard source.render(left: &left, right: &right, frames: 480, sampleRate: rate) else { break }
             all.left += left
@@ -162,6 +162,57 @@ final class GeneratorSourceTests: XCTestCase {
         for hz in stride(from: 500.0, to: 20_000, by: 500) where hz.truncatingRemainder(dividingBy: 2_500) != 0 {
             XCTAssertLessThan(level(at: hz), -90, "\(hz) Hz")
         }
+    }
+
+    /// The power of `part` around one frequency, in dB of a full-scale sine.
+    private func level(at hz: Double, in part: ArraySlice<Float>, rate: Double) -> Double {
+        var re = 0.0, im = 0.0
+        for (i, x) in part.enumerated() {
+            let window = 0.5 - 0.5 * cos(2 * .pi * Double(i) / Double(part.count))
+            re += Double(x) * window * cos(2 * .pi * hz * Double(i) / rate)
+            im += Double(x) * window * sin(2 * .pi * hz * Double(i) / rate)
+        }
+        return 20 * log10(max(hypot(re, im) / Double(part.count) * 4, 1e-9))
+    }
+
+    /// At 32 kHz nothing above 14 720 Hz may be played: 20 kHz would sound as 12 kHz.
+    func testASlowOutputPlaysNoWrongTones() {
+        for shape in WaveShape.allCases {
+            let high = play(SignalSource(core: ToneCore(shape: shape), settings: .init(frequency: 20_000)), seconds: 0.5, rate: 32_000).left
+            XCTAssertEqual(high.map(abs).max(), 0, "\(shape)")
+        }
+        let saw = play(SignalSource(core: ToneCore(shape: .saw), settings: .init(frequency: 2_500, level: -20)), seconds: 1.5, rate: 32_000).left.suffix(32_000)
+        XCTAssertEqual(level(at: 2_500, in: saw, rate: 32_000), -22, accuracy: 0.5)
+        for hz in stride(from: 500.0, to: 16_000, by: 500) where hz.truncatingRemainder(dividingBy: 2_500) != 0 {
+            XCTAssertLessThan(level(at: hz, in: saw, rate: 32_000), -90, "\(hz) Hz")
+        }
+        // 20 kHz still plays where it fits.
+        for rate in [44_100.0, 48_000] {
+            let sound = play(SignalSource(core: ToneCore(shape: .sine), settings: .init(frequency: 20_000, level: -20)), seconds: 0.5, rate: rate).left
+            XCTAssertEqual(level(sound.suffix(9_600)), -20, accuracy: 0.05)
+        }
+    }
+
+    func testAGlideOutOfTheBandFadesAndComesBack() {
+        let source = SignalSource(core: ToneCore(shape: .sine), settings: .init(frequency: 1_000, level: -20))
+        let sound = play(source, seconds: 3, rate: 32_000) { block in
+            if block == 66 { source.set(.init(frequency: 20_000, level: -20)) }
+            if block == 133 { source.set(.init(frequency: 1_000, level: -20)) }
+        }.left
+        XCTAssertEqual(sound[60_000..<63_000].map(abs).max(), 0)
+        XCTAssertEqual(level(sound.suffix(9_600)), -20, accuracy: 0.05)
+        // A click is a jump between two samples that no tone below the top of the band makes.
+        let bend = zip(sound, zip(sound.dropFirst(), sound.dropFirst(2))).map { abs($0 - 2 * $1.0 + $1.1) }.max() ?? 1
+        XCTAssertLessThan(Double(bend), 0.1 * 4 * pow(sin(.pi * 0.46), 2) * 1.05)
+    }
+
+    func testASweepEndsWhereASlowOutputEnds() {
+        let place = LiveBox(0.0)
+        let sweep = SweepCore(from: 20, to: 20_000, duration: 4, repeats: false, current: place)
+        let sound = play(SignalSource(core: sweep, settings: .init()), seconds: 10, rate: 32_000).left
+        XCTAssertEqual(place.value, 14_720, accuracy: 0.1)
+        XCTAssertEqual(Double(sound.count) / 32_000, 4 * log(736) / log(1_000), accuracy: 0.03)
+        XCTAssertEqual(Double(sound.last ?? 1), 0, accuracy: 1e-3)
     }
 
     func testSweepRunsFromTheFirstToTheLastFrequencyAndEnds() {

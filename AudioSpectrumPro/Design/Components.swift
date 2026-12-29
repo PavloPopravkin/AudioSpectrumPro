@@ -100,22 +100,25 @@ struct PrimaryButtonStyle: ButtonStyle {
     }
 }
 
-/// Everything else that can be pressed: neutral fill, accent text while it is switched on.
+/// Everything else that can be pressed: neutral fill, with a veil of the accent while it is switched on.
 struct QuietButtonStyle: ButtonStyle {
     @Environment(\.palette) private var palette
     @Environment(\.accessibilityDifferentiateWithoutColor) private var needsMark
     var isOn = false
     /// A check mark for a choice that nothing else on the button tells.
     var isMarked = false
+    /// Accent text on `raised` has only 4:1 in the light theme. Ink on this much accent keeps 4.5:1 in all three.
+    static let veil = 0.16
 
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
             .font(.subheadline.weight(.medium))
-            .foregroundStyle(isOn ? palette.accent : palette.ink)
+            .foregroundStyle(palette.ink)
             .lineLimit(1)
             .minimumScaleFactor(0.75)
             .padding(.horizontal, 14)
             .frame(minWidth: 44, minHeight: 44)
+            .background(palette.accent.opacity(isOn ? Self.veil : 0), in: Capsule())
             .background(palette.raised, in: Capsule())
             .overlay(alignment: .topTrailing) { if isOn && (isMarked || needsMark) { mark } }
             .opacity(configuration.isPressed ? 0.7 : 1)

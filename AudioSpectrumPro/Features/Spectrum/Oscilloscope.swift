@@ -116,17 +116,30 @@ final class Oscilloscope {
 
 /// Measures the period of a wave by comparing it with itself (normalised square difference, McLeod and Wyvill 2005).
 final class PeriodFinder {
-    static let samples = 4_096
-    private static let lags = 2_048
+    static let samples = lags + window
+    /// A little more than one period of 20 Hz at 48 kHz. The window is as long, or a low wave would not be in it as a whole.
+    private static let lags = 2_560
+    private static let window = 2_560
     /// 1 = every period is the same. Below this there is no steady tone.
     private static let clarity: Float = 0.75
+
+    /// The correlation between two whole lags comes from this many of them on each side, in this many steps.
+    private static let reach = 32
+    private static let steps = 8
+    /// A sinc under a Hann window for every step.
+    private static let weights: [[Float]] = (0..<steps).map { step in
+        (0..<2 * reach).map { index in
+            let x = Double(step) / Double(steps) + Double(reach - 1 - index)
+            return Float((x == 0 ? 1 : sin(.pi * x) / (.pi * x)) * (0.5 + 0.5 * cos(.pi * x / Double(reach))))
+        }
+    }
 
     private var correlation = [Float](repeating: 0, count: PeriodFinder.lags)
 
     /// Reads the newest `samples` of the sound. Nil when it does not repeat.
     func frequency(of sound: [Float], sampleRate: Double) -> Double? {
         guard sound.count >= Self.samples else { return nil }
-        let window = Self.samples - Self.lags
+        let window = Self.window
         return sound.withUnsafeBufferPointer { buffer -> Double? in
             guard let start = buffer.baseAddress.map({ $0 + (buffer.count - Self.samples) }) else { return nil }
             vDSP_conv(start, 1, start, 1, &correlation, 1, vDSP_Length(Self.lags), vDSP_Length(window))
@@ -143,16 +156,59 @@ final class PeriodFinder {
 
     private func bestLag() -> Double? {
         guard var lag = correlation.firstIndex(where: { $0 < 0 }) else { return nil }
-        let from = lag
-        var best: Float = 0
-        for index in from..<Self.lags { best = max(best, correlation[index]) }
+        let best = correlation[lag...].max() ?? 0
         guard best >= Self.clarity else { return nil }
-        // The first top that is nearly as good as the best one: later ones are whole multiples of the period.
-        while lag < Self.lags - 1 {
-            let a = correlation[lag - 1], b = correlation[lag], c = correlation[lag + 1]
-            if b >= 0.92 * best, b > a, b >= c { return Double(lag) + Double(0.5 * (a - c) / (a - 2 * b + c)) }
+        var end = Self.lags - Self.reach - 1
+        var found: (lag: Double, height: Float)?
+        while lag < end {
+            let here = correlation[lag]
+            if here > 0.25 * best, here > correlation[lag - 1], here >= correlation[lag + 1] {
+                let peak = top(near: lag)
+                if peak.height >= 0.92 * best, peak.height > found?.height ?? 0 {
+                    // The first top that is nearly as good as the best one: later ones are whole multiples of the period.
+                    // With noise it can be a ripple on the way up, so a higher one right after it still counts.
+                    if found == nil { end = min(end, Int(1.15 * Double(lag)) + 2) }
+                    found = peak
+                }
+            }
             lag += 1
         }
-        return nil
+        return found.map { middle(ofTopAt: $0.lag) }
+    }
+
+    /// The top between the samples: a period of 20 kHz is 2.2 samples long, and no whole lag comes near its end.
+    private func top(near lag: Int) -> (lag: Double, height: Float) {
+        let first = (lag - 1) * Self.steps
+        let heights = (0...2 * Self.steps).map { value(at: first + $0) }
+        let highest = heights.indices.max { heights[$0] < heights[$1] } ?? Self.steps
+        let index = min(max(highest, 1), heights.count - 2)
+        let a = heights[index - 1], b = heights[index], c = heights[index + 1], bend = a - 2 * b + c
+        let shift = bend < 0 ? 0.5 * (a - c) / bend : 0
+        return ((Double(first + index) + Double(shift)) / Double(Self.steps), b - 0.25 * (a - c) * shift)
+    }
+
+    /// `place` counts steps. The correlation is the same on both sides of 0.
+    private func value(at place: Int) -> Float {
+        let weights = Self.weights[place % Self.steps], first = place / Self.steps - Self.reach + 1
+        var sum: Float = 0
+        for index in weights.indices { sum += weights[index] * correlation[abs(first + index)] }
+        return sum
+    }
+
+    /// Noise moves the highest point of a wide top but hardly the parabola through everything around it.
+    private func middle(ofTopAt lag: Double) -> Double {
+        let centre = Int(lag.rounded()), reach = min(centre / 16, Self.lags - 1 - centre)
+        guard reach >= 2 else { return lag }
+        let mean = Double(reach * (reach + 1)) / 3          // of the squares from -reach to reach
+        var slope = 0.0, squares = 0.0, bend = 0.0, spread = 0.0
+        for offset in -reach...reach {
+            let x = Double(offset), y = Double(correlation[centre + offset]), square = x * x - mean
+            slope += x * y
+            squares += x * x
+            bend += square * y
+            spread += square * square
+        }
+        guard bend < 0 else { return lag }
+        return Double(centre) - 0.5 * (slope / squares) / (bend / spread)
     }
 }

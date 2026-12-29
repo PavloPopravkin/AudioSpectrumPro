@@ -28,13 +28,12 @@ struct SpectrumChart: View {
             .gesture(model.mode == .scope ? nil : drag(width: geometry.size.width))
         }
         .accessibilityElement()
-        .accessibilityLabel(l10n.spectrum.title)
+        .accessibilityLabel(model.mode.title(l10n))
         .accessibilityValue(spoken)
-        .accessibilityAdjustableAction { step in
-            guard model.mode != .scope else { return }
+        .modifier(Adjustable(isOn: model.mode != .scope) { step in
             let hz = model.cursor ?? readings.summary.strongest?.hz ?? 1_000
             model.cursor = ThirdOctave.nominal(ThirdOctave.index(of: hz) + (step == .increment ? 1 : -1))
-        }
+        })
     }
 
     private func content(at date: Date) -> SpectrumPlot.Content {
@@ -86,5 +85,15 @@ struct SpectrumChart: View {
         let hz = l10n.fmt.hz(reading.hz), level = l10n.fmt.db(reading.level, digits: 0)
         let note = Pitch(frequency: reading.hz, a4: settings.a4)?.label ?? ""
         return reading.isCursor ? l10n.spectrum.spokenCursor(hz, note, level) : l10n.spectrum.spokenStrongest(hz, note, level)
+    }
+}
+
+/// The wave of the scope has no cursor, so VoiceOver must not offer to move one.
+private struct Adjustable: ViewModifier {
+    let isOn: Bool
+    let move: (AccessibilityAdjustmentDirection) -> Void
+
+    func body(content: Content) -> some View {
+        if isOn { content.accessibilityAdjustableAction(move) } else { content }
     }
 }

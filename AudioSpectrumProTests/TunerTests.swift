@@ -1,6 +1,7 @@
 //  TunerTests.swift
 //  AudioSpectrumProTests
 
+import SwiftUI
 import XCTest
 @testable import AudioSpectrumPro
 
@@ -62,6 +63,14 @@ final class TunerDetectorTests: XCTestCase {
         let flat = 82.41 * pow(2, -7.0 / 1200)
         let found = PitchDetector(sampleRate: 48_000).detect(string(flat, partials: [0.05, 0.09, 0.06, 0.03])).frequency ?? 1
         XCTAssertEqual(cents(found, 82.41), -7, accuracy: 0.2)
+    }
+
+    /// In drop D and DADGAD the string below still rings when the next D is plucked. Odd partials that weak are not a
+    /// reason to read an octave lower.
+    func testAStringOverItsQuietLowerOctaveKeepsItsNote() {
+        let low = string(73.416, partials: timbres[0].map { $0 * 0.05 }), high = string(146.832, partials: timbres[0])
+        let found = PitchDetector(sampleRate: 48_000).detect(zip(low, high).map { $0 + $1 }).frequency ?? 1
+        XCTAssertEqual(cents(found, 146.832), 0, accuracy: 2)
     }
 
     func testSilenceAndNoiseHaveNoNote() {
@@ -168,6 +177,31 @@ final class TunerLogicTests: XCTestCase {
         XCTAssertEqual(judge.tuned, [])
     }
 
+    func testSilenceIsNotTimeOnTheNote() {
+        for isHeld in [true, false] {
+            var judge = TuningJudge()
+            judge.strings = [45, 50]
+            func at(_ cents: Double, _ time: Double, isHeld: Bool = false) -> Bool {
+                judge.judge(.init(frequency: 110 * pow(2, cents / 1200), isHeld: isHeld), at: time).isInTune
+            }
+            // Nothing is heard: the last note is held, or there is none any more.
+            func silence(_ time: Double) { if isHeld { _ = at(1, time, isHeld: true) } else { judge.startOver() } }
+            _ = at(1, 0)
+            _ = at(1, 0.05)
+            silence(2)
+            XCTAssertFalse(at(1, 4))
+            XCTAssertFalse(at(1, 4.3))
+            XCTAssertEqual(judge.tuned, [])
+            XCTAssertTrue(at(1, 4.4))
+            silence(6)
+            XCTAssertEqual(judge.tuned, [0], "a string that is done stays done")
+            _ = at(20, 7)
+            silence(9)
+            _ = at(20, 11)
+            XCTAssertEqual(judge.tuned, [0], "nor does silence undo it")
+        }
+    }
+
     func testTheNeedleNeverOvershoots() {
         for rate in [30.0, 60, 120] {
             var needle = Needle()
@@ -208,6 +242,15 @@ final class TunerInstrumentTests: XCTestCase {
         XCTAssertEqual(TunerInstrument.allCases.filter { TunerInstrument(rawValue: $0.rawValue) == nil }, [])
     }
 
+    func testStringsAreCountedAsPlayersDo() {
+        for (instrument, note, number) in [(TunerInstrument.guitar, "E2", 6), (.guitar, "E4", 1), (.bass, "E1", 4), (.violin, "E5", 1),
+                                           (.ukulele, "G4", 4), (.ukulele, "A4", 1), (.banjo, "G4", 5), (.banjo, "D4", 1)] {
+            let strings = instrument.tunings[0].strings
+            let index = strings.firstIndex(of: NoteName.midi(note) ?? 0) ?? -1
+            XCTAssertEqual(Tuning.number(at: index, of: strings.count), number, "\(instrument) \(note)")
+        }
+    }
+
     func testNoteNames() {
         XCTAssertEqual(NoteName.midi("B0"), 23)
         XCTAssertEqual(NoteName.midi("F♯4"), 66)
@@ -239,5 +282,26 @@ final class TunerInstrumentTests: XCTestCase {
         XCTAssertLessThanOrEqual(all.map(abs).max() ?? 1, 0.4)
         XCTAssertEqual(all.last ?? 1, 0, accuracy: 0.0001)
         XCTAssertLessThan(abs(all.first ?? 1), 0.0001)
+    }
+}
+
+final class QuietButtonTests: XCTestCase {
+    /// WCAG 2: 4.5:1 for text.
+    func testASwitchedOnButtonIsReadableInEveryTheme() {
+        for (name, palette) in [("light", Palette.light), ("dark", .dark), ("stage", .stage)] {
+            let fill = zip(channels(palette.accent), channels(palette.raised)).map { $0 * QuietButtonStyle.veil + $1 * (1 - QuietButtonStyle.veil) }
+            let a = luminance(channels(palette.ink)), b = luminance(fill)
+            XCTAssertGreaterThanOrEqual((max(a, b) + 0.05) / (min(a, b) + 0.05), 4.5, name)
+        }
+    }
+
+    private func channels(_ color: Color) -> [Double] {
+        var r: CGFloat = 0, g: CGFloat = 0, b: CGFloat = 0, a: CGFloat = 0
+        UIColor(color).getRed(&r, green: &g, blue: &b, alpha: &a)
+        return [r, g, b].map { Double($0) }
+    }
+
+    private func luminance(_ channels: [Double]) -> Double {
+        zip(channels, [0.2126, 0.7152, 0.0722]).reduce(0) { $0 + $1.1 * ($1.0 <= 0.04045 ? $1.0 / 12.92 : pow(($1.0 + 0.055) / 1.055, 2.4)) }
     }
 }

@@ -8,6 +8,7 @@ struct TunerScreen: View {
     @EnvironmentObject private var settings: AppSettings
     @Environment(\.l10n) private var l10n
     @Environment(\.palette) private var palette
+    @Environment(\.dynamicTypeSize) private var typeSize
     @State private var isSetupOpen = DemoSignal.state == "strings"
 
     var body: some View {
@@ -63,8 +64,11 @@ struct TunerScreen: View {
         Button { isSetupOpen = true } label: {
             HStack(spacing: Space.s) {
                 Text(setupTitle)
+                    .lineLimit(typeSize.isAccessibilitySize ? nil : 1)
+                    .multilineTextAlignment(.center)
                 Image(systemName: "chevron.down").font(.footnote.weight(.semibold)).foregroundStyle(palette.accent)
             }
+            .padding(.horizontal, typeSize.isAccessibilitySize ? Space.l : 0)       // two lines reach into the round corners
         }
         .buttonStyle(.quiet)
         .accessibilityHint(l10n.tuner.setup)

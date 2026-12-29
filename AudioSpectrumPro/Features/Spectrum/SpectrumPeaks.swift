@@ -19,15 +19,16 @@ enum PeakFinder {
     static let limit = 5
     /// Two peaks closer than a sixth of an octave are one for the eye.
     static let distance = 1.0 / 6
+    /// The axis with a hair to spare: the measured top of a tone of exactly 20 Hz lies at 19.96.
+    private static let range = FrequencyScale.low * 0.995...FrequencyScale.high * 1.005
 
     /// Strongest first.
     static func find(in line: SpectrumLine, excess: Float = excess, quietest: Float = -100) -> [SpectrumPeak] {
         let around = means(of: line.values)
         var found: [SpectrumPeak] = []
         for index in line.points.indices where line.points[index] > quietest && line.isSummit(index) {
-            let hz = line.frequencies[index]
-            guard hz >= FrequencyScale.low, hz <= FrequencyScale.high else { continue }
             let top = line.summit(at: index)
+            guard range.contains(top.hz) else { continue }
             let column = min(max(Int((FrequencyScale.position(top.hz) * Double(around.count - 1)).rounded()), 0), around.count - 1)
             if top.level - around[column] >= excess { found.append(SpectrumPeak(hz: top.hz, level: Double(top.level))) }
         }

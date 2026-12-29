@@ -30,9 +30,10 @@ final class StringTone: OutputSource, @unchecked Sendable {
     func render(left: UnsafeMutablePointer<Float>, right: UnsafeMutablePointer<Float>, frames: Int, sampleRate: Double) -> Bool {
         let isEnding = (isFinishing.withLockIfAvailable { $0 } ?? false) || time > Self.duration
         if isEnding && fade.isClosed { return false }
+        let count = min(partials.count, Int(OutputBand.top(sampleRate) / frequency))
         for i in 0..<frames {
             var sample = 0.0
-            for number in partials.indices {
+            for number in 0..<count {
                 sample += partials[number].level * exp(-partials[number].decay * time) * sin(Double(number + 1) * phase)
             }
             sample *= fade.next(isOpen: !isEnding, sampleRate: sampleRate)
