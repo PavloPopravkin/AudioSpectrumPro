@@ -1,0 +1,21 @@
+<section class="room section" id="room">
+  <div class="container room-grid">
+    <div class="room-side">
+      <div class="head"><%tag%>{{%title%}}</%tag%><p class="lead">{{%lead%}}</p>%extra%</div>
+      <fieldset class="rooms"><legend class="visually-hidden">{{room.choose}}</legend>{{=rooms}}</fieldset>
+      <button type="button" class="button button-main needs-js" id="clap" data-umami-event="demo-clap">{{icon:hands-clapping}}<span>{{room.clap}}</span></button>
+      <p class="note">{{room.typical}}</p>
+    </div>
+    <div class="room-result">
+      <p class="figure-xl num" dir="ltr"><span id="room-value">{{=number_text 2.0}}</span><small>{{unit.s}}</small></p>
+      <p class="room-verdict" id="room-verdict" role="status">{{room.v3}}</p>
+      <div class="room-chart" dir="ltr">
+        <svg id="room-svg" viewBox="0 0 1000 300" preserveAspectRatio="none" role="img" aria-label="{{attr:room.chart}}">{{=decay_curve}}</svg>
+        <div class="axis" id="room-axis" aria-hidden="true"></div>
+      </div>
+      <p class="bands-title">{{room.bands}}</p>
+      <div class="bands num" id="bands" dir="ltr">{{=bands}}</div>
+    </div>
+  </div>
+  <div class="container">%foot%</div>
+</section>

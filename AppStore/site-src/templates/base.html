@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="%lang%" dir="%dir%">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+{{=head}}
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#111214" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f3f4f6" media="(prefers-color-scheme: light)">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css?v=%version%">
+<noscript><style>.needs-js { display: none !important; } .live-chart { margin-top: 1.5rem !important; }</style></noscript>
+<script defer src="/assets/site.js?v=%version%"></script>
+<script defer src="/_a/s.js" data-website-id="%analytics%"></script>
+</head>
+<body class="page-%page%">
+<a class="skip" href="#content">{{nav.skip}}</a>
+<header class="top">
+  <div class="container top-row">
+    <a class="wordmark" href="{{href:home}}">Audio Spectrum Pro</a>
+    <nav class="tabs" aria-label="{{attr:nav.main}}"><ul>{{=nav}}</ul></nav>
+    <a class="quiet-link top-lang" href="#languages">{{icon:globe}}<span class="visually-hidden">{{nav.languages}}: </span><span>{{=language_name}}</span></a>
+    <details class="menu">
+      <summary>{{icon:list}}<span>{{nav.menu}}</span></summary>
+      <ul>{{=nav}}<li><a href="{{href:support}}">{{nav.support}}</a></li><li><a href="#languages">{{nav.languages}}</a></li></ul>
+    </details>
+  </div>
+</header>
+<main id="content">
+%body%
+</main>
+<footer class="foot">
+  <div class="container">
+    <div class="foot-lead">
+      <h2>{{footer.h2}}</h2>
+      <div class="foot-get">{{=store footer}}<p>{{store.facts}}</p></div>
+    </div>
+    <nav class="languages" id="languages" aria-label="{{attr:nav.languages}}"><ul>{{=languages}}</ul></nav>
+    <div class="foot-end">
+      <p>Audio Spectrum Pro, Croscor, 2026</p>
+      <ul><li><a href="{{href:support}}">{{nav.support}}</a></li><li><a href="{{href:privacy}}">{{nav.privacy}}</a></li><li><a href="{{href:terms}}">{{nav.terms}}</a></li></ul>
+    </div>
+  </div>
+</footer>
+<div class="dock needs-js" id="dock" hidden>
+  <canvas class="dock-chart" aria-hidden="true"></canvas>
+  <p id="dock-text" role="status"></p>
+  <button type="button" class="button" id="dock-stop">{{icon:stop}}<span>{{dock.stop}}</span></button>
+</div>
+<script type="application/json" id="texts">{{=script_texts}}</script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+<section class="advice section" id="advice">
+  <div class="container">
+    <div class="head"><h2>{{advice.h2}}</h2><p>{{advice.p}}</p></div>
+    <div class="advice-body">
+      <div class="advice-chart" dir="ltr">
+        <svg id="advice-svg" viewBox="0 70 1000 350" preserveAspectRatio="none" role="img" aria-label="{{attr:advice.chart}}">
+          <defs><linearGradient id="ramp-a">{{=ramp_stops}}</linearGradient></defs>
+          {{=advice_curve}}
+        </svg>
+        <div class="axis" aria-hidden="true">{{=axis}}</div>
+      </div>
+      <ul class="advice-list">{{=advice}}</ul>
+    </div>
+    {{=advice_foot}}
+  </div>
+</section>

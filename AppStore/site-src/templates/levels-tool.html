@@ -1,0 +1,22 @@
+<section class="levels section" id="levels">
+  <div class="container">
+    <div class="levels-top">
+      <div class="head"><%tag%>{{%title%}}</%tag%><p class="lead">{{%lead%}}</p>%extra%</div>
+      <div class="levels-read">
+        <p class="figure-xl num" dir="ltr"><span id="level-value">85</span><small>{{unit.dba}}</small></p>
+        <p class="levels-word" id="level-word">{{levels.w90}}</p>
+        <p class="levels-time num" id="level-time">8&nbsp;{{unit.h}} {{levels.safe}}</p>
+      </div>
+    </div>
+    <div class="wedge" dir="ltr">
+      <svg viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true">
+        <polygon class="wedge-all" points="0,97 1000,0 1000,100 0,100"/>
+        <clipPath id="wedge-clip"><rect id="wedge-rect" width="611" height="100"/></clipPath>
+        <polygon class="wedge-on" points="0,97 1000,0 1000,100 0,100" clip-path="url(#wedge-clip)"/>
+      </svg>
+      <input class="needs-js" id="level" type="range" min="30" max="120" value="85" step="1" aria-label="{{attr:levels.slider}}">
+      <div class="axis" aria-hidden="true">{{=level_marks}}</div>
+    </div>
+    %foot%
+  </div>
+</section>
