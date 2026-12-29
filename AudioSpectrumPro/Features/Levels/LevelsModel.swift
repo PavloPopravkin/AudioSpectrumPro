@@ -35,13 +35,14 @@ final class LevelSession: ObservableObject {
         self.hub = hub
         self.calibration = calibration ?? CalibrationStore()
         // Another microphone hears differently: what was measured with the old one does not count any more.
-        // The name is empty while nothing listens.
-        route = hub.$route.filter { !$0.input.isEmpty }
-            .map { $0.isBuiltInMicrophone ? CalibrationStore.builtInMicrophone : $0.input }
+        // The identifier is empty while nothing listens.
+        route = hub.$route.filter { !$0.inputID.isEmpty }
+            .map(CalibrationStore.key)
             .removeDuplicates()
             .sink { [weak self] input in
                 self?.calibration.select(input: input)
-                self?.startOver()
+                self?.steady.forget()
+                self?.feed.renew()
             }
     }
 

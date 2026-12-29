@@ -94,11 +94,18 @@ final class LoudnessMeter: StreamMeter {
         return window.suffix(count).reduce(0, +) / Double(count)
     }
 
+    /// The end of a file. Only the true peak looks ahead; loudness and time stay as they are.
+    func finish() { for index in peaks.indices { peaks[index].finish() } }
+
     /// A block must not join the sound before a pause with the sound after it.
     func interrupt() {
         window.removeAll()
         stepEnergy = 0
         stepFill = 0
+        for index in filters.indices {
+            filters[index].clear()
+            peaks[index].interrupt()
+        }
     }
 
     func reset() {

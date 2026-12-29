@@ -93,6 +93,7 @@ extension FileLoudness {
         }
         if reader.status == .failed { throw reader.error ?? FileLoudnessError.unreadable }
 
+        meter?.finish()
         guard let reading = meter?.reading else { throw FileLoudnessError.noSound }
         guard let integrated = reading.integrated, let truePeak = reading.truePeak else { throw FileLoudnessError.silent }
         return FileLoudness(name: url.deletingPathExtension().lastPathComponent, duration: Double(frames) / sampleRate,

@@ -189,6 +189,13 @@ private struct WeightedLevel {
     mutating func interrupt() {
         settling = settlingSamples
         seed = 0
+        // The unfinished half second counts in the average and the extremes; the history has only whole ones.
+        if slotFill > 0 {
+            energy += slotEnergy
+            count += slotFill
+            _ = fast.closeSlot()
+            _ = slow.closeSlot()
+        }
         slotEnergy = 0
         slotFill = 0
         if history.last.flatMap({ $0 }) != nil { append(nil) }

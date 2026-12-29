@@ -52,6 +52,8 @@ struct CalibrationSheet: View {
             }
         }
         .onChange(of: typed) { _ in compare() }
+        // What was typed belongs to the microphone it was compared with.
+        .onChange(of: calibration.input) { _ in typed = ""; offset = nil }
     }
 
     private var steps: some View {

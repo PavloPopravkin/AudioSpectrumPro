@@ -14,18 +14,19 @@ struct Calibration: Codable, Equatable {
     var date: Date
     /// Hardware name such as "iPhone15,2": settings move to a new phone, its microphone does not.
     var model: String
+    /// See `CalibrationStore.key(of:)`.
     var input: String
 }
 
 /// Keeps one calibration per microphone and gives the one that fits the microphone in use.
 @MainActor
 final class CalibrationStore: ObservableObject {
-    static let builtInMicrophone = "built-in"
+    nonisolated static let builtInMicrophone = "built-in"
     private static let key = "levels_calibrations"
 
     @Published private(set) var current: Calibration?
     private var all: [Calibration]
-    private var input = CalibrationStore.builtInMicrophone
+    @Published private(set) var input = CalibrationStore.builtInMicrophone
     private let defaults: UserDefaults
     private let model: String
 
@@ -37,6 +38,11 @@ final class CalibrationStore: ObservableObject {
     }
 
     var offset: Double { current?.offset ?? Calibration.defaultOffset }
+
+    /// The name of a plugged-in microphone is for people: two of the same kind share it.
+    nonisolated static func key(of route: AudioRoute) -> String {
+        route.isBuiltInMicrophone ? builtInMicrophone : route.inputID
+    }
 
     func select(input: String) {
         self.input = input

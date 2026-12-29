@@ -37,6 +37,11 @@ struct BiquadCascade {
         }
     }
 
+    /// Forgets the sound so far.
+    mutating func clear() {
+        for index in sections.indices { (sections[index].z1, sections[index].z2) = (0, 0) }
+    }
+
     /// Gain at a frequency, 1 = unchanged.
     func gain(at hz: Double, sampleRate: Double) -> Double {
         let w = 2 * .pi * hz / sampleRate

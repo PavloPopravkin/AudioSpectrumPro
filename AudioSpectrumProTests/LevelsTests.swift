@@ -100,6 +100,20 @@ final class LevelsSoundLevelTests: XCTestCase {
         XCTAssertLessThan(try level(meter, .fast).max, -40)
     }
 
+    func testUnfinishedHalfSecondStaysInTheAverage() throws {
+        let meter = SoundLevelMeter(sampleRate: rate)
+        meter.hear(sine(1_000, peak: -40, seconds: 5.5) + sine(1_000, peak: -10, seconds: 0.2))
+        meter.interrupt()
+        meter.hear(sine(1_000, peak: -40, seconds: 1.5))
+        let channel = try XCTUnwrap(meter.reading.channels[.z])
+        // The first half second of each part is dropped: 6 s at −43.01 and 0.2 s a thousand times stronger.
+        XCTAssertEqual(channel.average, -43.01 + 10 * log10((6 + 0.2 * 1_000) / 6.2), accuracy: 0.02)
+        XCTAssertEqual(meter.reading.elapsed, 6.2, accuracy: 0.001)
+        XCTAssertGreaterThan(channel.fast.max, -16)
+        let last = try XCTUnwrap(channel.history.last ?? nil)
+        XCTAssertEqual(last.fast.upperBound, -43.01, accuracy: 0.05, "the loud end is not in the next half second")
+    }
+
     func testClippingIsReportedAndForgotten() {
         let meter = SoundLevelMeter(sampleRate: rate)
         meter.hear(sine(1_000, peak: -0.5, seconds: 1))
@@ -178,6 +192,61 @@ final class LevelsLoudnessTests: XCTestCase {
         }
     }
 
+    /// Two full samples at the very end stand for a wave that is 2.07 dB higher between them.
+    func testTruePeakAtTheEnd() throws {
+        for piece in [1, 7, 480, 48_000] {
+            let meter = LoudnessMeter(sampleRate: 48_000)
+            meter.hear([Float](repeating: 0, count: 47_998) + [1, 1], piece: piece)
+            let before = meter.reading
+            meter.finish()
+            XCTAssertEqual(try XCTUnwrap(meter.reading.truePeak), 2.07, accuracy: 0.01)
+            XCTAssertEqual(meter.reading.integrated, before.integrated)
+            XCTAssertEqual(meter.reading.elapsed, 1, accuracy: 1e-9)
+        }
+    }
+
+    func testStartOverForgetsTheFilters() {
+        let meter = LoudnessMeter(sampleRate: 48_000)
+        meter.hear(sine(1_000, peak: -2, seconds: 1, phase: .pi / 2))
+        meter.reset()
+        meter.hear([Float](repeating: 0, count: 19_200))
+        XCTAssertNil(meter.reading.integrated)
+        XCTAssertNil(meter.reading.truePeak)
+    }
+
+    /// The tone goes on upside down. Joined, the jump would read −3.9 dB, after silence −4.9 dB.
+    func testPauseMakesNoPeak() throws {
+        for piece in [7, 480] {
+            let meter = LoudnessMeter(sampleRate: 48_000)
+            let tone = sine(1_000, peak: -6, seconds: 0.1, phase: .pi / 2)
+            meter.hear(tone.enumerated().map { $1 * min(Float($0) / 2_000, 1) }, piece: piece)
+            meter.interrupt()
+            meter.hear(tone.map { -$0 }, piece: piece)
+            XCTAssertEqual(try XCTUnwrap(meter.reading.truePeak), -6, accuracy: 0.05)
+        }
+    }
+
+    /// From the ring to the number: a mixer with sound on the right only, on both sides, then a mono microphone.
+    @MainActor func testBothChannelsOfAStereoInputCount() async throws {
+        let hub = AudioHub()
+        var reading = LoudnessReading()
+        let feed = MeterFeed<LoudnessMeter>("test", hub: hub) { reading = $0 }
+        defer { feed.stop() }
+        let tone = sine(1_000, peak: -20, seconds: 1), nothing = [Float](repeating: 0, count: tone.count)
+        for (left, right, channels, expected) in [(nothing, tone, 2, -23.0), (tone, tone, 2, -20), (tone, nothing, 1, -23)] {
+            hub.channels.value = channels
+            feed.reset()
+            feed.start()
+            // The feed hears what comes after its start.
+            try await Task.sleep(nanoseconds: 300_000_000)
+            hub.ring.write(left, second: channels == 2 ? right : nil, count: tone.count)
+            for _ in 0..<50 where reading.elapsed < 0.95 || reading.elapsed > 1.05 { try await Task.sleep(nanoseconds: 100_000_000) }
+            XCTAssertEqual(try XCTUnwrap(reading.integrated), expected, accuracy: 0.1)
+            feed.stop()
+            reading = LoudnessReading()
+        }
+    }
+
     func testSilenceHasNoLoudness() {
         let meter = LoudnessMeter(sampleRate: 48_000)
         meter.hear([Float](repeating: 0, count: 200_000))
@@ -243,6 +312,12 @@ final class LevelsFileTests: XCTestCase {
         XCTAssertEqual(file.channels, 2)
     }
 
+    func testPeakBetweenTheLastSamplesOfAFile() async throws {
+        let file = try await FileLoudness.measure(try write([[Float](repeating: 0, count: 47_998) + [1, 1]], rate: 48_000)) { _ in }
+        XCTAssertEqual(file.truePeak, 2.07, accuracy: 0.01)
+        XCTAssertEqual(file.duration, 1, accuracy: 1e-6)
+    }
+
     func testCompressedMonoFile() async throws {
         let settings: [String: Any] = [AVFormatIDKey: kAudioFormatMPEG4AAC, AVSampleRateKey: 48_000, AVNumberOfChannelsKey: 1]
         let url = try write([sine(1_000, peak: -20, seconds: 6)], rate: 48_000, settings: settings, name: "test.m4a")
@@ -293,6 +368,10 @@ final class LevelsMeaningTests: XCTestCase {
         XCTAssertEqual(Exposure.spoken(Exposure.safeTime(at: 86)), 6 * 3_600)
         XCTAssertEqual(Exposure.spoken(Exposure.safeTime(at: 101)), 10 * 60)
         XCTAssertEqual(Exposure.spoken(Exposure.safeTime(at: 80)), 24 * 3_600)
+        XCTAssertEqual(Exposure.spoken(Exposure.safeTime(at: 119)), 10)
+        XCTAssertEqual(Exposure.spoken(Exposure.safeTime(at: 121)), 7)
+        XCTAssertEqual(Exposure.spoken(Exposure.safeTime(at: 124)), 3)
+        XCTAssertEqual(Exposure.spoken(Exposure.safeTime(at: 135)), 1)
         XCTAssertEqual(L10n(code: "en").spokenTime(4 * 3_600), "4 hours")
     }
 
@@ -346,5 +425,12 @@ final class LevelsMeaningTests: XCTestCase {
         restarted.remove()
         XCTAssertNil(restarted.current)
         XCTAssertNil(CalibrationStore(defaults: defaults, model: "iPhone2,2").current)
+    }
+
+    func testMicrophonesOfOneNameAreToldApart() {
+        let one = AudioRoute(input: "USB microphone", inputID: "usb-1", isBuiltInMicrophone: false)
+        let other = AudioRoute(input: "USB microphone", inputID: "usb-2", isBuiltInMicrophone: false)
+        XCTAssertNotEqual(CalibrationStore.key(of: one), CalibrationStore.key(of: other))
+        XCTAssertEqual(CalibrationStore.key(of: AudioRoute(input: "iPhone Microphone", inputID: "Built-In")), "built-in")
     }
 }
