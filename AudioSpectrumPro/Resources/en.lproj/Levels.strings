@@ -1,0 +1,140 @@
+/* Three parts of the tab, in a narrow switch: one or two short words each. */
+"modeLevel" = "Sound level";
+/* Loudness of music and speech in LUFS, as used in broadcasting. */
+"modeLoudness" = "Loudness";
+/* Measures an audio or video file. */
+"modeFile" = "File";
+
+/* Read aloud for the switch A / C / Z. */
+"frequencyWeighting" = "Frequency weighting";
+/* Read aloud for the switch Fast / Slow. */
+"timeWeighting" = "Time weighting";
+/* Standard name of the quick time weighting of a sound level meter, stands after "dBA". */
+"fast" = "Fast";
+/* Standard name of the slow time weighting of a sound level meter. */
+"slow" = "Slow";
+"estimate" = "Estimate, not calibrated";
+/* %@ is a date. */
+"calibratedOn" = "Calibrated on %@";
+/* Button that opens the comparison with another sound level meter. */
+"calibrate" = "Calibrate";
+/* What the sound around is about as loud as. Short, one line. */
+"likeBedroom" = "Like a bedroom at night";
+"likeLibrary" = "Like a library";
+"likeOffice" = "Like a quiet office";
+"likeConversation" = "Like a conversation";
+"likeRestaurant" = "Like a busy restaurant";
+"likeStreet" = "Like a busy street";
+"likeMower" = "Like a lawn mower";
+"likeConcert" = "Like a loud concert";
+"likeSiren" = "Like a siren close by";
+/* How long a person can stay in this sound without risk for the hearing. %@ is a time such as "2 hours". */
+"safeTime" = "Safe for about %@ a day";
+"clipping" = "Too loud for this microphone. The real level is higher.";
+"belowMicrophone" = "Close to the noise of the microphone itself. The real level can be lower.";
+/* Lowest value, above a number. Very short. */
+"minimum" = "Min";
+/* Average value, above a number. Short. */
+"average" = "Average";
+/* Highest value, above a number. Very short. */
+"maximum" = "Max";
+/* How long the measurement has been running, above a number like 2:34. Very short. */
+"time" = "Time";
+/* Button that forgets the measurement and begins a new one. */
+"startOver" = "Start over";
+/* Under the left end of a chart. */
+"lastMinutes" = "Last %d minutes";
+/* Under the right end of a chart: this moment. */
+"now" = "Now";
+/* Read aloud: name of the chart. */
+"levelChart" = "Sound level over time";
+
+"calibrateTitle" = "Calibrate";
+"calibrateStepPlace" = "Hold the phone beside a sound level meter, microphones together.";
+"calibrateStepNoise" = "Play a steady noise of 70 to 80 dB, for example pink noise from a speaker.";
+/* A and Slow are settings of the meter and are usually printed like this on it. */
+"calibrateStepSettings" = "Set the meter to A and Slow, then enter what it shows.";
+/* Before a number that the person types. */
+"meterShows" = "Your meter shows";
+/* Before the live number of the app. */
+"phoneShows" = "This phone shows";
+"calibrateTooFar" = "The meter and the phone are too far apart. Check that both hear the same sound and the meter is set to A.";
+"calibrateNote" = "The calibration is kept for this phone and the microphone in use. The phone does not become a certified meter.";
+"save" = "Save";
+"removeCalibration" = "Remove calibration";
+
+/* Unit of loudness. Usually not translated. */
+"unitLUFS" = "LUFS";
+/* Unit of a difference in loudness. Usually not translated. */
+"unitLU" = "LU";
+/* Unit of the true peak level. Usually not translated. */
+"unitDBTP" = "dBTP";
+/* Loudness of the last 0.4 seconds, standard term. */
+"momentary" = "Momentary";
+/* Loudness of the last 3 seconds, standard term. */
+"shortTerm" = "Short-term";
+/* Loudness of the whole measurement, standard term (integrated loudness). */
+"integrated" = "Integrated";
+/* Loudness range (LRA), above a number. Short. */
+"range" = "Range";
+/* Highest level between the samples, standard term, above a number. Short. */
+"truePeak" = "True peak";
+"loudestShortTerm" = "Loudest 3 s";
+/* %@ is a number with a unit: "2.3 LU". The target is the loudness a service asks for. */
+"aboveTarget" = "%@ above the target";
+"belowTarget" = "%@ below the target";
+"onTarget" = "On the target";
+/* Read aloud: name of the menu with the targets. */
+"target" = "Target";
+/* Names of the targets. Music services such as Spotify. */
+"targetStreaming" = "Streaming";
+"targetPodcast" = "Podcast";
+"targetEurope" = "Broadcast, Europe";
+"targetAmerica" = "Broadcast, America";
+"pause" = "Pause";
+"resume" = "Resume";
+"paused" = "Paused";
+"tooQuiet" = "Waiting for sound";
+"microphoneLoudness" = "The microphone hears the room and the distance too. For a finished mix use File.";
+"peakTooHigh" = "Peaks above −1 dBTP can distort after encoding.";
+/* Under the left end of a chart: beginning of the measurement or of the file. */
+"start" = "Start";
+/* Read aloud: name of the chart. */
+"loudnessChart" = "Loudness over time";
+
+"fileTitle" = "How loud is your file";
+"fileText" = "Choose audio or video. It is measured on this phone and compared with streaming, podcasts and broadcast. Nothing is uploaded.";
+"chooseFile" = "Choose a file";
+"chooseAnother" = "Choose another file";
+"measuringFile" = "Measuring";
+"mono" = "Mono";
+"stereo" = "Stereo";
+/* %d is the number of channels, 3 or more, for example 6. */
+"mixedChannels" = "%d channels, mixed to stereo";
+/* What a service does with this file. %@ is a number with a unit: "3.1 dB". Short, one line. */
+"turnedDown" = "Turned down by %@";
+"turnedUp" = "Can go up by %@";
+"turnedUpToPeak" = "Can go up by %@, then peaks reach the limit";
+"noRoomToTurnUp" = "Cannot go up, peaks are at the limit";
+"unchanged" = "Plays as it is";
+"fileFailedTitle" = "This file could not be measured";
+"fileUnreadable" = "The format is not supported or the file is damaged. Try WAV, MP3, M4A, FLAC, MP4 or MOV.";
+"fileNoSound" = "There is no sound track in this file.";
+"fileProtected" = "The file is copy-protected and cannot be read.";
+"fileSilent" = "The file is silent or shorter than half a second.";
+
+"helpTitle" = "About levels";
+"helpWeightingTitle" = "A, C and Z";
+"helpWeightingText" = "A follows the ear and is used in noise rules. C is nearly flat and shows bass at concerts. Z changes nothing. Changing them does not restart the measurement.";
+"helpSpeedTitle" = "Fast and Slow";
+"helpSpeedText" = "Fast follows single beats and words, 0.125 s. Slow is calmer, 1 s. Average is Leq, the steady level with the same energy.";
+"helpAccuracyTitle" = "How exact it is";
+"helpAccuracyText" = "Without calibration the number can be off by 10 dB. Compare the phone once with a real meter and it usually stays within 2 dB. It is still not a certified meter.";
+"helpSafeTitle" = "Safe time";
+"helpSafeText" = "85 dBA is considered safe for 8 hours a day, and every 3 dB more halves the time. This is the NIOSH recommendation for people at work.";
+"helpLoudnessTitle" = "Loudness in LUFS";
+"helpLoudnessText" = "Measured by ITU-R BS.1770 and EBU R 128. Integrated is the whole programme without the silent parts, momentary the last 0.4 s, short-term the last 3 s. Range is the distance between quiet and loud passages.";
+"helpTargetsTitle" = "Targets";
+"helpTargetsText" = "−14 LUFS is used by most music services, −16 for podcasts, −23 in European and −24 in American broadcasting. A file that is louder is turned down, so extra loudness is lost.";
+"helpPeakTitle" = "True peak";
+"helpPeakText" = "The wave between two samples can be higher than both. Keep it below −1 dBTP so that MP3 or AAC does not distort.";

@@ -1,0 +1,117 @@
+"title" = "Spectrum";
+/* One of three segments: a fine curve of all frequencies. One short word. */
+"modeSpectrum" = "Spectrum";
+/* One of three segments: 31 bars, one per third-octave band. One short word. */
+"modeBars" = "Bars";
+/* One of three segments: oscilloscope, the wave itself over time. One short word. */
+"modeScope" = "Scope";
+/* What the three segments choose. Read aloud only. */
+"mode" = "View";
+/* Button: stops the moving picture so that it can be read. Short. */
+"freeze" = "Freeze";
+/* Button on a frozen picture: it moves again. Short. */
+"resume" = "Resume";
+/* Switch: a second curve keeps the highest level every frequency has reached. Short. */
+"hold" = "Peak hold";
+/* Switch: keeps the present curve as a thin line to compare the live one with. Short. */
+"compare" = "Compare";
+/* Menu with averaging, tilt, sensitivity and range of the chart. Read aloud only. */
+"options" = "Chart settings";
+"averaging" = "Averaging";
+/* Averaging time. %@ is a time, for example 0.125 s. */
+"averagingFast" = "Fast, %@";
+"averagingSlow" = "Slow, %@";
+/* Turns the whole curve so that treble is lifted against bass; music then looks level. */
+"tilt" = "Tilt";
+"tiltNone" = "None";
+/* %@ is a level, for example 3 dB. */
+"tiltPerOctave" = "%@ per octave";
+/* Lifts or lowers the shown level, like a gain knob. */
+"sensitivity" = "Sensitivity";
+/* The levels between the lower and the upper end of the chart. */
+"range" = "Level range";
+/* The app chooses the range, the time or the height by itself. */
+"automatic" = "Automatic";
+/* Two levels: from -90 to 0 dB. */
+"rangeFromTo" = "%1$@ to %2$@";
+/* Oscilloscope: how much time fits from the left to the right edge. */
+"scopeTime" = "Time per screen";
+/* Oscilloscope: how much the wave is enlarged upwards. */
+"scopeHeight" = "Height";
+/* Under a large frequency: it is the strongest tone right now. Short. */
+"strongest" = "Strongest";
+/* Under a large frequency: it is the place the person touched on the chart. Short. */
+"cursor" = "Cursor";
+/* Button with a cross. Read aloud only. */
+"removeCursor" = "Remove the cursor";
+/* Oscilloscope, instead of a frequency: the sound has no fixed pitch. */
+"noTone" = "No steady tone";
+/* Milliseconds, short symbol. */
+"unitMs" = "ms";
+/* Cents, hundredths of a semitone. %@ is a number such as +12. Use the usual symbol. */
+"cents" = "%@ ¢";
+/* How much louder or quieter than the kept curve. %@ is a level such as +3.2 dB. Tight space. */
+"toReference" = "%@ to reference";
+/* The time one repetition of the wave takes. */
+"period" = "Period";
+/* The microphone gets more sound than it can take. Short warning. */
+"clipping" = "Too loud, clipping";
+/* Name of the list of suggestions for the equalizer. */
+"advice" = "Advice";
+/* In place of suggestions: no frequency is louder than its surroundings. */
+"adviceNone" = "Nothing stands out";
+"adviceNoneText" = "No frequency rises clearly above its surroundings. Play the music or speak as usual and watch this list for a few seconds.";
+/* %@ is a level such as 9 dB. */
+"adviceExcess" = "%@ above its surroundings";
+/* A suggestion for the equalizer: 1 how much to turn down, 2 the frequency, 3 the quality (Q) of the band, a number. */
+"adviceTry" = "Try %1$@ at %2$@, Q %3$@";
+"adviceNote" = "These are places to listen to, not orders. Move the phone and look again: what stays is the room or the loudspeaker, what goes away was only the spot. Turn down a little, compare, and trust your ears.";
+/* Warning with a frequency such as 2.51 kHz. Feedback is the howling of a microphone in front of its own loudspeaker. Tight space. */
+"feedback" = "Feedback? %@";
+/* %@ is a frequency. */
+"feedbackText" = "Possible feedback at %@. A pure tone stands still or grows there. If a loudspeaker starts to howl, turn this frequency down first. An organ, a flute or a test tone can look the same.";
+/* List of the strongest tones with their frequency, note and level. */
+"peaks" = "Peaks";
+"peaksNone" = "No clear tones";
+/* Names of sound regions, one short word each, as sound engineers say it. The word stands after a frequency. Region below 60 Hz. */
+"regionRumble" = "rumble";
+/* 60-200 Hz */
+"regionBoom" = "boom";
+/* 200-400 Hz */
+"regionMud" = "mud";
+/* 400-800 Hz, sounds like from a cardboard box */
+"regionBox" = "boxy";
+/* 800-2000 Hz */
+"regionNose" = "nasal";
+/* 2-5 kHz */
+"regionHarsh" = "harsh";
+/* 5-9 kHz, sharp S sounds */
+"regionSibilance" = "sibilance";
+/* above 9 kHz */
+"regionHiss" = "hiss";
+"textRumble" = "Rumble: steps on the stage, traffic, ventilation. A low cut on everything except kick and bass often helps more than a narrow band.";
+"textBoom" = "Boom: a room usually adds this itself. Bass notes swell and hang, words lose their edges.";
+"textMud" = "Mud: too much of it covers voices and guitars like a blanket.";
+"textBox" = "Boxy: sounds as if it came out of a cardboard box, typical for drums and small loudspeakers.";
+"textNose" = "Nasal: voices sound as if through a telephone or a horn.";
+"textHarsh" = "Harsh: the ear is most sensitive here. It gives clarity, but too much of it tires quickly and is the first to howl.";
+"textSibilance" = "Sibilance: sharp S sounds and splashing cymbals.";
+"textHiss" = "Hiss: air and noise. Often it is the noise of the equipment and not the music.";
+/* Read aloud for the chart. 1 frequency, 2 note, 3 level. */
+"spokenStrongest" = "Strongest %1$@, %2$@, %3$@";
+/* Read aloud for the chart. 1 frequency, 2 note, 3 level. */
+"spokenCursor" = "Cursor at %1$@, %2$@, %3$@";
+/* Read aloud for the chart when there is no sound. */
+"spokenNothing" = "No sound yet";
+"helpTouchTitle" = "Touch the chart";
+"helpTouchText" = "Slide a finger along the curve to read frequency, note and level at any place. The cursor catches a peak when it is near one. It stays until you remove it.";
+"helpFreezeTitle" = "Freeze, hold, compare";
+"helpFreezeText" = "Freeze stops the picture and names the strongest tones. Peak hold keeps the highest level of every frequency. Compare keeps the present curve as a thin line and shows the difference, for example before and after a change on the equalizer.";
+"helpLevelTitle" = "What the level means";
+"helpLevelText" = "0 dB is the loudest the microphone can take. All levels are below it. They are good for comparing frequencies with each other. For loudness in the room use Levels.";
+"helpTiltTitle" = "Tilt";
+"helpTiltText" = "Music has less energy in the treble. A tilt of 3 dB per octave shows it level. Only the picture is turned: the numbers stay as measured. Bars need no tilt.";
+"helpAdviceTitle" = "Advice";
+"helpAdviceText" = "The app compares every frequency with its surroundings and names what stands out for longer than a second. The microphone of a phone is made for speech and hears the lowest and highest tones less exactly.";
+"helpScopeTitle" = "Scope";
+"helpScopeText" = "Shows the wave itself. A steady tone stands still, and its period and frequency are measured. Parts that reach full scale are marked as clipping.";

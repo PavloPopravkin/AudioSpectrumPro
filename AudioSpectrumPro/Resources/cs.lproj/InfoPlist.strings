@@ -1,0 +1,1 @@
+"NSMicrophoneUsageDescription" = "Pomocí mikrofonu aplikace měří spektrum a hladinu zvuku, dobu dozvuku v místnosti a výšku tónu. Zvuk zpracovává jen v tomto zařízení. Nenahrává ho ani nesdílí.";

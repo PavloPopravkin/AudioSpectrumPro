@@ -1,0 +1,22 @@
+{{=tool room-tool full room}}
+<section class="section calc-section needs-js">
+  <div class="container calc-grid">
+    <div class="head"><h2>{{room.calc.h2}}</h2><p>{{room.calc.p}}</p></div>
+    <form id="calc" class="calc">
+      <label><span>{{room.calc.l}}</span><input type="range" name="l" min="2" max="40" step="0.5" value="8"><output class="num"></output></label>
+      <label><span>{{room.calc.w}}</span><input type="range" name="w" min="2" max="30" step="0.5" value="6"><output class="num"></output></label>
+      <label><span>{{room.calc.h}}</span><input type="range" name="h" min="2" max="15" step="0.1" value="3"><output class="num"></output></label>
+      <label class="calc-select"><span>{{room.calc.a}}</span><span class="select"><select name="a"><option value="0.07">{{room.calc.a1}}</option><option value="0.17" selected>{{room.calc.a2}}</option><option value="0.28">{{room.calc.a3}}</option><option value="0.4">{{room.calc.a4}}</option></select></span></label>
+    </form>
+    <div class="calc-result"><p class="figure-xl num" dir="ltr" aria-live="polite"><span id="calc-value"></span><small>{{unit.s}}</small></p><p class="note">{{room.calc.note}}</p></div>
+  </div>
+</section>
+<section class="section">
+  <div class="container table-grid">
+    <div class="head"><h2>{{room.table.h2}}</h2><p>{{room.table.p}}</p></div>
+    <table class="pairs num"><thead><tr><th scope="col">{{room.table.col1}}</th><th scope="col">{{room.table.col2}}</th></tr></thead><tbody>{{=room_rows}}</tbody></table>
+  </div>
+</section>
+{{>steps of=room tab=room}}
+{{>faq of=room}}
+{{>guides}}

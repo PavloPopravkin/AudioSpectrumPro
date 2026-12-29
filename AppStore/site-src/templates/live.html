@@ -1,0 +1,24 @@
+<section class="live" id="live">
+  <div class="container live-top">
+    <div class="live-head">
+      <h1>{{%title%}}</h1>
+      <p class="lead">{{%lead%}}</p>
+      <div class="actions">
+        {{=store hero}}
+        <button type="button" class="button needs-js" id="mic" aria-pressed="false" data-umami-event="demo-mic">{{icon:microphone}}<span>{{live.mic}}</span></button>
+      </div>
+      <p class="note needs-js" id="mic-note" role="status">{{live.mic_note}}</p>
+    </div>
+    <div class="live-read needs-js">
+      <p class="readout num" id="live-value" dir="ltr" aria-hidden="true"></p>
+      <p class="live-note num" id="live-pitch" dir="ltr" aria-hidden="true"></p>
+      <p class="live-state" id="live-state">{{live.is_demo}}</p>
+      <button type="button" class="button" id="freeze" aria-pressed="false" data-umami-event="demo-freeze">{{icon:pause}}{{icon:play}}<span>{{live.freeze}}</span></button>
+    </div>
+  </div>
+  <div class="live-chart" dir="ltr" role="img" aria-label="{{attr:live.chart}}">
+    {{=live_picture}}
+    <canvas id="live-canvas" aria-hidden="true"></canvas>
+    <div class="axis" aria-hidden="true">{{=axis}}</div>
+  </div>
+</section>

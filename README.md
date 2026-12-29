@@ -1,56 +1,28 @@
 # Audio Spectrum Pro
 
-iOS app for real-time audio spectrum analysis. Designed for tuning live sound equipment — PA systems, monitors, and room acoustics.
+A measuring kit for sound on iPhone and iPad: spectrum analyzer, sound level and loudness meter, room reverberation, tuner and tone generator. For people who run live sound, play an instrument, or want to know what a room does to a voice.
 
-## Features
+[App Store](https://apps.apple.com/app/id6780856025) · [Website](https://audiospectrum.croscor.com)
 
-- Real-time FFT spectrum analyzer (50 Hz – 16 kHz)
-- Logarithmic frequency scale with dB grid
-- Automatic peak detection with frequency labels
-- EQ recommendations: which frequencies to cut and by how much
-- Feedback risk indicator (red = critical, yellow = warning)
-- Adaptive layout for iPhone and iPad
+## What it measures
 
-## Tech Stack
+| Tab | What it does |
+|---|---|
+| Spectrum | Narrowband spectrum 20 Hz to 20 kHz, 31 third-octave bands, oscilloscope, frozen picture, comparison with a reference curve, advice for the equalizer |
+| Levels | Sound level in dBA, dBC and dBZ with calibration and exposure time, loudness by EBU R 128 with true peak, analysis of a finished file |
+| Room | Reverberation time RT60 per octave band from a sweep, a clap or a balloon |
+| Tuner | Guitar, bass, ukulele, violin and others, down to B0, with a tone for every string |
+| Generator | Tone, sweep, pink and white noise |
 
-- Swift + SwiftUI (Canvas for rendering)
-- AVAudioEngine — microphone capture
-- Accelerate / vDSP — hardware-accelerated FFT
-- No third-party dependencies
+Everything is calculated on the device. Sound is never recorded or sent anywhere. The app sends anonymous statistics of screens and features, with a switch in Settings.
 
-## Requirements
+## Code
 
-- iOS 16.2+
-- Microphone access
+Swift and SwiftUI, AVAudioEngine, Accelerate. iOS 16.2 and later. No third-party packages. 46 interface languages.
 
-## Project Structure
+The layout of the code, the rules for screens and the way sound flows through the app are in [docs/v2.md](docs/v2.md). Why things are the way they are: [DECISIONS.md](DECISIONS.md) (in Russian).
 
-```
-AudioSpectrumPro/
-├── Audio/
-│   ├── AudioEngine.swift       # Microphone capture via AVAudioEngine
-│   └── FFTProcessor.swift      # FFT + logarithmic scale mapping (vDSP)
-├── Detection/
-│   └── PeakDetector.swift      # Prominence-based peak detection
-├── Models/
-│   ├── FrequencyPeak.swift
-│   └── EQRecommendation.swift
-├── ViewModel/
-│   └── SpectrumViewModel.swift # @MainActor ObservableObject
-└── Views/
-    ├── ContentView.swift        # Adaptive iPhone / iPad layout
-    ├── SpectrumView.swift       # Canvas: spectrum, grid, peak labels
-    └── RecommendationsView.swift
-```
-
-## How It Works
-
-1. `AudioEngine` captures PCM audio from the microphone via `AVAudioEngine`
-2. `FFTProcessor` applies a Hann window and runs FFT using `vDSP_fft_zrip`
-3. Frequency bins are mapped to a logarithmic scale (256 display bins, 50–16000 Hz)
-4. `PeakDetector` finds prominent spectral peaks using a prominence algorithm
-5. `SpectrumViewModel` generates EQ cut recommendations based on peak prominence and frequency range
-6. `SpectrumView` renders everything in a SwiftUI `Canvas` at the FFT update rate (~10 fps)
+Open `AudioSpectrumPro.xcodeproj`, run the `AudioSpectrumPro` scheme. In a debug build the launch argument `-demo music` replaces the microphone with a synthetic signal, so the app is usable in the simulator.
 
 ## License
 

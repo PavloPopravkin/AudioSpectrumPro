@@ -1,0 +1,24 @@
+{{=tool levels-tool full levels}}
+<section class="section weight-section">
+  <div class="container weight-grid">
+    <div class="head"><h2>{{levels.weight.h2}}</h2><p>{{levels.weight.p}}</p></div>
+    <div class="weight-read num">
+      <p class="note">{{levels.weight.note}}</p>
+      <p class="weight-row" dir="ltr"><span><b id="weight-a">60.9</b> {{unit.dba}}</span><span><b id="weight-c">79.8</b> {{=dbc}}</span></p>
+    </div>
+    <div class="weight-chart" dir="ltr">
+      <svg id="weight-svg" viewBox="0 0 1000 300" preserveAspectRatio="none" role="img" aria-label="{{attr:levels.weight.chart}}">{{=weights}}</svg>
+      <input class="needs-js" type="range" id="weight" min="0" max="1000" step="1" value="233" aria-label="{{attr:levels.weight.slider}}">
+      <div class="axis" aria-hidden="true">{{=axis}}</div>
+    </div>
+  </div>
+</section>
+<section class="section">
+  <div class="container table-grid">
+    <div class="head"><h2>{{levels.table.h2}}</h2><p>{{levels.table.p}}</p></div>
+    <table class="pairs num"><thead><tr><th scope="col">{{levels.table.col1}}</th><th scope="col">{{levels.table.col2}}</th></tr></thead><tbody>{{=level_rows}}</tbody></table>
+  </div>
+</section>
+{{>steps of=levels tab=levels}}
+{{>faq of=levels}}
+{{>guides}}

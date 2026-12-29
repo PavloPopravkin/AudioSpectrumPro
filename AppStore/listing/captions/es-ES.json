@@ -1,0 +1,9 @@
+{
+  "spectrum": "Visualiza cada frecuencia",
+  "advice": "Descubre qué frecuencias atenuar",
+  "level": "¿Cuánto ruido hay aquí?",
+  "room": "Mide el eco de una sala",
+  "tuner": "Afina de oído y con la pantalla",
+  "generator": "Reproduce un tono exacto",
+  "loudness": "Mide en LUFS antes de publicar"
+}

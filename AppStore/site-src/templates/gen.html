@@ -1,0 +1,15 @@
+{{=tool gen-tool full gen}}
+<section class="section">
+  <div class="container table-grid">
+    <div class="head"><h2>{{gen.table.h2}}</h2><p class="needs-js">{{gen.table.p}}</p></div>
+    <table class="pairs useful"><thead><tr><th scope="col">{{gen.table.col1}}</th><th scope="col">{{gen.table.col2}}</th></tr></thead><tbody>{{=useful}}</tbody></table>
+  </div>
+</section>
+<section class="section noise">
+  <div class="container noise-grid"><h2>{{gen.noise.h2}}</h2>
+    <dl><dt>{{gen.sweep}}</dt><dd>{{gen.noise.sweep}}</dd><dt>{{gen.pink}}</dt><dd>{{gen.noise.pink}}</dd><dt>{{gen.white}}</dt><dd>{{gen.noise.white}}</dd></dl>
+    {{=screen generator}}
+  </div>
+</section>
+{{>faq of=gen}}
+{{>guides}}

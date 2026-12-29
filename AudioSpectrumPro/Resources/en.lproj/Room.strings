@@ -1,0 +1,133 @@
+"title" = "Room";
+
+/* Heading before a measurement. "Ring" = the sound goes on after its source has stopped. */
+"readyTitle" = "How long does this room ring?";
+"readyText" = "The phone plays a rising tone for 7 seconds and listens to it dying away. Stay where you are and keep quiet.";
+/* The same, for a wired speaker. %@ is the name of the output, for example "Headphones". */
+"readyTextOutput" = "A rising tone goes to %@ for 7 seconds, and the phone listens to it dying away. This works with a loudspeaker in the room, not with headphones on your ears.";
+/* Main button: starts the measurement of the reverberation. */
+"measure" = "Measure";
+"measureAgain" = "Measure again";
+/* Quiet button: the person claps, the phone does not play anything. */
+"useClap" = "Use a clap instead";
+
+/* Things that are not ready yet. %@ is a percentage. */
+"volumeLow" = "The volume is at %@. Turn it up with the buttons on the side of the phone.";
+/* %@ is the name of the wireless speaker. */
+"wireless" = "The sound goes to %@. A wireless speaker delays and changes it, so a measurement would be wrong. Disconnect it or use a clap.";
+"generatorOn" = "The generator is playing. It has to stop first.";
+/* Short button beside the line above. */
+"stop" = "Stop";
+"loudHere" = "It is loud here right now. The result will be better when it is quiet.";
+"stoppedLeftTab" = "The measurement stopped because you left this screen.";
+"stoppedSound" = "The measurement stopped because another app or a call took over the sound.";
+"stoppedRoute" = "The measurement stopped because the speaker or the microphone changed.";
+
+/* What happens during a measurement. One short line each. */
+"stepSilence" = "Listening to the silence";
+"stepSweep" = "Playing the tone. Keep quiet";
+"stepArmed" = "Clap once or burst a balloon";
+"stepFade" = "Listening to the room fade";
+"stepComputing" = "Working out the result";
+/* Under the line "Clap once or burst a balloon". */
+"armedNote" = "Two or three meters from the phone is best. A loud noise that you switch off works too.";
+/* Label of a line in the chart: a clap has to reach it. Short. */
+"loudEnough" = "Loud enough";
+/* VoiceOver. %d seconds. */
+"secondsLeft" = "%d seconds left";
+
+/* Quality of a result. The place after "Reliable" is a tolerance, for example "± 0.04 s". */
+"reliable" = "Reliable, ± %@";
+"rough" = "Rough estimate, ± %@";
+/* What a room with this reverberation time is good for. */
+"goodStudio" = "Very dry. Good for recording and mixing, lifeless for music on stage.";
+"goodSpeech" = "Clear speech. Good for lessons, meetings and podcasts.";
+"goodStage" = "Good for speech and for a band through loudspeakers.";
+"goodMusic" = "Good for choirs and chamber music. Speech starts to blur.";
+"goodConcert" = "The sound of a concert hall, good for orchestra, choir and organ. Speech is hard to follow.";
+"goodBoomy" = "Too boomy for speech and for a band. Slow singing and organ music can live with it.";
+/* %@ is a number such as 1.6. */
+"bassHeavy" = "Low notes ring %@ times as long as the middle. Expect boomy bass.";
+
+/* Reasons why a band has no number. %1$@ is a frequency, %2$@ and %3$@ are values in dB. */
+"bandTooQuiet" = "Too quiet at %1$@: %2$@ above noise, %3$@ needed.";
+"bandNotStraight" = "No even decay at %@, so no number there.";
+"adviceSweep" = "Turn the volume up, wait for quiet or use an external speaker.";
+"adviceClap" = "Clap louder, wait for quiet or burst a balloon.";
+/* The sign ≈ stands before a number. */
+"roughBands" = "≈ marks a rough value: the sound did not stand far enough above the noise, or its decay is not even.";
+"overloaded" = "The microphone was overloaded. Turn the volume down a little and measure again.";
+
+"failedTitle" = "No result this time";
+"failedNotHeard" = "The phone did not hear its own tone. Turn the volume up and keep the speaker and the microphone uncovered.";
+"failedNotStraight" = "The sound did not die away evenly. Someone may have talked or moved. Try again in silence.";
+
+/* Heading of the chart with one bar per octave band. */
+"perBand" = "Time for each octave band";
+/* VoiceOver: one band. %1$@ frequency, %2$@ time. */
+"bandValue" = "%1$@: %2$@";
+/* VoiceOver: one band without a number. %@ frequency. */
+"bandNone" = "%@: no result";
+/* Heading that opens the chart of the falling level. */
+"decay" = "Decay curve";
+/* Names of three small values under the decay curve. */
+"decayFrom" = "Measured from";
+"decayRange" = "Above noise";
+"decayBend" = "Bend";
+/* VoiceOver for the decay curve. %1$@ frequency, %2$@ time. */
+"decayValue" = "Level at %1$@, falling by 60 dB in %2$@";
+
+"save" = "Save";
+"saveTitle" = "Name this room";
+"saveFailed" = "The room was not saved. The phone may be full: free some space and try again.";
+"roomName" = "Room name";
+/* Suggested name of a saved room, %d is a running number. */
+"suggestedName" = "Room %d";
+/* List of saved measurements. */
+"savedRooms" = "Saved rooms";
+"savedEmpty" = "Rooms you save appear here with their date, so that you can compare them.";
+/* Closes a saved room and returns to the measurement. */
+"close" = "Close";
+/* Button: choose a second saved room to show in the same chart. */
+"compare" = "Another room";
+"compareNone" = "None";
+/* Legend of the comparison. */
+"thisRoom" = "This room";
+
+/* Button and sheet: which reverberation time a room of this size should have. */
+"target" = "Target time";
+"targetUse" = "Used for";
+"useSpeech" = "Talks";
+"useLessons" = "Lessons";
+"useMusic" = "Music";
+/* A room for critical listening or mixing. */
+"useListening" = "Mixing";
+"length" = "Length";
+"width" = "Width";
+"height" = "Height";
+/* Units, usual symbols. */
+"unitMetre" = "m";
+"unitFoot" = "ft";
+"targetTime" = "Recommended";
+/* %1$@ and %2$@ are times. */
+"targetRange" = "%1$@ to %2$@ is fine";
+"targetHit" = "This room fits: %@.";
+/* %1$@ the measured time, %2$@ the area with its unit. */
+"targetLong" = "This room rings too long: %1$@. About %2$@ of thick curtain, foam or upholstery would bring it there.";
+"targetShort" = "This room is drier than recommended: %@.";
+/* %1$@ and %2$@ are volumes with units. */
+"targetOutside" = "The rule is made for rooms from %1$@ to %2$@. This room is outside.";
+"targetSource" = "DIN 18041 for talks, lessons and music, ITU-R BS.1116 for mixing.";
+
+"helpRt60Title" = "RT60";
+"helpRt60" = "The time in which a sound becomes 60 dB quieter after its source has stopped. The large number is the average of 500 Hz and 1 kHz, as usual in room acoustics.";
+"helpGoodTitle" = "Getting a good number";
+"helpGood" = "Put the phone on a stand or a table away from walls, turn the volume up and keep quiet. Measure at several places in the room: each differs a little, and ± says by how much.";
+"helpHowTitle" = "How it is measured";
+"helpHow" = "A tone rises from 100 Hz to 16 kHz. From the recording the app computes how the room answers to a click, splits it into octaves and reads the decay over 30 dB (T30) or 20 dB (T20). T10 is shown only as a rough value.";
+"helpBandsTitle" = "Missing bands";
+"helpBands" = "A band needs 35 dB between sound and noise for T20 and 45 dB for T30. With less there is no number instead of a wrong one. The speaker of a phone hardly reaches below 250 Hz.";
+"helpSentenceTitle" = "What the sentence is based on";
+"helpSentence" = "Common reference values: up to 0.6 s for classrooms (ANSI S12.60), for a hall of 1000 m³ about 1 s for talks and 1.4 s for music (DIN 18041), around 2 s in large concert halls.";
+"helpLimitsTitle" = "Limits";
+"helpLimits" = "Speaker and microphone sit in the same phone, so this is a careful estimate and not a measurement by ISO 3382. Values such as clarity or early decay need a speaker further away and are left out.";

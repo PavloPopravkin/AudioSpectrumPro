@@ -1,0 +1,129 @@
+# Audio Spectrum Pro
+
+> Free spectrum analyzer, sound level meter, RT60 room measurement, tone generator and instrument tuner for iPhone and iPad. No account, no advertising, nothing is recorded.
+
+- App Store: https://apps.apple.com/app/id6780856025
+- Free, for iPhone and iPad with iOS 16.2 or later
+- Sound is measured on the phone itself. It is not recorded and not sent anywhere.
+- A phone is not a certified meter. Levels are estimates until you calibrate them against a real one, and the app says so.
+- Publisher: Croscor
+
+## Instruments
+
+- [Spectrum analyzer for iPhone](https://audiospectrum.croscor.com/spectrum-analyzer/): Real-time audio spectrum analyzer for iPhone, 20 Hz to 20 kHz: freeze, peak hold, 31 third-octave bands, oscilloscope and equalizer advice. Try it here with your microphone.
+- [Sound level meter for iPhone](https://audiospectrum.croscor.com/sound-level-meter/): Free sound level meter for iPhone and iPad: dBA, dBC, dBZ, Leq, minimum and maximum, safe listening time, calibration, and LUFS loudness for live sound and files.
+- [Measure RT60 with an iPhone](https://audiospectrum.croscor.com/rt60/): Measure the RT60 reverberation time of a room with an iPhone, by sweep or clap, in octave bands. Free. With a sound demo and an RT60 calculator on this page.
+- [Tuner for guitar, bass and strings](https://audiospectrum.croscor.com/tuner/): Free instrument tuner for iPhone and iPad: guitar, bass down to low B, violin, viola, cello, ukulele, mandolin, banjo, chromatic. Tune with your microphone on this page.
+- [Tone generator for iPhone](https://audiospectrum.croscor.com/tone-generator/): Free tone generator for iPhone and iPad and a working one on this page: any frequency from 20 Hz to 20 kHz, sweep, pink and white noise for speakers and rooms.
+
+## Questions
+
+### What does Audio Spectrum Pro do?
+
+It turns an iPhone or iPad into five sound instruments: a spectrum analyzer with an oscilloscope, a sound level and loudness meter, an RT60 meter for rooms, an instrument tuner and a signal generator.
+
+### Is it really free?
+
+Yes. There is no subscription, no account and no advertising.
+
+### Does it record what I say?
+
+No. The app measures the sound from the microphone while a screen is open and keeps no audio. Nothing you say leaves the phone.
+
+### Do I need an external microphone?
+
+No. The built-in one is enough to find a frequency, compare two rooms or tune a guitar. For exact decibels, calibrate the app against a meter you trust.
+
+### Is there an Android version?
+
+No, only iPhone and iPad with iOS 16.2 or later. The instruments on this site work in any modern browser.
+
+### How exact is the microphone of a phone?
+
+The frequency of a peak is read precisely. The height of the curve is less reliable at the very lowest and highest frequencies, because the built-in microphone is not equally sensitive there. Compare before and after instead of judging the tone by one picture.
+
+### What is the difference between Spectrum, Bars and Scope?
+
+Spectrum is a fine line for finding one exact frequency. Bars are 31 third-octave bands, the same steps as on a graphic equalizer. Scope is an oscilloscope: it shows the shape of the wave, its period and clipping.
+
+### What does peak hold do?
+
+It keeps the highest level each frequency has reached. A resonance that flashes for a moment stays visible.
+
+### Can I compare two curves?
+
+Yes. Compare keeps the current averaged curve as a reference line and shows the difference under your finger, for example before and after moving a speaker.
+
+### Can an iPhone measure decibels correctly?
+
+As an estimate, yes: typically within a few decibels at everyday levels, and closer after calibration. Very loud sound can overload the built-in microphone. It does not replace a certified meter.
+
+### Can I use it as proof against a noisy neighbor?
+
+As a diary of times and levels it helps a conversation. An authority or a court will want a measurement with a certified instrument.
+
+### What are Fast, Slow and Leq?
+
+Fast and Slow say how quickly the number follows the sound: an eighth of a second or one second. Leq is the average over the whole time, and most noise rules are written in it.
+
+### And what is LUFS?
+
+The loudness scale of streaming and broadcasting. The same tab measures it live or from an audio or video file, with range and true peak, and shows the distance to -14 for streaming, -16 for podcasts and -23 for television. A file is read on the phone and never uploaded.
+
+### What is RT60?
+
+The time in which a sound becomes 60 dB quieter after its source stops. A short time makes speech clear, a long one makes music full and words blurred.
+
+### Sweep or clap?
+
+The sweep is steadier, because the phone knows what it played. A clap or a bursting balloon is a good second way when the speaker of the phone is too weak for a large hall.
+
+### Why does a band show a dash instead of a number?
+
+Because the sound there was not far enough above the noise. The app says so instead of guessing. Most often it happens in the bass: a phone speaker hardly plays it.
+
+### How do I make the time shorter?
+
+With soft and thick things: rugs, heavy curtains, sofas, full bookshelves, panels on bare walls. Thin foam helps only the high frequencies. Measure again after each change.
+
+### What are cents?
+
+A hundredth of the step between two neighboring frets. Within about 3 cents hardly anyone hears a difference.
+
+### Why 440 Hz, and can I change it?
+
+440 Hz is the usual tuning note. Many orchestras tune to 442, baroque ensembles to 415. In the app you set the reference yourself.
+
+### Does it hear the low B of a five-string bass?
+
+Yes, down to 30.9 Hz. Hold the phone close to the speaker of the amplifier, or play the harmonic at the twelfth fret.
+
+### Does it work with a capo?
+
+Yes. Set the fret of the capo, and the names of the strings follow.
+
+### Can a tone damage my speakers or ears?
+
+A loud one can. High tones seem quieter than they are, and small speakers do not survive strong bass. Begin quiet and never test high frequencies loudly with headphones on.
+
+### Why do I hear nothing at 30 Hz?
+
+The speaker of a phone is too small to move that much air. Connect headphones or a subwoofer.
+
+### Does the tone go on when I open another tab of the app?
+
+Yes, and that is the point: play pink noise and look at the room in Spectrum.
+
+### Can it blow water out of a phone speaker?
+
+A low tone shakes the speaker and may push out a few drops. It is not a repair. Let a wet phone dry before charging it.
+
+## Help and legal
+
+- [Support](https://audiospectrum.croscor.com/support/)
+- [Privacy policy](https://audiospectrum.croscor.com/privacy/)
+- [Terms of use](https://audiospectrum.croscor.com/terms/)
+
+## Languages
+
+English, Українська, Русский, العربية, বাংলা, Català, Čeština, Dansk, Deutsch, Ελληνικά, Español, Español (México), Suomi, Français, ગુજરાતી, עברית, हिन्दी, Hrvatski, Magyar, Bahasa Indonesia, Italiano, 日本語, ಕನ್ನಡ, 한국어, മലയാളം, मराठी, Bahasa Melayu, Nederlands, Norsk, ଓଡ଼ିଆ, ਪੰਜਾਬੀ, Polski, Português (Brasil), Português (Portugal), Română, Slovenčina, Slovenščina, Svenska, தமிழ், తెలుగు, ไทย, Türkçe, اردو, Tiếng Việt, 简体中文, 繁體中文
