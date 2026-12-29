@@ -22,10 +22,11 @@ struct TunerScreen: View {
                             controls.frame(maxWidth: 420)
                         }
                     } else {
-                        VStack(spacing: Space.l) {
+                        let isShort = space.size.height < 540 && !typeSize.isAccessibilitySize
+                        VStack(spacing: isShort ? Space.s : Space.l) {
                             setupButton
                             Spacer(minLength: 0)
-                            TunerReadout()
+                            TunerReadout(isShort: isShort)
                             Spacer(minLength: 0)
                             notes
                         }
@@ -101,9 +102,11 @@ private struct TunerReadout: View {
     @Environment(\.palette) private var palette
     @Environment(\.dynamicTypeSize) private var typeSize
     @State private var width: CGFloat = 353
+    /// On a small phone the strings matter more than the size of the note.
+    var isShort = false
 
     /// A larger screen is read from further away.
-    private var scale: CGFloat { max(1, width / 420) }
+    private var scale: CGFloat { isShort ? 0.75 : max(1, width / 420) }
 
     var body: some View {
         VStack(spacing: Space.s) {

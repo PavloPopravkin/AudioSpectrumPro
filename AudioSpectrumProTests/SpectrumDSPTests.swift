@@ -326,6 +326,15 @@ final class SpectrumScopeTests: XCTestCase {
 }
 
 final class SpectrumRangeTests: XCTestCase {
+    /// The top of this wave is narrow and full of ripples: a parabola through its surroundings would say 140 Hz.
+    func testPeriodOfAWaveWithAStrongHighPartial() throws {
+        let sound = (0..<PeriodFinder.samples).map { n -> Float in
+            let t = 2 * Double.pi * 206.25 * Double(n) / 48_000
+            return Float(0.4 * (sin(t) + 0.5 * sin(3 * t) + 0.65 * sin(16 * t)))
+        }
+        XCTAssertEqual(try XCTUnwrap(PeriodFinder().frequency(of: sound, sampleRate: 48_000)), 206.25, accuracy: 0.1)
+    }
+
     func testRangeRisesAtOnceAndComesDownLate() {
         var top = SteadyTop(steps: stride(from: -50.0, through: 0, by: 10).map { $0 }, margin: 4)
         top.update(peak: -36, elapsed: 0.02)

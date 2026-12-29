@@ -20,7 +20,7 @@ enum PeakFinder {
     /// Two peaks closer than a sixth of an octave are one for the eye.
     static let distance = 1.0 / 6
     /// The axis with a hair to spare: the measured top of a tone of exactly 20 Hz lies at 19.96.
-    private static let range = FrequencyScale.low * 0.995...FrequencyScale.high * 1.005
+    private static let range = FrequencyScale.low * 0.995...FrequencyScale.high * 1.0005
 
     /// Strongest first.
     static func find(in line: SpectrumLine, excess: Float = excess, quietest: Float = -100) -> [SpectrumPeak] {

@@ -243,8 +243,10 @@ final class AudioHub: ObservableObject {
             let reason = note.userInfo?[AVAudioSessionRouteChangeReasonKey] as? UInt
             let before = note.userInfo?[AVAudioSessionRouteChangePreviousRouteKey] as? AVAudioSessionRouteDescription
             if reason == AVAudioSession.RouteChangeReason.oldDeviceUnavailable.rawValue,
-               before?.outputs.contains(where: { $0.portType != .builtInSpeaker }) == true {
-                hub.slot.clear()
+               let lost = before?.outputs.filter({ $0.portType != .builtInSpeaker }).map(\.uid), !lost.isEmpty {
+                // Only a microphone may have gone while the headphones stayed.
+                let now = Set(AVAudioSession.sharedInstance().currentRoute.outputs.map(\.uid))
+                if !now.isSuperset(of: lost) { hub.slot.clear() }
             }
             hub.readRoute()
         }

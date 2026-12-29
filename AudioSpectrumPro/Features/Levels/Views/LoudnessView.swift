@@ -16,8 +16,7 @@ struct LoudnessView: View {
 
     var body: some View {
         MeterLayout {
-            ZStack(alignment: .topTrailing) {
-                IntegratedReadout(loudness: reading.integrated).frame(maxWidth: .infinity, alignment: .leading)
+            IntegratedReadout(loudness: reading.integrated) {
                 if !typeSize.isAccessibilitySize { TargetMenu(target: $target) }
             }
             Text(reading.integrated.map { l10n.distance(target.distance(from: $0)) } ?? l10n.levels.tooQuiet)
@@ -54,19 +53,33 @@ struct LoudnessView: View {
 }
 
 /// The large number of a programme or a file.
-struct IntegratedReadout: View {
+struct IntegratedReadout<Accessory: View>: View {
     @Environment(\.l10n) private var l10n
     @Environment(\.palette) private var palette
     let loudness: Double?
+    /// Stands beside the title, where it never meets the number.
+    @ViewBuilder let accessory: Accessory
 
     var body: some View {
         VStack(alignment: .leading, spacing: 0) {
-            Text(l10n.levels.integrated).font(.subheadline).foregroundStyle(palette.secondary)
-            Readout(value: loudness.map { l10n.fmt.number($0, digits: 1) } ?? Fmt.none, unit: l10n.levels.unitLUFS, size: 96)
+            HStack(spacing: Space.s) {
+                Text(l10n.levels.integrated).font(.subheadline).foregroundStyle(palette.secondary).accessibilityHidden(true)
+                Spacer(minLength: 0)
+                accessory
+            }
+            Readout(value: number, unit: l10n.levels.unitLUFS, size: 96)
+                .accessibilityElement(children: .ignore)
+                .accessibilityLabel(l10n.levels.integrated)
+                .accessibilityValue("\(number) \(l10n.levels.unitLUFS)")
+                .accessibilityAddTraits(.updatesFrequently)
         }
-        .accessibilityElement(children: .combine)
-        .accessibilityAddTraits(.updatesFrequently)
     }
+
+    private var number: String { loudness.map { l10n.fmt.number($0, digits: 1) } ?? Fmt.none }
+}
+
+extension IntegratedReadout where Accessory == EmptyView {
+    init(loudness: Double?) { self.init(loudness: loudness) { EmptyView() } }
 }
 
 /// A moving meter from −60 to 0 LUFS with a mark at the target.

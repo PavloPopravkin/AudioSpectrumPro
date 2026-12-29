@@ -195,20 +195,25 @@ final class PeriodFinder {
         return sum
     }
 
-    /// Noise moves the highest point of a wide top but hardly the parabola through everything around it.
+    /// Noise moves the highest point of a wide top but hardly the parabola through everything around it. A sound with strong
+    /// overtones has a top that is no parabola, and its highest point is exact.
     private func middle(ofTopAt lag: Double) -> Double {
         let centre = Int(lag.rounded()), reach = min(centre / 16, Self.lags - 1 - centre)
         guard reach >= 2 else { return lag }
         let mean = Double(reach * (reach + 1)) / 3          // of the squares from -reach to reach
-        var slope = 0.0, squares = 0.0, bend = 0.0, spread = 0.0
+        var slope = 0.0, squares = 0.0, bend = 0.0, spread = 0.0, sum = 0.0, power = 0.0
         for offset in -reach...reach {
             let x = Double(offset), y = Double(correlation[centre + offset]), square = x * x - mean
             slope += x * y
             squares += x * x
             bend += square * y
             spread += square * square
+            sum += y
+            power += y * y
         }
-        guard bend < 0 else { return lag }
-        return Double(centre) - 0.5 * (slope / squares) / (bend / spread)
+        let shape = power - sum * sum / Double(2 * reach + 1)       // what a parabola has to explain
+        guard bend < 0, slope * slope / squares + bend * bend / spread > 0.95 * shape else { return lag }
+        let shift = -0.5 * (slope / squares) / (bend / spread)
+        return abs(shift) <= Double(reach) ? Double(centre) + shift : lag
     }
 }

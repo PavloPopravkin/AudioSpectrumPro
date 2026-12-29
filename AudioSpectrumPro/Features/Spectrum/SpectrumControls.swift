@@ -59,6 +59,7 @@ struct SpectrumControls: View {
             EqualWidths(spacing: Space.s) { buttons.labelStyle(style) }
             options
         }
+        .accessibilityShowsLargeContentViewer()
     }
 
     @ViewBuilder private var options: some View {
@@ -111,6 +112,7 @@ private struct CaptionedLabelStyle: LabelStyle {
         VStack(spacing: 2) {
             configuration.icon.font(.footnote.weight(.semibold))
             configuration.title.font(.caption2.weight(.medium)).lineLimit(1).minimumScaleFactor(0.7)
+                .dynamicTypeSize(...DynamicTypeSize.xLarge)       // like the words of a tab bar
         }
         .padding(.vertical, 5)
         // The words need the room that the style of the button keeps free at its ends.

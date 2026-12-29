@@ -19,14 +19,16 @@ struct RoomMeasureView: View {
 
     var body: some View {
         ViewThatFits(in: .vertical) {
-            layout
-            ScrollView { layout }
+            layout()
+            layout(isTight: true)
+            ScrollView { layout(isTight: true) }
         }
         .animation(reduceMotion ? nil : .easeOut(duration: 0.25), value: isMeasuring)
         .onAppear { if DemoSignal.state == "clap" { method = .clap } }
     }
 
-    @ViewBuilder private var layout: some View {
+    /// `isTight`: on a small phone both ways to measure stay in sight.
+    @ViewBuilder private func layout(isTight: Bool = false) -> some View {
         if verticalSize == .compact {
             HStack(alignment: .top, spacing: Space.xl) {
                 VStack(alignment: .leading, spacing: Space.m) { header; notes; Spacer(minLength: 0); buttons }
@@ -35,10 +37,10 @@ struct RoomMeasureView: View {
             .padding(.horizontal, Space.edge)
             .padding(.vertical, Space.m)
         } else {
-            VStack(alignment: .leading, spacing: Space.l) {
-                header.frame(minHeight: 170, alignment: .topLeading)
+            VStack(alignment: .leading, spacing: isTight ? Space.m : Space.l) {
+                header.frame(minHeight: isTight ? 140 : 170, alignment: .topLeading)
                 Spacer(minLength: 0)
-                strip.frame(minHeight: 140, maxHeight: 280)
+                strip.frame(minHeight: isTight ? 80 : 140, maxHeight: 280)
                 Spacer(minLength: 0)
                 notes
                 buttons

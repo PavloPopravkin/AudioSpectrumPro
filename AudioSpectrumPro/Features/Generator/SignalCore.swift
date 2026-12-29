@@ -68,7 +68,8 @@ final class SweepCore: SignalCore {
     func fill(_ out: UnsafeMutablePointer<Float>, frames: Int, sampleRate: Double, frequency: Double) -> Bool {
         let pace = log(high / low) / duration
         let end = min(duration, max(log(OutputBand.top(sampleRate) / low) / pace, 0))
-        if time >= end && !repeats { return false }
+        // Nothing to repeat when the whole sweep lies above the band of the output.
+        if end <= 0 || (time >= end && !repeats) { return false }
         for i in 0..<frames {
             if time < end {
                 // Phase in closed form: no error adds up over a long sweep.

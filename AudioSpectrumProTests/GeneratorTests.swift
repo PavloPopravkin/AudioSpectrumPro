@@ -215,6 +215,12 @@ final class GeneratorSourceTests: XCTestCase {
         XCTAssertEqual(Double(sound.last ?? 1), 0, accuracy: 1e-3)
     }
 
+    func testASweepAboveASlowOutputDoesNotRunInSilence() {
+        let sweep = SweepCore(from: 15_000, to: 20_000, duration: 4, repeats: true, current: LiveBox(0))
+        var out = [Float](repeating: 0, count: 512)
+        XCTAssertFalse(sweep.fill(&out, frames: 512, sampleRate: 32_000, frequency: 0))
+    }
+
     func testSweepRunsFromTheFirstToTheLastFrequencyAndEnds() {
         let place = LiveBox(0.0)
         let source = SignalSource(core: SweepCore(from: 100, to: 1_600, duration: 4, repeats: false, current: place), settings: .init())
