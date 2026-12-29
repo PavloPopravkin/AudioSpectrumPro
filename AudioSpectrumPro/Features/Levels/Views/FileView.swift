@@ -81,6 +81,7 @@ private struct FileResult: View {
             FileSummary(file: file)
         } details: {
             FileDetails(file: file)
+        } controls: {
             ViewThatFits(in: .horizontal) {
                 HStack(spacing: Space.m) { actions }
                 VStack(alignment: .leading, spacing: Space.m) { actions }

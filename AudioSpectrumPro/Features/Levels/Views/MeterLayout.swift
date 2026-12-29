@@ -4,29 +4,53 @@
 import SwiftUI
 
 /// The answer first, everything about it below; beside it where the window is wider than high. Scrolls when it does not fit.
-struct MeterLayout<Answer: View, Details: View>: View {
+/// The controls stay at the lower edge, whatever the length of the text above; in a low or enlarged window they end the page.
+struct MeterLayout<Answer: View, Details: View, Controls: View>: View {
     @Environment(\.dynamicTypeSize) private var typeSize
+    @Environment(\.palette) private var palette
     @ViewBuilder let answer: Answer
     @ViewBuilder let details: Details
+    @ViewBuilder let controls: Controls
 
     var body: some View {
         GeometryReader { window in
             let isWide = window.size.width >= max(640, window.size.height) && !typeSize.isAccessibilitySize
-            let layout = isWide ? AnyLayout(HStackLayout(alignment: .top, spacing: Space.xl))
-                                : AnyLayout(VStackLayout(alignment: .leading, spacing: Space.l))
+            let isPinned = !isWide && !typeSize.isAccessibilitySize
+            page(isWide: isWide, isPinned: isPinned)
+                .safeAreaInset(edge: .bottom, spacing: 0) { if isPinned { pinned } }
+        }
+    }
+
+    private func page(isWide: Bool, isPinned: Bool) -> some View {
+        let layout = isWide ? AnyLayout(HStackLayout(alignment: .top, spacing: Space.xl))
+                            : AnyLayout(VStackLayout(alignment: .leading, spacing: Space.l))
+        return GeometryReader { room in
             ScrollView {
                 layout {
                     VStack(alignment: .leading, spacing: Space.m) { answer }
                         .frame(maxWidth: .infinity, alignment: .topLeading)
-                    VStack(alignment: .leading, spacing: Space.l) { details }
-                        .frame(maxWidth: .infinity, alignment: .topLeading)
+                    VStack(alignment: .leading, spacing: Space.l) {
+                        details
+                        if !isPinned { controls }
+                    }
+                    .frame(maxWidth: .infinity, alignment: .topLeading)
                 }
                 .padding(.horizontal, Space.edge)
                 .padding(.vertical, Space.m)
-                .frame(maxWidth: isWide ? .infinity : 860, minHeight: window.size.height, alignment: .top)
+                .frame(maxWidth: isWide ? .infinity : 860, minHeight: room.size.height, alignment: .top)
                 .frame(maxWidth: .infinity)
             }
         }
+    }
+
+    private var pinned: some View {
+        controls
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .padding(.horizontal, Space.edge)
+            .padding(.vertical, Space.s)
+            .frame(maxWidth: 860)
+            .frame(maxWidth: .infinity)
+            .background(palette.background)
     }
 }
 

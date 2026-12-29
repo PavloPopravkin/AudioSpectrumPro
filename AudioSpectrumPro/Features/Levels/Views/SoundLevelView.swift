@@ -34,6 +34,7 @@ struct SoundLevelView: View {
                 .init(title: l10n.levels.time, value: l10n.clock(session.reading.elapsed))
             ])
             chart
+        } controls: {
             LevelControls(weighting: $weighting, speed: $speed, startOver: session.startOver)
         }
         .whileListening(start: session.start, stop: session.stop)

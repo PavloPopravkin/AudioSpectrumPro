@@ -8,13 +8,23 @@ struct GeneratorScreen: View {
     @EnvironmentObject private var hub: AudioHub
     @Environment(\.l10n) private var l10n
     @Environment(\.palette) private var palette
+    @Environment(\.dynamicTypeSize) private var typeSize
 
     var body: some View {
         GeometryReader { space in
             let isWide = space.size.width > space.size.height && space.size.width > 600
             VStack(spacing: 0) {
                 page(isWide: isWide)
-                if !isWide { playButton.frame(maxWidth: 720).padding(.horizontal, Space.edge).padding(.vertical, Space.m) }
+                if !isWide {
+                    // How loud it is and how to stop it: always under the thumb, whatever else has to scroll.
+                    VStack(spacing: Space.m) {
+                        if !typeSize.isAccessibilitySize { level }
+                        playButton
+                    }
+                    .frame(maxWidth: 720)
+                    .padding(.horizontal, Space.edge)
+                    .padding(.vertical, Space.m)
+                }
             }
             .frame(maxWidth: .infinity)
         }
@@ -38,16 +48,18 @@ struct GeneratorScreen: View {
                 Group {
                     if isWide {
                         HStack(alignment: .top, spacing: Space.xl) {
-                            VStack(spacing: Space.l) { kindPicker; signal }.frame(maxWidth: 620)
-                            VStack(spacing: Space.l) { sound; playButton }.frame(maxWidth: 380)
+                            VStack(spacing: Space.l) { kindPicker; signal(isTight: false) }.frame(maxWidth: 620)
+                            VStack(spacing: Space.l) { sound(hasLevel: true); playButton }.frame(maxWidth: 380)
                         }
                     } else {
-                        VStack(spacing: Space.l) {
+                        // Anything smaller than the largest iPhones: closer together, so that nothing hides under the edge.
+                        let isTight = space.size.height < 560
+                        VStack(spacing: isTight ? Space.m : Space.l) {
                             kindPicker
                             Spacer(minLength: 0)
-                            signal
+                            signal(isTight: isTight)
                             Spacer(minLength: 0)
-                            sound
+                            sound(hasLevel: typeSize.isAccessibilitySize)
                         }
                         .frame(maxWidth: 720)
                     }
@@ -69,10 +81,10 @@ struct GeneratorScreen: View {
         .pickerStyle(.segmented)
     }
 
-    @ViewBuilder private var signal: some View {
+    @ViewBuilder private func signal(isTight: Bool) -> some View {
         switch model.kind {
-        case .tone:  ToneControls()
-        case .sweep: SweepControls()
+        case .tone:  ToneControls(isTight: isTight)
+        case .sweep: SweepControls(isTight: isTight)
         case .pink:  noise(l10n.generator.pinkTitle, l10n.generator.pinkText)
         case .white: noise(l10n.generator.whiteTitle, l10n.generator.whiteText)
         }
@@ -89,9 +101,8 @@ struct GeneratorScreen: View {
 
     // MARK: - How it sounds
 
-    private var sound: some View {
-        VStack(spacing: Space.m) {
-            if isTooLowForThePhone { Notice(text: l10n.generator.phoneSpeakerNote) }
+    private var level: some View {
+        VStack(spacing: Space.xs) {
             HStack {
                 Text(l10n.generator.level).foregroundStyle(palette.secondary)
                 Spacer()
@@ -100,6 +111,13 @@ struct GeneratorScreen: View {
             .accessibilityHidden(true)
             Slider(value: Binding(get: { model.level }, set: { model.level = $0.rounded() }), in: GeneratorModel.quietest...model.loudest) { Text(l10n.generator.level) }
                 .accessibilityValue(l10n.fmt.db(model.level, digits: 0))
+        }
+    }
+
+    private func sound(hasLevel: Bool) -> some View {
+        VStack(spacing: Space.m) {
+            if isTooLowForThePhone { Notice(text: l10n.generator.phoneSpeakerNote) }
+            if hasLevel { level }
             ViewThatFits(in: .horizontal) {
                 HStack(spacing: Space.s) { choices }
                 VStack(alignment: .leading, spacing: Space.s) { choices }
@@ -176,14 +194,15 @@ private struct ToneControls: View {
     @Environment(\.palette) private var palette
     @Environment(\.dynamicTypeSize) private var typeSize
     @State private var isTyping = false
+    let isTight: Bool
 
     private static let quick: [Double] = [31.5, 63, 100, 125, 250, 440, 500, 1_000, 2_000, 4_000, 8_000, 10_000, 16_000]
 
     var body: some View {
-        VStack(spacing: Space.l) {
+        VStack(spacing: isTight ? Space.m : Space.l) {
             VStack(spacing: 0) {
                 Button { isTyping = true } label: {
-                    Readout(value: FrequencyText.number(model.frequency, l10n), unit: l10n.app.unitHz, size: 96,
+                    Readout(value: FrequencyText.number(model.frequency, l10n), unit: l10n.app.unitHz, size: isTight ? 80 : 96,
                             color: palette.hue(model.frequency))
                 }
                 .buttonStyle(.plain)
@@ -253,9 +272,10 @@ private struct SweepControls: View {
     @Environment(\.palette) private var palette
     @State private var isTypingLow = false
     @State private var isTypingHigh = false
+    let isTight: Bool
 
     var body: some View {
-        VStack(spacing: Space.l) {
+        VStack(spacing: isTight ? Space.m : Space.l) {
             now
             SweepRange()
             HStack {
@@ -285,7 +305,7 @@ private struct SweepControls: View {
     private var now: some View {
         TimelineView(.periodic(from: .now, by: 0.1)) { _ in
             let hz = GeneratorModel.rounded(model.isOn ? model.sweepPlace.value : model.sweepLow)
-            Readout(value: FrequencyText.number(hz, l10n), unit: l10n.app.unitHz, size: 96, color: palette.hue(hz))
+            Readout(value: FrequencyText.number(hz, l10n), unit: l10n.app.unitHz, size: isTight ? 80 : 96, color: palette.hue(hz))
         }
         .accessibilityAddTraits(.updatesFrequently)
     }

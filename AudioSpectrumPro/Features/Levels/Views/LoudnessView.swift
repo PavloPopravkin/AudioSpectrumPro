@@ -44,6 +44,7 @@ struct LoudnessView: View {
             ])
             LoudnessChart(timeline: reading.timeline, scale: -60...0, target: target.lufs,
                           leading: l10n.levels.start, trailing: l10n.levels.now)
+        } controls: {
             LoudnessControls(isPaused: session.isPaused, togglePause: session.togglePause, startOver: session.startOver)
         }
         .whileListening(start: session.start, stop: session.stop)
