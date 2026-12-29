@@ -16,13 +16,10 @@ struct LoudnessView: View {
 
     var body: some View {
         MeterLayout {
-            IntegratedReadout(loudness: reading.integrated) {
+            IntegratedReadout(loudness: reading.integrated,
+                              remark: reading.integrated.map { l10n.distance(target.distance(from: $0)) } ?? l10n.levels.tooQuiet) {
                 if !typeSize.isAccessibilitySize { TargetMenu(target: $target) }
             }
-            Text(reading.integrated.map { l10n.distance(target.distance(from: $0)) } ?? l10n.levels.tooQuiet)
-                .font(.title2.weight(.medium))
-                .foregroundStyle(palette.ink)
-                .fixedSize(horizontal: false, vertical: true)
             if typeSize.isAccessibilitySize { TargetMenu(target: $target) }
             VStack(spacing: Space.m) {
                 LoudnessBar(title: l10n.levels.momentary, loudness: reading.momentary, target: target.lufs)
@@ -57,7 +54,11 @@ struct LoudnessView: View {
 struct IntegratedReadout<Accessory: View>: View {
     @Environment(\.l10n) private var l10n
     @Environment(\.palette) private var palette
+    @Environment(\.meterRoom) private var room
+    @Environment(\.dynamicTypeSize) private var typeSize
     let loudness: Double?
+    /// What the number means. Below it, on a phone beside it: that line of height goes to the chart.
+    var remark: String?
     /// Stands beside the title, where it never meets the number.
     @ViewBuilder let accessory: Accessory
 
@@ -68,11 +69,22 @@ struct IntegratedReadout<Accessory: View>: View {
                 Spacer(minLength: 0)
                 accessory
             }
-            Readout(value: number, unit: l10n.levels.unitLUFS, size: 96)
-                .accessibilityElement(children: .ignore)
-                .accessibilityLabel(l10n.levels.integrated)
-                .accessibilityValue("\(number) \(l10n.levels.unitLUFS)")
-                .accessibilityAddTraits(.updatesFrequently)
+            let layout = room == .large || typeSize.isAccessibilitySize
+                ? AnyLayout(VStackLayout(alignment: .leading, spacing: Space.m)) : AnyLayout(HStackLayout(spacing: Space.l))
+            layout {
+                MeterNumber(value: number, unit: l10n.levels.unitLUFS, size: \.programme)
+                    .layoutPriority(1)
+                    .accessibilityElement(children: .ignore)
+                    .accessibilityLabel(l10n.levels.integrated)
+                    .accessibilityValue("\(number) \(l10n.levels.unitLUFS)")
+                    .accessibilityAddTraits(.updatesFrequently)
+                if let remark {
+                    Text(remark)
+                        .font((room == .large ? Font.title2 : .title3).weight(.medium))
+                        .foregroundStyle(palette.ink)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+            }
         }
     }
 
@@ -80,7 +92,7 @@ struct IntegratedReadout<Accessory: View>: View {
 }
 
 extension IntegratedReadout where Accessory == EmptyView {
-    init(loudness: Double?) { self.init(loudness: loudness) { EmptyView() } }
+    init(loudness: Double?) { self.init(loudness: loudness, remark: nil) { EmptyView() } }
 }
 
 /// A moving meter from −60 to 0 LUFS with a mark at the target.
@@ -97,7 +109,7 @@ private struct LoudnessBar: View {
             HStack(alignment: .firstTextBaseline) {
                 Text(title).font(.subheadline).foregroundStyle(palette.secondary)
                 Spacer()
-                Readout(value: loudness.map { l10n.fmt.number($0, digits: 1) } ?? Fmt.none, size: 28)
+                MeterNumber(value: loudness.map { l10n.fmt.number($0, digits: 1) } ?? Fmt.none, size: \.bar)
             }
             GeometryReader { bar in
                 ZStack(alignment: .leading) {
