@@ -41,14 +41,28 @@ struct SpectrumControls: View {
 
     var body: some View {
         if isCompact {
-            HStack(spacing: Space.s) { buttons.labelStyle(.iconOnly) }
+            HStack(spacing: Space.s) {
+                buttons.labelStyle(.iconOnly)
+                options
+            }
         } else {
             ViewThatFits(in: .horizontal) {
-                HStack(spacing: Space.s) { buttons.labelStyle(.titleAndIcon) }
-                HStack(spacing: Space.s) { buttons.labelStyle(.titleOnly) }
-                HStack(spacing: Space.s) { buttons.labelStyle(CaptionedLabelStyle()) }
+                row(.titleAndIcon)
+                row(.titleOnly)
+                row(CaptionedLabelStyle())
             }
         }
+    }
+
+    private func row(_ style: some LabelStyle) -> some View {
+        HStack(spacing: Space.s) {
+            EqualWidths(spacing: Space.s) { buttons.labelStyle(style) }
+            options
+        }
+    }
+
+    @ViewBuilder private var options: some View {
+        if model.mode != .scope { OptionsMenu(model: model) }
     }
 
     /// The buttons share the row evenly under the chart and are as small as possible on top of it.
@@ -67,7 +81,26 @@ struct SpectrumControls: View {
                 .buttonStyle(.quiet(isOn: model.holdsPeaks, isMarked: true))
             Button { model.toggleCompare() } label: { Label(l10n.spectrum.compare, systemImage: "square.on.square").frame(maxWidth: width) }
                 .buttonStyle(.quiet(isOn: model.reference != nil, isMarked: true))
-            OptionsMenu(model: model)
+        }
+    }
+}
+
+/// A row of equal widths that asks for enough room for its widest member, so that `ViewThatFits` never picks a row with a cut word.
+private struct EqualWidths: Layout {
+    let spacing: CGFloat
+
+    func sizeThatFits(proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) -> CGSize {
+        let ideal = subviews.map { $0.sizeThatFits(.unspecified) }
+        let widest = ideal.map(\.width).max() ?? 0, count = CGFloat(subviews.count)
+        return CGSize(width: proposal.width ?? widest * count + spacing * max(count - 1, 0), height: ideal.map(\.height).max() ?? 0)
+    }
+
+    func placeSubviews(in bounds: CGRect, proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) {
+        guard !subviews.isEmpty else { return }
+        let share = (bounds.width + spacing) / CGFloat(subviews.count)
+        for (index, view) in subviews.enumerated() {
+            view.place(at: CGPoint(x: bounds.minX + share * CGFloat(index), y: bounds.midY), anchor: .leading,
+                       proposal: ProposedViewSize(width: share - spacing, height: bounds.height))
         }
     }
 }
