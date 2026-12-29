@@ -574,6 +574,8 @@ def main():
     (args.out / "404.html").write_text(text, "utf-8")
     (args.out / "sitemap.xml").write_text(sitemap(published, pages), "utf-8")
     (args.out / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {DOMAIN}/sitemap.xml\n", "utf-8")
+    # Public by design: tells Bing and Yandex that the pages they are asked to read again are ours.
+    (args.out / f"{SITE['indexnow_key']}.txt").write_text(SITE["indexnow_key"], "utf-8")
     (args.out / "llms.txt").write_text(llms(texts["en"], published), "utf-8")
     left = re.findall(r"\{\{.*?\}\}|%[a-z]+%", "".join(f.read_text("utf-8") for f in args.out.rglob("*.html")))
     if left:

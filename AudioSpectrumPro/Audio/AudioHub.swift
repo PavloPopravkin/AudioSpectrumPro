@@ -152,6 +152,7 @@ final class AudioHub: ObservableObject {
                 let inputFormat = input.outputFormat(forBus: 0)
                 // A dead audio stack reports 0 Hz; connecting it would raise an exception Swift cannot catch.
                 guard inputFormat.sampleRate > 0, inputFormat.channelCount > 0 else { throw HubError.noInput }
+                if rate.value != inputFormat.sampleRate { ring.hush() }
                 rate.value = inputFormat.sampleRate
                 channels.value = min(Int(inputFormat.channelCount), 2)
                 let sink = Self.makeSink(ring: ring)

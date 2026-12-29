@@ -26,10 +26,7 @@ struct RoomTargetView: View {
         NavigationStack {
             ScrollView {
                 VStack(alignment: .leading, spacing: Space.l) {
-                    Picker(l10n.room.targetUse, selection: $use) {
-                        ForEach(RoomUse.allCases) { Text(title($0)).tag($0) }
-                    }
-                    .pickerStyle(.segmented)
+                    Segments(l10n.room.targetUse, selection: $use, choices: RoomUse.allCases, name: title)
                     ViewThatFits(in: .horizontal) {
                         HStack(spacing: Space.m) { fields }
                         VStack(spacing: Space.m) { fields }
@@ -42,9 +39,8 @@ struct RoomTargetView: View {
                 .frame(maxWidth: .infinity)
             }
             .background(palette.background)
-            .navigationTitle(l10n.room.target)
-            .navigationBarTitleDisplayMode(.inline)
-            .toolbar { ToolbarItem(placement: .confirmationAction) { Button(l10n.app.done) { dismiss() } } }
+            .screenTitle(l10n.room.target)
+            .toolbar { DoneItem(title: l10n.app.done) { dismiss() } }
             .toolbar {
                 ToolbarItemGroup(placement: .keyboard) { Spacer(); Button(l10n.app.done) { isTyping = false } }
             }
@@ -73,7 +69,7 @@ struct RoomTargetView: View {
             }
             .padding(.horizontal, Space.m)
             .frame(minWidth: 90, minHeight: 44)
-            .background(palette.surface, in: RoundedRectangle(cornerRadius: 12, style: .continuous))
+            .background(palette.surface, in: .block)
         }
     }
 

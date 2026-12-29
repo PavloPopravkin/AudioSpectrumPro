@@ -125,7 +125,7 @@ private struct WheelFace: View, Animatable {
                 let height = baseline * (mark.isMajor ? 0.78 : 0.42)
                 let line = Path { $0.move(to: CGPoint(x: x, y: baseline)); $0.addLine(to: CGPoint(x: x, y: baseline - height)) }
                 context.stroke(line, with: .color(palette.hue(mark.hz).opacity(pow(near, 1.3) * (mark.isMajor ? 1 : 0.6))),
-                               style: StrokeStyle(lineWidth: (mark.isMajor ? 4 : 2) * max(0.35, near), lineCap: .round))
+                               style: StrokeStyle(lineWidth: (mark.isMajor ? 4 : 2) * max(0.35, near)))
             }
             for hz in Self.labels {
                 guard let (x, near) = project(hz), near > 0.35 else { continue }
@@ -133,8 +133,8 @@ private struct WheelFace: View, Animatable {
                     .foregroundColor(palette.secondary.opacity(near)), at: CGPoint(x: x, y: size.height - 11))
             }
             let index = Path { $0.move(to: CGPoint(x: size.width / 2, y: 0)); $0.addLine(to: CGPoint(x: size.width / 2, y: baseline + 4)) }
-            context.stroke(index, with: .color(palette.background), style: StrokeStyle(lineWidth: 10, lineCap: .round))
-            context.stroke(index, with: .color(palette.ink), style: StrokeStyle(lineWidth: 4, lineCap: .round))
+            context.stroke(index, with: .color(palette.background), style: StrokeStyle(lineWidth: 9))
+            context.stroke(index, with: .color(palette.ink), style: StrokeStyle(lineWidth: 3))
         }
     }
 }

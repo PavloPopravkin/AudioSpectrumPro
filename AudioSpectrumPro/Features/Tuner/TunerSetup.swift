@@ -30,29 +30,39 @@ struct TunerSetup: View {
                             .buttonStyle(.quiet(isOn: model.instrument == instrument, isMarked: true))
                         }
                     }
-                    .padding(.top, 4)       // the row would cut the check mark off
-                    .listRowInsets(EdgeInsets())
+                    .listRowInsets(EdgeInsets(top: 0, leading: Space.edge, bottom: 0, trailing: Space.edge))
                     .listRowBackground(Color.clear)
                 }
+                .listSectionSeparator(.hidden)
                 if model.instrument.tunings.count > 1 {
                     Section(l10n.tuner.tuningSection) {
                         ForEach(model.instrument.tunings.indices, id: \.self, content: tuning)
                     }
                     .listRowBackground(palette.surface)
+                    .listSectionSeparator(.hidden)
                 }
                 if model.instrument.takesCapo {
                     Section {
-                        Stepper(value: $model.capo, in: TunerModel.capos) {
-                            LabeledContent(l10n.tuner.capo, value: model.capo == 0 ? l10n.tuner.capoNone : l10n.tuner.capoFret(model.capo))
+                        let capo = model.capo == 0 ? l10n.tuner.capoNone : l10n.tuner.capoFret(model.capo)
+                        HStack(spacing: Space.m) {
+                            LabeledContent(l10n.tuner.capo, value: capo)
+                            StepButtons(title: l10n.tuner.capo, spoken: capo, canDecrease: model.capo > TunerModel.capos.lowerBound,
+                                        canIncrease: model.capo < TunerModel.capos.upperBound) {
+                                model.capo = min(max(model.capo + Int($0), TunerModel.capos.lowerBound), TunerModel.capos.upperBound)
+                            }
                         }
                     } footer: {
                         Text(l10n.tuner.capoNote)
                     }
                     .listRowBackground(palette.surface)
+                    .listSectionSeparator(.hidden)
                 }
                 Section {
-                    Stepper(value: Binding(get: { settings.a4 }, set: { settings.a4 = $0 }), in: 400...480, step: 1) {
+                    HStack(spacing: Space.m) {
                         LabeledContent("A4", value: l10n.fmt.hz(settings.a4))
+                        StepButtons(title: "A4", spoken: l10n.fmt.hz(settings.a4), canDecrease: settings.a4 > 400, canIncrease: settings.a4 < 480) {
+                            settings.a4 = min(max(settings.a4 + $0, 400), 480)
+                        }
                     }
                     presets
                 } header: {
@@ -61,20 +71,23 @@ struct TunerSetup: View {
                     Text(l10n.tuner.referencePitchNote)
                 }
                 .listRowBackground(palette.surface)
+                .listSectionSeparator(.hidden)
                 Section {
                     LabeledContent(l10n.tuner.noiseGate, value: l10n.fmt.db(model.gate, digits: 0))
-                    Slider(value: Binding(get: { model.gate }, set: { model.gate = $0.rounded() }), in: TunerModel.gates) { Text(l10n.tuner.noiseGate) }
-                        .accessibilityValue(l10n.fmt.db(model.gate, digits: 0))
+                    Fader(title: l10n.tuner.noiseGate, spoken: l10n.fmt.db(model.gate, digits: 0),
+                          value: Binding(get: { model.gate }, set: { model.gate = $0.rounded() }), range: TunerModel.gates)
                 } footer: {
                     Text(l10n.tuner.noiseGateNote)
                 }
                 .listRowBackground(palette.surface)
+                .listSectionSeparator(.hidden)
             }
+            .foregroundStyle(palette.ink)
+            .listStyle(.grouped)
             .scrollContentBackground(.hidden)
             .background(palette.background.ignoresSafeArea())
-            .navigationTitle(l10n.tuner.setup)
-            .navigationBarTitleDisplayMode(.inline)
-            .toolbar { ToolbarItem(placement: .confirmationAction) { Button(l10n.app.done) { dismiss() } } }
+            .screenTitle(l10n.tuner.setup)
+            .toolbar { DoneItem(title: l10n.app.done) { dismiss() } }
         }
         .presentationDetents([.large])
         .inSheet()
@@ -110,9 +123,8 @@ struct TunerSetup: View {
             ForEach([415.0, 432, 440, 442, 443], id: \.self) { hz in
                 Button { Haptics.tick(); settings.a4 = hz } label: {
                     Text(l10n.fmt.number(hz)).font(.callout.monospacedDigit().weight(.medium)).frame(maxWidth: .infinity, minHeight: 44)
-                        .foregroundStyle(palette.ink)
-                        .background(palette.accent.opacity(settings.a4 == hz ? QuietButtonStyle.veil : 0), in: Capsule())
-                        .background(palette.raised, in: Capsule())
+                        .foregroundStyle(settings.a4 == hz ? palette.onAccent : palette.ink)
+                        .background(settings.a4 == hz ? palette.accent : palette.raised, in: .block)
                 }
                 .buttonStyle(.plain)
                 .accessibilityAddTraits(settings.a4 == hz ? .isSelected : [])

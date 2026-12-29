@@ -22,15 +22,18 @@ enum Theme: String, CaseIterable, Identifiable {
 
 /// Every colour in the app.
 ///
-/// One rule carries the design: **colour means frequency**. A sound at 160 Hz is the same orange in the spectrum, in the
-/// advice, in the room result and on the generator dial (`hue(_:)`). Everything that is not sound stays neutral.
-/// The accent is the colour of 1 kHz, the reference tone of audio, and marks only what can be tapped or is switched on.
+/// One rule carries the design: **colour means frequency**. Low is copper, the middle is bone, high is steel: a sound at
+/// 160 Hz is the same copper in the spectrum, in the advice, in the room result and on the generator dial (`hue(_:)`).
+/// Everything that is not sound is graphite. The accent has no colour at all: what is pressed or switched on is light.
 struct Palette: Equatable {
     var background: Color
     /// Grouped content on the background.
     var surface: Color
     /// Controls and selected things on a surface.
     var raised: Color
+    /// The ground of a switch and the choice on it.
+    var strip: Color
+    var chosen: Color
     var ink: Color
     var secondary: Color
     var tertiary: Color
@@ -46,7 +49,7 @@ struct Palette: Equatable {
     /// For large areas, where a dark ramp would look muddy.
     fileprivate var fill: [UInt32]
 
-    /// The colour of a frequency, from deep red at 20 Hz to violet at 20 kHz.
+    /// The colour of a frequency, from copper at 20 Hz to steel at 20 kHz.
     func hue(_ hz: Double) -> Color {
         let place = min(max(FrequencyScale.position(hz), 0), 1) * Double(ramp.count - 1)
         let index = min(Int(place), ramp.count - 2)
@@ -56,28 +59,31 @@ struct Palette: Equatable {
     /// The colours for filled areas, along a frequency axis that takes the whole width.
     var spectrum: Gradient { Gradient(colors: fill.map { Color(hex: $0) }) }
 
-    private static let vivid: [UInt32] = [0xFC6568, 0xFE7551, 0xFB8D41, 0xF5A92D, 0xCCCD27, 0x35DCAB, 0x2AD5E5, 0x5CBEFE, 0x8EA5FE, 0xBF8BF7]
+    private static let metal: [UInt32] = [0xCF8D65, 0xD39E79, 0xD6AD8D, 0xD5B9A0, 0xD0C1B2, 0xAFC7DB, 0xA1C4E0, 0x91BCE0, 0x7EB1DD, 0x6AA4D7]
     private static let ember: [UInt32] = [0xC23A2C, 0xCC4031, 0xD64736, 0xE04F3D, 0xEA5845, 0xF4614E, 0xFA6B58, 0xFF7664, 0xFF8472, 0xFF9484]
 
     static let dark = Palette(
         background: Color(hex: 0x111214), surface: Color(hex: 0x1B1D20), raised: Color(hex: 0x2A2C31),
+        strip: Color(hex: 0x1B1D20), chosen: Color(hex: 0x34373D),
         ink: Color(hex: 0xF3F3F1), secondary: Color(hex: 0xADAEB3), tertiary: Color(hex: 0x8B8C92),
         grid: Color(hex: 0xF3F3F1).opacity(0.10),
-        accent: Color(hex: 0x35DCAB), onAccent: Color(hex: 0x06231A),
-        good: Color(hex: 0x5EDB81), warning: Color(hex: 0xF5AF00), bad: Color(hex: 0xF66D67),
-        ramp: vivid, fill: vivid)
+        accent: Color(hex: 0xF3F3F1), onAccent: Color(hex: 0x111214),
+        good: Color(hex: 0x7CC08C), warning: Color(hex: 0xE3A63B), bad: Color(hex: 0xE8695F),
+        ramp: metal, fill: metal)
 
     static let light = Palette(
         background: Color(hex: 0xF3F4F6), surface: Color(hex: 0xFFFFFF), raised: Color(hex: 0xE4E6EA),
+        strip: Color(hex: 0xE4E6EA), chosen: Color(hex: 0xFFFFFF),
         ink: Color(hex: 0x16171A), secondary: Color(hex: 0x55575E), tertiary: Color(hex: 0x6B6D75),
         grid: Color(hex: 0x16171A).opacity(0.10),
-        accent: Color(hex: 0x007E5E), onAccent: .white,
-        good: Color(hex: 0x05803A), warning: Color(hex: 0x946900), bad: Color(hex: 0xC13C3B),
-        ramp: [0xBC484B, 0xBB4D2F, 0xB45600, 0x9D6802, 0x797A01, 0x008967, 0x09848F, 0x097CB6, 0x576BCB, 0x8959BA],
-        fill: vivid)
+        accent: Color(hex: 0x16171A), onAccent: .white,
+        good: Color(hex: 0x2F7A45), warning: Color(hex: 0x8F6400), bad: Color(hex: 0xB83A35),
+        ramp: [0x8E522A, 0x875633, 0x7F5A3C, 0x775E47, 0x6E6153, 0x4F6679, 0x466782, 0x3D688A, 0x336892, 0x29689A],
+        fill: [0xBC7549, 0xB37B52, 0xAA7F5D, 0xA08369, 0x958677, 0x738DA2, 0x688EAC, 0x5E8FB6, 0x548FC0, 0x4A8FC9])
 
     static let stage = Palette(
         background: Color(hex: 0x0D0304), surface: Color(hex: 0x1C0708), raised: Color(hex: 0x331011),
+        strip: Color(hex: 0x1C0708), chosen: Color(hex: 0x3D1415),
         ink: Color(hex: 0xFF6A57), secondary: Color(hex: 0xE65745), tertiary: Color(hex: 0xC94D3E),
         grid: Color(hex: 0xFF6A57).opacity(0.14),
         accent: Color(hex: 0xFF6A57), onAccent: Color(hex: 0x1C0708),

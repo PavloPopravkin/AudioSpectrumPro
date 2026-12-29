@@ -38,6 +38,7 @@ struct GeneratorScreen: View {
                     ("square.on.square", l10n.generator.helpTabsTitle, l10n.generator.helpTabsText),
                 ])
             }
+            .flat()
         }
     }
 
@@ -72,13 +73,14 @@ struct GeneratorScreen: View {
     }
 
     private var kindPicker: some View {
-        Picker(l10n.generator.title, selection: $model.kind) {
-            Text(l10n.generator.kindTone).tag(SignalKind.tone)
-            Text(l10n.generator.kindSweep).tag(SignalKind.sweep)
-            Text(l10n.generator.kindPink).tag(SignalKind.pink)
-            Text(l10n.generator.kindWhite).tag(SignalKind.white)
+        Segments(l10n.generator.title, selection: $model.kind, choices: [.tone, .sweep, .pink, .white]) { kind in
+            switch kind {
+            case .tone:  return l10n.generator.kindTone
+            case .sweep: return l10n.generator.kindSweep
+            case .pink:  return l10n.generator.kindPink
+            case .white: return l10n.generator.kindWhite
+            }
         }
-        .pickerStyle(.segmented)
     }
 
     @ViewBuilder private func signal(isTight: Bool) -> some View {
@@ -109,8 +111,8 @@ struct GeneratorScreen: View {
                 Readout(value: l10n.fmt.number(model.level), unit: l10n.app.unitDB, size: 28)
             }
             .accessibilityHidden(true)
-            Slider(value: Binding(get: { model.level }, set: { model.level = $0.rounded() }), in: GeneratorModel.quietest...model.loudest) { Text(l10n.generator.level) }
-                .accessibilityValue(l10n.fmt.db(model.level, digits: 0))
+            Fader(title: l10n.generator.level, spoken: l10n.fmt.db(model.level, digits: 0),
+                  value: Binding(get: { model.level }, set: { model.level = $0.rounded() }), range: GeneratorModel.quietest...model.loudest)
         }
     }
 
@@ -290,11 +292,10 @@ private struct SweepControls: View {
                     Text(l10n.fmt.seconds(model.sweepDuration, digits: 0)).monospacedDigit().foregroundStyle(palette.ink)
                 }
                 .accessibilityHidden(true)
-                Slider(value: Binding(get: { model.sweepDuration }, set: { model.setSweep(duration: $0.rounded()) }), in: 1...60) {
-                    Text(l10n.generator.sweepTime)
-                } onEditingChanged: { if !$0 { model.sweepChanged() } }
-                    .accessibilityValue(l10n.fmt.seconds(model.sweepDuration, digits: 0))
-                Toggle(l10n.generator.sweepRepeat, isOn: $model.sweepRepeats).foregroundStyle(palette.ink)
+                Fader(title: l10n.generator.sweepTime, spoken: l10n.fmt.seconds(model.sweepDuration, digits: 0),
+                      value: Binding(get: { model.sweepDuration }, set: { model.setSweep(duration: $0.rounded()) }), range: 1...60,
+                      ended: model.sweepChanged)
+                Toggle(l10n.generator.sweepRepeat, isOn: $model.sweepRepeats).toggleStyle(.square).foregroundStyle(palette.ink)
             }
         }
         .frequencyEntry(isPresented: $isTypingLow, current: model.sweepLow) { model.setSweep(low: $0); model.sweepChanged() }

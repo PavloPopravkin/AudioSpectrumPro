@@ -16,37 +16,42 @@ struct SettingsView: View {
     var body: some View {
         NavigationStack {
             List {
-                Section {
-                    NavigationLink { LanguageList() } label: {
-                        LabeledContent(l10n.app.language, value: settings.language.isEmpty ? l10n.app.languageSystem
-                                                                                           : L10n.name(of: settings.language))
+                Group {
+                    Section {
+                        NavigationLink { LanguageList() } label: {
+                            LabeledContent(l10n.app.language, value: settings.language.isEmpty ? l10n.app.languageSystem
+                                                                                               : L10n.name(of: settings.language))
+                        }
+                        Picker(l10n.app.theme, selection: Binding(get: { settings.theme }, set: { settings.theme = $0 })) {
+                            ForEach(Theme.allCases) { Text(name(of: $0)).tag($0) }
+                        }
+                    } footer: {
+                        Text(l10n.app.themeStageNote)
                     }
-                    Picker(l10n.app.theme, selection: Binding(get: { settings.theme }, set: { settings.theme = $0 })) {
-                        ForEach(Theme.allCases) { Text(name(of: $0)).tag($0) }
+                    Section {
+                        Toggle(l10n.app.statistics, isOn: Binding(get: { !isOptedOut }, set: { isOptedOut = !$0 }))
+                            .toggleStyle(.square)
+                    } footer: {
+                        Text(l10n.app.statisticsNote)
                     }
-                } footer: {
-                    Text(l10n.app.themeStageNote)
+                    Section {
+                        Link(l10n.app.rate, destination: Self.review)
+                        ShareLink(item: Self.site) { Text(l10n.app.recommend) }
+                        Link(l10n.app.support, destination: Self.site.appendingPathComponent("support"))
+                        Link(l10n.app.privacyPolicy, destination: Self.site.appendingPathComponent("privacy"))
+                    } footer: {
+                        Text(verbatim: "Audio Spectrum Pro \(Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "")")
+                    }
                 }
-                Section {
-                    Toggle(l10n.app.statistics, isOn: Binding(get: { !isOptedOut }, set: { isOptedOut = !$0 }))
-                } footer: {
-                    Text(l10n.app.statisticsNote)
-                }
-                Section {
-                    Link(l10n.app.rate, destination: Self.review)
-                    ShareLink(item: Self.site) { Text(l10n.app.recommend) }
-                    Link(l10n.app.support, destination: Self.site.appendingPathComponent("support"))
-                    Link(l10n.app.privacyPolicy, destination: Self.site.appendingPathComponent("privacy"))
-                } footer: {
-                    Text(verbatim: "Audio Spectrum Pro \(Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "")")
-                }
+                .listRowBackground(palette.surface)
+                .listSectionSeparator(.hidden)
             }
-            .listRowBackground(palette.surface)
+            .foregroundStyle(palette.ink)
+            .listStyle(.grouped)
             .scrollContentBackground(.hidden)
             .background(palette.background.ignoresSafeArea())
-            .navigationTitle(l10n.app.settings)
-            .navigationBarTitleDisplayMode(.inline)
-            .toolbar { ToolbarItem(placement: .confirmationAction) { Button(l10n.app.done) { dismiss() } } }
+            .screenTitle(l10n.app.settings)
+            .toolbar { DoneItem(title: l10n.app.done) { dismiss() } }
         }
         .inSheet()
     }
@@ -72,10 +77,11 @@ private struct LanguageList: View {
             if search.isEmpty { row("", l10n.app.languageSystem) }
             ForEach(L10n.available.filter(matches), id: \.self) { row($0, L10n.name(of: $0)) }
         }
+        .listStyle(.grouped)
         .scrollContentBackground(.hidden)
         .background(palette.background.ignoresSafeArea())
         .searchable(text: $search, placement: .navigationBarDrawer(displayMode: .always))
-        .navigationTitle(l10n.app.language)
+        .screenTitle(l10n.app.language)
     }
 
     /// Finds a language by its own name and by its name in the current language.
@@ -97,5 +103,6 @@ private struct LanguageList: View {
             }
         }
         .accessibilityAddTraits(settings.language == code ? .isSelected : [])
+        .listRowBackground(palette.surface)
     }
 }

@@ -49,6 +49,15 @@ final class SampleRing: @unchecked Sendable {
         }
     }
 
+    /// Turns everything heard so far into silence, when the next sound comes at another rate: read together, the old part
+    /// would have the wrong pitch. Positions stay as they are.
+    func hush() {
+        head.withLockUnchecked { _ in
+            storage.update(repeating: 0, count: capacity)
+            side.update(repeating: 0, count: capacity)
+        }
+    }
+
     /// Copies the newest `destination.count` samples, oldest first. Before enough sound has arrived the front is
     /// silence. Returns the position after the newest copied sample.
     @discardableResult

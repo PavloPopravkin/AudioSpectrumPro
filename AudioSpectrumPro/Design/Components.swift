@@ -15,7 +15,9 @@ enum Space {
     static let xl: CGFloat = 32
     /// Distance from the edge of the screen.
     static let edge: CGFloat = 20
-    static let corner: CGFloat = 18
+    /// Edges are straight: just enough of a corner for a clean drawing.
+    static let corner: CGFloat = 3
+    static let inner: CGFloat = 2
 }
 
 /// A measured number: tall narrow digits that stay in place while they change, and a small unit.
@@ -77,7 +79,7 @@ struct Panel<Content: View>: View {
         content
             .padding(padding)
             .frame(maxWidth: .infinity, alignment: .leading)
-            .background(palette.surface, in: RoundedRectangle(cornerRadius: Space.corner, style: .continuous))
+            .background(palette.surface, in: .block)
     }
 }
 
@@ -92,34 +94,30 @@ struct PrimaryButtonStyle: ButtonStyle {
             .foregroundStyle(isEnabled ? palette.onAccent : palette.tertiary)
             .multilineTextAlignment(.center)
             .padding(.horizontal, Space.l)
-            .frame(maxWidth: .infinity, minHeight: 54)
-            .background(isEnabled ? palette.accent : palette.raised, in: Capsule())
-            .scaleEffect(configuration.isPressed ? 0.97 : 1)
-            .opacity(configuration.isPressed ? 0.85 : 1)
+            .frame(maxWidth: .infinity, minHeight: 52)
+            .background(isEnabled ? palette.accent : palette.raised, in: .block)
+            .opacity(configuration.isPressed ? 0.75 : 1)
             .animation(.easeOut(duration: 0.15), value: configuration.isPressed)
     }
 }
 
-/// Everything else that can be pressed: neutral fill, with a veil of the accent while it is switched on.
+/// Everything else that can be pressed: a dark key that lights up while it is switched on.
 struct QuietButtonStyle: ButtonStyle {
     @Environment(\.palette) private var palette
     @Environment(\.accessibilityDifferentiateWithoutColor) private var needsMark
     var isOn = false
     /// A check mark for a choice that nothing else on the button tells.
     var isMarked = false
-    /// Accent text on `raised` has only 4:1 in the light theme. Ink on this much accent keeps 4.5:1 in all three.
-    static let veil = 0.16
 
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
             .font(.subheadline.weight(.medium))
-            .foregroundStyle(palette.ink)
+            .foregroundStyle(isOn ? palette.onAccent : palette.ink)
             .lineLimit(1)
             .minimumScaleFactor(0.75)
             .padding(.horizontal, 14)
             .frame(minWidth: 44, minHeight: 44)
-            .background(palette.accent.opacity(isOn ? Self.veil : 0), in: Capsule())
-            .background(palette.raised, in: Capsule())
+            .background(isOn ? palette.accent : palette.raised, in: .block)
             .overlay(alignment: .topTrailing) { if isOn && (isMarked || needsMark) { mark } }
             .opacity(configuration.isPressed ? 0.7 : 1)
             .animation(.easeOut(duration: 0.15), value: configuration.isPressed)
@@ -127,11 +125,10 @@ struct QuietButtonStyle: ButtonStyle {
     }
 
     private var mark: some View {
-        Image(systemName: "checkmark.circle.fill")
-            .font(.system(size: 16, weight: .semibold))
-            .symbolRenderingMode(.palette)
-            .foregroundStyle(palette.onAccent, palette.accent)
-            .offset(x: 1, y: -3)
+        Image(systemName: "checkmark")
+            .font(.system(size: 9, weight: .bold))
+            .foregroundStyle(palette.onAccent)
+            .padding(4)
             .accessibilityHidden(true)
     }
 }
@@ -219,9 +216,8 @@ struct HelpButton: View {
                         .frame(maxWidth: .infinity)
                     }
                     .background(palette.background)
-                    .navigationTitle(title)
-                    .navigationBarTitleDisplayMode(.inline)
-                    .toolbar { ToolbarItem(placement: .confirmationAction) { Button(l10n.app.done) { isOpen = false } } }
+                    .screenTitle(title)
+                    .toolbar { DoneItem(title: l10n.app.done) { isOpen = false } }
                 }
                 .presentationDetents([.medium, .large])
                 .inSheet()
@@ -239,6 +235,19 @@ private struct SheetEnvironment: ViewModifier {
             .environment(\.layoutDirection, settings.l10n.layoutDirection)
             .environment(\.locale, Locale(identifier: settings.l10n.code))
             .preferredColorScheme(settings.theme.colorScheme)
+            .modifier(SheetShape())
+    }
+}
+
+private struct SheetShape: ViewModifier {
+    @Environment(\.palette) private var palette
+
+    func body(content: Content) -> some View {
+        if #available(iOS 16.4, *) {
+            content.presentationCornerRadius(Space.corner).presentationBackground(palette.background)
+        } else {
+            content
+        }
     }
 }
 

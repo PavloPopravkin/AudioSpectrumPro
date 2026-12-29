@@ -8,20 +8,29 @@ struct RootView: View {
     @EnvironmentObject private var hub: AudioHub
     @Environment(\.colorScheme) private var systemScheme
     @Environment(\.scenePhase) private var scenePhase
+    @Environment(\.verticalSizeClass) private var height
     @AppStorage("last_section") private var section: AppSection = .spectrum
     @AppStorage("levels_mode") private var levelsMode: LevelsMode = .level
     @State private var hasListened = false
 
     private var palette: Palette { .resolve(settings.theme, systemScheme) }
 
+    /// The spectrum of a phone on its side takes the whole screen.
+    private var isChartFullScreen: Bool { section == .spectrum && height == .compact && MicrophoneGate<EmptyView>.isOpen(hub.phase) }
+
     var body: some View {
-        TabView(selection: $section) {
-            ForEach(AppSection.allCases) { section in
-                NavigationStack { SectionHost(section: section) }
-                    .tabItem { Label(section.title(settings.l10n), systemImage: section.symbol) }
-                    .tag(section)
+        VStack(spacing: 0) {
+            TabView(selection: $section) {
+                ForEach(AppSection.allCases) { section in
+                    NavigationStack { SectionHost(section: section) }
+                        .toolbar(.hidden, for: .tabBar)
+                        .tag(section)
+                }
             }
+            if !isChartFullScreen { SectionBar(section: $section) }
         }
+        .background(palette.background.ignoresSafeArea())
+        .ignoresSafeArea(.keyboard)
         .tint(palette.accent)
         .environment(\.palette, palette)
         .environment(\.l10n, settings.l10n)
@@ -81,6 +90,7 @@ private struct SectionHost: View {
     @EnvironmentObject private var generator: GeneratorModel
     @Environment(\.l10n) private var l10n
     @Environment(\.palette) private var palette
+    @Environment(\.verticalSizeClass) private var height
     @State private var isSettingsOpen = DemoSignal.state == "settings"
     let section: AppSection
 
@@ -88,19 +98,21 @@ private struct SectionHost: View {
         content
             .frame(maxWidth: .infinity, maxHeight: .infinity)
             .background(palette.background.ignoresSafeArea())
-            .navigationTitle(section.title(l10n))
-            .navigationBarTitleDisplayMode(.inline)
+            // Lying on its side, Levels has its switch in the place of the title.
+            .screenTitle(section.title(l10n), isDrawn: section != .levels || height != .compact)
             .toolbar {
                 ToolbarItem(placement: .navigationBarLeading) {
                     Button { isSettingsOpen = true } label: { Image(systemName: "gearshape") }
                         .accessibilityLabel(l10n.app.settings)
                 }
+                .flat()
                 ToolbarItem(placement: .navigationBarLeading) {
                     if generator.isOn && section != .generator {
                         Button { generator.stop() } label: { Image(systemName: "speaker.wave.2.fill") }
                             .accessibilityLabel(l10n.app.stopGenerator)
                     }
                 }
+                .flat()
             }
             .sheet(isPresented: $isSettingsOpen) { SettingsView() }
     }

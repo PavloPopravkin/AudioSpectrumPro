@@ -40,6 +40,23 @@ final class AudioCoreTests: XCTestCase {
         XCTAssertEqual(right, left.map { -$0 })
     }
 
+    func testRingForgetsTheSoundOfAnotherRateButKeepsPositions() {
+        let ring = SampleRing(capacity: 1 << 4)
+        let ten = [Float](repeating: 1, count: 10)
+        ring.write(ten, second: ten, count: 10)
+        var position = ring.end
+        ring.hush()
+        XCTAssertEqual(ring.end, position)
+        ring.write([2, 3], second: [4, 5], count: 2)
+        var latest = [Float](repeating: 9, count: 6)
+        ring.latest(into: &latest)
+        XCTAssertEqual(latest, [0, 0, 0, 0, 2, 3])
+        var left: [Float] = [], right: [Float] = []
+        XCTAssertEqual(ring.read(from: &position, into: &left, second: &right), 0)
+        XCTAssertEqual(left, [2, 3])
+        XCTAssertEqual(right, [4, 5])
+    }
+
     func testPitchNamesAndOctaves() throws {
         let lowE = try XCTUnwrap(Pitch(frequency: 82.41))
         XCTAssertEqual(lowE.label, "E2")

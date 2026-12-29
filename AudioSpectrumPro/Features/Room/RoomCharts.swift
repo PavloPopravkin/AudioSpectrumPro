@@ -71,7 +71,7 @@ struct BandBars: View {
 
     private func column(_ band: BandDecay?, height: CGFloat, isOther: Bool) -> some View {
         let share = CGFloat((band?.seconds ?? 0) / longest)
-        return RoundedRectangle(cornerRadius: 6, style: .continuous)
+        return Rectangle()
             .fill(band?.seconds == nil ? palette.raised : palette.hue(band?.hz ?? 0).opacity(isOther ? 0.4 : 1))
             .frame(height: max(4, share * height))
     }
@@ -88,7 +88,7 @@ struct BandBars: View {
                         if other != nil { value(row.other, font: .body).foregroundStyle(palette.secondary) }
                     }
                     GeometryReader { space in
-                        Capsule().fill(row.band?.seconds == nil ? palette.raised : palette.hue(row.hz))
+                        Rectangle().fill(row.band?.seconds == nil ? palette.raised : palette.hue(row.hz))
                             .frame(width: max(8, space.size.width * CGFloat((row.band?.seconds ?? 0) / longest)))
                     }
                     .frame(height: 8)
@@ -140,7 +140,7 @@ struct DecayChart: View {
                     index == 0 ? path.move(to: place) : path.addLine(to: place)
                 }
             }
-            context.stroke(curve, with: .color(palette.hue(band.hz)), style: StrokeStyle(lineWidth: 3, lineCap: .round, lineJoin: .round))
+            context.stroke(curve, with: .color(palette.hue(band.hz)), style: StrokeStyle(lineWidth: 2.5, lineJoin: .round))
             if let seconds = band.seconds, let basis = band.basis, let start = band.curve.firstIndex(where: { $0 <= -5 }) {
                 // Through the point at -5 dB, over the part that was read.
                 let from = Double(start) * band.step, fall = 60 / seconds

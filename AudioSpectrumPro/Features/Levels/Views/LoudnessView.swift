@@ -101,18 +101,17 @@ private struct LoudnessBar: View {
             }
             GeometryReader { bar in
                 ZStack(alignment: .leading) {
-                    Capsule().fill(palette.raised)
+                    Rectangle().fill(palette.raised)
                     Rectangle().fill(palette.ink)
                         .frame(width: bar.size.width * share(loudness ?? Self.scale.lowerBound))
                         // As long as the pause between two readings: the bar never stops on the way.
                         .animation(.linear(duration: 0.15), value: loudness)
                 }
-                .clipShape(Capsule())
                 .overlay(alignment: .leading) {
-                    Capsule().fill(palette.ink)
+                    Rectangle().fill(palette.ink)
                         .frame(width: 4, height: bar.size.height + 12)
                         .padding(2)
-                        .background(palette.background, in: Capsule())
+                        .background(palette.background)
                         .offset(x: bar.size.width * share(target) - 4)
                 }
             }

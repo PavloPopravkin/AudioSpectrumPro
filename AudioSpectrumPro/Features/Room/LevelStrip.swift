@@ -108,6 +108,6 @@ struct LevelStrip: View {
 
     private func fill(x: CGFloat, middle: CGFloat, height: CGFloat, _ color: Color, in context: inout GraphicsContext) {
         let rect = CGRect(x: x, y: middle - height / 2, width: Self.bar, height: height)
-        context.fill(Path(roundedRect: rect, cornerRadius: Self.bar / 2), with: .color(color))
+        context.fill(Path(rect), with: .color(color))
     }
 }

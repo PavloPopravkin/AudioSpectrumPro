@@ -18,7 +18,7 @@ struct TunerScreen: View {
                 Group {
                     if isWide {
                         HStack(alignment: .center, spacing: Space.xl) {
-                            TunerReadout().frame(maxWidth: 560)
+                            TunerReadout(isShort: space.size.height < 340 && !typeSize.isAccessibilitySize).frame(maxWidth: 560)
                             controls.frame(maxWidth: 420)
                         }
                     } else {
@@ -47,6 +47,7 @@ struct TunerScreen: View {
                     ("waveform", l10n.tuner.helpSoundTitle, l10n.tuner.helpSoundText),
                 ])
             }
+            .flat()
         }
         .sheet(isPresented: $isSetupOpen) { TunerSetup() }
         .onAppear { model.setA4(settings.a4) }
@@ -69,7 +70,6 @@ struct TunerScreen: View {
                     .multilineTextAlignment(.center)
                 Image(systemName: "chevron.down").font(.footnote.weight(.semibold)).foregroundStyle(palette.accent)
             }
-            .padding(.horizontal, typeSize.isAccessibilitySize ? Space.l : 0)       // two lines reach into the round corners
         }
         .buttonStyle(.quiet)
         .accessibilityHint(l10n.tuner.setup)
@@ -102,7 +102,7 @@ private struct TunerReadout: View {
     @Environment(\.palette) private var palette
     @Environment(\.dynamicTypeSize) private var typeSize
     @State private var width: CGFloat = 353
-    /// On a small phone the strings matter more than the size of the note.
+    /// On a small phone the strings matter more than the size of the note; on its side a phone has no room for a large one.
     var isShort = false
 
     /// A larger screen is read from further away.

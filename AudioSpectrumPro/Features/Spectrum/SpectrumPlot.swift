@@ -138,7 +138,7 @@ private struct PlotDrawing {
             let measured = text.measure(in: size)
             let frame = CGRect(x: size.width - Space.s - measured.width, y: height - 3 - measured.height,
                                width: measured.width, height: measured.height)
-            context.fill(Path(roundedRect: frame.insetBy(dx: -4, dy: -1), cornerRadius: 5), with: .color(palette.background.opacity(0.8)))
+            context.fill(Path(roundedRect: frame.insetBy(dx: -4, dy: -1), cornerRadius: Space.inner), with: .color(palette.background.opacity(0.8)))
             context.draw(text, in: frame)
         }
     }
@@ -179,7 +179,7 @@ private struct PlotDrawing {
             faint.opacity = 0.6
             faint.stroke(curve(content.frame.hold), with: hues, lineWidth: 1)
         }
-        context.stroke(line, with: hues, style: StrokeStyle(lineWidth: 1.75, lineCap: .round, lineJoin: .round))
+        context.stroke(line, with: hues, style: StrokeStyle(lineWidth: 1.5, lineJoin: .round))
         if let reference = content.reference {
             context.stroke(curve(reference.line), with: .color(palette.ink.opacity(0.85)), style: StrokeStyle(lineWidth: 1, lineJoin: .round))
         }
@@ -231,7 +231,7 @@ private struct PlotDrawing {
         for (index, peak) in content.labels.enumerated() {
             if peak.hz != content.cursor { drawDot(at: anchors[index], color: palette.hue(peak.hz), radius: 3.5) }
             guard let frame = frames[index] else { continue }
-            context.fill(Path(roundedRect: frame.insetBy(dx: -4, dy: -2), cornerRadius: 6), with: .color(palette.background.opacity(0.78)))
+            context.fill(Path(roundedRect: frame.insetBy(dx: -4, dy: -2), cornerRadius: Space.inner), with: .color(palette.background.opacity(0.78)))
             context.draw(texts[index], in: frame)
         }
     }
@@ -248,7 +248,7 @@ private struct PlotDrawing {
             let top = y(content.frame.bands[band], hz: hz)
             let isDim = chosen != nil && chosen != band
             let bar = CGRect(x: left, y: top, width: width, height: max(area.maxY - top, 0))
-            context.fill(UnevenBar.path(bar, radius: min(width * 0.28, 5)), with: .color(color.opacity(isDim ? 0.4 : 0.92)))
+            context.fill(Path(bar), with: .color(color.opacity(isDim ? 0.4 : 0.92)))
             let mark = y(content.frame.bandMarks[band], hz: hz)
             if mark < area.maxY - 1 {
                 context.fill(Path(CGRect(x: left, y: mark - 3, width: width, height: 2)), with: .color(color.opacity(isDim ? 0.5 : 1)))
@@ -307,7 +307,7 @@ private struct PlotDrawing {
                 if index == 0 { path.move(to: point) } else { path.addLine(to: point) }
             }
         }
-        let style = StrokeStyle(lineWidth: 2, lineCap: .round, lineJoin: .round)
+        let style = StrokeStyle(lineWidth: 1.75, lineJoin: .round)
         context.stroke(line, with: .color(content.tone.map(palette.hue) ?? palette.ink), style: style)
         guard wave.peak >= Oscilloscope.clipping else { return }
         // Everything that touched full scale, drawn once more over the wave.
@@ -317,21 +317,7 @@ private struct PlotDrawing {
             path.addRect(CGRect(x: 0, y: 0, width: size.width, height: height(limit) + 2))
             path.addRect(CGRect(x: 0, y: height(-limit) - 2, width: size.width, height: size.height))
         })
-        clipped.stroke(line, with: .color(palette.bad), style: StrokeStyle(lineWidth: 4, lineCap: .round, lineJoin: .round))
-    }
-}
-
-private enum UnevenBar {
-    /// A bar that is round at the top and stands flat on the baseline.
-    static func path(_ rect: CGRect, radius: CGFloat) -> Path {
-        let r = min(radius, rect.height)
-        return Path { path in
-            path.move(to: CGPoint(x: rect.minX, y: rect.maxY))
-            path.addArc(tangent1End: CGPoint(x: rect.minX, y: rect.minY), tangent2End: CGPoint(x: rect.midX, y: rect.minY), radius: r)
-            path.addArc(tangent1End: CGPoint(x: rect.maxX, y: rect.minY), tangent2End: CGPoint(x: rect.maxX, y: rect.maxY), radius: r)
-            path.addLine(to: CGPoint(x: rect.maxX, y: rect.maxY))
-            path.closeSubpath()
-        }
+        clipped.stroke(line, with: .color(palette.bad), style: StrokeStyle(lineWidth: 4, lineJoin: .round))
     }
 }
 

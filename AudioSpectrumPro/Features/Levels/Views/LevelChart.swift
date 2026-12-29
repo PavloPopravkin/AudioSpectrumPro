@@ -67,7 +67,7 @@ struct LevelChart: View {
             area.addLines(top + bottom)
             area.closeSubpath()
             context.fill(area, with: .color(palette.ink.opacity(0.14)))
-            context.stroke(line, with: .color(palette.ink), style: StrokeStyle(lineWidth: 1.75, lineCap: .round, lineJoin: .round))
+            context.stroke(line, with: .color(palette.ink), style: StrokeStyle(lineWidth: 1.5, lineJoin: .round))
         }
 
         if let target {

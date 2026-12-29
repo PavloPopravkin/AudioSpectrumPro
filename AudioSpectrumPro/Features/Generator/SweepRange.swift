@@ -40,7 +40,7 @@ struct SweepRange: View {
     }
 
     private var band: some View {
-        Capsule().fill(LinearGradient(gradient: palette.spectrum, startPoint: .leading, endPoint: .trailing))
+        Rectangle().fill(LinearGradient(gradient: palette.spectrum, startPoint: .leading, endPoint: .trailing))
             .frame(height: 16)
             .padding(.horizontal, Self.touch / 2)
             .frame(height: Self.height)
@@ -49,16 +49,18 @@ struct SweepRange: View {
 
     private func runner(_ width: CGFloat) -> some View {
         TimelineView(.animation) { _ in
-            Capsule().fill(palette.ink).frame(width: 4, height: 44)
+            Rectangle().fill(palette.ink).frame(width: 3, height: 44)
                 .offset(x: Self.touch / 2 - 2 + FrequencyScale.position(model.sweepPlace.value) * width, y: (Self.height - 44) / 2)
         }
         .accessibilityHidden(true)
     }
 
     private func handle(at x: CGFloat, width: CGFloat, label: String, value: Double, set: @escaping (Double) -> Void) -> some View {
-        Circle().fill(palette.hue(value))
-            .frame(width: 30, height: 30)
-            .overlay { Circle().fill(palette.background).frame(width: 12, height: 12) }
+        // Like the cap of a fader, set apart from the band by a gap in the colour of the background.
+        RoundedRectangle(cornerRadius: Space.inner).fill(palette.accent)
+            .frame(width: 12, height: 36)
+            .padding(.horizontal, 3)
+            .background(palette.background)
             .frame(width: Self.touch, height: Self.height)
             .contentShape(Rectangle())
             .offset(x: x)

@@ -9,6 +9,17 @@ struct MicrophoneGate<Screen: View>: View {
     @Environment(\.l10n) private var l10n
     @ViewBuilder let screen: Screen
 
+    /// Whether the screen itself is shown.
+    static func isOpen(_ phase: AudioHub.Phase) -> Bool {
+        switch phase {
+        case .denied, .failed: return false
+        case .idle: return !asksFirst
+        default: return true
+        }
+    }
+
+    private static var asksFirst: Bool { AudioHub.isPermissionUndetermined || DemoSignal.state == "welcome" }
+
     var body: some View {
         Group {
             switch hub.phase {
@@ -20,7 +31,7 @@ struct MicrophoneGate<Screen: View>: View {
             case .failed:
                 Message(symbol: "exclamationmark.triangle", title: l10n.app.micFailedTitle, text: l10n.app.micFailedText,
                         action: (l10n.app.tryAgain, { Task { await hub.startListening() } }))
-            case .idle where AudioHub.isPermissionUndetermined || DemoSignal.state == "welcome":
+            case .idle where Self.asksFirst:
                 WelcomeView { Task { await hub.startListening() } }
             default:
                 screen
