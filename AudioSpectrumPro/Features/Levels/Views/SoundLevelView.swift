@@ -45,7 +45,7 @@ struct SoundLevelView: View {
     private var number: some View {
         HStack(alignment: .firstTextBaseline, spacing: Space.m) {
             // Nothing for the first half second: a dash of this size would flash like an error.
-            Readout(value: trace == nil ? "00.0" : text(trace?.now), size: 156).opacity(trace == nil ? 0 : 1)
+            MeterNumber(value: trace == nil ? "00.0" : text(trace?.now), size: \.level).opacity(trace == nil ? 0 : 1)
             VStack(alignment: .leading, spacing: 0) {
                 Text(l10n.unit(weighting)).font(.title.weight(.semibold).width(.condensed)).foregroundStyle(palette.ink)
                 Text(l10n.name(speed)).font(.title3).foregroundStyle(palette.secondary)
