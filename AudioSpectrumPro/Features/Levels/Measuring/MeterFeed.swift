@@ -7,11 +7,20 @@ import Foundation
 protocol StreamMeter: AnyObject {
     associatedtype Reading
     init(sampleRate: Double)
+    init(sampleRate: Double, channels: Int)
     func process(_ samples: [Float])
+    /// One array of equal length per channel.
+    func process(_ channels: [[Float]])
     /// Sound is missing here: what comes next does not continue what came before.
     func interrupt()
     func reset()
     var reading: Reading { get }
+}
+
+/// A meter that knows nothing of channels hears the first one.
+extension StreamMeter {
+    init(sampleRate: Double, channels: Int) { self.init(sampleRate: sampleRate) }
+    func process(_ channels: [[Float]]) { if let first = channels.first { process(first) } }
 }
 
 /// Carries the microphone to a meter on a background queue and its reading to the main thread about 7 times a second:
@@ -26,8 +35,10 @@ final class MeterFeed<Meter: StreamMeter>: @unchecked Sendable {
     // Only touched on the queue of `loop`.
     private var meter: Meter?
     private var meterRate = 0.0
+    private var meterChannels = 1
     private var position = 0
     private var buffer: [Float] = []
+    private var second: [Float] = []
     private var beats = 0
     private var lastBeat = Date.distantPast
 
@@ -39,8 +50,8 @@ final class MeterFeed<Meter: StreamMeter>: @unchecked Sendable {
     }
 
     func start() {
-        let rate = hub.sampleRate
-        loop.perform { [weak self] in self?.prepare(sampleRate: rate) }
+        let rate = hub.sampleRate, channels = hub.channels.value
+        loop.perform { [weak self] in self?.prepare(sampleRate: rate, channels: channels) }
         loop.start(every: 0.05) { [weak self] in self?.beat() }
     }
 
@@ -54,13 +65,24 @@ final class MeterFeed<Meter: StreamMeter>: @unchecked Sendable {
         }
     }
 
-    private func prepare(sampleRate: Double) {
-        if let meter, meterRate == sampleRate, Date().timeIntervalSince(lastBeat) < memory {
+    /// Another microphone: a new meter, so that nothing of the old sound gets into the new measurement.
+    func renew() {
+        loop.perform { [weak self] in
+            guard let self, self.meter != nil else { return }
+            self.meter = Meter(sampleRate: self.meterRate, channels: self.meterChannels)
+            self.position = self.hub.ring.end
+            self.publish()
+        }
+    }
+
+    private func prepare(sampleRate: Double, channels: Int) {
+        if let meter, meterRate == sampleRate, meterChannels == channels, Date().timeIntervalSince(lastBeat) < memory {
             meter.interrupt()
         } else {
-            let meter = Meter(sampleRate: sampleRate)
+            let meter = Meter(sampleRate: sampleRate, channels: channels)
             self.meter = meter
             meterRate = sampleRate
+            meterChannels = channels
             #if DEBUG
             if DemoSignal.requested { rehearse(meter) }
             #endif
@@ -71,8 +93,8 @@ final class MeterFeed<Meter: StreamMeter>: @unchecked Sendable {
     private func beat() {
         guard let meter else { return }
         lastBeat = Date()
-        if hub.ring.read(from: &position, into: &buffer) > 0 { meter.interrupt() }
-        meter.process(buffer)
+        if hub.ring.read(from: &position, into: &buffer, second: &second) > 0 { meter.interrupt() }
+        meter.process(meterChannels == 2 ? [buffer, second] : [buffer])
         beats += 1
         if beats % 3 == 0 { publish() }
     }

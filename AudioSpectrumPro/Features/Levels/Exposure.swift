@@ -11,7 +11,7 @@ enum Exposure {
 
     static func safeTime(at dBA: Double) -> TimeInterval { 8 * 3_600 / pow(2, (dBA - limit) / 3) }
 
-    /// Rounded down to a time people say: hours, half hours, five minutes, minutes, ten seconds.
+    /// Rounded down to a time people say: hours, half hours, five minutes, minutes, ten seconds, seconds.
     static func spoken(_ time: TimeInterval) -> TimeInterval {
         let step: Double
         switch time {
@@ -19,9 +19,10 @@ enum Exposure {
         case 3_600...: step = 1_800
         case 600...:   step = 300
         case 60...:    step = 60
-        default:       step = 10
+        case 10...:    step = 10
+        default:       step = 1
         }
-        return min(max((time / step + 1e-9).rounded(.down) * step, 10), 24 * 3_600)
+        return min(max((time / step + 1e-9).rounded(.down) * step, 1), 24 * 3_600)
     }
 }
 

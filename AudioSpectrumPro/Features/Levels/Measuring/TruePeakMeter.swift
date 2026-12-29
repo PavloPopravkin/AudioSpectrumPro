@@ -19,16 +19,28 @@ struct TruePeakMeter {
         guard !samples.isEmpty else { return }
         let padded = tail + samples
         peak = max(peak, vDSP.maximumMagnitude(samples))
-        var between = [Float](repeating: 0, count: samples.count)
-        for phase in Self.phases {
+        // Fewer than new samples only after an interruption, until the interpolator is full again.
+        let count = max(padded.count - Self.taps + 1, 0)
+        var between = [Float](repeating: 0, count: count)
+        for phase in Self.phases where count > 0 {
             // vDSP_conv slides the kernel without turning it round; the three phases mirror each other, so the set is the same.
-            vDSP_conv(padded, 1, phase, 1, &between, 1, vDSP_Length(samples.count), vDSP_Length(Self.taps))
+            vDSP_conv(padded, 1, phase, 1, &between, 1, vDSP_Length(count), vDSP_Length(Self.taps))
             peak = max(peak, vDSP.maximumMagnitude(between))
         }
         tail = Array(padded.suffix(Self.taps - 1))
     }
 
-    mutating func reset() { self = TruePeakMeter() }
+    /// The sound is over: silence behind it brings out the points between the last samples.
+    mutating func finish() { process([Float](repeating: 0, count: Self.taps / 2)) }
+
+    /// The next samples do not continue the last ones. Neither these nor silence may stand before them: the jump would
+    /// make a peak that was never there.
+    mutating func interrupt() { tail = [] }
+
+    mutating func reset() {
+        interrupt()
+        peak = 0
+    }
 
     /// A sinc under a Kaiser window (β = 4): flat within 0.15 dB up to 0.42 of the sample rate.
     private static func interpolator(_ fraction: Double) -> [Float] {
