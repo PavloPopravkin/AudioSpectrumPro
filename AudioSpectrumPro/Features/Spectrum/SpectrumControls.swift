@@ -1,0 +1,170 @@
+//  SpectrumControls.swift
+//  AudioSpectrumPro
+
+import SwiftUI
+
+struct SpectrumModePicker: View {
+    @Environment(\.l10n) private var l10n
+    @ObservedObject var model: SpectrumModel
+
+    var body: some View {
+        Picker(l10n.spectrum.mode, selection: $model.mode) {
+            ForEach(SpectrumMode.allCases) { Text($0.title(l10n)).tag($0) }
+        }
+    }
+}
+
+extension SpectrumMode {
+    func title(_ l10n: L10n) -> String {
+        switch self {
+        case .spectrum: return l10n.spectrum.modeSpectrum
+        case .bars:     return l10n.spectrum.modeBars
+        case .scope:    return l10n.spectrum.modeScope
+        }
+    }
+
+    var symbol: String {
+        switch self {
+        case .spectrum: return "waveform.path.ecg"
+        case .bars:     return "chart.bar.fill"
+        case .scope:    return "waveform.path"
+        }
+    }
+}
+
+/// Freeze, hold, compare and the settings of the chart, in reach of the thumb.
+struct SpectrumControls: View {
+    @Environment(\.l10n) private var l10n
+    @ObservedObject var model: SpectrumModel
+    /// Symbols without words, for the full-screen chart.
+    var isCompact = false
+
+    var body: some View {
+        if isCompact {
+            HStack(spacing: Space.s) { buttons.labelStyle(.iconOnly) }
+        } else {
+            ViewThatFits(in: .horizontal) {
+                HStack(spacing: Space.s) { buttons.labelStyle(.titleAndIcon) }
+                HStack(spacing: Space.s) { buttons.labelStyle(.titleOnly) }
+                HStack(spacing: Space.s) { buttons.labelStyle(.iconOnly) }
+            }
+        }
+    }
+
+    /// The buttons share the row evenly under the chart and are as small as possible on top of it.
+    private var width: CGFloat? { isCompact ? nil : .infinity }
+
+    @ViewBuilder private var buttons: some View {
+        Button { Haptics.press(); model.toggleFreeze() } label: {
+            Label(model.isFrozen ? l10n.spectrum.resume : l10n.spectrum.freeze, systemImage: model.isFrozen ? "play.fill" : "pause.fill")
+                .frame(maxWidth: width)
+        }
+        .buttonStyle(.quiet(isOn: model.isFrozen))
+        if model.mode == .scope {
+            ScopeMenus(model: model, width: width)
+        } else {
+            Button { model.holdsPeaks.toggle() } label: { Label(l10n.spectrum.hold, systemImage: "arrow.up.to.line").frame(maxWidth: width) }
+                .buttonStyle(.quiet(isOn: model.holdsPeaks))
+                .modifier(SwitchedOn(isOn: model.holdsPeaks))
+            Button { model.toggleCompare() } label: { Label(l10n.spectrum.compare, systemImage: "square.on.square").frame(maxWidth: width) }
+                .buttonStyle(.quiet(isOn: model.reference != nil))
+                .modifier(SwitchedOn(isOn: model.reference != nil))
+            OptionsMenu(model: model)
+        }
+    }
+}
+
+/// A check mark on the corner of a button that is switched on, because colour alone does not say it to everyone.
+private struct SwitchedOn: ViewModifier {
+    @Environment(\.palette) private var palette
+    let isOn: Bool
+
+    func body(content: Content) -> some View {
+        content
+            .overlay(alignment: .topTrailing) {
+                if isOn {
+                    Image(systemName: "checkmark.circle.fill")
+                        .font(.system(size: 16, weight: .semibold))
+                        .symbolRenderingMode(.palette)
+                        .foregroundStyle(palette.onAccent, palette.accent)
+                        .offset(x: 1, y: -3)
+                        .accessibilityHidden(true)
+                }
+            }
+            .accessibilityAddTraits(isOn ? .isSelected : [])
+    }
+}
+
+private struct OptionsMenu: View {
+    @Environment(\.l10n) private var l10n
+    @ObservedObject var model: SpectrumModel
+
+    var body: some View {
+        Menu {
+            Picker(l10n.spectrum.averaging, selection: $model.isSlow) {
+                Text(l10n.spectrum.averagingFast(l10n.fmt.seconds(0.125, digits: 3))).tag(false)
+                Text(l10n.spectrum.averagingSlow(l10n.fmt.seconds(1, digits: 0))).tag(true)
+            }
+            if model.mode == .spectrum {
+                Picker(l10n.spectrum.tilt, selection: $model.isTilted) {
+                    Text(l10n.spectrum.tiltNone).tag(false)
+                    Text(l10n.spectrum.tiltPerOctave(l10n.fmt.db(3, digits: 0))).tag(true)
+                }
+            }
+            Picker(l10n.spectrum.sensitivity, selection: $model.gain) {
+                ForEach([24.0, 18, 12, 6, 0, -6, -12], id: \.self) {
+                    Text(verbatim: "\(l10n.fmt.signed($0, digits: 0)) \(l10n.app.unitDB)").tag($0)
+                }
+            }
+            Picker(l10n.spectrum.range, selection: $model.range) {
+                ForEach(SpectrumRange.allCases, id: \.self) { range in
+                    Text(range.fixed.map {
+                        l10n.spectrum.rangeFromTo(l10n.fmt.number($0.lowerBound), l10n.fmt.db($0.upperBound, digits: 0))
+                    } ?? l10n.spectrum.automatic).tag(range)
+                }
+            }
+        } label: {
+            Label(l10n.spectrum.options, systemImage: "slider.horizontal.3").labelStyle(.iconOnly)
+        }
+        .pickerStyle(.menu)
+        .menuStyle(.button)
+        .buttonStyle(.quiet)
+    }
+}
+
+private struct ScopeMenus: View {
+    @Environment(\.l10n) private var l10n
+    @ObservedObject var model: SpectrumModel
+    let width: CGFloat?
+
+    var body: some View {
+        Menu {
+            Picker(l10n.spectrum.scopeTime, selection: $model.scopeTime) {
+                Text(l10n.spectrum.automatic).tag(0.0)
+                ForEach(ScopeTime.choices, id: \.self) { Text(time($0)).tag($0) }
+            }
+            .pickerStyle(.inline)
+        } label: {
+            Label(model.scopeTime > 0 ? time(model.scopeTime) : l10n.spectrum.automatic, systemImage: "arrow.left.and.right")
+                .frame(maxWidth: width)
+        }
+        .accessibilityLabel(l10n.spectrum.scopeTime)
+        .menuStyle(.button)
+        .buttonStyle(.quiet(isOn: model.scopeTime > 0))
+        Menu {
+            Picker(l10n.spectrum.scopeHeight, selection: $model.scopeHeight) {
+                Text(l10n.spectrum.automatic).tag(0.0)
+                ForEach([1.0, 2, 5, 10, 20, 50, 100], id: \.self) { Text(verbatim: "× \(l10n.fmt.number($0))").tag($0) }
+            }
+            .pickerStyle(.inline)
+        } label: {
+            Label(model.scopeHeight > 0 ? "× \(l10n.fmt.number(model.scopeHeight))" : l10n.spectrum.automatic, systemImage: "arrow.up.and.down")
+                .frame(maxWidth: width)
+        }
+        .accessibilityLabel(l10n.spectrum.scopeHeight)
+        .menuStyle(.button)
+        .buttonStyle(.quiet(isOn: model.scopeHeight > 0))
+    }
+
+    private func time(_ seconds: Double) -> String { "\(l10n.fmt.number(seconds * 1_000)) \(l10n.spectrum.unitMs)" }
+}
