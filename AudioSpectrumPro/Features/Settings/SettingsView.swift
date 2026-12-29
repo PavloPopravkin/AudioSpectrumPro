@@ -48,8 +48,7 @@ struct SettingsView: View {
             .navigationBarTitleDisplayMode(.inline)
             .toolbar { ToolbarItem(placement: .confirmationAction) { Button(l10n.app.done) { dismiss() } } }
         }
-        .tint(palette.accent)
-        .preferredColorScheme(settings.theme.colorScheme)
+        .inSheet()
     }
 
     private func name(of theme: Theme) -> String {

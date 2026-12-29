@@ -207,11 +207,29 @@ struct HelpButton: View {
                     .toolbar { ToolbarItem(placement: .confirmationAction) { Button(l10n.app.done) { isOpen = false } } }
                 }
                 .presentationDetents([.medium, .large])
+                .inSheet()
             }
     }
 }
 
+private struct SheetEnvironment: ViewModifier {
+    @EnvironmentObject private var settings: AppSettings
+    @Environment(\.palette) private var palette
+
+    func body(content: Content) -> some View {
+        content
+            .tint(palette.accent)
+            .environment(\.layoutDirection, settings.l10n.layoutDirection)
+            .environment(\.locale, Locale(identifier: settings.l10n.code))
+            .preferredColorScheme(settings.theme.colorScheme)
+    }
+}
+
 extension View {
+    /// For the content of every `.sheet`, `.popover` and `.fullScreenCover`: the system starts them with the direction
+    /// of writing and the brightness of the phone, not with those chosen in the app.
+    func inSheet() -> some View { modifier(SheetEnvironment()) }
+
     /// Charts, dials, meters and keyboards run from left to right in every language.
     func instrument() -> some View { environment(\.layoutDirection, .leftToRight) }
 }
