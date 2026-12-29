@@ -31,7 +31,7 @@
 "themeStage" = "Scena";
 "themeStageNote" = "Scena to motyw w odcieniach przygaszonej czerwieni. W ciemnej sali ekran nie oświetla twarzy ani nie męczy oczu.";
 "statistics" = "Wysyłaj anonimowe statystyki";
-"statisticsNote" = "Tylko informacje o tym, z których ekranów i funkcji korzystasz. Bez dźwięku, nazwisk, lokalizacji i reklam.";
+"statisticsNote" = "Tylko informacje o tym, z których ekranów i funkcji korzystasz, a także o języku i typie urządzenia. Bez dźwięku, nazwisk, lokalizacji i reklam.";
 "rate" = "Oceń aplikację";
 "recommend" = "Poleć znajomym";
 "support" = "Pomoc i kontakt";

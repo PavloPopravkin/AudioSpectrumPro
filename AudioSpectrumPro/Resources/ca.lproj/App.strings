@@ -31,7 +31,7 @@
 "themeStage" = "Escenari";
 "themeStageNote" = "El tema Escenari fa servir un vermell tènue per a sales fosques. Així la pantalla no t’il·lumina la cara ni et cansa la vista.";
 "statistics" = "Envia estadístiques anònimes";
-"statisticsNote" = "Només s’envien dades sobre quines pantalles i funcions s’utilitzen. No s’envien sons, noms ni dades d’ubicació. No hi ha publicitat.";
+"statisticsNote" = "Només s’envien dades sobre quines pantalles i funcions s’utilitzen, l’idioma i el tipus de dispositiu. No s’envien sons, noms ni dades d’ubicació. No hi ha publicitat.";
 "rate" = "Valora l’app";
 "recommend" = "Recomana l’app a un amic";
 "support" = "Ajuda i contacte";

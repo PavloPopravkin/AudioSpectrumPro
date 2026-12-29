@@ -30,7 +30,7 @@
 "stepFade" = "Listening to the room fade";
 "stepComputing" = "Working out the result";
 /* Under the line "Clap once or burst a balloon". */
-"armedNote" = "Two or three metres from the phone is best. A loud noise that you switch off works too.";
+"armedNote" = "Two or three meters from the phone is best. A loud noise that you switch off works too.";
 /* Label of a line in the chart: a clap has to reach it. Short. */
 "loudEnough" = "Loud enough";
 /* VoiceOver. %d seconds. */

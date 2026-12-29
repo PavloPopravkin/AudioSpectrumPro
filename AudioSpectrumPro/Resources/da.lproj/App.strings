@@ -31,7 +31,7 @@
 "themeStage" = "Scene";
 "themeStageNote" = "Temaet Scene er til mørke spillesteder. Med den dæmpede røde farve skåner du øjnene, uden at skærmen lyser dit ansigt op.";
 "statistics" = "Send anonym statistik";
-"statisticsNote" = "Kun oplysninger om, hvilke skærmbilleder og funktioner du bruger. Ingen lyd, navne, lokalitetsdata eller reklamer.";
+"statisticsNote" = "Kun oplysninger om, hvilke skærmbilleder og funktioner du bruger, samt om sprog og enhedstype. Ingen lyd, navne, lokalitetsdata eller reklamer.";
 "rate" = "Bedøm appen";
 "recommend" = "Anbefal til en ven";
 "support" = "Hjælp og kontakt";

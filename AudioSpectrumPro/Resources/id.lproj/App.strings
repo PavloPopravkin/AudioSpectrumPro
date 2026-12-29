@@ -31,7 +31,7 @@
 "themeStage" = "Panggung";
 "themeStageNote" = "Tema Panggung menggunakan cahaya merah redup di tempat gelap agar layar tidak menyinari wajah atau membuat mata lelah.";
 "statistics" = "Kirim statistik anonim";
-"statisticsNote" = "App hanya mengirim data tentang layar dan fitur yang Anda gunakan. Suara, nama, dan lokasi tidak dikirim. Tanpa iklan.";
+"statisticsNote" = "App hanya mengirim data tentang layar dan fitur yang Anda gunakan, bahasa, serta jenis perangkat. Suara, nama, dan lokasi tidak dikirim. Tanpa iklan.";
 "rate" = "Nilai app";
 "recommend" = "Rekomendasikan kepada teman";
 "support" = "Bantuan dan kontak";

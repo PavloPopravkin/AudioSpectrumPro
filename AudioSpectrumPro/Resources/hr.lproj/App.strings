@@ -31,7 +31,7 @@
 "themeStage" = "Pozornica";
 "themeStageNote" = "Pozornica je tema prigušene crvene boje za tamne prostore. Zaslon vam ne osvjetljava lice i ne zamara oči.";
 "statistics" = "Šalji anonimne statistike";
-"statisticsNote" = "Šalju se samo podaci o tome koje zaslone i funkcije koristite. Bez zvuka, imena, lokacije i oglasa.";
+"statisticsNote" = "Šalju se samo podaci o tome koje zaslone i funkcije koristite te o jeziku i vrsti uređaja. Bez zvuka, imena, lokacije i oglasa.";
 "rate" = "Ocijeni aplikaciju";
 "recommend" = "Preporuči prijatelju";
 "support" = "Pomoć i kontakt";

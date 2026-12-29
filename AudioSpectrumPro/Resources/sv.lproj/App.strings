@@ -31,7 +31,7 @@
 "themeStage" = "Scen";
 "themeStageNote" = "Scen är ett tema med dämpat rött ljus för mörka lokaler. Det lyser inte upp ansiktet och är skonsamt för ögonen.";
 "statistics" = "Skicka anonym statistik";
-"statisticsNote" = "Statistiken visar bara vilka vyer och funktioner som används. Inget ljud, inga namn, inga platsuppgifter och ingen reklam.";
+"statisticsNote" = "Statistiken visar bara vilka vyer och funktioner som används samt språk och enhetstyp. Inget ljud, inga namn, inga platsuppgifter och ingen reklam.";
 "rate" = "Betygsätt appen";
 "recommend" = "Tipsa en vän";
 "support" = "Hjälp och kontakt";

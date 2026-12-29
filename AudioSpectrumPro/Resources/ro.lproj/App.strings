@@ -31,7 +31,7 @@
 "themeStage" = "Scenă";
 "themeStageNote" = "Tema Scenă folosește o lumină roșie discretă, potrivită pentru sălile întunecate. Nu vă luminează fața și nu vă obosește ochii.";
 "statistics" = "Trimiteți statistici anonime";
-"statisticsNote" = "Doar informații despre ecranele și funcțiile utilizate. Fără sunet, nume, date de localizare sau reclame.";
+"statisticsNote" = "Doar informații despre ecranele și funcțiile utilizate, limbă și tipul dispozitivului. Fără sunet, nume, date de localizare sau reclame.";
 "rate" = "Evaluați aplicația";
 "recommend" = "Recomandați aplicația unui prieten";
 "support" = "Ajutor și contact";

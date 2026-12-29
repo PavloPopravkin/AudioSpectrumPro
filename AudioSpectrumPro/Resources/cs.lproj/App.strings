@@ -31,7 +31,7 @@
 "themeStage" = "Pódium";
 "themeStageNote" = "Vzhled Pódium využívá tlumenou červenou barvu. Ve tmě vám tak displej neosvětluje obličej ani neunavuje oči.";
 "statistics" = "Odesílat anonymní statistiky";
-"statisticsNote" = "Odesílají se jen údaje o tom, které obrazovky a funkce používáte. Bez zvuku, jmen, polohy a reklam.";
+"statisticsNote" = "Odesílají se jen údaje o tom, které obrazovky a funkce používáte, o jazyce a typu zařízení. Bez zvuku, jmen, polohy a reklam.";
 "rate" = "Ohodnotit aplikaci";
 "recommend" = "Doporučit přátelům";
 "support" = "Nápověda a kontakt";

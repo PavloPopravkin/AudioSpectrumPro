@@ -31,7 +31,7 @@
 "themeStage" = "Lava";
 "themeStageNote" = "Lava on himmeänpunainen teema pimeisiin tiloihin. Se ei valaise kasvojasi eikä rasita silmiäsi.";
 "statistics" = "Lähetä anonyymejä käyttötilastoja";
-"statisticsNote" = "Tilastoista näkyy vain, mitä näkymiä ja toimintoja käytetään. Ei ääntä, nimiä, sijaintitietoja eikä mainoksia.";
+"statisticsNote" = "Tilastoista näkyy vain, mitä näkymiä ja toimintoja käytetään sekä mikä kieli ja laitetyyppi on käytössä. Ei ääntä, nimiä, sijaintitietoja eikä mainoksia.";
 "rate" = "Arvioi sovellus";
 "recommend" = "Suosittele kaverille";
 "support" = "Ohje ja yhteystiedot";

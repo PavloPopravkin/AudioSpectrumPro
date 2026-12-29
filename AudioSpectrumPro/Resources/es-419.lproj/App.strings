@@ -31,7 +31,7 @@
 "themeStage" = "Escenario";
 "themeStageNote" = "El tema Escenario usa tonos rojos tenues para salas oscuras. Así, la pantalla no te ilumina la cara ni te cansa la vista.";
 "statistics" = "Enviar estadísticas anónimas";
-"statisticsNote" = "Solo se indica qué pantallas y funciones se usan. No se envían audio, nombres ni datos de ubicación. No hay publicidad.";
+"statisticsNote" = "Solo se indica qué pantallas y funciones se usan, el idioma y el tipo de dispositivo. No se envían audio, nombres ni datos de ubicación. No hay publicidad.";
 "rate" = "Calificar la app";
 "recommend" = "Recomendar a un amigo";
 "support" = "Ayuda y contacto";

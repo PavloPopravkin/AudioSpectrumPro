@@ -31,7 +31,7 @@
 "themeStage" = "Bühne";
 "themeStageNote" = "Im Modus „Bühne“ leuchtet das Display in gedämpftem Rot. Das schont im Dunkeln deine Augen und beleuchtet dein Gesicht nicht.";
 "statistics" = "Anonyme Statistiken senden";
-"statisticsNote" = "Erfasst wird nur, welche Ansichten und Funktionen du nutzt. Keine Audiodaten, Namen oder Standortdaten. Keine Werbung.";
+"statisticsNote" = "Erfasst wird nur, welche Ansichten und Funktionen du nutzt, welche Sprache eingestellt ist und welchen Gerätetyp du verwendest. Keine Audiodaten, Namen oder Standortdaten. Keine Werbung.";
 "rate" = "App bewerten";
 "recommend" = "App weiterempfehlen";
 "support" = "Hilfe und Kontakt";

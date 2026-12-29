@@ -31,7 +31,7 @@
 "themeStage" = "Sahne";
 "themeStageNote" = "Sahne teması karanlık salonlar için tasarlandı. Loş kırmızı ışık yüzünüzü aydınlatmaz, gözlerinizi yormaz.";
 "statistics" = "Anonim istatistik gönder";
-"statisticsNote" = "Yalnızca hangi ekranların ve özelliklerin kullanıldığı bilgisi gönderilir. Ses, ad ve konum bilgisi toplanmaz. Reklam gösterilmez.";
+"statisticsNote" = "Yalnızca kullanılan ekranlar ve özellikler, dil ve aygıt türü hakkında bilgi gönderilir. Ses, ad ve konum bilgisi toplanmaz. Reklam gösterilmez.";
 "rate" = "Uygulamayı puanla";
 "recommend" = "Arkadaşına öner";
 "support" = "Yardım ve iletişim";

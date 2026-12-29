@@ -31,7 +31,7 @@
 "themeStage" = "Sân khấu";
 "themeStageNote" = "Chủ đề Sân khấu dùng ánh sáng đỏ dịu ở nơi tối để màn hình không hắt sáng lên mặt hay làm mỏi mắt.";
 "statistics" = "Gửi thống kê ẩn danh";
-"statisticsNote" = "Chỉ gửi thông tin về các màn hình và tính năng bạn sử dụng. Không gửi âm thanh, tên hay vị trí. Không có quảng cáo.";
+"statisticsNote" = "Chỉ gửi thông tin về các màn hình và tính năng bạn sử dụng, ngôn ngữ và loại thiết bị. Không gửi âm thanh, tên hay vị trí. Không có quảng cáo.";
 "rate" = "Đánh giá ứng dụng";
 "recommend" = "Giới thiệu cho bạn bè";
 "support" = "Trợ giúp và liên hệ";

@@ -31,7 +31,7 @@
 "themeStage" = "Scene";
 "themeStageNote" = "Temaet Scene er laget for mørke konsertlokaler. Det svake røde lyset er skånsomt for øynene og lyser ikke opp ansiktet ditt.";
 "statistics" = "Send anonym statistikk";
-"statisticsNote" = "Bare informasjon om hvilke skjermbilder og funksjoner du bruker. Ingen lyd, navn, stedsdata eller reklame.";
+"statisticsNote" = "Bare informasjon om hvilke skjermbilder og funksjoner du bruker, samt språk og enhetstype. Ingen lyd, navn, stedsdata eller reklame.";
 "rate" = "Vurder appen";
 "recommend" = "Anbefal til en venn";
 "support" = "Hjelp og kontakt";

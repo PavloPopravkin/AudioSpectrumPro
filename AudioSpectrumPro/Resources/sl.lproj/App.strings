@@ -31,7 +31,7 @@
 "themeStage" = "Oder";
 "themeStageNote" = "Oder je tema v zamolkli rdeči barvi za temne prostore. Zaslon vam ne osvetli obraza in ne utruja oči.";
 "statistics" = "Pošiljaj anonimno statistiko";
-"statisticsNote" = "Pošiljajo se le podatki o tem, katere zaslone in funkcije uporabljate. Brez zvoka, imen, lokacije in oglasov.";
+"statisticsNote" = "Pošiljajo se le podatki o tem, katere zaslone in funkcije uporabljate, ter o jeziku in vrsti naprave. Brez zvoka, imen, lokacije in oglasov.";
 "rate" = "Oceni aplikacijo";
 "recommend" = "Priporoči prijatelju";
 "support" = "Pomoč in stik";

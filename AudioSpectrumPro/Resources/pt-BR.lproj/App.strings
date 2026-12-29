@@ -31,7 +31,7 @@
 "themeStage" = "Palco";
 "themeStageNote" = "O tema Palco usa tons suaves de vermelho para ambientes escuros. Assim, a tela não ilumina seu rosto nem cansa seus olhos.";
 "statistics" = "Enviar estatísticas anônimas";
-"statisticsNote" = "O app só envia dados sobre as telas e funções que você usa. Sem áudio, nomes, localização ou anúncios.";
+"statisticsNote" = "O app só envia dados sobre as telas e funções que você usa, o idioma e o tipo de dispositivo. Sem áudio, nomes, localização ou anúncios.";
 "rate" = "Avaliar o app";
 "recommend" = "Recomendar a um amigo";
 "support" = "Ajuda e contato";
