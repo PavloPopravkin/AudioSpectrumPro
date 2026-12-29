@@ -43,7 +43,7 @@ struct RootView: View {
                 Analytics.shared.event("analysis_start", ["mode": section.rawValue])
             }
         }
-        .task { Analytics.shared.screen(section.route) }
+        .task { Analytics.shared.screen(section.route); await DemoSignal.turnIfAsked() }
     }
 
     /// A tab starts measuring by itself once the microphone is allowed: half of all visits are shorter than a minute.
@@ -53,9 +53,8 @@ struct RootView: View {
     }
 }
 
-/// Puts a screen into its navigation bar and stands in for it while there is no sound to work with.
+/// Puts a screen into its navigation bar.
 private struct SectionHost: View {
-    @EnvironmentObject private var hub: AudioHub
     @EnvironmentObject private var generator: GeneratorModel
     @Environment(\.l10n) private var l10n
     @Environment(\.palette) private var palette
@@ -84,32 +83,11 @@ private struct SectionHost: View {
     }
 
     @ViewBuilder private var content: some View {
-        if section.needsMicrophone {
-            switch hub.phase {
-            case .denied:
-                Message(symbol: "mic.slash", title: l10n.app.micDeniedTitle, text: l10n.app.micDeniedText,
-                        action: (l10n.app.openSettings, {
-                            if let url = URL(string: UIApplication.openSettingsURLString) { UIApplication.shared.open(url) }
-                        }))
-            case .failed:
-                Message(symbol: "exclamationmark.triangle", title: l10n.app.micFailedTitle, text: l10n.app.micFailedText,
-                        action: (l10n.app.tryAgain, { Task { await hub.startListening() } }))
-            case .idle where AudioHub.isPermissionUndetermined || DemoSignal.state == "welcome":
-                WelcomeView { Task { await hub.startListening() } }
-            default:
-                screen
-            }
-        } else {
-            screen
-        }
-    }
-
-    @ViewBuilder private var screen: some View {
         switch section {
-        case .spectrum:  SpectrumScreen()
-        case .levels:    LevelsScreen()
-        case .room:      RoomScreen()
-        case .tuner:     TunerScreen()
+        case .spectrum:  MicrophoneGate { SpectrumScreen() }
+        case .levels:    LevelsScreen()      // has a part that works without the microphone
+        case .room:      MicrophoneGate { RoomScreen() }
+        case .tuner:     MicrophoneGate { TunerScreen() }
         case .generator: GeneratorScreen()
         }
     }

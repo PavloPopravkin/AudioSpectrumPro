@@ -28,7 +28,7 @@ struct LevelChart: View {
     var body: some View {
         VStack(spacing: Space.xs) {
             Canvas { context, size in draw(in: context, size: size) }
-                .frame(minHeight: 110, maxHeight: 560)
+                .frame(minHeight: 110, maxHeight: 800)
             HStack {
                 Text(leading)
                 Spacer()

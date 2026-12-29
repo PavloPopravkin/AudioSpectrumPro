@@ -30,8 +30,8 @@ struct LevelsScreen: View {
                 modePicker.frame(maxWidth: 480).padding(.horizontal, Space.edge).padding(.vertical, Space.s)
             }
             switch mode {
-            case .level:    SoundLevelView(session: model.level, calibration: model.level.calibration)
-            case .loudness: LoudnessView(session: model.loudness)
+            case .level:    MicrophoneGate { SoundLevelView(session: model.level, calibration: model.level.calibration) }
+            case .loudness: MicrophoneGate { LoudnessView(session: model.loudness) }
             case .file:     FileView(session: model.file)
             }
         }

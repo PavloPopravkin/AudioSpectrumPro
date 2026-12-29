@@ -37,7 +37,7 @@ struct SoundLevelView: View {
             LevelControls(weighting: $weighting, speed: $speed, startOver: session.startOver)
         }
         .whileListening(start: session.start, stop: session.stop)
-        .sheet(isPresented: $isCalibrating) { CalibrationSheet(session: session, calibration: calibration) }
+        .sheet(isPresented: $isCalibrating) { CalibrationSheet(session: session, calibration: calibration).inSheet() }
     }
 
     /// Larger than any other number in the app: it has to be read from two metres.

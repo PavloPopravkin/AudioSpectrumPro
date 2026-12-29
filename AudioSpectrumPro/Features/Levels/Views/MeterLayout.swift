@@ -23,7 +23,7 @@ struct MeterLayout<Answer: View, Details: View>: View {
                 }
                 .padding(.horizontal, Space.edge)
                 .padding(.vertical, Space.m)
-                .frame(maxWidth: isWide ? .infinity : 640, minHeight: window.size.height, alignment: .top)
+                .frame(maxWidth: isWide ? .infinity : 860, minHeight: window.size.height, alignment: .top)
                 .frame(maxWidth: .infinity)
             }
         }

@@ -1,7 +1,7 @@
 //  DemoSignal.swift
 //  AudioSpectrumPro
 
-import Foundation
+import UIKit
 
 /// A made-up room for the simulator, UI tests and store screenshots, which have no microphone.
 /// Launch argument `-demo music|tone|guitar|quiet`; it does nothing in a release build.
@@ -18,6 +18,15 @@ final class DemoSignal: @unchecked Sendable {
     static var requested: Bool { name != nil }
     /// `-demo_state <word>`: a screen may open in that state ("frozen", "result") for a picture without taps.
     static var state: String? { requested ? UserDefaults.standard.string(forKey: "demo_state") : nil }
+
+    /// `-demo_landscape YES`: the simulator cannot be turned from the command line, the app can turn itself.
+    @MainActor static func turnIfAsked() async {
+        guard requested, UserDefaults.standard.bool(forKey: "demo_landscape") else { return }
+        try? await Task.sleep(nanoseconds: 700_000_000)      // the window has to be on the screen first
+        for case let scene as UIWindowScene in UIApplication.shared.connectedScenes {
+            scene.requestGeometryUpdate(.iOS(interfaceOrientations: .landscapeRight))
+        }
+    }
 
     private let loop = AnalysisLoop("demo")
     private var written = 0

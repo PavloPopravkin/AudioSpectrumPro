@@ -79,7 +79,7 @@ struct StringTable {
 /// Numbers with units, in the way of the chosen language: 1,25 kHz in German, 1.25 kHz in English.
 /// Digits are always 0-9: a measuring instrument is read together with mixers and documents that use them.
 struct Fmt {
-    private let locale: Locale
+    let locale: Locale
     private let units: AppStrings
     /// Shown instead of a number that is not there yet.
     static let none = "–"
@@ -92,14 +92,20 @@ struct Fmt {
     func number(_ value: Double, digits: Int = 0) -> String {
         guard value.isFinite else { return Self.none }
         let rounded = abs(value) < 0.5 * pow(10, -Double(digits)) ? 0 : value       // never "-0.0"
-        return rounded.formatted(.number.precision(.fractionLength(digits)).grouping(.never).locale(locale))
+        return write(rounded, .number.precision(.fractionLength(digits)))
+    }
+
+    /// The minus of typography, as wide as a plus: a hyphen gets lost in front of a large number.
+    private func write(_ value: Double, _ style: FloatingPointFormatStyle<Double>) -> String {
+        value.formatted(style.grouping(.never).locale(locale)).replacingOccurrences(of: "-", with: "−")
     }
 
     /// With an explicit plus: "+2.3".
     func signed(_ value: Double, digits: Int = 1) -> String {
         guard value.isFinite else { return Self.none }
-        let text = number(value, digits: digits)
-        return value > 0 && text.contains(where: { ("1"..."9").contains($0) }) ? "+" + text : text
+        let isZero = abs(value) < 0.5 * pow(10, -Double(digits))
+        return isZero ? number(0, digits: digits)
+            : write(value, .number.precision(.fractionLength(digits)).sign(strategy: .always()))
     }
 
     /// 82.4 / Hz, 440 / Hz, 1.25 / kHz, 12.5 / kHz

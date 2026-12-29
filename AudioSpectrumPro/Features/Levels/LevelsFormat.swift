@@ -4,8 +4,6 @@
 import Foundation
 
 extension L10n {
-    private var numberLocale: Locale { Locale(identifier: code + "@numbers=latn") }
-
     /// "dBA"
     func unit(_ weighting: Weighting) -> String { app.unitDB + weighting.rawValue }
 
@@ -14,17 +12,17 @@ extension L10n {
     /// A running time: 2:34, 1:02:34.
     func clock(_ seconds: Double) -> String {
         let pattern: Duration.TimeFormatStyle.Pattern = seconds < 3_600 ? .minuteSecond : .hourMinuteSecond
-        return Duration.seconds(seconds.rounded(.down)).formatted(.time(pattern: pattern).locale(numberLocale))
+        return Duration.seconds(seconds.rounded(.down)).formatted(.time(pattern: pattern).locale(fmt.locale))
     }
 
     /// A time in words: "2 hours", "15 minutes".
     func spokenTime(_ seconds: Double) -> String {
         Duration.seconds(seconds).formatted(
-            .units(allowed: [.hours, .minutes, .seconds], width: .wide, maximumUnitCount: 2).locale(numberLocale))
+            .units(allowed: [.hours, .minutes, .seconds], width: .wide, maximumUnitCount: 2).locale(fmt.locale))
     }
 
     func day(_ date: Date) -> String {
-        date.formatted(Date.FormatStyle(date: .abbreviated, time: .omitted).locale(numberLocale))
+        date.formatted(Date.FormatStyle(date: .abbreviated, time: .omitted).locale(fmt.locale))
     }
 
     /// "2.3 LU above the target"
