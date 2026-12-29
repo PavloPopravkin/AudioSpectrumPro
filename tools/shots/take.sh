@@ -1,10 +1,11 @@
 #!/bin/bash
 # take.sh DEVICE PART PARTS APP - screenshots of the demo states in every language, into raw/<device>/<language>/<name>.png.
-# The languages are dealt out over PARTS runs. LIST: another list than <device>.txt. Lines of <device>.txt: language<TAB>name<TAB>launch arguments.
+# The languages are dealt out over PARTS runs. LIST: another list than <device>.txt.
+# RUNTIME, IPHONE: another system or phone of the same picture size. Lines of <device>.txt: language<TAB>name<TAB>launch arguments.
 set -uo pipefail
 dev=$1 part=$2 parts=$3 app=$4 id=croscor.AudioSpectrumPro here=$(cd "$(dirname "$0")" && pwd)
-case $dev in iphone) name="iPhone 18 Pro Max" ;; ipad) name="iPad Pro 13-inch (M5)" ;; esac
-d=$(xcrun simctl list devices "iOS 27.2" -j | python3 -c "
+case $dev in iphone) name="${IPHONE:-iPhone 18 Pro Max}" ;; ipad) name="iPad Pro 13-inch (M5)" ;; esac
+d=$(xcrun simctl list devices "${RUNTIME:-iOS 27.2}" -j | python3 -c "
 import json,sys
 print([x['udid'] for r in json.load(sys.stdin)['devices'].values() for x in r if x['name']==sys.argv[1] and x.get('isAvailable')][0])" "$name") || exit 1
 xcrun simctl bootstatus "$d" -b

@@ -1,4 +1,4 @@
-# Takes the pictures of tools/shots/retake.txt again and renders the store pictures that use them. The app comes from an earlier run. No secrets, no signing.
+# The parts that got no Xcode 27 machine, on the ordinary macOS 26 ones: same picture sizes, iOS 26.5. The app comes from an earlier run. No secrets, no signing.
 name: Store pictures
 on:
   push:
@@ -10,17 +10,39 @@ concurrency:
   group: ${{ github.ref }}
   cancel-in-progress: true
 env:
-  DEVELOPER_DIR: /Applications/Xcode_27.3.app/Contents/Developer
+  DEVELOPER_DIR: /Applications/Xcode_26.6.app/Contents/Developer
+  RUNTIME: iOS 26.5
+  IPHONE: iPhone 17 Pro Max
 jobs:
-  retake:
-    runs-on: xcode-27
-    timeout-minutes: 60
+  take:
+    runs-on: macos-26
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { device: iphone, part: en }
+          - { device: iphone, part: 1 }
+          - { device: iphone, part: 2 }
+          - { device: iphone, part: 3 }
+          - { device: iphone, part: 4 }
+          - { device: ipad, part: 3 }
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with: { persist-credentials: false }
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with: { name: app, run-id: '52602415079', github-token: '${{ github.token }}' }
-      - run: tar xzf app.tgz && bash tools/shots/retake.sh "$PWD/AudioSpectrumPro.app" "$PWD/store-shots"
+      - env:
+          DEVICE: ${{ matrix.device }}
+          PART: ${{ matrix.part }}
+        run: |
+          tar xzf app.tgz
+          if [ "$PART" = en ]; then
+            awk -F'\t' '$1=="en"' "tools/shots/$DEVICE.txt" > en.txt
+            LIST="$PWD/en.txt" WAIT=22 bash tools/shots/take.sh "$DEVICE" 0 1 "$PWD/AudioSpectrumPro.app"
+          else
+            WAIT=16 bash tools/shots/take.sh "$DEVICE" "$PART" 5 "$PWD/AudioSpectrumPro.app"
+          fi
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: always()
-        with: { name: fix, path: "raw\nlisting", retention-days: 3, compression-level: 0 }
+        with: { name: "raw-${{ matrix.device }}-${{ matrix.part }}", path: raw, retention-days: 3, compression-level: 0 }
