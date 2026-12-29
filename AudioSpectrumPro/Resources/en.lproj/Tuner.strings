@@ -1,10 +1,102 @@
 "title" = "Tuner";
+/* Name of a tuner mode: every note of the scale, not the strings of one instrument. */
 "instrChromatic" = "Chromatic";
 "instrGuitar" = "Guitar";
+/* Bass guitar. */
 "instrBass" = "Bass";
+"instrUkulele" = "Ukulele";
 "instrViolin" = "Violin";
 "instrViola" = "Viola";
 "instrCello" = "Cello";
-"instrUkulele" = "Ukulele";
 "instrMandolin" = "Mandolin";
 "instrBanjo" = "Banjo";
+"instrBouzouki" = "Bouzouki";
+"instrBalalaika" = "Balalaika";
+/* Names of tunings, all of them, are ways to tune the strings. Use the words players in your country use. Letters of notes stay A to G. */
+"tuningStandard" = "Standard";
+/* Only the lowest string goes down, to D. Often left in English. */
+"tuningDropD" = "Drop D";
+/* The open strings form a G major chord. */
+"tuningOpenG" = "Open G";
+/* The notes of the strings. Leave as it is. */
+"tuningDadgad" = "DADGAD";
+/* Every string a semitone lower. */
+"tuningHalfStepDown" = "Half step down";
+/* Every string two semitones lower. */
+"tuningWholeStepDown" = "Whole step down";
+"tuningDropC" = "Drop C";
+"tuningOpenD" = "Open D";
+"tuningOpenE" = "Open E";
+"tuningSevenString" = "7 strings";
+"tuningFourString" = "4 strings";
+"tuningFiveString" = "5 strings";
+"tuningSixString" = "6 strings";
+/* Ukulele whose G string is an octave lower than usual. */
+"tuningLowG" = "Low G";
+/* Ukulele tuning one tone higher than the standard one. */
+"tuningDTuning" = "D tuning";
+/* Baritone ukulele. */
+"tuningBaritone" = "Baritone";
+"tuningDoubleC" = "Double C";
+/* Tenor banjo. */
+"tuningTenor" = "Tenor";
+/* Octave mandolin. */
+"tuningOctave" = "Octave";
+/* Greek bouzouki. */
+"tuningGreek" = "Greek";
+/* Irish bouzouki. */
+"tuningIrish" = "Irish";
+/* Balalaika as in concert halls: E E A. */
+"tuningAcademic" = "Academic";
+/* Balalaika as in folk music: a major chord. */
+"tuningFolk" = "Folk";
+/* Under the dial while there is no sound. Very little space. */
+"playNote" = "Play a note";
+/* After a string was chosen by a tap. %@ is a note, for example E2. Little space. */
+"playString" = "Play %@";
+/* While the phone plays the note of a string. %@ is a note. */
+"listenTo" = "This is %@";
+/* The verdict under the dial, readable from two metres: keep it very short. The string has the right pitch. */
+"inTune" = "In tune";
+/* The sound is too low; the string must be tightened. Keep it very short. */
+"flat" = "Too low";
+/* The sound is too high; the string must be loosened. Keep it very short. */
+"sharp" = "Too high";
+"allInTune" = "All strings are in tune";
+/* Unit under a number: a hundredth of a semitone. Short. */
+"cents" = "cents";
+/* VoiceOver. %1$@ note, %2$@ number of cents, %3$@ "Too low" or "Too high". */
+"spokenReading" = "%1$@, %2$@ cents, %3$@";
+/* VoiceOver: name of the dial. */
+"dial" = "Tuning";
+/* VoiceOver. A string of the instrument; %1$d its number, %2$@ its note. */
+"stringLabel" = "String %1$d, %2$@";
+/* VoiceOver: what a tap on a string does. */
+"stringHint" = "Plays the note and tunes only this string";
+/* VoiceOver: the tuner listens only to this string. */
+"locked" = "Locked";
+/* VoiceOver: buttons of the small piano keyboard. */
+"octaveDown" = "Octave down";
+"octaveUp" = "Octave up";
+/* %d is a number from 0 to 8. */
+"octave" = "Octave %d";
+/* Title of the sheet with the settings below. */
+"setup" = "Instrument";
+"tuningSection" = "Tuning";
+"referencePitch" = "Reference pitch";
+"referencePitchNote" = "The frequency of A4. Orchestras often use 442 Hz. The spectrum and the generator name notes by it as well.";
+/* The clamp on the neck of a guitar. */
+"capo" = "Capo";
+"capoNote" = "The fret the capo sits on. The strings are shown as they sound with it.";
+"capoNone" = "None";
+/* %d is the number of a fret. */
+"capoFret" = "Fret %d";
+/* Sounds quieter than this are ignored. */
+"noiseGate" = "Quietest sound";
+"noiseGateNote" = "Anything quieter is ignored. Raise it if the needle moves while nobody plays. The noise of the room is taken into account by itself.";
+"helpStringsTitle" = "Strings";
+"helpStringsText" = "The nearest string lights up by itself. Tap a string to hear its note and to tune only that one. Tap it again to go back.";
+"helpCentsTitle" = "Cents";
+"helpCentsText" = "A cent is a hundredth of a semitone. Within 3 cents hardly anyone hears a difference, and the tuner says the string is in tune.";
+"helpSoundTitle" = "A clean reading";
+"helpSoundText" = "Pluck one string, not too hard, and mute the others. Hold the phone close to the instrument. Come up to the note from below: a string holds better when it was tightened last.";

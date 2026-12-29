@@ -1,1 +1,64 @@
 "title" = "Generator";
+/* Four kinds of a test signal in one row of buttons: keep each to one short word. A steady tone. */
+"kindTone" = "Tone";
+/* A tone that rises from low to high. */
+"kindSweep" = "Sweep";
+/* Pink noise. */
+"kindPink" = "Pink";
+/* White noise. */
+"kindWhite" = "White";
+"play" = "Play";
+"stop" = "Stop";
+"frequency" = "Frequency";
+/* Title of the dialog where a number is typed. */
+"enterFrequency" = "Enter a frequency";
+"enterFrequencyNote" = "From 20 to 20000 Hz";
+/* Button of that dialog. */
+"set" = "Set";
+/* VoiceOver: what a tap on the large number does. */
+"editHint" = "Tap to type a number";
+/* Button: a third of an octave. "oct" = octave, short. */
+"thirdDown" = "−⅓ oct";
+"thirdUp" = "+⅓ oct";
+/* VoiceOver for the two buttons above. */
+"thirdDownSpoken" = "Down a third of an octave";
+"thirdUpSpoken" = "Up a third of an octave";
+/* Shape of the wave. */
+"shape" = "Shape";
+"shapeSine" = "Sine";
+"shapeSquare" = "Square";
+"shapeTriangle" = "Triangle";
+"shapeSaw" = "Sawtooth";
+/* How loud the signal is. */
+"level" = "Level";
+/* Which speakers play. */
+"output" = "Speakers";
+"outputBoth" = "Both";
+"outputLeft" = "Left";
+"outputRight" = "Right";
+/* The right speaker gets the signal upside down (inverted polarity). */
+"outputOpposite" = "Right inverted";
+/* First frequency of a sweep. */
+"sweepFrom" = "From";
+/* Last frequency of a sweep. */
+"sweepTo" = "To";
+/* How long one pass of the sweep takes. */
+"sweepTime" = "Time";
+/* Switch: the sweep starts again when it has ended. */
+"sweepRepeat" = "Repeat";
+"pinkTitle" = "Pink noise";
+"pinkText" = "The same energy in every octave, close to music. For setting up speakers and looking at a room.";
+"whiteTitle" = "White noise";
+"whiteText" = "The same energy at every frequency, so it sounds bright. For checking a signal path.";
+/* Warning while a low tone plays through the speaker of the phone. */
+"phoneSpeakerNote" = "The phone speaker is almost silent this low. Connect headphones or a speaker.";
+"helpLevelTitle" = "Level";
+"helpLevelText" = "0 dB is the loudest clean sine the phone can send out. The generator always starts at −20 dB. Turn the volume of the amplifier up slowly: test signals can damage ears and tweeters.";
+"helpSweepTitle" = "Sweep";
+"helpSweepText" = "The tone rises by the same number of octaves every second. Rattles, resonances and dead spots become audible one after another.";
+"helpNoiseTitle" = "Pink and white noise";
+"helpNoiseText" = "Play pink noise and open the spectrum: in the bars view a good system looks level.";
+"helpOutputTitle" = "Speakers";
+"helpOutputText" = "Left and right find a swapped cable. With \"Right inverted\" a pair must sound thin and hollow in the middle. If it sounds fuller that way, one speaker is wired the wrong way round.";
+"helpTabsTitle" = "Works beside the meters";
+"helpTabsText" = "The signal goes on when you open another tab. The speaker button at the top stops it.";
