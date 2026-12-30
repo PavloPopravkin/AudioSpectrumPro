@@ -4,3 +4,5 @@ levels-level|-e demo music -e section levels -e demo_state level|25
 levels-loudness|-e demo music -e section levels -e demo_state loudness|25
 levels-file|-e demo music -e section levels -e demo_state file|4
 levels-calibrate|-e demo music -e section levels -e demo_state calibrate|25
+generator|-e demo tone -e section generator -e demo_state playing|4
+generator-sweep|-e demo tone -e section generator -e demo_state sweep|4
