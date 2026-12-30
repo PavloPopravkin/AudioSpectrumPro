@@ -1,9 +1,11 @@
 package com.croscor.audiospectrumpro.generator
 
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.semantics.SemanticsActions
 import androidx.compose.ui.semantics.SemanticsProperties
 import androidx.compose.ui.test.SemanticsMatcher
 import androidx.compose.ui.test.assertIsNotEnabled
+import androidx.compose.ui.test.assertWidthIsAtLeast
 import androidx.compose.ui.test.click
 import androidx.compose.ui.test.hasSetTextAction
 import androidx.compose.ui.test.onNodeWithContentDescription
@@ -14,11 +16,13 @@ import androidx.compose.ui.test.performTextReplacement
 import androidx.compose.ui.test.performTouchInput
 import androidx.compose.ui.test.swipe
 import androidx.compose.ui.test.swipeLeft
+import androidx.compose.ui.unit.dp
 import com.croscor.audiospectrumpro.testing.PHONE
 import com.croscor.audiospectrumpro.testing.PHONE_ON_ITS_SIDE
 import com.croscor.audiospectrumpro.testing.PictureTest
 import com.croscor.audiospectrumpro.testing.TABLET
 import com.croscor.audiospectrumpro.ui.AppEnvironment
+import com.croscor.audiospectrumpro.ui.LocalReducedMotion
 import com.croscor.audiospectrumpro.ui.Theme
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
@@ -123,16 +127,39 @@ class GeneratorScreenTest : PictureTest() {
     }
 
     @Test fun theWheelRunsOnAfterAPushAndStopsUnderTheFinger() {
-        val env = open()
-        env.isReducedMotion = false
+        val env = environment()
+        show { CompositionLocalProvider(LocalReducedMotion provides false) { GeneratorScreen(env) } }
+        settle()
         val wheel = compose.onNodeWithContentDescription("Frequency")
+        val hz = env.settings.generatorFrequency
+
         wheel.performTouchInput { swipe(center, center.copy(x = center.x + 100 * density), 60) }
         settle(100)
-        val early = env.settings.generatorFrequency.value
-        assertTrue("turned to $early", early < 700)
-        settle(1_500)
-        val end = env.settings.generatorFrequency.value
-        println("wheel after a push: $early Hz, then $end Hz")
+        val early = hz.value
+        settle(2_500)
+        val end = hz.value
+        assertTrue("ran from $early Hz to $end Hz", end < early * 0.7)
+
+        wheel.performTouchInput { swipe(center, center.copy(x = center.x - 100 * density), 60) }
+        settle(100)
+        wheel.performTouchInput { down(center) }
+        settle(50)
+        val held = hz.value
+        settle(500)
+        assertEquals(held, hz.value, 0.0)
+        wheel.performTouchInput { up() }
+        settle(500)
+        assertEquals(held, hz.value, 0.0)
+        assertTrue("stopped at $held Hz on the way up from $end Hz", held > end)
+    }
+
+    @Test fun aQuickValueShowsItsNumberAndIsTaken() {
+        val env = open { settings.generatorFrequency.value = 31.5 }
+        // Wider than the least width of a key: the number has its room.
+        compose.onNodeWithText("31.5").assertWidthIsAtLeast(52.dp)
+        compose.onNodeWithText("100").performClick()
+        settle(100)
+        assertEquals(100.0, env.settings.generatorFrequency.value, 0.0)
     }
 
     @Test fun talkBackMovesTheWheelByAThirdOfAnOctave() {

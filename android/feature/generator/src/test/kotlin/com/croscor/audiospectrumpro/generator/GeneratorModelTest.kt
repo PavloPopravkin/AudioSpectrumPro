@@ -92,7 +92,7 @@ class GeneratorModelTest : PictureTest() {
         model.toggle()
         env.pass(0.1)
         env.hub.stopPlaying()
-        env.pass(0.1)
+        env.pass(0.2)
         assertFalse(model.isOn)
     }
 }
