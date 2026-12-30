@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <!-- A Bluetooth speaker or no microphone at all is no reason to hide the app in the store. -->
+    <uses-feature android:name="android.hardware.microphone" android:required="false" />
+</manifest>

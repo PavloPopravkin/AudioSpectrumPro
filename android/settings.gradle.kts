@@ -7,3 +7,5 @@ dependencyResolutionManagement {
 }
 rootProject.name = "AudioSpectrumPro"
 include(":app")
+include(":core:dsp", ":core:audio", ":core:data", ":core:ui", ":core:testing")
+include(":feature:spectrum", ":feature:levels", ":feature:room", ":feature:tuner", ":feature:generator", ":feature:settings")
