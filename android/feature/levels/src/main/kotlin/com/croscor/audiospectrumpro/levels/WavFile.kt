@@ -110,7 +110,7 @@ internal class WavFile private constructor(private val input: InputStream, priva
 
         private fun take(input: InputStream, count: Int): ByteBuffer {
             // Nothing before the sound is that long; a damaged size must not ask for all of the memory.
-            if (count !in 0..1 shl 16) throw EOFException()
+            if (count !in 0..65_536) throw EOFException()
             val bytes = ByteArray(count)
             var filled = 0
             while (filled < count) {
