@@ -10,8 +10,10 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.defaultMinSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.ime
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
@@ -34,11 +36,13 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
@@ -77,6 +81,12 @@ fun AppSheet(
         onDismissRequest = onClose, sheetState = state, sheetMaxWidth = 640.dp, shape = Space.block,
         containerColor = LocalPalette.current.background, tonalElevation = 0.dp, dragHandle = null,
     ) {
+        // At half the height the keyboard would cover the field that is written in.
+        val keyboard = WindowInsets.ime
+        val density = LocalDensity.current
+        LaunchedEffect(state, density) {
+            snapshotFlow { keyboard.getBottom(density) > 0 }.collect { isTyping -> if (isTyping) launch { state.expand() } }
+        }
         TitleBar(start = start, end = { end?.invoke(); TextAction(textOf(R.string.app_done), onClick = close) }) { ScreenTitle(title) }
         Column(
             (if (isFullHeight) Modifier.weight(1f) else Modifier.weight(1f, fill = false)).fillMaxWidth()
