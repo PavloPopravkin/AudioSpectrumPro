@@ -26,4 +26,4 @@ ZA DELO
 
 Mikrofon telefona ni certificiran merilni instrument. Aplikacija jasno pove, kdaj je rezultat le ocena in kako lahko izboljšate natančnost meritve.
 
-Aplikacija ni medicinski pripomoček in ne diagnosticira, ne zdravi in ne preprečuje nobene bolezni. Če vas skrbi za sluh, se posvetujte z zdravnikom.
+Aplikacija ni medicinski pripomoček in ne diagnosticira, ne zdravi, ne ozdravi in ne preprečuje nobene bolezni. Če vas skrbi za sluh, se posvetujte z zdravnikom.

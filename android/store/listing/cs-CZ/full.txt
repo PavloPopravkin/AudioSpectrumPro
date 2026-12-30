@@ -26,4 +26,4 @@ PRO KAŽDODENNÍ PRÁCI
 
 Mikrofon telefonu není certifikované měřidlo. Aplikace jasně uvádí, kdy jde o odhad a jak měření zpřesnit.
 
-Aplikace není zdravotnický prostředek a nediagnostikuje, neléčí ani nepředchází žádnému onemocnění. Pokud máte obavy o svůj sluch, poraďte se s lékařem.
+Aplikace není zdravotnický prostředek. Neslouží k diagnostice, léčbě, vyléčení ani prevenci žádného onemocnění. Pokud máte obavy o svůj sluch, poraďte se s lékařem.

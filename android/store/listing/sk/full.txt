@@ -26,4 +26,4 @@ NA KAŽDODENNÚ PRÁCU
 
 Mikrofón telefónu nie je certifikované meradlo. Apka jasne uvádza, kedy ide o odhad a ako meranie spresniť.
 
-Apka nie je zdravotnícka pomôcka a nediagnostikuje, nelieči ani nepredchádza žiadnemu ochoreniu. Ak máte obavy o svoj sluch, poraďte sa s lekárom.
+Apka nie je zdravotnícka pomôcka. Neslúži na diagnostiku, liečbu, vyliečenie ani prevenciu žiadneho ochorenia. Ak máte obavy o svoj sluch, poraďte sa s lekárom.

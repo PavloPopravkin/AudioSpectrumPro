@@ -1,1 +1,1 @@
-Analizator widma, miernik decybeli, stroik, pogłos RT60 i generator tonów
+Analizator widma, miernik decybeli, tuner, pogłos RT60 i generator tonów

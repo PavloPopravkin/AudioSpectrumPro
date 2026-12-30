@@ -26,4 +26,4 @@ DIRANCANG UNTUK BEKERJA
 
 Mikrofon ponsel bukan alat ukur bersertifikat. App memberi tahu Anda saat hasil pengukuran hanya berupa perkiraan dan menjelaskan cara mendapatkan hasil yang lebih akurat.
 
-App ini bukan alat medis dan tidak mendiagnosis, merawat, menyembuhkan, atau mencegah kondisi medis apa pun. Jika Anda khawatir dengan pendengaran Anda, konsultasikan dengan dokter.
+App ini bukan alat medis dan tidak mendiagnosis, mengobati, menyembuhkan, atau mencegah kondisi medis apa pun. Jika Anda khawatir dengan pendengaran Anda, berkonsultasilah dengan dokter.

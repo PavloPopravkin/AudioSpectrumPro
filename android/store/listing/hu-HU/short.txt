@@ -1,1 +1,1 @@
-Spektrumanalizátor, decibelmérő, hangoló, RT60 utózengés és hanggenerátor
+Spektrumanalizátor, decibelmérő, hangoló, RT60 utózengés és jelgenerátor

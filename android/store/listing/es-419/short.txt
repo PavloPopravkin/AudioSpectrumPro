@@ -1,1 +1,1 @@
-Analizador de espectro, medidor de decibeles, afinador y generador de tonos
+Analizador de espectro, sonómetro en decibeles, afinador y generador de tonos

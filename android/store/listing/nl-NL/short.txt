@@ -1,1 +1,1 @@
-Spectrumanalyzer, decibelmeter, stemapparaat, nagalm RT60 en toongenerator
+Spectrumanalyzer, decibelmeter, tuner, nagalm RT60 en toongenerator

@@ -1,4 +1,4 @@
-Audio Spectrum Pro zmienia telefon lub tablet w zestaw narzędzi do pomiaru dźwięku: miernik decybeli, analizator widma, oscyloskop, stroik i generator tonów. Aplikacja zaczyna nasłuchiwać od razu po otwarciu. W ciągu sekundy zobaczysz dominującą częstotliwość, odpowiadającą jej nutę i poziom sygnału.
+Audio Spectrum Pro zmienia telefon lub tablet w zestaw narzędzi do pomiaru dźwięku: miernik decybeli, analizator widma, oscyloskop, tuner i generator tonów. Aplikacja zaczyna nasłuchiwać od razu po otwarciu. W ciągu sekundy zobaczysz dominującą częstotliwość, odpowiadającą jej nutę i poziom sygnału.
 
 Przyda Ci się, jeśli miksujesz dźwięk na żywo, dbasz o nagłośnienie w kościele lub na scenie, grasz na instrumencie, nagrywasz w domu albo po prostu chcesz wiedzieć, jak głośno jest w danym miejscu.
 
@@ -26,4 +26,4 @@ DO CODZIENNEJ PRACY
 
 Mikrofon telefonu nie jest certyfikowanym przyrządem pomiarowym. Aplikacja wyraźnie wskazuje, kiedy wynik jest przybliżony i jak zwiększyć dokładność pomiaru.
 
-Aplikacja nie jest wyrobem medycznym i nie służy do diagnozowania, leczenia ani zapobiegania chorobom. Jeśli niepokoi Cię stan słuchu, skonsultuj się z lekarzem.
+Aplikacja nie jest wyrobem medycznym i nie służy do diagnozowania, leczenia i wyleczenia chorób ani do zapobiegania im. Jeśli niepokoi Cię stan słuchu, skonsultuj się z lekarzem.

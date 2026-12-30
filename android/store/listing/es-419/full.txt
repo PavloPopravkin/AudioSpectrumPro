@@ -1,4 +1,4 @@
-Audio Spectrum Pro convierte tu celular o tableta en un equipo de medición de sonido: medidor de decibeles, analizador de espectro, osciloscopio, afinador y generador de tonos. En cuanto abres la app, empieza a escuchar. En un segundo ves la frecuencia dominante, la nota que le corresponde y su nivel.
+Audio Spectrum Pro convierte tu celular o tableta en un equipo de medición de sonido: sonómetro en decibeles, analizador de espectro, osciloscopio, afinador y generador de tonos. En cuanto abres la app, empieza a escuchar. En un segundo ves la frecuencia dominante, la nota que le corresponde y su nivel.
 
 Está pensada para quienes mezclan sonido en vivo, se encargan del sonido de una iglesia o un escenario, tocan un instrumento, graban en casa o simplemente quieren saber cuánto ruido hay en un lugar.
 
