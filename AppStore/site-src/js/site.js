@@ -46,7 +46,7 @@
 
   /* ---- sound ---- */
   const audio = {
-    ctx: null, out: null, page: null, mic: null, stream: null, running: null, ringUntil: 0,
+    ctx: null, out: null, page: null, mic: null, stream: null, asking: null, running: null, ringUntil: 0,
     open() {
       if (!this.ctx) {
         this.ctx = new (window.AudioContext || window.webkitAudioContext)();
@@ -67,21 +67,29 @@
     /* On an iPhone sound of a web page follows the silent switch unless the page says that it plays. */
     session(type) { try { if (navigator.audioSession) navigator.audioSession.type = type; } catch { /* older Safari */ } },
     rang(seconds) { this.ringUntil = Math.max(this.ringUntil, performance.now() + seconds * 1000); },
+    /* True when the microphone is on. The person may take long to answer: a request that hush() has called off meanwhile gives false. */
     async listen() {
       if (!navigator.mediaDevices?.getUserMedia) throw new DOMException("", "NotSupportedError");
       stopTone();
       this.session("play-and-record");
-      this.stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false } });
+      const mine = this.asking = {};
+      let stream;
+      try { stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false } }); }
+      catch (e) { if (this.asking !== mine) return false; throw e; }
+      if (this.asking !== mine) { stream.getTracks().forEach(t => t.stop()); return false; }
+      this.asking = null;
+      this.stream = stream;
       const ctx = this.open();
       this.mic = this.analyser();
       this.source = ctx.createMediaStreamSource(this.stream);
       this.source.connect(this.mic);
       this.stream.getAudioTracks()[0].addEventListener("ended", () => setMic(false));
+      return true;
     },
     hush() {
       this.stream?.getTracks().forEach(t => t.stop());
       this.source?.disconnect();
-      this.stream = this.mic = this.source = null;
+      this.stream = this.mic = this.source = this.asking = null;
       this.session("playback");
     },
     get kind() { return this.mic ? "mic" : this.running || performance.now() < this.ringUntil ? "page" : "demo"; }
@@ -304,7 +312,7 @@
   const micText = micButton && $("span", micButton).textContent, micNoteText = micNote?.textContent;
   async function setMic(on) {
     if (on) {
-      try { await audio.listen(); micNote.textContent = micNoteText; }
+      try { if (!await audio.listen()) return; micNote.textContent = micNoteText; }
       catch (e) {
         audio.hush();
         micNote.textContent = texts[e.name === "NotAllowedError" || e.name === "SecurityError" ? "live.denied" : e.name === "NotSupportedError" || e.name === "TypeError" ? "live.unsupported" : "live.nomic"];
@@ -318,8 +326,8 @@
     if (!audio.mic && $("#tuner-mic")) showString();
     dock(); wake();
   }
-  micButton?.addEventListener("click", () => setMic(!audio.mic));
-  addEventListener("pagehide", () => { if (audio.mic) setMic(false); stopTone(); });
+  micButton?.addEventListener("click", () => { if (!audio.asking) setMic(!audio.mic); });
+  addEventListener("pagehide", () => { if (audio.mic || audio.asking) setMic(false); stopTone(); });
 
   /* ---- dock: what sounds now, with its spectrum and a stop button, while its own controls are out of sight ---- */
   const dockBox = $("#dock");
@@ -422,7 +430,7 @@
     return buffer;
   }
   clap?.addEventListener("click", () => {
-    if (audio.mic) setMic(false);
+    if (audio.mic || audio.asking) setMic(false);
     audio.session("playback");
     const ctx = audio.open(), times = ROOMS[roomIndex()], rt = (times[2] + times[3]) / 2;
     if (clapping) { try { clapping.stop(); } catch { /* already over */ } }
@@ -478,7 +486,7 @@
   /* A plucked string after Karplus and Strong. The pitch is set by the playing speed, so the peg can be turned while it sounds. */
   const plucked = new Map();
   function pluck() {
-    if (audio.mic) setMic(false);
+    if (audio.mic || audio.asking) setMic(false);
     audio.session("playback");
     const ctx = audio.open(), hz = +string.dataset.hz, rate = ctx.sampleRate;
     if (!plucked.has(hz)) {
@@ -607,7 +615,7 @@
     return buffer;
   }
   function startTone() {
-    if (audio.mic) setMic(false);
+    if (audio.mic || audio.asking) setMic(false);
     audio.session("playback");
     const ctx = audio.open(), gain = ctx.createGain(), kind = kindNow(), now = ctx.currentTime;
     gain.gain.value = 0; gain.gain.setTargetAtTime(loudness(), now, 0.03); gain.connect(audio.out);
