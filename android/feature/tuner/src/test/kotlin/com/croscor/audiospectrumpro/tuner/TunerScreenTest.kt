@@ -20,6 +20,7 @@ import com.croscor.audiospectrumpro.testing.PHONE_ON_ITS_SIDE
 import com.croscor.audiospectrumpro.testing.PictureTest
 import com.croscor.audiospectrumpro.testing.TABLET
 import com.croscor.audiospectrumpro.ui.AppEnvironment
+import com.croscor.audiospectrumpro.ui.R
 import com.croscor.audiospectrumpro.ui.Theme
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
@@ -189,6 +190,20 @@ class TunerScreenTest : PictureTest() {
         assertEquals(1, env.settings.tunerCapo.value)
         assertEquals(442.0, env.settings.a4.value, 0.0)
         assertEquals(41, model(env).strings[0])
+    }
+
+    @Test fun help() = help("help")
+
+    @Config(qualifiers = "de-$PHONE", fontScale = 1.5f)
+    @Test fun helpWithLargeText() = help("large-text-help")
+
+    private fun help(name: String) {
+        val env = guitar()
+        show { TunerScreen(env) }
+        settle()
+        compose.onNodeWithContentDescription(context.getString(R.string.app_help)).performClick()
+        settle(600)
+        shoot(name)
     }
 
     @Test fun manyChoicesOnOneButton() {
