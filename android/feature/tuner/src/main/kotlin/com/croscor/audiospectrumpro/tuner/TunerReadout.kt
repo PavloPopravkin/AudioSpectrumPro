@@ -47,23 +47,23 @@ import kotlinx.coroutines.delay
 /**
  * The dial, the note under it and the verdict in words.
  * [isShort]: on a small phone the strings matter more than the size of the note; on its side it has no room for a large one.
+ * [isLargeAndNarrow]: the text is so large that the numbers do not fit beside the note.
  */
 @Composable
-internal fun TunerReadout(model: TunerModel, isShort: Boolean) = BoxWithConstraints(Modifier.fillMaxWidth()) {
+internal fun TunerReadout(model: TunerModel, isShort: Boolean, isLargeAndNarrow: Boolean) = BoxWithConstraints(Modifier.fillMaxWidth()) {
     val width = maxWidth
     // A larger screen is read from further away.
     val scale = if (isShort) 0.75f else maxOf(1f, width / 420.dp)
     val verdict = verdict(model)
-    val isLarge = isLargeText
     val label = textOf(R.string.tuner_dial)
     val spoken = onceASecond(spoken(model, verdict.text))
     Column(Modifier.fillMaxWidth(), Arrangement.spacedBy(Space.s), Alignment.CenterHorizontally) {
         Box(Modifier.fillMaxWidth().clearAndSetSemantics { contentDescription = label; stateDescription = spoken }) {
             TunerDial(model.live, Modifier.fillMaxWidth().height(width * 0.27f + 40.dp))
-            Note(model, scale, isLarge, Modifier.padding(top = width * 0.235f))
+            Note(model, scale, isLargeAndNarrow, Modifier.padding(top = width * 0.235f))
         }
         VerdictLine(model, verdict)
-        if (isLarge) {
+        if (isLargeAndNarrow) {
             Cents(model, 34.dp * scale)
             Frequency(model, 34.dp * scale)
         }

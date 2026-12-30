@@ -68,10 +68,10 @@ fun TunerScreen(env: AppEnvironment) {
                     if (isWide) {
                         Row(Modifier.fillMaxWidth(), Arrangement.spacedBy(Space.xl, Alignment.CenterHorizontally), Alignment.CenterVertically) {
                             val isShort = height < 340.dp && !isLargeText
-                            Box(Modifier.weight(1f, fill = false).widthIn(max = 560.dp)) { TunerReadout(model, isShort) }
+                            Box(Modifier.weight(1f, fill = false).widthIn(max = 560.dp)) { TunerReadout(model, isShort, isLargeAndNarrow = false) }
                             Column(Modifier.weight(1f, fill = false).widthIn(max = 420.dp), Arrangement.spacedBy(Space.l), Alignment.CenterHorizontally) {
                                 SetupButton(model, a4) { isSetupOpen = true }
-                                Notes(model)
+                                Notes(model, isLargeAndNarrow = false)
                             }
                         }
                     } else {
@@ -81,8 +81,8 @@ fun TunerScreen(env: AppEnvironment) {
                             Arrangement.SpaceBetween, Alignment.CenterHorizontally,
                         ) {
                             SetupButton(model, a4) { isSetupOpen = true }
-                            Box(Modifier.padding(vertical = if (isShort) Space.s else Space.l)) { TunerReadout(model, isShort) }
-                            Notes(model)
+                            Box(Modifier.padding(vertical = if (isShort) Space.s else Space.l)) { TunerReadout(model, isShort, isLargeText) }
+                            Notes(model, isLargeText)
                         }
                     }
                 }
@@ -103,7 +103,8 @@ private fun Help() = HelpButton(textOf(R.string.tuner_title), listOf(
 ))
 
 @Composable
-private fun Notes(model: TunerModel) = if (model.strings.isEmpty()) NoteKeyboard(model) else StringButtons(model)
+private fun Notes(model: TunerModel, isLargeAndNarrow: Boolean) =
+    if (model.strings.isEmpty()) NoteKeyboard(model) else StringButtons(model, isLargeAndNarrow)
 
 /** What is tuned and how: "Guitar · Drop D · Capo 2". Opens the sheet where that is chosen. */
 @Composable

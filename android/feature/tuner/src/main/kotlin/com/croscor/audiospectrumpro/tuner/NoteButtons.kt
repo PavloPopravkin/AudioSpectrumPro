@@ -57,10 +57,10 @@ import com.croscor.audiospectrumpro.ui.textOf
  * keeps the tuner on it.
  */
 @Composable
-internal fun StringButtons(model: TunerModel) = Instrument {
+internal fun StringButtons(model: TunerModel, isLargeAndNarrow: Boolean) = Instrument {
     val strings = model.strings
     // Large targets matter more than one row: six strings stand three by three, as the pegs of a guitar do.
-    val columns = if (isLargeText) 2 else if (strings.size <= 5) strings.size else (strings.size + 1) / 2
+    val columns = if (isLargeAndNarrow) 2 else if (strings.size <= 5) strings.size else (strings.size + 1) / 2
     Column(verticalArrangement = Arrangement.spacedBy(Space.s)) {
         for (row in strings.indices.chunked(columns)) {
             Row(Modifier.fillMaxWidth(), Arrangement.spacedBy(Space.s)) {

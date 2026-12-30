@@ -46,20 +46,24 @@ internal class TunerModel(private val env: AppEnvironment) {
 
     // Choices
 
-    private val fallback = if ((hub as? DemoAudioHub)?.sound == DemoSignal.Sound.GUITAR) TunerInstrument.GUITAR else TunerInstrument.CHROMATIC
+    /** The made-up guitar gets its instrument, until another one is chosen. */
+    private var isDemoGuitar by mutableStateOf((hub as? DemoAudioHub)?.sound == DemoSignal.Sound.GUITAR)
 
-    val instrument get() = TunerInstrument.of(settings.tunerInstrument.value) ?: fallback
+    val instrument: TunerInstrument get() {
+        val chosen = TunerInstrument.of(settings.tunerInstrument.value) ?: TunerInstrument.CHROMATIC
+        return if (isDemoGuitar && chosen == TunerInstrument.CHROMATIC) TunerInstrument.GUITAR else chosen
+    }
 
     /** Null in the chromatic mode. */
     val tuning get() = instrument.tunings.let { if (it.isEmpty()) null else it[settings.tunerTuning.value.coerceIn(it.indices)] }
 
     var capo
-        get() = settings.tunerCapo.value.coerceIn(CAPOS)
-        set(new) { settings.tunerCapo.value = new.coerceIn(CAPOS); changed() }
+        get() = settings.tunerCapo.value
+        set(new) { settings.tunerCapo.value = new; changed() }
 
     /** Of the loudness, in dB. */
     var gate
-        get() = settings.tunerNoiseGate.value.coerceIn(GATES)
+        get() = settings.tunerNoiseGate.value
         set(new) { settings.tunerNoiseGate.value = new; analyzer.setGate(gate) }
 
     /** The notes of the strings as they sound. */
@@ -83,6 +87,7 @@ internal class TunerModel(private val env: AppEnvironment) {
 
     fun choose(new: TunerInstrument) {
         if (new == instrument) return
+        isDemoGuitar = false
         settings.tunerInstrument.value = new.key
         settings.tunerTuning.value = 0
         env.analytics.event("tuner_instrument", mapOf("instrument" to new.key))

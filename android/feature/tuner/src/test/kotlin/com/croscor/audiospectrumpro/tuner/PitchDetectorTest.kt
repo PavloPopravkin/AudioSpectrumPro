@@ -1,5 +1,6 @@
 package com.croscor.audiospectrumpro.tuner
 
+import com.croscor.audiospectrumpro.dsp.DemoSignal
 import com.croscor.audiospectrumpro.dsp.Pitch
 import kotlin.math.PI
 import kotlin.math.abs
@@ -80,6 +81,17 @@ class PitchDetectorTest {
         val found = PitchDetector(48_000.0).detect(string(flat, listOf(0.05, 0.09, 0.06, 0.03))).frequency ?: 1.0
         println("demo guitar: %.4f, wanted -7 within 0.2".format(cents(found, 82.41)))
         assertEquals(-7.0, cents(found, 82.41), 0.2)
+    }
+
+    /** One window of the demo room is up to a cent off because of its hiss. That must be chance, not a lean to one side. */
+    @Test fun theHissOfTheDemoRoomAveragesOut() {
+        val sound = FloatArray(4 * 48_000).also { DemoSignal(DemoSignal.Sound.GUITAR).fill(it, sampleRate = 48_000.0) }
+        val detector = PitchDetector(48_000.0)
+        val errors = (detector.frameLength..sound.size step 1_200).map { end ->
+            cents(detector.detect(sound.copyOfRange(end - detector.frameLength, end)).frequency ?: 1.0, 82.41) + 7
+        }
+        println("demo room: %.3f of 0.2 cents on average, worst window %.3f".format(errors.average(), errors.maxOf { abs(it) }))
+        assertEquals(0.0, errors.average(), 0.2)
     }
 
     /**

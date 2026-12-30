@@ -2,14 +2,19 @@ package com.croscor.audiospectrumpro.tuner
 
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.assertIsSelected
+import androidx.compose.ui.test.hasAnyDescendant
+import androidx.compose.ui.test.hasScrollAction
+import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
-import androidx.compose.ui.test.performScrollTo
+import androidx.compose.ui.test.performTouchInput
+import androidx.compose.ui.test.swipeUp
 import com.croscor.audiospectrumpro.audio.DemoAudioHub
 import com.croscor.audiospectrumpro.audio.Player
 import com.croscor.audiospectrumpro.dsp.DemoSignal
 import com.croscor.audiospectrumpro.dsp.Pitch
+import com.croscor.audiospectrumpro.testing.HALF_A_SCREEN
 import com.croscor.audiospectrumpro.testing.PHONE
 import com.croscor.audiospectrumpro.testing.PHONE_ON_ITS_SIDE
 import com.croscor.audiospectrumpro.testing.PictureTest
@@ -56,7 +61,9 @@ class TunerScreenTest : PictureTest() {
         picture("flat", env)
         val reading = model(env).reading!!
         assertEquals(40, reading.target)
-        assertEquals(-7.0, reading.cents, 0.2)
+        // The string is 6.93 cents low, and the hiss of the demo room moves this one window by 0.6 more. The same window
+        // worked out apart from the app gives -7.532; what remains on average is in PitchDetectorTest.
+        assertEquals(-7.532, reading.cents, 0.01)
         compose.onNodeWithText("Too low").assertIsDisplayed()
     }
 
@@ -109,7 +116,7 @@ class TunerScreenTest : PictureTest() {
         compose.onNodeWithText("This is A2").assertIsDisplayed()
         compose.onNodeWithContentDescription("String 5, A2").assertIsSelected()
         shoot("tone")
-        listen(env, 2.7)
+        listen(env, StringTone.DURATION + 0.2)
         assertNull(env.hub.playing)
         assertNull(model.playing)
         assertNull("still deaf", model.reading)
@@ -149,8 +156,11 @@ class TunerScreenTest : PictureTest() {
         }
         settle(200)
         assertEquals(emptySet<Int>(), model.tuned)
-        assertEquals(55, model.reading?.target)
-        assertEquals(listOf("tuner_instrument {instrument=violin}"), events.all)
+        assertNull("no violin goes that low", model.reading)
+        compose.runOnUiThread { model.choose(TunerInstrument.BASS) }
+        settle(300)
+        assertEquals("the nearest string of a bass is D2", 38, model.reading?.target)
+        assertEquals(listOf("tuner_instrument {instrument=violin}", "tuner_instrument {instrument=bass}"), events.all)
     }
 
     @Test fun capoRaisesTheStringsOnlyWhereThereIsOne() {
@@ -171,9 +181,9 @@ class TunerScreenTest : PictureTest() {
     @Test fun setup() {
         val env = guitar("strings")
         picture("setup", env)
-        compose.onNodeWithContentDescription("Capo +").performScrollTo().performClick()
-        compose.onNodeWithText("442").performScrollTo().performClick()
-        compose.onNodeWithText("Quietest sound").performScrollTo()
+        repeat(3) { compose.onNode(hasScrollAction() and hasAnyDescendant(hasText("Tuning"))).performTouchInput { swipeUp() }; settle(300) }
+        compose.onNodeWithContentDescription("Capo +").performClick()
+        compose.onNodeWithText("442").performClick()
         settle(300)
         shoot("setup-end")
         assertEquals(1, env.settings.tunerCapo.value)
@@ -224,6 +234,9 @@ class TunerScreenTest : PictureTest() {
 
     @Config(qualifiers = "w360dp-h560dp-320dpi")
     @Test fun smallPhone() = picture("small-phone", guitar())
+
+    @Config(qualifiers = HALF_A_SCREEN)
+    @Test fun halfAScreen() = picture("half-a-screen", guitar())
 
     @Config(qualifiers = TABLET)
     @Test fun tablet() = picture("tablet", guitar())
