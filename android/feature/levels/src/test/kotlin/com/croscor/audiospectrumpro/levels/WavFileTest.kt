@@ -119,6 +119,24 @@ class WavFileTest {
 
     private fun problem(file: File) = assertThrows(FileLoudnessException::class.java) { measure(file) }.problem
 
+    @Test fun filmsWithoutTheirEnd() {
+        fun part(name: String, content: Int, long: Boolean = false) = ByteBuffer.allocate(content + if (long) 16 else 8).apply {
+            putInt(if (long) 1 else capacity()).put(name.toByteArray())
+            if (long) putLong(capacity().toLong())
+        }.array()
+        fun isCutOff(bytes: ByteArray) = file(".mp4").apply { writeBytes(bytes) }.inputStream().use { it.channel.isCutOff() }
+        for (isLong in listOf(false, true)) {
+            val film = part("ftyp", 16) + part("moov", 300) + part("mdat", 5_000, isLong)
+            assertEquals(false, isCutOff(film))
+            assertEquals(false, isCutOff(film + ByteArray(5)))
+            assertEquals(true, isCutOff(film.copyOf(film.size - 1)))
+            assertEquals(true, isCutOff(film.copyOf(1_000)))
+        }
+        assertEquals("to the end of the file", false, isCutOff(part("ftyp", 16) + ByteBuffer.allocate(100).putInt(0).put("mdat".toByteArray()).array()))
+        assertEquals("another kind of file", false, isCutOff("ID3 and a lot of sound".toByteArray()))
+        assertEquals(false, isCutOff(ByteArray(0)))
+    }
+
     @Test fun filesThatCannotBeMeasured() {
         assertEquals(FileProblem.SILENT, problem(wav(silence(96_000))))
         assertEquals(FileProblem.UNREADABLE, problem(file("not-a-sound.mp3").apply { writeText("words") }))

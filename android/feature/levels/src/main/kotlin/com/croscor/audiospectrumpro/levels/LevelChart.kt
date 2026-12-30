@@ -93,7 +93,11 @@ internal fun LevelChart(
                 }
                 if (target != null && targetLabel != null) {
                     val y = plot.y(target.toDouble())
-                    drawLine(palette.secondary, Offset(plot.left, y), Offset(size.width, y), dashes.width, pathEffect = dashes.pathEffect)
+                    // A path: Android 8 draws a line without its dashes.
+                    line.rewind()
+                    line.moveTo(plot.left, y)
+                    line.lineTo(size.width, y)
+                    drawPath(line, palette.secondary, style = dashes)
                     drawText(targetLabel, palette.ink, Offset(size.width - targetLabel.size.width, y - 2.dp.toPx() - targetLabel.size.height))
                 }
             }

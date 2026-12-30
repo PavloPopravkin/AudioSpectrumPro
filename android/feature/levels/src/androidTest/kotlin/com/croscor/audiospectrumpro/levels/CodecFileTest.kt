@@ -91,11 +91,20 @@ class CodecFileTest {
         }
     }
 
-    /** The encoder writes the head of the file as its first packet. */
-    private fun flac(sound: FloatArray, channels: Int = 1): File {
+    /** The encoder writes the head of the file as its first packet, but on Android 8 it leaves it out. */
+    private fun flac(sound: FloatArray): File {
         val out = ByteArrayOutputStream()
-        encode(sound, channels, 48_000, MediaFormat.MIMETYPE_AUDIO_FLAC).second.forEach { out.write(it.bytes) }
-        return file(".flac").apply { writeBytes(out.toByteArray()) }
+        encode(sound, 1, 48_000, MediaFormat.MIMETYPE_AUDIO_FLAC).second.forEach { out.write(it.bytes) }
+        val bytes = out.toByteArray()
+        val hasHead = String(bytes, 0, 4, Charsets.ISO_8859_1) == "fLaC"
+        return file(".flac").apply { writeBytes(if (hasHead) bytes else flacHead(bytes[2].toInt() shr 4 and 15, sound.size) + bytes) }
+    }
+
+    /** For 16 bits, mono, 48 kHz. [code] is the length of a block as the head of the first block spells it. */
+    private fun flacHead(code: Int, frames: Int): ByteArray {
+        val block = if (code < 8) 576 shl (code - 2) else 256 shl (code - 8)
+        return ByteBuffer.allocate(42).put("fLaC".toByteArray()).putInt(0x8000_0022.toInt()).putShort(block.toShort()).putShort(block.toShort())
+            .put(ByteArray(6)).putLong((48_000L shl 44) or (15L shl 36) or frames.toLong()).array()
     }
 
     private fun measure(file: File, progress: (Double) -> Unit = {}) =
@@ -138,7 +147,7 @@ class CodecFileTest {
         assertEquals(FileProblem.UNREADABLE, problem(file(".mp3")))
         assertEquals(FileProblem.SILENT, problem(m4a(FloatArray(96_000))))
         val whole = m4a(sine(-20.0, 6)).readBytes()
-        assertEquals("without the end there is no table of contents", FileProblem.UNREADABLE, problem(file(".m4a").apply { writeBytes(whole.copyOf(whole.size / 2)) }))
+        assertEquals("half of a file", FileProblem.UNREADABLE, problem(file(".m4a").apply { writeBytes(whole.copyOf(whole.size / 2)) }))
     }
 
     @Test fun cancelling() {

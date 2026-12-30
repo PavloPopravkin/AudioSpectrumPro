@@ -7,7 +7,10 @@ import android.media.MediaExtractor
 import android.media.MediaFormat
 import android.net.Uri
 import android.os.Build
+import java.io.FileInputStream
 import java.io.IOException
+import java.nio.ByteBuffer
+import java.nio.channels.FileChannel
 
 /** The first sound track of anything the phone can play, decoded by the phone. */
 internal class CodecFile private constructor(private val extractor: MediaExtractor, private val codec: MediaCodec, override val duration: Double) : SoundFile {
@@ -81,6 +84,7 @@ internal class CodecFile private constructor(private val extractor: MediaExtract
 
     companion object {
         fun open(context: Context, uri: Uri): CodecFile {
+            if (isCutOff(context, uri)) throw IOException("The end of the file is missing")
             val extractor = MediaExtractor()
             var codec: MediaCodec? = null
             try {
@@ -104,6 +108,12 @@ internal class CodecFile private constructor(private val extractor: MediaExtract
             }
         }
 
+        private fun isCutOff(context: Context, uri: Uri) = try {
+            context.contentResolver.openFileDescriptor(uri, "r")?.use { FileInputStream(it.fileDescriptor).channel.isCutOff() } ?: false
+        } catch (_: IOException) {
+            false // no file that can be searched; the extractor says more
+        }
+
         /** Floating point where the decoder has it, and the loudness as it is in the file, not made even for a phone. */
         private fun askForTheWholeSound(format: MediaFormat) {
             // Where the encoding is given already, it says how the samples are in the file.
@@ -123,3 +133,29 @@ internal class CodecFile private constructor(private val extractor: MediaExtract
         private fun MediaFormat.whole(key: String) = if (containsKey(key)) getInteger(key) else null
     }
 }
+
+/**
+ * True for an MP4 or MOV file whose sound is not all there, after a broken download for example. The extractor would read
+ * what is left and report no error, and the number would be the one of another file.
+ */
+internal fun FileChannel.isCutOff(): Boolean {
+    val size = size()
+    val head = ByteBuffer.allocate(16)
+    var at = 0L
+    while (at + 8 <= size) {
+        head.clear()
+        while (head.hasRemaining()) if (read(head, at + head.position()) < 0) break
+        val name = String(head.array(), 4, 4, Charsets.ISO_8859_1)
+        if (at == 0L && name !in STARTS) return false
+        val short = head.getInt(0).toLong() and 0xFFFF_FFFFL
+        // 1 = the length stands behind the name in 64 bits; 0 = to the end of the file.
+        val length = if (short == 1L) head.getLong(8) else short
+        if (length < 8) return false
+        if (length > size - at) return name == "mdat" || name == "moov"
+        at += length
+    }
+    return false
+}
+
+/** Parts that an MP4 or MOV file can begin with. */
+private val STARTS = setOf("ftyp", "moov", "mdat", "wide", "free", "skip")
