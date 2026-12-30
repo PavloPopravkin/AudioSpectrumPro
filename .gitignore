@@ -4,3 +4,13 @@
 xcuserdata/
 *.xcuserstate
 AppStore/listing/shots/
+
+# Android
+android/.gradle/
+android/.kotlin/
+android/**/build/
+android/local.properties
+android/keystore.properties
+android/captures/
+*.jks
+*.keystore
