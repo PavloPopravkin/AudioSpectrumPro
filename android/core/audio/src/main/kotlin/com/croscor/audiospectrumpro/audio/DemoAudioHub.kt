@@ -17,7 +17,7 @@ import com.croscor.audiospectrumpro.dsp.SampleRing
  * With [isLive] off, time stands still: the ring holds the same four seconds in every run, so a test gets the same
  * picture every time. [advance] moves such a hub on by hand.
  */
-class DemoAudioHub(val sound: DemoSignal.Sound = DemoSignal.Sound.MUSIC, private val isLive: Boolean = true) : AudioHub {
+class DemoAudioHub(sound: DemoSignal.Sound = DemoSignal.Sound.MUSIC, private val isLive: Boolean = true) : AudioHub {
     override var phase by mutableStateOf(AudioHub.Phase.IDLE)
     override var route by mutableStateOf(AudioRoute(input = "Demo", inputID = "demo", output = "Demo"))
     override var playing by mutableStateOf<Player?>(null)
