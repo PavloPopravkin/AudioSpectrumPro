@@ -7,3 +7,5 @@ spectrum-advice|-e demo music -e section spectrum -e demo_state advice -e langua
 spectrum-bars|-e demo music -e section spectrum -e demo_state bars -e theme stage|4
 spectrum-scope|-e demo guitar -e section spectrum -e demo_state scope -e language ar|4
 spectrum-feedback|-e demo howl -e section spectrum -e language de|6
+generator|-e demo tone -e section generator -e demo_state playing|4
+generator-sweep|-e demo tone -e section generator -e demo_state sweep|4
