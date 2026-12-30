@@ -1,6 +1,8 @@
 # name|arguments of "am start"|seconds to wait
 start||3
 tuner-chromatic|-e demo tone -e section tuner -e language de -e theme stage|12
-tuner|-e demo guitar -e section tuner -e language en -e theme dark|12
-tuner-in-tune|-e demo guitar -e section tuner -e demo_state intune -e language uk -e theme light|12
 tuner-setup|-e demo guitar -e section tuner -e demo_state strings -e language ar -e theme dark|12
+tuner-in-tune|-e demo guitar -e section tuner -e demo_state intune -e language uk -e theme light|12
+tuner|-e demo guitar -e section tuner -e language en -e theme dark|12
+generator|-e demo tone -e section generator -e demo_state playing|4
+generator-sweep|-e demo tone -e section generator -e demo_state sweep|4
