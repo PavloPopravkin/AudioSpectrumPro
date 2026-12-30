@@ -1,6 +1,6 @@
 package com.croscor.audiospectrumpro.spectrum
 
-import com.croscor.audiospectrumpro.dsp.correlate
+import com.croscor.audiospectrumpro.dsp.RealFft
 import kotlin.math.PI
 import kotlin.math.abs
 import kotlin.math.cos
@@ -9,9 +9,45 @@ import kotlin.math.min
 import kotlin.math.roundToInt
 import kotlin.math.sin
 
+/**
+ * What `correlate(sound, sound, length, out)` gives, through the transform: for the lags of a low wave the plain sums are
+ * ten times the work of everything else in a step.
+ */
+internal class SelfCorrelation(private val length: Int, private val lags: Int) {
+    // Long enough that the end of the sound does not come round to its beginning.
+    private val size = Integer.highestOneBit(length + lags - 1) * 2
+    private val fft = RealFft(size)
+    private val padded = FloatArray(size)
+    private val re = FloatArray(size / 2)
+    private val im = FloatArray(size / 2)
+    private val startRe = FloatArray(size / 2)
+    private val startIm = FloatArray(size / 2)
+
+    /** Reads `length + lags` samples of [sound] and writes `lags` values to [out]. */
+    fun process(sound: FloatArray, out: FloatArray) {
+        sound.copyInto(padded, 0, 0, length)
+        padded.fill(0f, length)
+        fft.forward(padded, startRe, startIm)
+        sound.copyInto(padded, 0, 0, length + lags)
+        fft.forward(padded, re, im)
+        // The first pair holds two real numbers, 0 Hz and half the sample rate.
+        re[0] *= startRe[0]
+        im[0] *= startIm[0]
+        for (k in 1 until re.size) {
+            val r = re[k] * startRe[k] + im[k] * startIm[k]
+            im[k] = im[k] * startRe[k] - re[k] * startIm[k]
+            re[k] = r
+        }
+        fft.inverse(re, im, padded)
+        val scale = 1f / (4 * size)       // twice from each forward transform, `size` from the inverse one
+        for (lag in 0 until lags) out[lag] = padded[lag] * scale
+    }
+}
+
 /** Measures the period of a wave by comparing it with itself (normalised square difference, McLeod and Wyvill 2005). */
 internal class PeriodFinder {
     private val newest = FloatArray(SAMPLES)
+    private val selfCorrelation = SelfCorrelation(WINDOW, LAGS)
     private val correlation = FloatArray(LAGS)
     private val heights = FloatArray(2 * STEPS + 1)
 
@@ -23,7 +59,7 @@ internal class PeriodFinder {
     fun frequency(sound: FloatArray, sampleRate: Double): Double? {
         if (sound.size < SAMPLES) return null
         sound.copyInto(newest, 0, sound.size - SAMPLES)
-        correlate(newest, newest, WINDOW, correlation)
+        selfCorrelation.process(newest, correlation)
         val own = correlation[0]
         if (own <= 1e-7f * WINDOW) return null
         var energy = own

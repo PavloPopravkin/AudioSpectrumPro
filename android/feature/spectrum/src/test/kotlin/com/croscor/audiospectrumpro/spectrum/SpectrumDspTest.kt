@@ -5,6 +5,7 @@ import com.croscor.audiospectrumpro.dsp.FrequencyScale
 import com.croscor.audiospectrumpro.dsp.LiveBox
 import com.croscor.audiospectrumpro.dsp.SampleRing
 import com.croscor.audiospectrumpro.dsp.TestSound
+import com.croscor.audiospectrumpro.dsp.correlate
 import kotlin.math.PI
 import kotlin.math.abs
 import kotlin.math.log10
@@ -296,6 +297,15 @@ class SpectrumScopeTest {
         assertEquals(206.25, PeriodFinder().frequency(sound, 48_000.0)!!, 0.1)
     }
 
+    @Test fun theShortWayGivesTheSameCorrelation() {
+        val sound = TestSound.pinkNoise(0.2)
+        val plain = FloatArray(2_560)
+        val quick = FloatArray(2_560)
+        correlate(sound, sound, 2_560, plain)
+        SelfCorrelation(2_560, 2_560).process(sound, quick)
+        for (lag in plain.indices) assertEquals("lag $lag", plain[lag], quick[lag], 1e-5f * plain[0])
+    }
+
     @Test fun timeBaseShowsAFewPeriodsAndStaysCalm() {
         assertEquals(0.01, ScopeTime.automatic(440.0, now = 0.05), 0.0)
         assertEquals(0.05, ScopeTime.automatic(82.4, now = 0.01), 0.0)
@@ -399,31 +409,10 @@ class SpectrumEngineTest {
                 times[step] = minOf(times[step], System.nanoTime() - start)
             }
         }
-        println("SPECTRUM SLOWEST " + times.indices.sortedByDescending { times[it] }.take(40).joinToString { "$it:%.1f".format(times[it] / 1e6) })
         times.sort()
         val (middle, late, worst) = listOf(times[300], times[594], times.last()).map { it / 1e6 }
         println("SPECTRUM STEP ms: median %.3f, 99%% %.3f, longest %.3f of 16.667".format(middle, late, worst))
         assertTrue("$middle ms", middle < 16.667 / 4)
         assertTrue("$late ms", late < 16.667 / 2)
-    }
-
-    @Test fun whatTheRareStepsAreMadeOf() {
-        val sound = TestSound.pinkNoise(2.0)
-        val analyzer = SpectrumAnalyzer(RATE)
-        analyzer.process(sound, 800)
-        val line = SpectrumLine(analyzer).apply { update(analyzer.slow) }
-        val finder = PeriodFinder()
-        val resonances = ResonanceFinder(analyzer)
-        val feedback = FeedbackDetector(RATE)
-        for ((name, part) in listOf<Pair<String, () -> Unit>>(
-            "period" to { finder.frequency(sound, RATE) },
-            "resonances" to { resonances.find(analyzer.slow) },
-            "peaks" to { PeakFinder.find(line, PeakFinder.CALM_EXCESS) },
-            "feedback" to { feedback.add(analyzer.newest) },
-            "transforms" to { analyzer.process(sound, 800) },
-        )) {
-            val times = LongArray(400) { val start = System.nanoTime(); part(); System.nanoTime() - start }
-            println("SPECTRUM PART $name ms: early %.3f, late %.3f".format(times.copyOfRange(20, 60).sorted()[20] / 1e6, times.copyOfRange(300, 400).sorted()[50] / 1e6))
-        }
     }
 }
