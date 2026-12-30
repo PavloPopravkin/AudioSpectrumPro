@@ -39,8 +39,8 @@ fun RowButton(text: String, onClick: () -> Unit, modifier: Modifier = Modifier, 
             .defaultMinSize(minHeight = 52.dp).padding(horizontal = 16.dp, vertical = Space.s),
         Arrangement.spacedBy(Space.m), Alignment.CenterVertically,
     ) {
-        AppText(text, Modifier.weight(1f))
-        if (value != null) AppText(value, Modifier.weight(1f, fill = false), color = palette.secondary, align = TextAlign.End)
+        AppText(text, Modifier.weight(1f, fill = value == null))
+        if (value != null) AppText(value, Modifier.weight(1f), color = palette.secondary, align = TextAlign.End)
         if (isChosen == true) AppIcon(R.drawable.ic_check, null, size = 20.dp)
         if (icon != null) AppIcon(icon, null, size = 18.dp, tint = palette.tertiary)
     }

@@ -16,8 +16,9 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.text.BasicTextField
-import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.foundation.text.input.TextFieldLineLimits
+import androidx.compose.foundation.text.input.rememberTextFieldState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
@@ -38,18 +39,18 @@ import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
-import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.text.TextRange
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.input.KeyboardType
-import androidx.compose.ui.text.input.TextFieldValue
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.Dialog
+import androidx.compose.ui.window.DialogProperties
 import kotlinx.coroutines.launch
 
 /**
@@ -154,10 +155,10 @@ fun AppDialog(
     isHarmful: Boolean = false,
     isEnabled: Boolean = true,
     content: (@Composable ColumnScope.() -> Unit)? = null,
-) = Dialog(onCancel) {
+) = Dialog(onCancel, DialogProperties(usePlatformDefaultWidth = false)) {
     val palette = LocalPalette.current
     Column(
-        Modifier.widthIn(max = 420.dp).fillMaxWidth().background(palette.surface, Space.block).padding(Space.l).verticalScroll(rememberScrollState()),
+        Modifier.padding(Space.edge).widthIn(max = 420.dp).fillMaxWidth().background(palette.surface, Space.block).padding(Space.l).verticalScroll(rememberScrollState()),
         Arrangement.spacedBy(Space.m),
     ) {
         AppText(title, Modifier.semantics { heading() }, Type.headline)
@@ -193,8 +194,8 @@ fun NumberDialog(
     onSet: (Double) -> Unit,
 ) {
     val palette = LocalPalette.current
-    var field by remember { mutableStateOf(TextFieldValue(initial, TextRange(0, initial.length))) }
-    val value = Fmt.parse(field.text)?.takeIf { it in range }
+    val field = rememberTextFieldState(initial, TextRange(0, initial.length))
+    val value = Fmt.parse(field.text.toString())?.takeIf { it in range }
     val focus = remember { FocusRequester() }
     AppDialog(title, confirm, { value?.let(onSet) }, onCancel, note, isEnabled = value != null) {
         Instrument {
@@ -203,13 +204,12 @@ fun NumberDialog(
                 Arrangement.spacedBy(Space.s), Alignment.CenterVertically,
             ) {
                 BasicTextField(
-                    field, { field = it },
+                    field,
                     Modifier.weight(1f).defaultMinSize(minHeight = Space.touch).focusRequester(focus).padding(vertical = Space.m)
                         .semantics { contentDescription = title },
                     textStyle = Type.title3.copy(color = palette.ink, textAlign = TextAlign.Start),
                     keyboardOptions = KeyboardOptions(keyboardType = if (range.start < 0) KeyboardType.Text else KeyboardType.Decimal, imeAction = ImeAction.Done),
-                    keyboardActions = KeyboardActions(onDone = { value?.let(onSet) }),
-                    singleLine = true, cursorBrush = SolidColor(palette.accent),
+                    onKeyboardAction = { value?.let(onSet) }, lineLimits = TextFieldLineLimits.SingleLine, cursorBrush = SolidColor(palette.accent),
                 )
                 if (unit != null) AppText(unit, color = palette.secondary)
             }
