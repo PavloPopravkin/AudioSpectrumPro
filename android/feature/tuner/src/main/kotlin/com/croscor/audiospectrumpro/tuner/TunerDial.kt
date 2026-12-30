@@ -103,8 +103,8 @@ private class DialDrawing(density: Density) {
                     Offset(pivot.x, top + (if (isLong) 20 else 13) * px), (if (isLong) 2.5f else 1.5f) * px)
             }
         }
-        label(low, -RANGE, palette.tertiary)
-        label(high, RANGE, palette.tertiary)
+        label(low, -RANGE, cents, palette.tertiary)
+        label(high, RANGE, cents, palette.tertiary)
 
         rotate(degrees(cents), pivot) {
             drawPath(shape, palette.background, style = cut)
@@ -117,10 +117,13 @@ private class DialDrawing(density: Density) {
         drawArc(color, degrees(from) - 90, degrees(to) - degrees(from), false, Offset(pivot.x - r, pivot.y - r), Size(2 * r, 2 * r), style = band)
     }
 
-    private fun DrawScope.label(text: TextLayoutResult, cents: Double, color: Color) {
-        val angle = degrees(cents * 0.93) * PI / 180
+    /** A needle at the end of the scale lies where the number stands: the number makes way. */
+    private fun DrawScope.label(text: TextLayoutResult, mark: Double, cents: Double, color: Color) {
+        val place = mark * 0.93
+        val share = ((abs(cents - place) - 7) / 5).toFloat().coerceIn(0f, 1f)
+        val angle = degrees(place) * PI / 180
         val distance = radius - thickness - 34 * px
         drawText(text, color, Offset(pivot.x + distance * sin(angle).toFloat() - text.size.width / 2f,
-            pivot.y - distance * cos(angle).toFloat() - text.size.height / 2f))
+            pivot.y - distance * cos(angle).toFloat() - text.size.height / 2f), alpha = share)
     }
 }
