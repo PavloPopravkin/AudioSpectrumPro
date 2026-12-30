@@ -256,6 +256,12 @@ class SpectrumScreenTest : SpectrumTest() {
         assertTrue("${events.all}", "spectrum_compare" in events.all)
     }
 
+    @Test fun silenceBeforeTheFirstPictureIsNoReference() {
+        val model = SpectrumModel(environment())
+        model.toggleCompare()
+        assertNull(model.reference)
+    }
+
     @Test fun anEntryOfTheAdvicePutsTheCursorThere() {
         open()
         hear(4.0)

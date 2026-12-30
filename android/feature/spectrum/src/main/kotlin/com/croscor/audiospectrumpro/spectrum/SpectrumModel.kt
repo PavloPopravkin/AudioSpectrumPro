@@ -153,6 +153,8 @@ internal class SpectrumModel(private val env: AppEnvironment) {
             reference = null
             return
         }
+        // Before the first picture there is only silence to keep.
+        if (!hasPicture) return
         val frame = frame.value
         reference = if (isFrozen) SpectrumReference(frame.line, frame.bands) else SpectrumReference(frame.average, frame.bandAverage)
         env.analytics.event("spectrum_compare")
@@ -206,6 +208,7 @@ internal class SpectrumModel(private val env: AppEnvironment) {
     suspend fun showDemoState() {
         if (hasShownDemoState || env.demoState == null) return
         delay(1_300)
+        while (!hasPicture) delay(100)
         hasShownDemoState = true
         when (env.demoState) {
             "frozen" -> { cursor = 162.0; toggleFreeze() }
