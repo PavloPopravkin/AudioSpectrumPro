@@ -22,7 +22,7 @@ import com.croscor.audiospectrumpro.ui.Theme
 /** From AppCompat, because before Android 13 only that one can give the app a language of its own. */
 class MainActivity : AppCompatActivity() {
     private lateinit var env: AppEnvironment
-    private var isVisible by mutableStateOf(false)
+    private var isOnScreen by mutableStateOf(false)
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -37,7 +37,7 @@ class MainActivity : AppCompatActivity() {
                 val style = if (isDark) SystemBarStyle.dark(clear) else SystemBarStyle.light(clear, Color.Black.copy(alpha = 0.4f).toArgb())
                 enableEdgeToEdge(style, style)
             }
-            AppTheme(theme, env.haptics, env.isReducedMotion) { Shell(env, microphone, isVisible) }
+            AppTheme(theme, env.haptics, env.isReducedMotion) { Shell(env, microphone, isOnScreen) }
         }
     }
 
@@ -45,14 +45,14 @@ class MainActivity : AppCompatActivity() {
         super.onStart()
         // "Remove animations" of the phone sets this to 0. It can change while the app is away.
         env.isReducedMotion = Settings.Global.getFloat(contentResolver, Settings.Global.ANIMATOR_DURATION_SCALE, 1f) == 0f
-        isVisible = true
+        isOnScreen = true
     }
 
     override fun onStop() {
         super.onStop()
         // A turn of the phone or another language only makes the screen again.
         if (isChangingConfigurations) return
-        isVisible = false
+        isOnScreen = false
         env.hub.stop()
         env.hub.stopPlaying()
     }

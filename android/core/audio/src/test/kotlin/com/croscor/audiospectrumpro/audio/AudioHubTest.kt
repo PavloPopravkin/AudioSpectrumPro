@@ -61,7 +61,9 @@ class AudioHubTest {
 
     @Test fun listensGoesQuietInACallAndComesBack() {
         shadowOf(app).grantPermissions(Manifest.permission.RECORD_AUDIO)
-        ShadowAudioRecord.setSourceProvider { Tone() }
+        // One for the whole test: the provider is asked at every single read.
+        val tone = Tone()
+        ShadowAudioRecord.setSourceProvider { tone }
         val hub = DeviceAudioHub(app)
         hub.start()
         assertEquals(AudioHub.Phase.STARTING, hub.phase)
@@ -116,7 +118,8 @@ class AudioHubTest {
         still.advance(4_800)
         assertEquals(Player.GENERATOR, still.playing)
         still.stopPlaying()
-        still.advance(4_800)
+        // The fade, and the block in which the source says that it is over.
+        repeat(2) { still.advance(4_800) }
         main.idle()
         assertNull(still.playing)
 
