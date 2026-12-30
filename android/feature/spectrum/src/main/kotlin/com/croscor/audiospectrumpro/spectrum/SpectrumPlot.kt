@@ -118,7 +118,7 @@ internal class SpectrumPainter(
 
     private val Dp.px get() = value * density.density
 
-    /** [growth] is 0 at the baseline and 1 for the finished picture. Controls lie over [topInset]: the grid goes under them, the curve does not. */
+    /** [growth] is 0 at the baseline and 1 for the finished picture. Controls lie over [topInset]: the grid goes under them, the curve and the cursor do not. */
     fun DrawScope.draw(frame: SpectrumFrame, look: PlotLook, growth: Float = 1f, topInset: Dp = 0.dp) {
         val painter = this@SpectrumPainter
         painter.look = look
@@ -279,7 +279,7 @@ internal class SpectrumPainter(
         val strongest = look.strongest
         if (cursor != null) {
             val x = x(cursor)
-            drawLine(palette.ink, Offset(x, 0f), Offset(x, base), 1.dp.px, alpha = 0.7f)
+            drawLine(palette.ink, Offset(x, ceiling), Offset(x, base), 1.dp.px, alpha = 0.7f)
             look.reference?.let { drawDot(point(cursor, it.line), palette.ink, 3.dp) }
             drawDot(point(cursor, frame.line), palette.hue(cursor), 5.dp)
         } else if (look.labels.isEmpty() && strongest != null) {

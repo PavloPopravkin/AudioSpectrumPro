@@ -96,6 +96,14 @@ class SpectrumPicturesTest : SpectrumTest() {
         shoot("options")
     }
 
+    @Test fun help() {
+        open()
+        hear(0.5)
+        compose.onNodeWithContentDescription("Help").performClick()
+        settle(500)
+        shoot("help")
+    }
+
     @Test fun scopeTimes() {
         open(Sound.GUITAR)
         model.mode = SpectrumMode.SCOPE

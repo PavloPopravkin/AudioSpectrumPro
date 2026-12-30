@@ -381,20 +381,28 @@ class SpectrumEngineTest {
     }
 
     /** The time of one step, written down where the report of the build keeps it. A phone is several times slower than this. */
+    /**
+     * Every round does the same work, so the fastest of them says what a step costs, without the moments in which the
+     * machine did something else.
+     */
     @Test fun aStepFitsIntoAFrameManyTimesOver() {
-        val ring = SampleRing(1 shl 16)
-        val engine = SpectrumEngine(ring, RATE, options, LiveBox(SpectrumFrame())) {}
         val block = TestSound.pinkNoise(800 / RATE)
-        repeat(30) { ring.write(block) }
-        repeat(1_200) { ring.write(block); engine.tick() }      // warms the compiler up
-        val times = LongArray(600) {
-            ring.write(block)
-            val start = System.nanoTime()
-            engine.tick()
-            System.nanoTime() - start
-        }.sorted()
+        val times = LongArray(600) { Long.MAX_VALUE }
+        repeat(6) {
+            val ring = SampleRing(1 shl 16)
+            val engine = SpectrumEngine(ring, RATE, options, LiveBox(SpectrumFrame())) {}
+            repeat(30) { ring.write(block) }
+            for (step in times.indices) {
+                ring.write(block)
+                val start = System.nanoTime()
+                engine.tick()
+                times[step] = minOf(times[step], System.nanoTime() - start)
+            }
+        }
+        times.sort()
         val (middle, late, worst) = listOf(times[300], times[594], times.last()).map { it / 1e6 }
         println("SPECTRUM STEP ms: median %.3f, 99%% %.3f, longest %.3f of 16.667".format(middle, late, worst))
         assertTrue("$middle ms", middle < 16.667 / 4)
+        assertTrue("$late ms", late < 16.667 / 2)
     }
 }
