@@ -58,7 +58,8 @@ class UmamiAnalytics(
     private fun send(path: String, name: String?, data: Map<String, String>) {
         if (settings.isOptedOut.value || endpoint.isEmpty() || website.isEmpty()) return
         val body = body(path, name, data)
-        sender.execute { runCatching { post(body) } }
+        // Asked again when its turn comes: what waited must not leave after a "no".
+        sender.execute { if (!settings.isOptedOut.value) runCatching { post(body) } }
     }
 
     internal fun body(path: String, name: String?, data: Map<String, String>): String {
