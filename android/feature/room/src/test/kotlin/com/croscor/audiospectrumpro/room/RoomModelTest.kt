@@ -28,6 +28,7 @@ import org.robolectric.RobolectricTestRunner
 import org.robolectric.RuntimeEnvironment
 import org.robolectric.Shadows.shadowOf
 import java.io.File
+import kotlin.random.Random
 
 /** A microphone and a loudspeaker for the tests of the real way through the app: the sound is written into the ring by hand. */
 internal class HandHub(private val demo: DemoAudioHub = DemoAudioHub(DemoSignal.Sound.QUIET, isLive = false)) : AudioHub by demo {
@@ -103,7 +104,8 @@ class RoomModelTest {
 
     @Test fun aToneThatNobodyHeardIsAFailure() {
         measure(Method.SWEEP)
-        hear(FloatArray(12 * 48_000) { if (it % 2 == 0) 1e-4f else -1e-4f })
+        val random = Random(1)
+        hear(FloatArray(12 * 48_000) { 1e-4f * (2 * random.nextFloat() - 1) })
         waitUntil { !model.isMeasuring }
         assertEquals(Stage.Failed(RoomFailure.NotHeard, Method.SWEEP), model.stage)
         assertEquals(listOf("rt60_measure {method=sweep, result=failed}"), events.all)

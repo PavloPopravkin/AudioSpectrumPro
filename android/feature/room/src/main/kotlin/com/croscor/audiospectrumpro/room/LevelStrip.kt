@@ -12,6 +12,7 @@ import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.PathEffect
 import androidx.compose.ui.graphics.drawscope.DrawScope
+import androidx.compose.ui.graphics.drawscope.clipRect
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.text.TextLayoutResult
@@ -117,11 +118,14 @@ private class StripPainter(private val palette: Palette, private val sweep: Expo
     fun DrawScope.clap(trace: LevelTrace, label: TextLayoutResult) {
         val end = trace.dropped + trace.levels.size
         val shift = (end % BLOCKS) / BLOCKS.toFloat() * pitch
-        for (step in 0..(size.width / pitch).toInt()) {
-            val from = (end / BLOCKS - step) * BLOCKS - trace.dropped
-            val isHeard = from + BLOCKS > 0 && from < trace.levels.size
-            bar(size.width - bar - step * pitch - shift + pitch, if (isHeard) height(trace, from, from + BLOCKS) else bar,
-                if (isHeard) palette.ink else palette.tertiary, if (isHeard) 1f else 0.4f)
+        // A new bar comes in from outside of the edge.
+        clipRect {
+            for (step in 0..(size.width / pitch).toInt() + 1) {
+                val from = (end / BLOCKS - step) * BLOCKS - trace.dropped
+                val isHeard = from + BLOCKS > 0 && from < trace.levels.size
+                bar(size.width - bar - step * pitch - shift + pitch, if (isHeard) height(trace, from, from + BLOCKS) else bar,
+                    if (isHeard) palette.ink else palette.tertiary, if (isHeard) 1f else 0.4f)
+            }
         }
         val middle = size.height / 2
         val reach = ClapTake.RISE / SPAN * (size.height - 2 * labels) / 2

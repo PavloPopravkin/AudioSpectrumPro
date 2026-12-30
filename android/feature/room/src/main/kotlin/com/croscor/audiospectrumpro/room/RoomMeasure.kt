@@ -42,7 +42,6 @@ import com.croscor.audiospectrumpro.ui.Readout
 import com.croscor.audiospectrumpro.ui.Space
 import com.croscor.audiospectrumpro.ui.Tone
 import com.croscor.audiospectrumpro.ui.Type
-import com.croscor.audiospectrumpro.ui.isCompactHeight
 import com.croscor.audiospectrumpro.ui.textOf
 import kotlin.math.max
 
@@ -54,7 +53,7 @@ internal fun RoomMeasure(model: RoomModel) {
     }
     BoxWithConstraints(Modifier.fillMaxSize(), Alignment.TopCenter) {
         val height = maxHeight
-        if (isCompactHeight) {
+        if (hasTwoColumns) {
             Row(Modifier.fillMaxSize().padding(horizontal = Space.edge), Arrangement.spacedBy(Space.xl)) {
                 Column(
                     Modifier.weight(1f).verticalScroll(rememberScrollState()).heightIn(min = height).padding(vertical = Space.s),

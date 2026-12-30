@@ -132,6 +132,9 @@ private fun Tools(env: AppEnvironment, model: RoomModel, openList: (() -> Unit)?
     ))
 }
 
+/** A phone on its side. Half of an upright phone is low too, but too narrow for two columns. */
+internal val hasTwoColumns: Boolean @Composable get() = isCompactHeight && windowWidth >= 530.dp
+
 /** The screen goes away only to be made again. */
 private val Context.isTurning: Boolean
     get() = generateSequence(this) { (it as? ContextWrapper)?.baseContext }.filterIsInstance<Activity>().firstOrNull()?.isChangingConfigurations == true

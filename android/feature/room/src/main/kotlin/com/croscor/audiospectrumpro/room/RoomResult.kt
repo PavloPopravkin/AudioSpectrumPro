@@ -29,6 +29,7 @@ import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.text.BasicTextField
 import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.foundation.text.input.TextFieldDecorator
 import androidx.compose.foundation.text.input.TextFieldLineLimits
 import androidx.compose.foundation.text.input.rememberTextFieldState
 import androidx.compose.foundation.verticalScroll
@@ -82,7 +83,6 @@ import com.croscor.audiospectrumpro.ui.Space
 import com.croscor.audiospectrumpro.ui.Tone
 import com.croscor.audiospectrumpro.ui.Type
 import com.croscor.audiospectrumpro.ui.ValueTile
-import com.croscor.audiospectrumpro.ui.isCompactHeight
 import com.croscor.audiospectrumpro.ui.isRightToLeft
 import com.croscor.audiospectrumpro.ui.medium
 import com.croscor.audiospectrumpro.ui.textOf
@@ -94,7 +94,7 @@ internal fun RoomResult(env: AppEnvironment, model: RoomModel, measurement: Room
     var isTargetOpen by rememberSaveable { mutableStateOf(env.demoState == "target") }
     Column(Modifier.fillMaxSize(), horizontalAlignment = Alignment.CenterHorizontally) {
         Box(Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState()), Alignment.TopCenter) {
-            if (isCompactHeight) {
+            if (hasTwoColumns) {
                 Row(Modifier.padding(Space.edge), Arrangement.spacedBy(Space.xl)) {
                     RoomSummary(measurement, model.opened, Modifier.weight(1f))
                     Details(env, model, measurement, Modifier.weight(1f)) { isTargetOpen = true }
@@ -181,7 +181,9 @@ private fun Disclosure(title: String, isOpenAtFirst: Boolean, content: @Composab
 @Composable
 private fun Buttons(model: RoomModel, onSave: () -> Unit) {
     val isSaved = model.opened != null
-    Column(Modifier.widthIn(max = 640.dp + Space.edge * 2).fillMaxWidth().padding(horizontal = Space.edge, vertical = Space.s), Arrangement.spacedBy(Space.s)) {
+    // Under two columns as wide as both.
+    val width = if (hasTwoColumns) Modifier else Modifier.widthIn(max = 640.dp + Space.edge * 2)
+    Column(width.fillMaxWidth().padding(horizontal = Space.edge, vertical = Space.s), Arrangement.spacedBy(Space.s)) {
         if (model.isSaveFailed && !isSaved) Notice(textOf(R.string.room_save_failed), tone = Tone.BAD)
         val again = textOf(R.string.room_measure_again)
         if (isSaved) TwoButtons(textOf(R.string.room_close), { model.open(null) }, again, model::reset)
@@ -208,6 +210,9 @@ private fun TwoButtons(quiet: String, onQuiet: () -> Unit, main: String, onMain:
     }
 }
 
+/** A line of text stands at the top of a field that is higher than it. */
+internal val inTheMiddle = TextFieldDecorator { line -> Box(contentAlignment = Alignment.CenterStart) { line() } }
+
 @Composable
 private fun NameDialog(suggested: String, onCancel: () -> Unit, onSave: (String) -> Unit) {
     val palette = LocalPalette.current
@@ -222,6 +227,7 @@ private fun NameDialog(suggested: String, onCancel: () -> Unit, onSave: (String)
                 .defaultMinSize(minHeight = Space.touch).padding(horizontal = 14.dp, vertical = Space.m),
             textStyle = Type.body.copy(color = palette.ink), cursorBrush = SolidColor(palette.accent), lineLimits = TextFieldLineLimits.SingleLine,
             keyboardOptions = KeyboardOptions(KeyboardCapitalization.Sentences, imeAction = ImeAction.Done), onKeyboardAction = { save() },
+            decorator = inTheMiddle,
         )
     }
     LaunchedEffect(focus) { focus.requestFocus() }
@@ -247,8 +253,10 @@ internal fun RoomSummary(measurement: RoomMeasurement, room: SavedRoom?, modifie
             val sign = if (measurement.isReliable) "" else if (fmt.locale.isRightToLeft) "\u200E≈" else "≈"
             Readout(sign + fmt.number(seconds, 2), unit = textOf(R.string.app_unit_seconds), size = 96.dp)
             Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                // In the middle of the first line, whatever the size of the text.
+                val drop = with(LocalDensity.current) { ((Type.subheadline.lineHeight.toDp() - 18.dp) / 2).coerceAtLeast(0.dp) }
                 val tolerance = fmt.seconds(maxOf(0.01, measurement.deviation ?: 0.0))
-                AppIcon(if (measurement.isReliable) R.drawable.ic_check_circle_fill else R.drawable.ic_warning_fill, null, Modifier.padding(top = 1.dp), 18.dp,
+                AppIcon(if (measurement.isReliable) R.drawable.ic_check_circle_fill else R.drawable.ic_warning_fill, null, Modifier.padding(top = drop), 18.dp,
                     if (measurement.isReliable) palette.good else palette.warning)
                 AppText(textOf(if (measurement.isReliable) R.string.room_reliable else R.string.room_rough, tolerance), style = Type.subheadline.medium(), color = palette.secondary)
             }

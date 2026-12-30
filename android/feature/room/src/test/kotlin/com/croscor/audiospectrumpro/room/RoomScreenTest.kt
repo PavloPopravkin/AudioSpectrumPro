@@ -17,6 +17,7 @@ import com.croscor.audiospectrumpro.audio.Player
 import com.croscor.audiospectrumpro.data.Settings
 import com.croscor.audiospectrumpro.dsp.OutputSource
 import com.croscor.audiospectrumpro.room.RoomModel.Stage
+import com.croscor.audiospectrumpro.testing.HALF_A_SCREEN
 import com.croscor.audiospectrumpro.testing.PHONE
 import com.croscor.audiospectrumpro.testing.PHONE_ON_ITS_SIDE
 import com.croscor.audiospectrumpro.testing.PictureTest
@@ -71,6 +72,14 @@ class RoomScreenTest : PictureTest() {
 
     private fun tap(text: String) = compose.onNodeWithText(text).performClick().also { settle(400) }
 
+    /** Scrolling to a place needs a clock that runs. */
+    private fun scrollTo(text: String) {
+        compose.mainClock.autoAdvance = true
+        compose.onNodeWithText(text).performScrollTo()
+        compose.mainClock.autoAdvance = false
+        settle()
+    }
+
     // Before a measurement
 
     @Test fun ready() { open(); shoot("ready") }
@@ -83,6 +92,8 @@ class RoomScreenTest : PictureTest() {
     @Test @Config(qualifiers = "uk-$PHONE") fun readyInUkrainian() { open(); shoot("ready-uk") }
     @Test @Config(qualifiers = "de-$SMALL", fontScale = 1.5f) fun readyInGerman() { open(); shoot("ready-de-small-large") }
     @Test @Config(qualifiers = "ar-$PHONE") fun readyInArabic() { open(); shoot("ready-ar") }
+
+    @Test @Config(qualifiers = HALF_A_SCREEN) fun readyInHalfAScreen() { open(); shoot("ready-half") }
 
     /** With a hub that is no demo, so that volume and noise are watched. */
     private fun openByHand(prepare: (HandHub, RoomModel) -> Unit): RoomModel {
@@ -187,6 +198,7 @@ class RoomScreenTest : PictureTest() {
     @Test @Config(qualifiers = "uk-$PHONE") fun resultInUkrainian() { open("result"); shoot("result-uk") }
     @Test @Config(qualifiers = "de-$SMALL") fun resultInGerman() { open("result"); shoot("result-de-small") }
     @Test @Config(qualifiers = "ar-$PHONE") fun roughResultInArabic() { open("rough"); shoot("rough-ar") }
+    @Test @Config(qualifiers = HALF_A_SCREEN) fun resultInHalfAScreen() { open("result"); shoot("result-half") }
     @Test fun roughResult() { open("rough"); shoot("rough") }
     @Test fun failure() { open("failed"); shoot("failed") }
     @Test @Config(qualifiers = "de-$PHONE_ON_ITS_SIDE") fun failureOnItsSide() { open("failed"); shoot("failed-de-side") }
@@ -194,11 +206,10 @@ class RoomScreenTest : PictureTest() {
     @Test fun savedRoomWithAnotherOne() {
         val model = open("saved")
         shoot("saved")
-        compose.onNodeWithText("Measured from").performScrollTo()
-        settle()
+        scrollTo("Measured from")
         shoot("saved-decay")
-        compose.onNodeWithText("Another room").performScrollTo().performClick()
-        settle()
+        scrollTo("Another room")
+        tap("Another room")
         shoot("saved-choice")
         tap("None")
         assertNull(model.compared)
@@ -210,8 +221,7 @@ class RoomScreenTest : PictureTest() {
     @Test @Config(qualifiers = "ar-$PHONE", fontScale = 1.5f) fun savedRoomInArabic() {
         open("saved")
         shoot("saved-ar-large")
-        compose.onNodeWithText("T30").performScrollTo()
-        settle()
+        scrollTo("T30")
         shoot("saved-ar-large-decay")
     }
 

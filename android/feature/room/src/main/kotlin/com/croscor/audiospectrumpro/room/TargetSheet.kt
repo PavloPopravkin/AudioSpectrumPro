@@ -88,6 +88,7 @@ private fun SizeField(title: String, size: MutableState<Double>, metres: Double,
                 field, Modifier.weight(1f).semantics { contentDescription = title }.defaultMinSize(minHeight = Space.touch).padding(vertical = Space.m),
                 textStyle = Type.body.copy(color = palette.ink, fontFeatureSettings = "tnum"), cursorBrush = SolidColor(palette.accent),
                 keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal, imeAction = ImeAction.Done), lineLimits = TextFieldLineLimits.SingleLine,
+                decorator = inTheMiddle,
             )
             AppText(unit, color = palette.secondary)
         }
