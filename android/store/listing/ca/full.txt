@@ -1,0 +1,29 @@
+Audio Spectrum Pro converteix el telèfon o la tauleta en un equip de mesura del so: sonòmetre en decibels, analitzador d’espectre, oscil·loscopi, afinador i generador de tons. L’app comença a escoltar tan bon punt l’obres. En un segon veus la freqüència dominant, la nota que li correspon i el nivell sonor.
+
+Està pensada per a qui mescla so en directe, s’encarrega del so d’una església o d’un escenari, toca un instrument, grava a casa o simplement vol saber quant soroll hi ha en un lloc.
+
+ESPECTRE
+La corba mostra totes les freqüències de 20 Hz a 20 kHz amb un traç fluid i en color. Cada to té sempre el mateix color a tota l’app. Toca qualsevol punt de la corba per veure’n el valor. Pots congelar la corba, retenir els pics o desar una corba per comparar-la amb la següent. Canvia a la vista de 31 bandes de terç d’octava o fes servir l’oscil·loscopi a la vista Ona. Si una freqüència sobresurt, l’app t’indica quina és, quant sobresurt i quin ajust pots provar a l’equalitzador. També t’avisa quan comença a produir-se un acoblament.
+
+NIVELL SONOR I SONORITAT
+El nivell es mostra en gran en dBA, dBC o dBZ. Consulta el mínim, la mitjana, el màxim, l’historial i quant de temps et pots exposar a aquest nivell sense risc per a l’oïda. Calibra el sonòmetre amb un altre de referència. Per a gravacions i emissions en directe, mesura la sonoritat segons la norma EBU R 128. Consulta la sonoritat en LUFS, el rang i el pic real en temps real o analitza un fitxer d’àudio o de vídeo ja acabat.
+
+ECO DE LA SALA (RT60)
+Deixa el telèfon sobre una superfície i toca Mesura. El telèfon reprodueix un escombratge de freqüències i escolta com respon la sala. Veuràs el temps de reverberació de la sala i el de cada banda d’octava, amb una breu explicació del que signifiquen per a la veu parlada i la música. També pots picar de mans o fer esclatar un globus. Desa les sales i compara les mesures d’abans i de després.
+
+AFINADOR
+Afina la guitarra, el baix, l’ukelele, el violí, la viola, el violoncel, la mandolina o el banjo. També disposes d’un mode cromàtic. L’afinador arriba fins al si greu i les xifres es llegeixen fins i tot des del faristol. Toca una corda per sentir-ne la nota. Pots fer servir afinacions alternatives, indicar la posició de la celleta i triar la freqüència de referència.
+
+GENERADOR DE TONS
+Reprodueix un to pur de 20 Hz a 20 kHz, un escombratge, soroll rosa o soroll blanc. El so continua mentre consultes l’espectre perquè puguis provar un altaveu al moment.
+
+PER A LA FEINA DE CADA DIA
+- Temes Clar i Fosc i un tema Escenari de color vermell fosc que no t’il·lumina la cara en una sala a les fosques
+- Telèfon en vertical i en horitzontal i disseny propi per a tauletes
+- 46 idiomes
+- Funciona sense internet. El so s’analitza al dispositiu i no es grava ni s’envia mai
+- De franc, sense anuncis ni compte
+
+El micròfon d’un telèfon no és un instrument certificat. L’app t’indica quan un valor és aproximat i com pots millorar la precisió.
+
+L’app no és un producte sanitari i no diagnostica, tracta, cura ni prevé cap malaltia. Si et preocupa la teva oïda, consulta un metge.

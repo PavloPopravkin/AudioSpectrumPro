@@ -1,0 +1,59 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>One picture for the store, 1080 x 1920</title>
+<!-- Filled in by android/tools/play_shots.mjs. The look is that of tools/store-shots.swift: one band of straight bars runs behind
+     the whole row of pictures, from copper at 20 Hz in the first to steel at 20 kHz in the last. In right to left languages the
+     row begins at the right, so the bars are counted from the other end. -->
+<style>
+  html, body { margin: 0; background: #111214 }
+  body { position: relative; width: 1080px; height: 1920px; overflow: hidden }
+  #bars { position: absolute; left: 0; top: 322px; width: 1080px; height: 1598px }
+  #title {
+    position: absolute; left: 60px; top: 40px; width: 960px; height: 270px; display: flex; align-items: center; justify-content: center;
+    color: #F3F3F1; font-weight: 700; text-align: center; white-space: pre-line; overflow-wrap: normal
+  }
+  #title span { text-wrap: balance }
+  #picture { position: absolute; left: 110px; top: 384px; width: 860px; border-radius: 28px; box-shadow: 0 10px 60px rgb(0 0 0 / .55) }
+</style>
+<svg id="bars" viewBox="0 0 1080 1598"></svg>
+<div id="title"><span></span></div>
+<img id="picture" alt="">
+<script>
+const RAMP = [0xCF8D65, 0xD39E79, 0xD6AD8D, 0xD5B9A0, 0xD0C1B2, 0xAFC7DB, 0xA1C4E0, 0x91BCE0, 0x7EB1DD, 0x6AA4D7]
+const PEAKS = [
+  [0.10, 0.62, 0.10], [0.42, 0.98, 0.13], [0.80, 0.70, 0.09], [1.18, 0.90, 0.12], [1.60, 0.60, 0.10], [1.93, 0.95, 0.12],
+  [2.35, 0.74, 0.10], [2.72, 0.98, 0.13], [3.10, 0.62, 0.09], [3.48, 0.92, 0.12], [3.90, 0.72, 0.10], [4.27, 0.98, 0.12],
+  [4.66, 0.66, 0.10], [5.05, 0.88, 0.12], [5.46, 0.96, 0.12], [5.85, 0.64, 0.10], [6.25, 0.92, 0.12], [6.70, 0.80, 0.12]]
+const hill = x => Math.min(1, 0.16 + PEAKS.reduce((sum, [at, height, width]) => sum + height * 0.84 * Math.exp(-(((x - at) / width) ** 2)), 0))
+const metal = place => {
+  const p = Math.min(Math.max(place, 0), 1) * (RAMP.length - 1), i = Math.min(Math.floor(p), RAMP.length - 2), t = p - i
+  return `rgb(${[16, 8, 0].map(shift => Math.round((RAMP[i] >> shift & 255) * (1 - t) + (RAMP[i + 1] >> shift & 255) * t))})`
+}
+
+/** Draws one picture and returns the size of the letters that fitted, or null when the title has no room even in small letters. */
+window.draw = async ({ title, picture, index, count, rtl, language, family, lineHeight }) => {
+  document.documentElement.lang = language
+  document.documentElement.dir = rtl ? 'rtl' : 'ltr'
+  const slot = rtl ? count - 1 - index : index, step = 1080 / 7, gap = step * 0.22
+  document.getElementById('bars').innerHTML = Array.from({ length: 7 }, (_, bar) => {
+    const x = slot + (bar + 0.5) / 7, height = 430 * (1 - hill(x)), hidden = bar > 0 && bar < 6
+    const top = hidden && height > 30 ? 100 : height             // no thin slice above the edge of the picture
+    return `<rect x="${step * bar + gap / 2}" y="${top}" width="${step - gap}" height="${1598 - top}" fill="${metal(x / count)}"/>`
+  }).join('')
+  const box = document.getElementById('title'), text = box.firstElementChild, image = document.getElementById('picture')
+  text.textContent = title
+  box.style.fontFamily = family
+  box.style.lineHeight = lineHeight
+  image.src = picture
+  await image.decode()
+  await document.fonts.ready
+  for (let size = 96; size >= 54; size -= 2) {
+    box.style.fontSize = `${size}px`
+    await document.fonts.load(`700 ${size}px ${family.split(',')[0]}`, title)
+    const range = document.createRange(); range.selectNodeContents(text)
+    const area = range.getBoundingClientRect(), lines = Math.round(text.offsetHeight / (size * lineHeight))
+    if (lines <= 2 && area.width <= 960 && text.scrollWidth <= 960 && area.height <= 270) return size
+  }
+  return null
+}
+</script>

@@ -1,0 +1,1 @@
+Spektrálny analyzátor, hlukomer v decibeloch, ladička, dozvuk, generátor tónov
