@@ -400,6 +400,7 @@
   ];
   const clap = $("#clap");
   let clapping = null;
+  const stopClap = () => { try { clapping?.stop(); } catch { /* already over */ } clapping = null; };
   const roomIndex = () => +$("[name=room]:checked").value - 1;
   function showRoom() {
     const times = ROOMS[roomIndex()], rt = (times[2] + times[3]) / 2, most = Math.max(...times);
@@ -433,7 +434,7 @@
     if (audio.mic || audio.asking) setMic(false);
     audio.session("playback");
     const ctx = audio.open(), times = ROOMS[roomIndex()], rt = (times[2] + times[3]) / 2;
-    if (clapping) { try { clapping.stop(); } catch { /* already over */ } }
+    stopClap();
     const source = clapping = ctx.createBufferSource(), gain = ctx.createGain();
     source.buffer = clapSound(ctx, times); gain.gain.value = 0.7;
     source.connect(gain); gain.connect(audio.out); source.start();
@@ -446,7 +447,7 @@
       return k < 1;
     });
   });
-  if (clap) { $$("[name=room]").forEach(r => r.addEventListener("change", () => { clapping = null; showRoom(); })); showRoom(); }
+  if (clap) { $$("[name=room]").forEach(r => r.addEventListener("change", () => { stopClap(); showRoom(); })); showRoom(); }
 
   const calc = $("#calc");
   function showCalc() {
@@ -485,6 +486,7 @@
   }
   /* A plucked string after Karplus and Strong. The pitch is set by the playing speed, so the peg can be turned while it sounds. */
   const plucked = new Map();
+  const damp = () => { voice?.gain.gain.setTargetAtTime(0, audio.ctx.currentTime, 0.02); voice = null; };
   function pluck() {
     if (audio.mic || audio.asking) setMic(false);
     audio.session("playback");
@@ -500,7 +502,7 @@
       plucked.set(hz, { buffer, tuned: rate / (period + 0.5) });
     }
     const { buffer, tuned } = plucked.get(hz);
-    if (voice) voice.gain.gain.setTargetAtTime(0, ctx.currentTime, 0.02);
+    damp();
     const source = ctx.createBufferSource(), gain = ctx.createGain(), me = string, start = performance.now();
     source.buffer = buffer; gain.gain.value = 0.8;
     voice = { source, gain, base: hz / tuned };
@@ -528,7 +530,7 @@
     peg.addEventListener("change", () => { if (!audio.mic && performance.now() > audio.ringUntil - 1200) pluck(); });
     $("#instrument")?.addEventListener("change", e => {
       $$(".strings").forEach(s => { s.hidden = s.dataset.strings !== e.target.value; });
-      string = strings()[0]; voice = null; showString();
+      string = strings()[0]; damp(); showString();
     });
     showString();
   }
