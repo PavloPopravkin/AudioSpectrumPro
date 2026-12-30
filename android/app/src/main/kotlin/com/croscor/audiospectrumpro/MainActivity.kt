@@ -29,6 +29,7 @@ class MainActivity : AppCompatActivity() {
         enableEdgeToEdge()
         env = app.environment(intent)
         val microphone = MicrophoneAccess(this, env)
+        env.microphoneGate = { screen -> Gate(env, microphone, screen) }
         setContent {
             val theme by env.settings.theme.choice<Theme>()
             val isDark = Palette.of(theme, isSystemInDarkTheme()).isDark

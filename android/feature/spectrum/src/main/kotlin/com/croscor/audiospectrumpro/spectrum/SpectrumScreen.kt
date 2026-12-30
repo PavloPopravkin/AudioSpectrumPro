@@ -48,6 +48,7 @@ fun SpectrumScreen(env: AppEnvironment) {
                     val step = env.hub.sampleRate / 2 / levels.size
                     for (bin in 1 until levels.size) {
                         val hz = bin * step
+                        if (hz !in FrequencyScale.LOW..FrequencyScale.HIGH) continue
                         val x = FrequencyScale.position(hz).toFloat() * size.width
                         val height = ((levels[bin] + 100) / 100).coerceIn(0f, 1f) * size.height
                         drawLine(palette.hue(hz), Offset(x, size.height), Offset(x, size.height - height))

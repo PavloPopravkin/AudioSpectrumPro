@@ -3,6 +3,7 @@ package com.croscor.audiospectrumpro
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -12,7 +13,6 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -85,7 +85,7 @@ class ComponentsTest : PictureTest() {
                 Notice(textOf(R.string.room_overloaded), tone = Tone.BAD)
             }
             Segments("mode", 0, listOf(0, 1, 2), { textOf(listOf(R.string.spectrum_mode_spectrum, R.string.spectrum_mode_bars, R.string.spectrum_mode_scope)[it]) }) {}
-            Row(horizontalArrangement = Arrangement.spacedBy(Space.s)) {
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(Space.s), verticalArrangement = Arrangement.spacedBy(Space.s)) {
                 QuietButton(textOf(R.string.spectrum_freeze), {}, icon = R.drawable.ic_pause_fill)
                 QuietButton(textOf(R.string.spectrum_hold), {}, isOn = true, isMarked = true)
                 QuietButton(R.drawable.ic_sliders_horizontal, "options", {})
