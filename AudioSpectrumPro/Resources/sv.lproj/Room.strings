@@ -82,7 +82,7 @@
 "helpGoodTitle" = "Så får du ett bra resultat";
 "helpGood" = "Placera telefonen på ett stativ eller ett bord en bit från väggarna, höj volymen och var tyst. Mät på flera platser i rummet. Efterklangstiden varierar lite mellan platserna. ± visar hur mycket.";
 "helpHowTitle" = "Så går mätningen till";
-"helpHow" = "En ton stiger från 100 Hz till 16 kHz. Med en högtalare på sladd börjar den vid 50 Hz. Utifrån inspelningen beräknar appen rummets impulssvar, delar upp det i oktavband och mäter hur snabbt nivån sjunker med 30 dB (T30) eller 20 dB (T20). T10 visas bara som en grov uppskattning.";
+"helpHow" = "En ton stiger från 100 Hz till 16 kHz. Med en trådbunden högtalare börjar den vid 50 Hz. Utifrån inspelningen beräknar appen rummets impulssvar, delar upp det i oktavband och mäter hur snabbt nivån sjunker med 30 dB (T30) eller 20 dB (T20). T10 visas bara som en grov uppskattning.";
 "helpBandsTitle" = "Oktavband som saknas";
 "helpBands" = "I varje band måste signalen ligga 45 dB över bakgrundsljudet för T30, 35 dB för T20 och 25 dB för ett ungefärligt T10. Är skillnaden mindre utelämnas värdet för att undvika fel. Telefonens högtalare återger knappt några ljud under 250 Hz.";
 "helpSentenceTitle" = "Så bedöms akustiken";

@@ -82,7 +82,7 @@
 "helpGoodTitle" = "Jak získat přesný výsledek";
 "helpGood" = "Dejte telefon na stojan nebo na stůl dál od stěn, zvyšte hlasitost a buďte potichu. Měřte na několika místech v místnosti. Výsledky se mírně liší a údaj za znaménkem ± ukazuje, o kolik.";
 "helpHowTitle" = "Jak měření probíhá";
-"helpHow" = "Frekvence tónu stoupá ze 100 Hz na 16 kHz. S reproduktorem na kabelu začíná už na 50 Hz. Aplikace z nahrávky vypočítá impulzní odezvu místnosti, rozdělí ji do oktávových pásem a v každém změří pokles hladiny o 30 dB (T30) nebo 20 dB (T20). T10 slouží jen jako hrubý odhad.";
+"helpHow" = "Frekvence tónu stoupá ze 100 Hz na 16 kHz. S reproduktorem připojeným kabelem začíná už na 50 Hz. Aplikace z nahrávky vypočítá impulzní odezvu místnosti, rozdělí ji do oktávových pásem a v každém změří pokles hladiny o 30 dB (T30) nebo 20 dB (T20). T10 slouží jen jako hrubý odhad.";
 "helpBandsTitle" = "Chybějící pásma";
 "helpBands" = "V daném pásmu musí být signál alespoň o 45 dB nad hlukem pozadí pro T30, o 35 dB pro T20 a o 25 dB pro přibližné T10. Při menším odstupu by byl výsledek chybný, proto se nezobrazí. Reproduktor telefonu pod 250 Hz téměř nehraje.";
 "helpSentenceTitle" = "Z čeho vychází hodnocení";
