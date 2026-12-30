@@ -87,7 +87,13 @@ fun AppText(
     maxLines: Int = Int.MAX_VALUE,
     shrinkTo: Float = 1f,
 ) {
-    val full = style.copy(color = color, textAlign = align, lineBreak = if (maxLines == 1) LineBreak.Simple else LineBreak.Paragraph)
+    val lineBreak = when {
+        maxLines == 1 -> LineBreak.Simple
+        // Lines of equal length: a single word on the last one looks lost in the middle.
+        align == TextAlign.Center || style == Type.largeTitle -> LineBreak.Heading
+        else -> LineBreak.Paragraph
+    }
+    val full = style.copy(color = color, textAlign = align, lineBreak = lineBreak)
     val autoSize = if (shrinkTo < 1) {
         TextAutoSize.StepBased(minFontSize = style.fontSize * shrinkTo, maxFontSize = style.fontSize, stepSize = 0.5.sp)
     } else null
