@@ -67,14 +67,14 @@ internal class LevelSession(private val hub: AudioHub, val calibration: Calibrat
     /**
      * A-weighted level averaged over the last five seconds since the last pause, dBFS: what another meter is compared with.
      */
-    private fun recentAverage(): Double? {
+    internal fun recentAverage(): Double? {
         val channel = reading[Weighting.A] ?: return null
         val recent = channel.history.takeLast(10).takeLastWhile { it != null }.mapNotNull { it?.average }
         if (recent.isEmpty()) return channel.trace(TimeWeighting.SLOW).now
         return 10 * log10(recent.sumOf { 10.0.pow(it / 10) } / recent.size)
     }
 
-    private fun show(new: LevelReading) {
+    internal fun show(new: LevelReading) {
         reading = new
         val level = new[Weighting.A]?.trace(TimeWeighting.SLOW)?.now ?: return
         steady.follow(level + calibration.offset)

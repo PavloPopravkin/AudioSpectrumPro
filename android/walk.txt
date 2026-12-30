@@ -1,2 +1,6 @@
 # name|arguments of "am start"|seconds to wait
 start||3
+levels-level|-e demo music -e section levels -e demo_state level|5
+levels-loudness|-e demo music -e section levels -e demo_state loudness|5
+levels-file|-e demo music -e section levels -e demo_state file|4
+levels-calibrate|-e demo music -e section levels -e demo_state calibrate|5
