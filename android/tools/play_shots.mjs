@@ -6,7 +6,7 @@
 //
 // Out come <Play language>/<n>.png, 1440 x 2560. A raw picture is a plain screenshot of a phone in the dark theme:
 // <raw>/<file of the table>-<language>.png, the language as its App Store code (uk, pt-BR) or its English name (ukrainian);
-// English has no ending. A language without its own picture takes the English one, and the script says so.
+// English has no ending or en-US. A language without its own picture takes the English one, and the script says so.
 //
 // --fonts: the fonts Android itself uses, as FONTS below names them, from https://github.com/google/fonts (folder ofl/), all free.
 // The computer rarely has all of them, and a script it has not would come out as empty boxes.
@@ -63,12 +63,13 @@ function playCodes() {
     new Set([...missing.matchAll(/"([^"]+)"/g)].map(([, code]) => code))]
 }
 
+const inEnglish = (folder, name) => [`${name}.png`, `${name}-en-US.png`].map(file => join(folder, file)).find(existsSync)
+
 function rawPicture(folder, name, language) {
   const english = new Intl.DisplayNames(['en'], { type: 'language' }).of(language).toLowerCase().replace(/[^a-z]+/g, '-').replace(/-$/, '')
   const short = new Intl.DisplayNames(['en'], { type: 'language' }).of(language.split('-')[0]).toLowerCase()
   const own = [language, english, short].map(ending => join(folder, `${name}-${ending}.png`)).find(existsSync)
-  const plain = join(folder, `${name}.png`)
-  return own ? [own, true] : [existsSync(plain) ? plain : null, language.startsWith('en')]
+  return own ? [own, true] : [inEnglish(folder, name), language.startsWith('en')]
 }
 
 async function screenshots() {
@@ -78,7 +79,7 @@ async function screenshots() {
   const all = readdirSync(texts).map(file => file.replace('.json', '')).filter(language => !missing.has(language))
   const languages = all.filter(language => !only || only.includes(language) || only.includes(codes[language]))
   if (!languages.length) stop('no such language')
-  const present = PICTURES.map((row, index) => [...row, index]).filter(([, name]) => existsSync(join(raw, `${name}.png`)))
+  const present = PICTURES.map((row, index) => [...row, index]).filter(([, name]) => inEnglish(raw, name))
   for (const [, name] of PICTURES) if (!present.some(row => row[1] === name)) console.log(`no raw picture ${name}.png, its place stays empty`)
   if (!present.length) stop('no raw pictures at all')
   const borrowed = new Set(), faults = []
