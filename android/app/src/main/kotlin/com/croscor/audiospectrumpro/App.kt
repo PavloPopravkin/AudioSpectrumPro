@@ -19,7 +19,11 @@ class App : Application() {
     private var environment: AppEnvironment? = null
 
     /** Made with the first screen and not before: the start of a debug build can ask for a demo. */
-    fun environment(start: Intent): AppEnvironment = environment ?: makeEnvironment(start).also { environment = it }
+    fun environment(start: Intent): AppEnvironment {
+        // The language may have been changed in the settings of the phone since the last screen.
+        environment?.let { AppLanguage.restore(this, it.settings); return it }
+        return makeEnvironment(start).also { environment = it }
+    }
 
     private fun makeEnvironment(start: Intent): AppEnvironment {
         val settings = Settings(this)
@@ -27,6 +31,7 @@ class App : Application() {
         AppLanguage.restore(this, settings)
         extras?.language?.let { AppLanguage.choose(settings, it) }
         extras?.theme?.let { settings.theme.value = it }
+        if (extras?.sound == DemoSignal.Sound.GUITAR) settings.tunerInstrument.value = "guitar"
         val analytics = if (BuildConfig.DEBUG) SilentAnalytics else UmamiAnalytics(
             BuildConfig.STATISTICS_ENDPOINT, BuildConfig.STATISTICS_WEBSITE, settings, BuildConfig.VERSION_NAME, UmamiAnalytics.screenSize(this))
         val hub = extras?.sound?.let { DemoAudioHub(it) } ?: DeviceAudioHub(this)
@@ -44,8 +49,9 @@ val Context.app get() = applicationContext as App
 /**
  * What a debug build can be started with, for emulators and store pictures:
  *
- *     adb shell am start -n com.croscor.audiospectrumpro/.MainActivity -e demo guitar -e section tuner -e language uk -e theme stage
+ *     adb shell am start -S -n com.croscor.audiospectrumpro/.MainActivity -e demo guitar -e section tuner -e language uk -e theme stage
  *
+ * `-S` ends the running app first: the extras count at a fresh start only.
  * `demo`: music, howl, tone, guitar, quiet. `demo_state`: welcome, denied, failed, settings, or a word that a screen knows.
  */
 class DebugExtras private constructor(start: Intent) {

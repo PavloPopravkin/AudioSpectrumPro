@@ -31,6 +31,8 @@ import org.robolectric.annotation.GraphicsMode
 const val PHONE = "w411dp-h891dp-420dpi"
 const val PHONE_ON_ITS_SIDE = "w891dp-h411dp-land-420dpi"
 const val TABLET = "w1280dp-h800dp-land-240dpi"
+/** A phone held upright with another app in the other half. */
+const val HALF_A_SCREEN = "w411dp-h420dp-420dpi"
 
 /**
  * Base of the tests that look at a screen. It has a made-up microphone whose sound is the same in every run.

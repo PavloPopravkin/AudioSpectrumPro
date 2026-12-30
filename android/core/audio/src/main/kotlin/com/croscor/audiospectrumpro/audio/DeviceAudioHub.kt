@@ -41,11 +41,15 @@ class DeviceAudioHub(private val context: Context) : AudioHub, Microphone.Events
     /** Another app has the microphone; the record goes on and brings silence. */
     private var isSilenced = false
     private var isUnprocessed = true
+    /** The microphone that is wished for, and the one the sound comes from. */
     private var device = manager.bestMicrophone()
+    private var heard = device
     private var microphone: Microphone? = null
+    /** Closed or not: the next one waits until it has let go. */
+    private var lastMicrophone: Microphone? = null
     private var loudspeaker: Loudspeaker? = null
 
-    override var route by mutableStateOf(manager.readRoute(device, isUnprocessed))
+    override var route by mutableStateOf(manager.readRoute(heard, isUnprocessed))
         private set
 
     init {
@@ -82,8 +86,7 @@ class DeviceAudioHub(private val context: Context) : AudioHub, Microphone.Events
     /** Opens the microphone again for what is wanted now. The only place that starts or stops it. */
     private fun rebuild() {
         main.removeCallbacks(restart)
-        val previous = microphone
-        previous?.close()
+        microphone?.close()
         microphone = null
         isSilenced = false
         phase = when {
@@ -91,7 +94,9 @@ class DeviceAudioHub(private val context: Context) : AudioHub, Microphone.Events
             isInCall -> AudioHub.Phase.INTERRUPTED
             else -> {
                 device = manager.bestMicrophone()
-                microphone = Microphone(context, main, ring, device, this, previous).also { it.open() }
+                heard = device
+                microphone = Microphone(context, main, ring, device, this, lastMicrophone).also { it.open() }
+                lastMicrophone = microphone
                 AudioHub.Phase.STARTING
             }
         }
@@ -111,7 +116,8 @@ class DeviceAudioHub(private val context: Context) : AudioHub, Microphone.Events
         this.channels = channels
     }
 
-    override fun opened(isUnprocessed: Boolean) {
+    override fun opened(isUnprocessed: Boolean, device: AudioDeviceInfo?) {
+        if (device != null) heard = device
         this.isUnprocessed = isUnprocessed
         readRoute()
         if (!isSilenced) resume()
@@ -188,9 +194,12 @@ class DeviceAudioHub(private val context: Context) : AudioHub, Microphone.Events
 
     private fun devicesChanged() {
         if (wantsMicrophone && manager.bestMicrophone()?.id != device?.id) scheduleRestart()
-        if (!wantsMicrophone) device = manager.bestMicrophone()
+        if (!wantsMicrophone) {
+            device = manager.bestMicrophone()
+            heard = device
+        }
         readRoute()
     }
 
-    private fun readRoute() { route = manager.readRoute(device, isUnprocessed) }
+    private fun readRoute() { route = manager.readRoute(heard, isUnprocessed) }
 }
