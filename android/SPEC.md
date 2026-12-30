@@ -439,7 +439,25 @@ Test signal helpers to port exactly, because thresholds depend on them: seeded x
 
 Limits that iOS has not measured on hardware: 2.0 untested on a real phone; 105 dB offset, the self-noise floor of about 35 dBA, feedback thresholds and RT60 deviation factors come from literature. Known behaviour: a 32 kHz headset is silent above 14.7 kHz; the tuner reads an octave up when the fundamental is 26 dB under the 2nd overtone. Single-channel tools take the first channel of a stereo input; loudness uses both.
 
-## 8. Rules
+## 8. Defects of the iPhone code that Android must not repeat
+
+Confirmed by reading the code:
+- `LevelsModel.swift`, `recentAverage`: the average for calibration takes readings from before a pause. Count only from the last pause.
+- `MeterFeed.swift`, `reset()`: the read position does not move, so sound from before the reset enters the new measurement.
+- `Calibration.swift`: the key is model plus input, so a backup carries the offset to another phone of the same model. Exclude calibrations from backup.
+
+Reported by a review, not confirmed. Check each one in the code and do it right on Android:
+- the microphone works in file mode (`RootView.swift:13`);
+- a deleted room stays in the comparison (`RoomScreen.swift:32`);
+- the tuner keeps the old note when the string changes (`TunerModel.swift:208`);
+- the loudness chart loses the end of a long file (`LoudnessHistogram.swift:83`);
+- the sweep level scale is wrong with a wired speaker (`LevelStrip.swift:20`);
+- the Arabic decimal sign in the generator (`GeneratorModel.swift:147`);
+- the check of translations does not see a language that is missing whole (`tools/l10n.py:81`).
+
+Before calibration the sound level is shown as approximate: microphones of Android phones differ much more than those of iPhones, and the 105 dB offset is not carried over.
+
+## 9. Rules
 
 ### Rules for a public repository
 
