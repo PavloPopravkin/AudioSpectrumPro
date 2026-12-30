@@ -1,5 +1,3 @@
-@file:OptIn(ExperimentalTextApi::class)
-
 package com.croscor.audiospectrumpro.ui
 
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -10,11 +8,9 @@ import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalDensity
-import androidx.compose.ui.text.ExperimentalTextApi
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.Font
 import androidx.compose.ui.text.font.FontFamily
-import androidx.compose.ui.text.font.FontVariation
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.LineBreak
 import androidx.compose.ui.text.style.TextAlign
@@ -58,19 +54,17 @@ object Type {
     val footnote = style(13, 18)
     val caption = style(11, 14)
 
+    // Cut out of the variable Roboto Flex at a width of 45 and 75: Android 8 takes wrong widths from a variable font,
+    // and digits run into each other.
+
     /** Tall narrow digits that stay in place while they change. */
-    val number = FontFamily(
-        Font(R.font.roboto_flex, FontWeight.Medium, variationSettings = narrow(500, 45f)),
-        Font(R.font.roboto_flex, FontWeight.SemiBold, variationSettings = narrow(600, 45f)),
-    )
+    val number = FontFamily(Font(R.font.roboto_number_semibold, FontWeight.SemiBold))
 
     /** The unit beside such a number, and small numbers in a chart. */
     val condensed = FontFamily(
-        Font(R.font.roboto_flex, FontWeight.Medium, variationSettings = narrow(500, 75f)),
-        Font(R.font.roboto_flex, FontWeight.SemiBold, variationSettings = narrow(600, 75f)),
+        Font(R.font.roboto_condensed_medium, FontWeight.Medium),
+        Font(R.font.roboto_condensed_semibold, FontWeight.SemiBold),
     )
-
-    private fun narrow(weight: Int, width: Float) = FontVariation.Settings(FontVariation.weight(weight), FontVariation.width(width))
 }
 
 fun TextStyle.medium() = copy(fontWeight = FontWeight.Medium)
