@@ -12,6 +12,7 @@ import androidx.compose.foundation.layout.defaultMinSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -95,7 +96,8 @@ private fun QuietKey(
             .defaultMinSize(Space.touch, Space.touch),
         Alignment.Center,
     ) {
-        Row(Modifier.padding(padding), Arrangement.spacedBy(6.dp), Alignment.CenterVertically) { content(color) }
+        // An end to the width: in a row that scrolls there is none, and a text with a weight would get nothing.
+        Row(Modifier.widthIn(max = 600.dp).padding(padding), Arrangement.spacedBy(6.dp), Alignment.CenterVertically) { content(color) }
         if (isLit && isMarked) AppIcon(R.drawable.ic_check, null, Modifier.align(Alignment.TopEnd).padding(4.dp), 11.dp, color)
     }
 }

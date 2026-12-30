@@ -11,3 +11,5 @@ room-failed|-e demo quiet -e section room -e demo_state failed -e language uk|12
 room-list|-e demo quiet -e section room -e demo_state history|25
 room-saved|-e demo quiet -e section room -e demo_state saved -e language ar|25
 room-target|-e demo quiet -e section room -e demo_state target -e theme light|25
+generator|-e demo tone -e section generator -e demo_state playing|4
+generator-sweep|-e demo tone -e section generator -e demo_state sweep|4
