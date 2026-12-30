@@ -2,6 +2,7 @@
 
 package com.croscor.audiospectrumpro.ui
 
+import android.os.Build
 import androidx.annotation.DrawableRes
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -41,6 +42,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
+import androidx.compose.ui.focus.focusTarget
 import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.semantics.Role
@@ -87,7 +89,10 @@ fun AppSheet(
         LaunchedEffect(state, density) {
             snapshotFlow { keyboard.getBottom(density) > 0 }.collect { isTyping -> if (isTyping) launch { state.expand() } }
         }
-        TitleBar(start = start, end = { end?.invoke(); TextAction(textOf(R.string.app_done), onClick = close) }) { ScreenTitle(title) }
+        // Before Android 9 a new window gives the focus to the first place that takes it: a text field, and the keyboard opens.
+        Box(if (Build.VERSION.SDK_INT < 28) Modifier.focusTarget() else Modifier) {
+            TitleBar(start = start, end = { end?.invoke(); TextAction(textOf(R.string.app_done), onClick = close) }) { ScreenTitle(title) }
+        }
         Column(
             (if (isFullHeight) Modifier.weight(1f) else Modifier.weight(1f, fill = false)).fillMaxWidth()
                 .verticalScroll(rememberScrollState()).padding(horizontal = Space.edge).padding(top = Space.s, bottom = Space.xl),
