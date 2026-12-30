@@ -91,8 +91,8 @@
 ## Standing / foundational (действует постоянно)
 
 ## ∞ · nginx vhost для *.croscor.com - specific-IP listen
-- **Решение:** vhost `audiospectrum.croscor.com` (и любой croscor-сабдомен на Server 1) слушает на конкретном IP: `listen 194.31.52.56:80/:443` + IPv6 `[2a02:4780:c:56be::1]`, по образцу imba/yurtec.croscor.com.
+- **Решение:** vhost сайта слушает на конкретных адресах сервера (`listen <адрес>:80/:443`), как соседние сайты. Сами адреса и настройка сервера в открытом репозитории не хранятся.
 - **Отвергли:** generic `listen 80;` - попадает в неправильную listen-группу, ломает Host-роутинг и отдаёт ACME http-01 на перехват catch-all'у.
 - **Почему:** иначе сайт не резолвится по своему домену и Let's Encrypt не выпускает cert.
 - **Owner:** Claude
-- **Связь:** [[landing-site-deploy]], `AppStore/deploy/nginx-audiospectrum.croscor.com.conf`
+- **Связь:** [[landing-site-deploy]]
