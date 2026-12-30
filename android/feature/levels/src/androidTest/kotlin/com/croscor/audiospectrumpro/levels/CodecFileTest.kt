@@ -103,8 +103,10 @@ class CodecFileTest {
     /** For 16 bits, mono, 48 kHz. [code] is the length of a block as the head of the first block spells it. */
     private fun flacHead(code: Int, frames: Int): ByteArray {
         val block = if (code < 8) 576 shl (code - 2) else 256 shl (code - 8)
-        return ByteBuffer.allocate(42).put("fLaC".toByteArray()).putInt(0x8000_0022.toInt()).putShort(block.toShort()).putShort(block.toShort())
-            .put(ByteArray(6)).putLong((48_000L shl 44) or (15L shl 36) or frames.toLong()).array()
+        // Android 8 knows a FLAC file only by a second part behind the first, here an empty one.
+        return ByteBuffer.allocate(46).put("fLaC".toByteArray()).putInt(34).putShort(block.toShort()).putShort(block.toShort())
+            .put(ByteArray(6)).putLong((48_000L shl 44) or (15L shl 36) or frames.toLong())
+            .put(ByteArray(16)).putInt(0x8100_0000.toInt()).array()
     }
 
     private fun measure(file: File, progress: (Double) -> Unit = {}) =
