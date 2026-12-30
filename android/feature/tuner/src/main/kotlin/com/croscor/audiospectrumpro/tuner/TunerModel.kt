@@ -7,9 +7,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import com.croscor.audiospectrumpro.audio.AnalysisLoop
-import com.croscor.audiospectrumpro.audio.DemoAudioHub
 import com.croscor.audiospectrumpro.audio.Player
-import com.croscor.audiospectrumpro.dsp.DemoSignal
 import com.croscor.audiospectrumpro.dsp.LiveBox
 import com.croscor.audiospectrumpro.dsp.Pitch
 import com.croscor.audiospectrumpro.dsp.SampleRing
@@ -46,13 +44,7 @@ internal class TunerModel(private val env: AppEnvironment) {
 
     // Choices
 
-    /** The made-up guitar gets its instrument, until another one is chosen. */
-    private var isDemoGuitar by mutableStateOf((hub as? DemoAudioHub)?.sound == DemoSignal.Sound.GUITAR)
-
-    val instrument: TunerInstrument get() {
-        val chosen = TunerInstrument.of(settings.tunerInstrument.value) ?: TunerInstrument.CHROMATIC
-        return if (isDemoGuitar && chosen == TunerInstrument.CHROMATIC) TunerInstrument.GUITAR else chosen
-    }
+    val instrument get() = TunerInstrument.of(settings.tunerInstrument.value)
 
     /** Null in the chromatic mode. */
     val tuning get() = instrument.tunings.let { if (it.isEmpty()) null else it[settings.tunerTuning.value.coerceIn(it.indices)] }
@@ -87,7 +79,6 @@ internal class TunerModel(private val env: AppEnvironment) {
 
     fun choose(new: TunerInstrument) {
         if (new == instrument) return
-        isDemoGuitar = false
         settings.tunerInstrument.value = new.key
         settings.tunerTuning.value = 0
         env.analytics.event("tuner_instrument", mapOf("instrument" to new.key))

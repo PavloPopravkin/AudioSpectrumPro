@@ -31,7 +31,7 @@ import org.robolectric.annotation.Config
 class TunerScreenTest : PictureTest() {
     private val timbre = listOf(0.10, 0.05, 0.04, 0.03)
 
-    private fun guitar(state: String? = null) = environment(DemoSignal.Sound.GUITAR, state)
+    private fun guitar(state: String? = null) = environment(DemoSignal.Sound.GUITAR, state).apply { settings.tunerInstrument.value = "guitar" }
 
     private fun model(env: AppEnvironment) = env.model { TunerModel(env) }
 

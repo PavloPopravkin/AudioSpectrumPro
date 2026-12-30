@@ -99,7 +99,7 @@ internal enum class TunerInstrument(@param:StringRes val title: Int, val takesCa
     val key get() = name.lowercase()
 
     companion object {
-        fun of(key: String) = entries.firstOrNull { it.key == key }
+        fun of(key: String) = entries.firstOrNull { it.key == key } ?: CHROMATIC
     }
 }
 
