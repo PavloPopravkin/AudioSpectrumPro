@@ -95,7 +95,8 @@ class RoomModelTest {
 
     @Test fun aClapThroughTheMicrophoneIsMeasuredWithoutASound() {
         measure(Method.CLAP)
-        hear(SyntheticRoom(0.6).clap(noise = -80.0))
+        // At -80 dB the clap would stand 35 dB above the noise, just where "reliable" ends.
+        hear(SyntheticRoom(0.6).clap(noise = -85.0))
         waitUntil { !model.isMeasuring }
         assertEquals(0.6, (model.stage as Stage.Done).measurement.seconds!!, 0.05)
         assertNull(hub.playing)

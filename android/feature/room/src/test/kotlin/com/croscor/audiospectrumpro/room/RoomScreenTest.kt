@@ -1,6 +1,8 @@
 package com.croscor.audiospectrumpro.room
 
 import android.app.Application
+import android.graphics.Insets
+import android.view.WindowInsets
 import androidx.compose.ui.semantics.SemanticsActions
 import androidx.compose.ui.test.SemanticsNodeInteraction
 import androidx.compose.ui.test.assertIsNotEnabled
@@ -35,6 +37,7 @@ import org.junit.Rule
 import org.junit.Test
 import org.junit.rules.TemporaryFolder
 import org.robolectric.annotation.Config
+import org.robolectric.shadows.ShadowDialog
 import java.io.File
 import java.util.Locale
 
@@ -293,6 +296,18 @@ class RoomScreenTest : PictureTest() {
         shoot("target-long")
         // A phone from the US measures in feet, the settings keep metres.
         assertEquals(8.9 * 0.3048, Settings(context).roomHeight.value, 1e-9)
+    }
+
+    @Test fun theKeyboardDoesNotCoverTheField() {
+        open("target")
+        val window = ShadowDialog.getLatestDialog().window!!.decorView
+        val keyboard = window.height * 2 / 5
+        val insets = WindowInsets.Builder().setInsets(WindowInsets.Type.ime(), Insets.of(0, 0, 0, keyboard)).setVisible(WindowInsets.Type.ime(), true).build()
+        compose.runOnIdle { window.dispatchApplyWindowInsets(insets) }
+        settle(1_000)
+        shoot("target-typing")
+        val field = compose.onNodeWithContentDescription("Length").fetchSemanticsNode().boundsInRoot
+        assertTrue("$field", field.height > 0 && field.bottom <= window.height - keyboard)
     }
 
     private fun targetSheet(measured: Double, usesFeet: Boolean = false) {
