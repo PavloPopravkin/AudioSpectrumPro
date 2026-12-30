@@ -1,6 +1,7 @@
 package com.croscor.audiospectrumpro.room
 
 import android.app.Application
+import com.croscor.audiospectrumpro.room.RoomModel.Stage
 import com.croscor.audiospectrumpro.testing.StorePictures
 import java.io.File
 import org.junit.Assert.assertTrue
