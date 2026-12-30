@@ -67,7 +67,7 @@ internal fun MeterLayout(answer: @Composable () -> Unit, details: @Composable ()
     val hasLargeText = isLargeText
     BoxWithConstraints(Modifier.fillMaxSize()) {
         val isWide = maxWidth >= maxOf(640.dp, maxHeight) && !hasLargeText
-        val isPinned = !isWide && !hasLargeText
+        val isPinned = !isWide && !hasLargeText && maxHeight >= 320.dp
         val room = MeterRoom.of(maxHeight, isWide)
         CompositionLocalProvider(LocalMeterRoom provides room) {
             Column(Modifier.fillMaxSize()) {

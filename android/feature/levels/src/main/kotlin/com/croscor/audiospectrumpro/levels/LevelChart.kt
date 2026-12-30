@@ -79,7 +79,7 @@ internal fun LevelChart(
 
     Instrument {
         FillingColumn(Space.xs, modifier.clearAndSetSemantics { contentDescription = spoken() }) {
-            Canvas(Modifier.fillsPage().fillMaxWidth().asHighAsAllowed(minHeight)) {
+            Canvas(Modifier.fillsPage().fillMaxWidth().asHighAsAllowed(minHeight * density.fontScale.coerceAtLeast(1f))) {
                 curve.update()
                 val plot = Plot(gutter.toPx(), labels[0].size.height / 2f, size, curve.bottom, curve.top)
                 for (index in labels.indices) drawGridLine(plot, curve.bottom + index * curve.step, labels[index], palette.grid, palette.tertiary)

@@ -89,6 +89,7 @@ class LevelsScreenTest : PictureTest() {
     @Test @Config(qualifiers = "w800dp-h1280dp-240dpi") fun loudnessOnATabletUpright() { open("loudness"); shoot("loudness-tablet-upright") }
     @Test @Config(qualifiers = HALF_A_SCREEN) fun levelOnHalfAScreen() { open("level"); shoot("level-half") }
     @Test @Config(qualifiers = "w360dp-h640dp-320dpi") fun levelOnASmallPhone() { open("level") { it.calibrate(118.0) }; shoot("level-small") }
+    @Test @Config(qualifiers = "w360dp-h640dp-320dpi", fontScale = 1.3f) fun levelOfThreeDigits() { open("level") { it.calibrate(145.0) }; shoot("level-three-digits") }
     @Test @Config(qualifiers = "w360dp-h640dp-320dpi") fun loudnessOnASmallPhone() { open("loudness"); shoot("loudness-small") }
 
     @Test @Config(qualifiers = "uk-$PHONE") fun levelUkrainian() { open("level") { it.calibrate(118.0) }; shoot("level-uk") }

@@ -192,10 +192,10 @@ private fun LevelControls(
     val weightings = @Composable { modifier: Modifier -> Segments(textOf(R.string.levels_frequency_weighting), weighting, Weighting.entries, { it.name }, modifier, onWeighting) }
     val speeds = @Composable { modifier: Modifier -> Segments(textOf(R.string.levels_time_weighting), speed, TimeWeighting.entries, { nameOf(it) }, modifier, onSpeed) }
     val restart = textOf(R.string.levels_start_over)
-    if (maxWidth >= 340.dp && !isLargeText) {
+    if (maxWidth >= 320.dp && !isLargeText) {
         Row(horizontalArrangement = Arrangement.spacedBy(Space.m)) {
             weightings(Modifier.weight(1f))
-            speeds(Modifier.weight(1f))
+            speeds(Modifier.weight(1.1f))
             QuietButton(R.drawable.ic_arrow_counter_clockwise, restart, startOver)
         }
     } else {
