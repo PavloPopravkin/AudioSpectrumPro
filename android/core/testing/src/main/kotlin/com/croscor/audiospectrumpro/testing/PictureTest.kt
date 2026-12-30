@@ -76,7 +76,7 @@ abstract class PictureTest {
     fun settle(milliseconds: Long = 600) {
         repeat((milliseconds / 50).toInt()) {
             Thread.sleep(50)
-            compose.mainClock.advanceTimeBy(50)
+            compose.mainClock.advanceTimeBy(50, ignoreFrameDuration = true)
             compose.waitForIdle()
         }
     }

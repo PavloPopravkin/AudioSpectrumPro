@@ -22,6 +22,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.SpanStyle
@@ -31,6 +32,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.em
 
@@ -44,12 +46,15 @@ import androidx.compose.ui.unit.em
 fun Readout(value: String, modifier: Modifier = Modifier, unit: String? = null, size: Dp = 44.dp, color: Color = LocalPalette.current.ink) {
     val palette = LocalPalette.current
     val density = LocalDensity.current
+    val isRightToLeft = LocalLayoutDirection.current == LayoutDirection.Rtl
     // Large text sizes grow big numbers less: they are readable already and must not push the chart away.
     val points = size * (1 + (density.fontScale - 1) * minOf(1f, 24.dp / size))
     val unitSize = maxOf(13.dp * density.fontScale, points * 0.32f)
     val text = buildAnnotatedString {
         append(value)
         if (unit != null) {
+            // Right to left the unit stands on the left, after a negative number too.
+            if (isRightToLeft) append("\u200F")
             // One text for both, so that they shrink together. The space between them is a very small letter.
             withStyle(SpanStyle(fontSize = 0.25.em)) { append("\u00A0") }
             withStyle(SpanStyle(palette.secondary, (unitSize / points).em, FontWeight.Medium, fontFamily = Type.condensed)) { append(unit) }
