@@ -1,0 +1,29 @@
+Met Audio Spectrum Pro heb je op je telefoon of tablet een complete set meetinstrumenten voor geluid: decibelmeter, spectrumanalyzer, oscilloscoop, stemapparaat en toongenerator. Zodra je de app opent, luistert hij mee. Binnen een seconde zie je de sterkste frequentie, de bijbehorende noot en het geluidsniveau.
+
+De app is er voor iedereen die live geluid mixt, het geluid in een kerk of op een podium verzorgt, een instrument bespeelt, thuis opnamen maakt of gewoon wil weten hoe hard het geluid ergens is.
+
+SPECTRUM
+Je ziet alle frequenties van 20 Hz tot 20 kHz in een vloeiende, gekleurde grafiek. Dezelfde toon heeft overal in de app dezelfde kleur. Raak de lijn aan om op elk gewenst punt de waarde af te lezen. Zet de grafiek stil, houd pieken vast of bewaar een meting om die met de volgende te vergelijken. Schakel over naar 31 tertsbanden of naar de oscilloscoop. Springt een frequentie eruit? De app laat zien welke frequentie dat is, hoeveel die erbovenuit komt en wat je op de equalizer kunt proberen. Je krijgt ook een waarschuwing als een toon begint rond te zingen.
+
+GELUIDSNIVEAU EN LUIDHEID
+Je ziet het geluidsniveau in grote cijfers in dBA, dBC of dBZ. Je ziet ook het minimum, het gemiddelde, het maximum, het verloop en hoelang je bij dat niveau veilig kunt luisteren. Kalibreer de meter met een andere geluidsmeter. Voor opnamen en streams meet de app de luidheid volgens EBU R 128. Je ziet de luidheid in LUFS, het luidheidsbereik en de true peak, live of voor een kant-en-klaar audio- of videobestand.
+
+RUIMTE (RT60)
+Leg je telefoon neer en tik op ‘Meet’. De app speelt een sweep af en luistert hoe de ruimte reageert. Je ziet de nagalmtijd voor de hele ruimte en per octaafband. In één zin lees je wat dat betekent voor spraak en muziek. Je kunt ook in je handen klappen of een ballon laten knappen. Bewaar ruimtes en vergelijk de metingen voor en na een aanpassing.
+
+TUNER
+Stem je gitaar, bas, ukelele, viool, altviool, cello, mandoline of banjo. Je kunt ook chromatisch stemmen. De tuner gaat tot de lage B. De cijfers zijn groot genoeg om ze vanaf een muziekstandaard af te lezen. Tik op een snaar om de toon te horen. Je kunt een andere stemming kiezen, een capo gebruiken en zelf de referentietoon instellen.
+
+GENERATOR
+Kies uit een zuivere toon van 20 Hz tot 20 kHz, een sweep, roze ruis en witte ruis. De generator blijft spelen terwijl je het spectrum bekijkt. Zo kun je ter plekke een luidspreker testen.
+
+VOOR DE PRAKTIJK
+- Een licht en een donker thema en het dieprode thema ‘Podium’, dat je gezicht in een donkere zaal niet verlicht
+- Staand en liggend op de telefoon en een eigen indeling voor tablets
+- 46 talen
+- Werkt zonder internet. De app analyseert het geluid op je apparaat. Het geluid wordt nooit opgenomen of verstuurd
+- Gratis, zonder reclame en zonder account
+
+De microfoon van een telefoon is geen gecertificeerd meetinstrument. De app geeft duidelijk aan wanneer een waarde een schatting is en hoe je nauwkeuriger kunt meten.
+
+De app is geen medisch hulpmiddel en is niet bedoeld om aandoeningen vast te stellen, te behandelen, te genezen of te voorkomen. Maak je je zorgen over je gehoor, ga dan naar een arts.

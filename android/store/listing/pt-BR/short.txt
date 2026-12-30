@@ -1,0 +1,1 @@
+Analisador de espectro, decibelímetro, afinador, eco RT60 e gerador de tons

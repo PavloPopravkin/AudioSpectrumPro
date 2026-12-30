@@ -1,0 +1,29 @@
+Audio Spectrum Pro biến điện thoại hoặc máy tính bảng thành bộ dụng cụ đo âm thanh: máy đo decibel, máy phân tích phổ tần, máy hiện sóng, bộ lên dây và máy phát âm. Ngay khi bạn mở ứng dụng, micrô đã hoạt động. Chỉ trong 1 giây, màn hình hiển thị tần số mạnh nhất, nốt nhạc tương ứng và mức âm của nốt đó.
+
+Ứng dụng dành cho những ai trộn âm thanh trực tiếp, phụ trách âm thanh ở nhà thờ hoặc sân khấu, chơi nhạc cụ, thu âm tại nhà hay đơn giản là muốn biết nơi mình đang ở ồn đến mức nào.
+
+PHỔ TẦN
+Tất cả tần số từ 20 Hz đến 20 kHz hiện lên trên một đường cong mượt mà, đầy màu sắc. Cùng một âm luôn có cùng một màu ở mọi nơi trong ứng dụng. Chạm vào điểm bất kỳ trên đường cong để xem số đo. Bạn có thể dừng hình, giữ đỉnh hoặc giữ lại một đường cong để so sánh với đường tiếp theo. Chuyển sang 31 dải 1/3 quãng tám hoặc xem Dạng sóng trên máy hiện sóng. Khi một tần số nổi bật, ứng dụng cho biết đó là tần số nào, cao hơn bao nhiêu và gợi ý cách chỉnh EQ. Ứng dụng cũng cảnh báo khi một âm bắt đầu gây hú.
+
+MỨC ÂM VÀ ĐỘ TO
+Số đo theo dBA, dBC hoặc dBZ hiện rõ bằng chữ số lớn, kèm mức thấp nhất, trung bình, cao nhất, lịch sử đo và thời gian nghe an toàn ở mức đó. Bạn có thể hiệu chuẩn theo một máy đo khác. Với bản ghi và nội dung phát trực tuyến, bạn có thể đo độ to theo EBU R 128, gồm độ to tính bằng LUFS, dải độ to và đỉnh thực. Đo trực tiếp hoặc trên tệp âm thanh hay video đã hoàn chỉnh.
+
+ĐỘ VANG CỦA PHÒNG (RT60)
+Đặt điện thoại xuống rồi chạm vào Đo. Điện thoại phát tín hiệu quét tần số và lắng nghe âm thanh dội lại trong phòng. Bạn sẽ thấy thời gian vang của cả phòng và từng dải quãng tám, kèm lời giải thích ngắn gọn về ảnh hưởng của độ vang đến tiếng nói và âm nhạc. Bạn cũng có thể vỗ tay hoặc làm nổ bóng bay. Lưu kết quả theo phòng để so sánh trước và sau.
+
+LÊN DÂY
+Lên dây guitar, bass, ukulele, violin, viola, cello, mandolin, banjo hoặc dùng chế độ Chromatic, xuống tới nốt Si trầm. Số đo đủ lớn để bạn đọc được khi đặt máy trên giá nhạc. Chạm vào một dây để nghe nốt tương ứng. Bạn có thể chọn cách lên dây khác, dùng capo và tự đặt cao độ chuẩn.
+
+MÁY PHÁT ÂM
+Phát âm thuần từ 20 Hz đến 20 kHz, tín hiệu quét tần số, nhiễu hồng và nhiễu trắng. Âm thanh vẫn phát khi bạn xem phổ tần để bạn có thể kiểm tra loa ngay tại chỗ.
+
+DÀNH CHO CÔNG VIỆC
+- Giao diện tối, sáng và chế độ Sân khấu màu đỏ sẫm để màn hình không hắt sáng lên mặt bạn trong khán phòng tối
+- Dùng điện thoại theo chiều dọc hoặc ngang, bố cục riêng cho máy tính bảng
+- 46 ngôn ngữ
+- Hoạt động không cần Internet. Âm thanh được phân tích ngay trên thiết bị, không bao giờ được ghi lại hay gửi đi
+- Miễn phí, không quảng cáo, không cần tài khoản
+
+Micrô điện thoại không phải là thiết bị đo được chứng nhận. Ứng dụng cho biết rõ khi nào số đo chỉ là ước tính và cách đo chính xác hơn.
+
+Ứng dụng không phải là thiết bị y tế và không chẩn đoán, điều trị, chữa khỏi hay phòng ngừa bất kỳ bệnh nào. Nếu bạn lo lắng về thính lực của mình, hãy hỏi ý kiến bác sĩ.

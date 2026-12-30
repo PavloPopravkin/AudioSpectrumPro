@@ -1,0 +1,29 @@
+Audio Spectrum Pro transforme votre téléphone ou tablette en trousse d’outils de mesure acoustique : sonomètre en décibels, analyseur de spectre, oscilloscope, accordeur et générateur de sons. Dès l’ouverture, l’app se met à l’écoute. En une seconde, elle affiche la fréquence dominante, la note correspondante et son niveau.
+
+Vous mixez en direct, gérez la sonorisation d’une église ou d’une scène, jouez d’un instrument ou enregistrez chez vous ? L’app s’adresse à vous, même si vous voulez simplement connaître le niveau sonore d’un lieu.
+
+SPECTRE
+De 20 Hz à 20 kHz, le spectre s’affiche en temps réel sur une courbe fluide et colorée. Chaque fréquence garde la même couleur partout dans l’app. Touchez la courbe pour lire les valeurs en un point. Vous pouvez figer le tracé, maintenir les crêtes ou conserver une courbe pour la comparer à la suivante. Passez à l’affichage en 31 bandes de tiers d’octave ou au mode Oscillo. Si un son ressort, l’app indique sa fréquence et l’écart en décibels. Elle vous suggère un réglage à essayer sur l’égaliseur. Elle vous avertit aussi dès qu’un effet Larsen se fait entendre.
+
+NIVEAU SONORE ET SONIE
+Le niveau s’affiche en grand en dBA, dBC ou dBZ. Consultez le minimum, la moyenne, le maximum, l’historique et la durée d’exposition sans risque pour votre audition. Vous pouvez étalonner le sonomètre à l’aide d’un autre appareil de mesure. Pour vos enregistrements et vos diffusions en direct, mesurez la sonie selon la norme EBU R 128 : sonie en LUFS, plage de sonie et crête réelle. La mesure se fait en direct ou sur un fichier audio ou vidéo finalisé.
+
+SALLE (RT60)
+Posez le téléphone et touchez « Mesurer ». Le téléphone émet un balayage de fréquences et capte la réponse de la salle. Vous obtenez le temps de réverbération de la salle et celui de chaque bande d’octave. Une phrase simple explique ce que cela signifie pour la parole et la musique. Vous pouvez aussi claquer des mains ou faire éclater un ballon. Enregistrez les salles pour comparer les mesures avant et après.
+
+ACCORDEUR
+Accordez votre guitare, basse, ukulélé, violon, alto, violoncelle, mandoline ou banjo, ou utilisez le mode chromatique. L’accordeur descend jusqu’au si grave. Même posé sur un pupitre, l’accordeur reste facile à lire. Touchez une corde pour entendre sa note. Choisissez un autre accordage, indiquez la position du capodastre et réglez la hauteur de référence.
+
+GÉNÉRATEUR
+Produisez un son pur de 20 Hz à 20 kHz, un balayage, du bruit rose ou du bruit blanc. Le générateur continue de jouer pendant que vous consultez le spectre. Vous pouvez ainsi tester une enceinte sur place.
+
+POUR LE TRAVAIL AU QUOTIDIEN
+- Thèmes Sombre et Clair, plus un thème Scène en rouge profond qui n’éclaire pas votre visage dans une salle obscure
+- Modes portrait et paysage sur téléphone et interface conçue pour les tablettes
+- 46 langues
+- Fonctionne sans Internet : le son est analysé sur l’appareil, jamais enregistré ni transmis
+- App gratuite, sans publicité et sans compte
+
+Le micro d’un téléphone n’est pas un instrument de mesure certifié. L’app indique clairement quand une valeur est une estimation et comment obtenir une mesure plus précise.
+
+L’app n’est pas un dispositif médical : elle ne diagnostique, ne traite, ne guérit et ne prévient aucune maladie. Si votre audition vous inquiète, consultez un médecin.

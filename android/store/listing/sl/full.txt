@@ -1,0 +1,29 @@
+Audio Spectrum Pro spremeni telefon ali tablico v komplet merilnikov zvoka: merilnik decibelov, analizator spektra, osciloskop, uglaševalnik in generator tona. Aplikacija začne poslušati takoj, ko jo odprete. Že v prvi sekundi se na zaslonu prikažejo najmočnejša frekvenca, pripadajoča nota in raven zvoka.
+
+Namenjena je vsem, ki mešate zvok v živo, skrbite za ozvočenje v cerkvi ali na odru, igrate na glasbilo, snemate doma ali preprosto želite vedeti, kako glasno je nekje.
+
+SPEKTER
+Gladko izrisana barvna krivulja prikazuje vse frekvence od 20 Hz do 20 kHz. Isti ton ima povsod v aplikaciji vedno isto barvo. Dotaknite se krivulje in odčitajte vrednost v poljubni točki. Zamrznite prikaz, zadržite vrhove ali ohranite eno krivuljo za primerjavo z naslednjo. Preklopite na prikaz s 31 terčnimi pasovi ali na osciloskop. Če katera od frekvenc izstopa, aplikacija pokaže, katera je, za koliko izstopa in kaj lahko poskusite nastaviti na izenačevalniku. Opozori vas tudi na ton, pri katerem se začenja povratna vezava.
+
+RAVEN ZVOKA IN GLASNOST
+Raven zvoka v dBA, dBC ali dBZ je prikazana z velikimi številkami. Vidite tudi najnižjo, povprečno in najvišjo vrednost, zgodovino meritev ter čas, ko je poslušanje pri tej ravni še varno za sluh. Merilnik lahko umerite po drugem merilniku. Za posnetke in prenose lahko merite glasnost po priporočilu EBU R 128. Preverite glasnost v LUFS, razpon glasnosti in dejansko vršno raven (True peak) v živo ali v končani zvočni ali videodatoteki.
+
+ODMEV V PROSTORU (RT60)
+Odložite telefon in tapnite »Izmeri«. Telefon predvaja vse višji ton in posluša odziv prostora. Dobite odmevni čas za celoten prostor in za vsak oktavni pas ter kratko razlago, kaj to pomeni za govor in glasbo. Lahko tudi plosknete ali počite balon. Shranite prostore in primerjajte meritve pred spremembami in po njih.
+
+UGLAŠEVALNIK
+Uglasite kitaro, bas kitaro, ukulele, violino, violo, violončelo, mandolino ali bendžo. Na voljo je tudi kromatični uglaševalnik. Uglaševalnik zazna tone vse do nizkega H. Prikaz je dovolj velik, da ga lahko berete z notnega stojala. Tapnite struno, da zaslišite njen ton. Izberite drugo uglasitev, nastavite kapodaster ali določite svoj referenčni ton.
+
+GENERATOR TONA
+Predvajajte čist ton od 20 Hz do 20 kHz, vse višji ton (Sweep), rožnati ali beli šum. Generator deluje tudi med ogledom spektra, zato lahko zvočnik preizkusite kar na mestu.
+
+ZA DELO
+- Temna in svetla tema ter temno rdeča odrska tema, ki vam v temni dvorani ne osvetli obraza
+- Pokončni in ležeči prikaz na telefonu ter posebna postavitev za tablice
+- 46 jezikov
+- Deluje brez interneta. Aplikacija zvok analizira v napravi in ga nikoli ne snema ali pošilja
+- Brezplačno, brez oglasov in uporabniškega računa
+
+Mikrofon telefona ni certificiran merilni instrument. Aplikacija jasno pove, kdaj je rezultat le ocena in kako lahko izboljšate natančnost meritve.
+
+Aplikacija ni medicinski pripomoček in ne diagnosticira, ne zdravi in ne preprečuje nobene bolezni. Če vas skrbi za sluh, se posvetujte z zdravnikom.

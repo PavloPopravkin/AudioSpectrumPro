@@ -1,0 +1,29 @@
+Audio Spectrum Pro mengubah ponsel atau tablet Anda menjadi seperangkat alat ukur suara: pengukur desibel, penganalisis spektrum, osiloskop, tuner, dan generator nada. Begitu Anda membuka app, mikrofon langsung aktif. Dalam 1 detik, layar menampilkan frekuensi terkuat beserta nada dan levelnya.
+
+App ini cocok untuk Anda yang melakukan mixing saat pertunjukan langsung, menangani tata suara di gereja atau panggung, memainkan alat musik, merekam di rumah, atau sekadar ingin tahu seberapa bising suatu tempat.
+
+SPEKTRUM
+Semua frekuensi dari 20 Hz hingga 20 kHz ditampilkan dalam kurva berwarna yang mulus. Nada yang sama selalu memiliki warna yang sama di seluruh app. Sentuh titik mana pun pada kurva untuk melihat nilainya. Anda bisa menjeda tampilan, menahan puncak, atau menyimpan satu kurva di layar untuk dibandingkan dengan kurva berikutnya. Beralihlah ke tampilan 31 pita 1/3 oktaf atau ke Osiloskop. Jika ada frekuensi yang menonjol, app menunjukkan frekuensinya, seberapa besar selisihnya, dan pengaturan EQ yang bisa Anda coba. App juga memberi peringatan saat suatu nada mulai menimbulkan feedback.
+
+LEVEL SUARA DAN LOUDNESS
+Lihat level suara dalam dBA, dBC, atau dBZ dalam satu angka besar, lengkap dengan nilai minimum, rata-rata, maksimum, riwayat pengukuran, dan durasi mendengarkan yang aman pada level tersebut. Gunakan alat ukur lain sebagai acuan kalibrasi. Untuk rekaman dan streaming, ukur loudness sesuai standar EBU R 128. Lihat nilai LUFS, rentang loudness, dan true peak secara langsung atau dari file audio atau video yang sudah jadi.
+
+DENGUNG RUANGAN (RT60)
+Letakkan ponsel, lalu ketuk Ukur. Ponsel memutar sapuan frekuensi dan menangkap respons ruangan. Anda akan melihat waktu dengung ruangan secara keseluruhan dan per pita oktaf, disertai penjelasan singkat tentang pengaruhnya terhadap ucapan dan musik. Anda juga bisa bertepuk tangan atau meletuskan balon. Simpan hasil pengukuran tiap ruangan untuk membandingkan kondisi sebelum dan sesudah.
+
+TUNER
+Stem gitar, bass, ukulele, biola, viola, cello, mandolin, atau banjo, atau gunakan mode Kromatis. Tuner mendeteksi nada hingga B rendah. Tampilannya cukup besar untuk dibaca saat ponsel diletakkan di penyangga partitur. Ketuk senar untuk mendengar nadanya. Pilih stem alternatif, gunakan kapo, atau atur sendiri nada acuan Anda.
+
+GENERATOR NADA
+Putar nada murni dari 20 Hz hingga 20 kHz, sapuan frekuensi, derau merah muda, atau derau putih. Suara tetap diputar saat Anda melihat spektrum sehingga Anda bisa langsung menguji speaker di tempat.
+
+DIRANCANG UNTUK BEKERJA
+- Tema gelap dan terang serta tema Panggung berwarna merah tua agar layar tidak menerangi wajah Anda di aula yang gelap
+- Tampilan potret dan lanskap di ponsel serta tata letak khusus untuk tablet
+- 46 bahasa
+- Berfungsi tanpa internet. Suara dianalisis di perangkat, tidak pernah direkam atau dikirim ke mana pun
+- Gratis, tanpa iklan, tanpa akun
+
+Mikrofon ponsel bukan alat ukur bersertifikat. App memberi tahu Anda saat hasil pengukuran hanya berupa perkiraan dan menjelaskan cara mendapatkan hasil yang lebih akurat.
+
+App ini bukan alat medis dan tidak mendiagnosis, merawat, menyembuhkan, atau mencegah kondisi medis apa pun. Jika Anda khawatir dengan pendengaran Anda, konsultasikan dengan dokter.

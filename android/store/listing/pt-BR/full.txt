@@ -1,0 +1,29 @@
+O Audio Spectrum Pro transforma seu celular ou tablet em um conjunto de instrumentos para medir o som: decibelímetro, analisador de espectro, osciloscópio, afinador e gerador de tons. Assim que você abre o app, ele já capta o som. Em até 1 segundo, a tela mostra a frequência mais forte, a nota correspondente e o nível do som.
+
+O app é para quem faz mixagens ao vivo, cuida do som de uma igreja ou de um palco, toca um instrumento, grava em casa ou só quer saber quanto barulho há em um lugar.
+
+ESPECTRO
+Veja todas as frequências de 20 Hz a 20 kHz em uma curva suave e colorida. Cada tom tem sempre a mesma cor em todo o app. Toque em qualquer ponto da curva para ver o valor. Você pode congelar a curva, reter os picos ou guardar uma curva para comparar com a próxima. Alterne para 31 bandas de um terço de oitava ou para o osciloscópio. O app mostra qual frequência se destaca e a diferença de nível, além de sugerir um ajuste no equalizador. O app também avisa quando um tom começa a causar microfonia.
+
+NÍVEL DO SOM E LOUDNESS
+Veja o nível em dBA, dBC ou dBZ em números grandes, com os valores mínimo, médio e máximo, o histórico e o tempo de exposição seguro para a audição. Use outro medidor como referência para calibrar o app. Para gravações e transmissões, o app mede o loudness conforme a norma EBU R 128. Veja o valor em LUFS, a faixa de loudness e o pico real ao vivo ou em um arquivo de áudio ou vídeo já finalizado.
+
+ECO DA SALA (RT60)
+Apoie o celular em uma superfície e toque em Medir. O celular emite um tom de varredura e capta a resposta da sala. Veja o tempo de reverberação da sala e de cada banda de oitava. Uma frase simples explica o que o resultado significa para a fala e a música. Você também pode bater palmas ou estourar um balão. Salve as salas e compare o antes e o depois.
+
+AFINADOR
+Afine violão, baixo, ukulele, violino, viola, violoncelo, bandolim e banjo ou use o modo cromático. O afinador detecta notas até o si grave. Os números são grandes o bastante para ler com o celular na estante de partituras. Toque em uma corda para ouvir a nota. Use afinações alternativas, ajuste o capotraste e escolha a frequência de referência.
+
+GERADOR DE TONS
+Gere um tom puro de 20 Hz a 20 kHz, uma varredura ou ruído rosa ou branco. O som continua enquanto você vê o espectro. Assim, dá para testar uma caixa de som na hora.
+
+FEITO PARA O TRABALHO
+- Temas claro e escuro e o tema Palco em vermelho profundo, que não ilumina seu rosto no escuro
+- Celular na vertical ou na horizontal e uma interface própria para tablets
+- 46 idiomas
+- Funciona sem internet. O app analisa o som no dispositivo e nunca grava nem envia o áudio
+- Grátis, sem anúncios e sem conta
+
+O microfone do celular não é um instrumento certificado. O app avisa quando um valor é uma estimativa e explica como obter uma medição mais precisa.
+
+O app não é um dispositivo médico e não diagnostica, trata, cura nem previne nenhuma doença. Se você está preocupado com a sua audição, consulte um médico.

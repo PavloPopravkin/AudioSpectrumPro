@@ -1,0 +1,29 @@
+Audio Spectrum Pro, telefonunuzu veya tabletinizi bir ses ölçüm setine dönüştürür: desibel ölçer, spektrum analizörü, osiloskop, akort aleti ve ton üreteci. Uygulama açılır açılmaz dinlemeye başlar. En güçlü frekansı, karşılık geldiği notayı ve ses seviyesini 1 saniye içinde ekranda görürsünüz.
+
+Canlı ses miksi yapanlar, bir kilisenin veya sahnenin ses sistemiyle ilgilenenler, enstrüman çalanlar, evde kayıt yapanlar ya da sadece bir ortamın ne kadar gürültülü olduğunu merak edenler için tasarlandı.
+
+SPEKTRUM
+20 Hz ile 20 kHz arasındaki tüm frekansları akıcı, renkli bir grafikte görün. Aynı ton, uygulamanın her yerinde aynı renktedir. Eğri üzerinde istediğiniz noktaya dokunarak değerini okuyun. Görüntüyü dondurun, tepe değerlerini ekranda tutun veya bir eğriyi saklayıp sonrakiyle karşılaştırın. 31 bantlı 1/3 oktav görünümüne veya osiloskoba geçin. Bir frekans öne çıktığında uygulama hangi frekansın ne kadar baskın olduğunu gösterir ve ekolayzerde hangi ayarı deneyebileceğinizi söyler. Ötme başlarken de sizi uyarır.
+
+SES SEVİYESİ VE GÜRLÜK
+Ses seviyesini dBA, dBC veya dBZ cinsinden büyük rakamlarla görün. En düşük, ortalama ve en yüksek değerleri, ölçüm geçmişini ve bu seviyenin işitme açısından ne kadar süre güvenli olduğunu takip edin. Başka bir ölçerle karşılaştırarak kalibre edin. Kayıtlar ve yayınlar için gürlüğü EBU R 128 standardına göre ölçün. LUFS değerini, gürlük aralığını ve gerçek tepe değerini canlı olarak veya hazır bir ses ya da video dosyasında görün.
+
+ODANIN ÇINLAMA SÜRESİ (RT60)
+Telefonu bir yere bırakıp “Ölç”e dokunun. Telefon frekans taraması yapar ve sesin odada nasıl söndüğünü dinler. Odanın genel çınlama süresini ve her oktav bandındaki süreyi görürsünüz. Uygulama bu sonuçların konuşma ve müzik için ne anlama geldiğini sade bir dille açıklar. El çırparak veya balon patlatarak da ölçüm yapabilirsiniz. Odaları kaydedin, önceki ve sonraki ölçümleri karşılaştırın.
+
+AKORT
+Gitar, bas, ukulele, keman, viyola, çello, mandolin ve banjo için akort seçenekleri ve kromatik mod. Pes si notasına kadar ölçüm yapın. Göstergeler nota sehpasından okunacak kadar büyük. Bir telin sesini duymak için tele dokunun. Alternatif akort düzenlerini ve kapoyu kullanın, referans frekansını kendiniz belirleyin.
+
+TON ÜRETECİ
+20 Hz ile 20 kHz arasında temiz bir ton, frekans taraması, pembe ve beyaz gürültü. Siz spektruma bakarken üreteç çalmaya devam eder. Böylece hoparlörü yerinde test edebilirsiniz.
+
+İŞ BAŞINDA
+- Koyu ve açık temaların yanı sıra karanlık salonda yüzünüzü aydınlatmayan koyu kırmızı sahne teması
+- Telefonda dikey ve yatay kullanım, tabletlere özel yerleşim
+- 46 dil
+- İnternetsiz çalışır. Ses aygıtta analiz edilir, asla kaydedilmez veya başka bir yere gönderilmez
+- Ücretsiz, reklamsız ve hesap gerektirmez
+
+Telefon mikrofonu sertifikalı bir ölçüm cihazı değildir. Uygulama, bir değerin tahmini olduğunu ve daha kesin bir sonuç için ne yapabileceğinizi açıkça belirtir.
+
+Uygulama tıbbi bir cihaz değildir; hiçbir hastalığı teşhis etmez, tedavi etmez, iyileştirmez veya önlemez. İşitmenizle ilgili bir endişeniz varsa doktora danışın.
