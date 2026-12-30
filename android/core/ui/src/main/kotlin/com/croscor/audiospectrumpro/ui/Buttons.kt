@@ -8,6 +8,7 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.RowScope
 import androidx.compose.foundation.layout.defaultMinSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
@@ -80,10 +81,16 @@ fun QuietButton(
     AppIcon(icon, null, size = 22.dp, tint = color)
 }
 
+/** The key itself, for a content that is neither a word nor a symbol. [content] gets the colour to write with. */
 @Composable
-private fun QuietKey(
-    onClick: () -> Unit, modifier: Modifier, isOn: Boolean?, isMarked: Boolean, isEnabled: Boolean, padding: PaddingValues,
-    content: @Composable androidx.compose.foundation.layout.RowScope.(Color) -> Unit,
+fun QuietKey(
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+    isOn: Boolean? = null,
+    isMarked: Boolean = false,
+    isEnabled: Boolean = true,
+    padding: PaddingValues = PaddingValues(horizontal = 14.dp),
+    content: @Composable RowScope.(Color) -> Unit,
 ) {
     val palette = LocalPalette.current
     val isLit = isOn == true
