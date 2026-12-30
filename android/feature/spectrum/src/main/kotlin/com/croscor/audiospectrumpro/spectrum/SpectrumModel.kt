@@ -9,6 +9,7 @@ import androidx.compose.runtime.neverEqualPolicy
 import androidx.compose.runtime.setValue
 import com.croscor.audiospectrumpro.audio.AnalysisLoop
 import com.croscor.audiospectrumpro.audio.isPlaying
+import com.croscor.audiospectrumpro.data.choice
 import com.croscor.audiospectrumpro.dsp.LiveBox
 import com.croscor.audiospectrumpro.ui.AppEnvironment
 import kotlin.math.log10
@@ -52,14 +53,14 @@ internal class SpectrumModel(private val env: AppEnvironment) {
     private var stoppedAt = 0L
 
     /** A state that was asked for, for a picture, is not remembered. */
-    private var storedMode: SpectrumMode by
+    private val storedMode: MutableState<SpectrumMode> =
         SpectrumMode.entries.firstOrNull { it.name.equals(env.demoState, ignoreCase = true) }?.let { mutableStateOf(it) }
             ?: settings.spectrumMode.choice()
     var mode: SpectrumMode
-        get() = storedMode
+        get() = storedMode.value
         set(new) {
-            if (new == storedMode) return
-            storedMode = new
+            if (new == storedMode.value) return
+            storedMode.value = new
             env.analytics.event("spectrum_mode", mapOf("mode" to new.name.lowercase()))
         }
 
@@ -76,7 +77,7 @@ internal class SpectrumModel(private val env: AppEnvironment) {
     var holdsPeaks by Told(settings.spectrumHold)
     var isTilted by Told(settings.spectrumTilt)
     var gain by Told(settings.spectrumGain)
-    var range: SpectrumRange by settings.spectrumRange.choice()
+    var range: SpectrumRange by settings.spectrumRange.choice<SpectrumRange>()
     var scopeTime by Told(settings.scopeTime)
     var scopeHeight by settings.scopeHeight
 

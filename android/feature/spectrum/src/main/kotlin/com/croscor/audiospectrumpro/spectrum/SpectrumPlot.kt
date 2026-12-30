@@ -295,16 +295,21 @@ internal class SpectrumPainter(
         drawCircle(color, radius.px, point)
     }
 
+    /** The frequency of a peak over its note. */
+    private fun name(peak: SpectrumPeak): TextLayoutResult {
+        val text = buildAnnotatedString {
+            withStyle(SpanStyle(palette.ink)) { append(fmt.hz(peak.hz)) }
+            withStyle(SpanStyle(palette.secondary, Type.caption.fontSize, Type.caption.fontWeight)) {
+                append("\n" + Pitch.of(peak.hz, a4)?.label.orEmpty())
+            }
+        }
+        val style = Type.footnote.semibold().copy(lineHeight = Type.caption.lineHeight, fontFeatureSettings = "tnum")
+        return measurer.measure(text, style, density = density, layoutDirection = LayoutDirection.Ltr)
+    }
+
     /** Only on a picture that stands still, so this may take its time. */
     private fun DrawScope.drawLabels(frame: SpectrumFrame) {
-        val texts = look.labels.map { peak ->
-            measurer.measure(buildAnnotatedString {
-                withStyle(SpanStyle(palette.ink)) { append(fmt.hz(peak.hz)) }
-                withStyle(SpanStyle(palette.secondary, Type.caption.fontSize, Type.caption.fontWeight)) {
-                    append("\n" + Pitch.of(peak.hz, a4)?.label.orEmpty())
-                }
-            }, Type.footnote.semibold().copy(lineHeight = Type.caption.lineHeight, fontFeatureSettings = "tnum"), density = density, layoutDirection = LayoutDirection.Ltr)
-        }
+        val texts = look.labels.map(::name)
         val points = look.labels.map { point(it.hz, frame.line) }
         val unit = 1.dp.px
         val frames = LabelPlacer.place(
