@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # walk.sh <api> <device>: start an emulator, install the debug build, open every line of android/walk.txt and take a picture.
 # A line is: name|arguments of "am start"|seconds to wait. Pictures and the log go to walk/. Fails when the app crashes.
+# After that the tests of every feature with a folder src/androidTest run on the same emulator.
 set -euo pipefail
 cd "$(dirname "$0")/../.."
 api=$1 device=$2 out=$PWD/walk; mkdir -p "$out"
@@ -30,3 +31,15 @@ adb logcat -d > "$out/logcat.txt"
 if grep -E "Process: $app,|ANR in $app|>>> $app <<<" "$out/logcat.txt"; then
   grep -B 1 -A 25 "Process: $app," "$out/logcat.txt" | head -60; exit 1
 fi
+
+tests=()
+for folder in android/feature/*/src/androidTest; do
+  [ -d "$folder" ] && tests+=(":feature:$(basename "${folder%/src/androidTest}"):connectedDebugAndroidTest")
+done
+[ ${#tests[@]} -eq 0 ] && exit 0
+status=0
+(cd android && ./gradlew --continue --console=plain "${tests[@]}") || status=$?
+for results in android/feature/*/build/outputs/androidTest-results; do
+  [ -d "$results" ] && cp -r "$results" "$out/tests-$(basename "${results%/build/outputs/androidTest-results}")"
+done
+exit $status

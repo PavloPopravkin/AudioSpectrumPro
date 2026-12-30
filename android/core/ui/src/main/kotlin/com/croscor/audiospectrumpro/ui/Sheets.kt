@@ -26,6 +26,7 @@ import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -33,6 +34,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
+import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.FocusRequester
@@ -56,12 +58,14 @@ import kotlinx.coroutines.launch
 /**
  * Something that comes up from below over a screen: a title, a way to close it, and [content] in a scrolling column.
  * Show it while a state of yours is true and set that to false in [onClose]. [start] stands before the title, for a way back.
+ * With [canCancel] the way out says "Cancel": the content has a button of its own that keeps the work. It calls [LocalCloseSheet].
  */
 @Composable
 fun AppSheet(
     title: String,
     onClose: () -> Unit,
     isFullHeight: Boolean = false,
+    canCancel: Boolean = false,
     start: (@Composable () -> Unit)? = null,
     end: (@Composable () -> Unit)? = null,
     content: @Composable ColumnScope.() -> Unit,
@@ -74,14 +78,19 @@ fun AppSheet(
         onDismissRequest = onClose, sheetState = state, sheetMaxWidth = 640.dp, shape = Space.block,
         containerColor = LocalPalette.current.background, tonalElevation = 0.dp, dragHandle = null,
     ) {
-        TitleBar(start = start, end = { end?.invoke(); TextAction(textOf(R.string.app_done), onClick = close) }) { ScreenTitle(title) }
-        Column(
-            (if (isFullHeight) Modifier.weight(1f) else Modifier.weight(1f, fill = false)).fillMaxWidth()
-                .verticalScroll(rememberScrollState()).padding(horizontal = Space.edge).padding(top = Space.s, bottom = Space.xl),
-            Arrangement.spacedBy(Space.l), content = content,
-        )
+        TitleBar(start = start, end = { end?.invoke(); TextAction(textOf(if (canCancel) R.string.app_cancel else R.string.app_done), isMain = !canCancel, onClick = close) }) { ScreenTitle(title) }
+        CompositionLocalProvider(LocalCloseSheet provides close) {
+            Column(
+                (if (isFullHeight) Modifier.weight(1f) else Modifier.weight(1f, fill = false)).fillMaxWidth()
+                    .verticalScroll(rememberScrollState()).padding(horizontal = Space.edge).padding(top = Space.s, bottom = Space.xl),
+                Arrangement.spacedBy(Space.l), content = content,
+            )
+        }
     }
 }
+
+/** Closes the [AppSheet] around, the way its own button does. */
+val LocalCloseSheet = staticCompositionLocalOf<() -> Unit> { {} }
 
 /** A word that acts, without a ground: "Done", "Cancel". */
 @Composable

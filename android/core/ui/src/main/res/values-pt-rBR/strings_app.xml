@@ -17,7 +17,7 @@
     <string name="app_mic_ask_title">Veja o som ao seu redor</string>
     <string name="app_mic_ask_text">O app mede o som captado pelo microfone. O áudio é processado neste dispositivo e nunca é gravado nem enviado.</string>
     <string name="app_mic_denied_title">Microfone desativado</string>
-    <string name="app_mic_denied_text">Nos Ajustes do iPhone, permita que o Audio Spectrum Pro acesse o microfone. O gerador funciona sem ele.</string>
+    <string name="app_mic_denied_text">Nos Ajustes do celular, permita que o Audio Spectrum Pro acesse o microfone. O gerador funciona sem ele.</string>
     <string name="app_mic_failed_title">O microfone não capta som</string>
     <string name="app_mic_failed_text">Outro app pode estar usando o microfone. Encerre as ligações, feche os gravadores e tente de novo.</string>
     <string name="app_open_settings">Abrir Ajustes</string>
