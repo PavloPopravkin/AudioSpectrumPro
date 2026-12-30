@@ -1,6 +1,7 @@
 package com.croscor.audiospectrumpro.testing
 
 import android.content.Context
+import android.content.pm.ApplicationInfo
 import androidx.activity.ComponentActivity
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
@@ -67,6 +68,8 @@ abstract class PictureTest {
     /** Time stands still from here on, so that nothing waits for the end of an endless animation. [settle] moves it. */
     fun show(theme: Theme = Theme.DARK, content: @Composable () -> Unit) {
         compose.mainClock.autoAdvance = false
+        // As in the manifest of the app: without it the sheets of a module stay left to right in Arabic.
+        compose.activity.applicationInfo.flags = compose.activity.applicationInfo.flags or ApplicationInfo.FLAG_SUPPORTS_RTL
         compose.setContent {
             AppTheme(theme, reducedMotion = true) {
                 Box(Modifier.fillMaxSize().background(LocalPalette.current.background)) { content() }
