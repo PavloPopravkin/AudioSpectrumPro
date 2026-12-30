@@ -85,6 +85,7 @@ internal class CodecFile private constructor(private val extractor: MediaExtract
             var codec: MediaCodec? = null
             try {
                 extractor.setDataSource(context, uri, null)
+                if (extractor.trackCount == 0) throw IOException("Not a sound and not a film")
                 val track = (0 until extractor.trackCount).firstOrNull { extractor.getTrackFormat(it).mime.startsWith("audio/") }
                     ?: throw FileLoudnessException(FileProblem.NO_SOUND)
                 if (extractor.psshInfo != null) throw FileLoudnessException(FileProblem.PROTECTED)
