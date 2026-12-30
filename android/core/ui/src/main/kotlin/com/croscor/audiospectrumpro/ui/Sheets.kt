@@ -24,7 +24,8 @@ import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.ModalBottomSheet
-import androidx.compose.material3.rememberModalBottomSheetState
+import androidx.compose.material3.SheetValue
+import androidx.compose.material3.rememberBottomSheetState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -66,7 +67,9 @@ fun AppSheet(
     end: (@Composable () -> Unit)? = null,
     content: @Composable ColumnScope.() -> Unit,
 ) {
-    val state = rememberModalBottomSheetState(skipPartiallyExpanded = isFullHeight)
+    // The state with named stops: the older one drops the stop at half the height as soon as the content gets lower, and crashes
+    // when that happens while the sheet still moves there.
+    val state = rememberBottomSheetState(SheetValue.Hidden, if (isFullHeight) setOf(SheetValue.Hidden, SheetValue.Expanded) else SheetValue.entries.toSet())
     val scope = rememberCoroutineScope()
     // Slides down first, then the caller forgets it.
     val close: () -> Unit = { scope.launch { state.hide() }.invokeOnCompletion { onClose() } }
