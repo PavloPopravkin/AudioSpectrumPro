@@ -3,7 +3,6 @@ package com.croscor.audiospectrumpro.levels
 import android.content.Context
 import android.media.MediaCodec
 import android.media.MediaCodecInfo
-import android.media.MediaCodecList
 import android.media.MediaFormat
 import android.media.MediaMuxer
 import android.net.Uri
@@ -28,7 +27,7 @@ import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.runner.RunWith
 
-/** Files that the decoders of the phone read. They are written here by its encoders, so nothing has to be in the repository. */
+/** Files that the decoders of the phone read. They are written here, so nothing has to be in the repository. */
 @RunWith(AndroidJUnit4::class)
 class CodecFileTest {
     private val context: Context = InstrumentationRegistry.getInstrumentation().targetContext
@@ -39,13 +38,12 @@ class CodecFileTest {
 
     private class Packet(val bytes: ByteArray, val time: Long, val flags: Int)
 
-    /** Runs [sound] through an encoder of the phone. Gives back the format it settled on and what it wrote. */
-    private fun encode(sound: FloatArray, channels: Int, rate: Int, type: String): Pair<MediaFormat, List<Packet>> {
-        val format = MediaFormat.createAudioFormat(type, rate, channels)
+    /** Runs [sound] through the AAC encoder of the phone. Gives back the format it settled on and what it wrote. */
+    private fun encode(sound: FloatArray, channels: Int, rate: Int): Pair<MediaFormat, List<Packet>> {
+        val format = MediaFormat.createAudioFormat(MediaFormat.MIMETYPE_AUDIO_AAC, rate, channels)
         format.setInteger(MediaFormat.KEY_BIT_RATE, 128_000)
-        if (type == MediaFormat.MIMETYPE_AUDIO_AAC) format.setInteger(MediaFormat.KEY_AAC_PROFILE, MediaCodecInfo.CodecProfileLevel.AACObjectLC)
-        if (type == MediaFormat.MIMETYPE_AUDIO_FLAC) format.setInteger(MediaFormat.KEY_FLAC_COMPRESSION_LEVEL, 5)
-        val codec = MediaCodec.createEncoderByType(type)
+        format.setInteger(MediaFormat.KEY_AAC_PROFILE, MediaCodecInfo.CodecProfileLevel.AACObjectLC)
+        val codec = MediaCodec.createEncoderByType(MediaFormat.MIMETYPE_AUDIO_AAC)
         val packets = ArrayList<Packet>()
         val info = MediaCodec.BufferInfo()
         var position = 0
@@ -78,7 +76,7 @@ class CodecFileTest {
     }
 
     private fun m4a(sound: FloatArray, channels: Int = 1, rate: Int = 48_000): File {
-        val (format, packets) = encode(sound, channels, rate, MediaFormat.MIMETYPE_AUDIO_AAC)
+        val (format, packets) = encode(sound, channels, rate)
         return file(".m4a").also { file ->
             val muxer = MediaMuxer(file.path, MediaMuxer.OutputFormat.MUXER_OUTPUT_MPEG_4)
             val track = muxer.addTrack(format)
@@ -91,22 +89,39 @@ class CodecFileTest {
         }
     }
 
-    /** The encoder writes the head of the file as its first packet, but on Android 8 it leaves it out. */
+    /**
+     * A FLAC file with plain samples: 16 bits, mono, 48 kHz. It is written by hand, since the encoder of Android 8 leaves out
+     * the head of the file, and the last blocks were missing in what it wrote.
+     */
     private fun flac(sound: FloatArray): File {
+        val block = 4_000
+        require(sound.size % block == 0 && sound.size / block < 128)
         val out = ByteArrayOutputStream()
-        encode(sound, 1, 48_000, MediaFormat.MIMETYPE_AUDIO_FLAC).second.forEach { out.write(it.bytes) }
-        val bytes = out.toByteArray()
-        val hasHead = String(bytes, 0, 4, Charsets.ISO_8859_1) == "fLaC"
-        return file(".flac").apply { writeBytes(if (hasHead) bytes else flacHead(bytes[2].toInt() shr 4 and 15, sound.size) + bytes) }
+        // Android 8 knows a FLAC file only by a second part behind the first, here an empty one.
+        out.write(
+            ByteBuffer.allocate(46).put("fLaC".toByteArray()).putInt(34).putShort(block.toShort()).putShort(block.toShort())
+                .put(ByteArray(6)).putLong((48_000L shl 44) or (15L shl 36) or sound.size.toLong())
+                .put(ByteArray(16)).putInt(0x8100_0000.toInt()).array(),
+        )
+        for (number in 0 until sound.size / block) {
+            val frame = ByteBuffer.allocate(8 + 1 + 2 * block + 2)
+            frame.putInt(0xFFF8_7A08.toInt()).put(number.toByte()).putShort((block - 1).toShort())
+            frame.put(crc(frame, 8, 0x07).toByte()).put(2)
+            repeat(block) { frame.putShort((sound[number * block + it] * 32_767).roundToInt().toShort()) }
+            frame.putShort(crc(frame, 16, 0x8005).toShort())
+            out.write(frame.array())
+        }
+        return file(".flac").apply { writeBytes(out.toByteArray()) }
     }
 
-    /** For 16 bits, mono, 48 kHz. [code] is the length of a block as the head of the first block spells it. */
-    private fun flacHead(code: Int, frames: Int): ByteArray {
-        val block = if (code < 8) 576 shl (code - 2) else 256 shl (code - 8)
-        // Android 8 knows a FLAC file only by a second part behind the first, here an empty one.
-        return ByteBuffer.allocate(46).put("fLaC".toByteArray()).putInt(34).putShort(block.toShort()).putShort(block.toShort())
-            .put(ByteArray(6)).putLong((48_000L shl 44) or (15L shl 36) or frames.toLong())
-            .put(ByteArray(16)).putInt(0x8100_0000.toInt()).array()
+    /** The checksum of everything written to [buffer] so far. */
+    private fun crc(buffer: ByteBuffer, bits: Int, polynomial: Int): Int {
+        var sum = 0
+        for (index in 0 until buffer.position()) {
+            sum = sum xor (buffer[index].toInt() and 255 shl (bits - 8))
+            repeat(8) { sum = (sum shl 1) xor (if (sum shr (bits - 1) and 1 == 1) polynomial else 0) }
+        }
+        return sum and ((1 shl bits) - 1)
     }
 
     private fun measure(file: File, progress: (Double) -> Unit = {}) =
@@ -130,10 +145,6 @@ class CodecFileTest {
 
     /** Nothing is lost in this format, so the number has to be the one of the live meter. */
     @Test fun losslessFile() {
-        if (MediaCodecList(MediaCodecList.REGULAR_CODECS).findEncoderForFormat(MediaFormat.createAudioFormat(MediaFormat.MIMETYPE_AUDIO_FLAC, 48_000, 1)) == null) {
-            Log.w("levels", "This phone writes no FLAC")
-            return
-        }
         val sound = sine(-20.0, 6)
         val expected = LoudnessMeter(48_000.0).apply { process(sound); finish() }.reading
         val file = measure(flac(sound))
