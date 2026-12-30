@@ -387,6 +387,17 @@ final class SpectrumLabelTests: XCTestCase {
 
 /// The whole way from the ring to the words and the picture.
 final class SpectrumEngineTests: XCTestCase {
+    @MainActor func testNothingIsKeptForComparingBeforeTheFirstPicture() {
+        let model = SpectrumModel(hub: AudioHub())
+        model.toggleCompare()
+        XCTAssertNil(model.reference)
+        model.frame.update { $0.began = Date() }
+        model.toggleCompare()
+        XCTAssertNotNil(model.reference)
+        model.toggleCompare()
+        XCTAssertNil(model.reference)
+    }
+
     private func run(_ sound: [Float], each: (SpectrumSummary) -> Void) -> SpectrumFrame {
         let ring = SampleRing(capacity: 1 << 16), frame = LiveBox(SpectrumFrame())
         var latest = SpectrumSummary()

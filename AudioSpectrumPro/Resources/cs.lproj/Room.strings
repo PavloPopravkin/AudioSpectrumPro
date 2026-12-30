@@ -50,6 +50,7 @@
 "save" = "Uložit";
 "saveTitle" = "Pojmenujte místnost";
 "saveFailed" = "Místnost se nepodařilo uložit. Úložiště telefonu je možná plné. Uvolněte místo a zkuste to znovu.";
+"deleteFailed" = "Místnost se nepodařilo smazat. Úložiště telefonu je možná plné. Uvolněte místo a zkuste to znovu.";
 "roomName" = "Název místnosti";
 "suggestedName" = "Místnost %d";
 "savedRooms" = "Uložené místnosti";
@@ -83,7 +84,7 @@
 "helpHowTitle" = "Jak měření probíhá";
 "helpHow" = "Frekvence tónu stoupá ze 100 Hz na 16 kHz. Aplikace z nahrávky vypočítá impulzní odezvu místnosti, rozdělí ji do oktávových pásem a v každém změří pokles hladiny o 30 dB (T30) nebo 20 dB (T20). T10 slouží jen jako hrubý odhad.";
 "helpBandsTitle" = "Chybějící pásma";
-"helpBands" = "V daném pásmu musí být signál alespoň o 35 dB nad hlukem pozadí pro T20 a o 45 dB pro T30. Při menším odstupu by byl výsledek chybný, proto se nezobrazí. Reproduktor telefonu pod 250 Hz téměř nehraje.";
+"helpBands" = "V daném pásmu musí být signál alespoň o 45 dB nad hlukem pozadí pro T30, o 35 dB pro T20 a o 25 dB pro přibližné T10. Při menším odstupu by byl výsledek chybný, proto se nezobrazí. Reproduktor telefonu pod 250 Hz téměř nehraje.";
 "helpSentenceTitle" = "Z čeho vychází hodnocení";
 "helpSentence" = "Běžné orientační hodnoty: ve třídách do 0,6 s (ANSI S12.60), v sále o objemu 1000 m³ asi 1 s pro přednášky a 1,4 s pro hudbu (DIN 18041), ve velkých koncertních sálech kolem 2 s.";
 "helpLimitsTitle" = "Omezení";

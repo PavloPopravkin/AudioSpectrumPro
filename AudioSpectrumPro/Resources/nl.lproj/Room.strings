@@ -50,6 +50,7 @@
 "save" = "Bewaar";
 "saveTitle" = "Geef de ruimte een naam";
 "saveFailed" = "De ruimte is niet bewaard. Mogelijk is de opslagruimte op je telefoon vol. Maak ruimte vrij en probeer het opnieuw.";
+"deleteFailed" = "De ruimte is niet verwijderd. Mogelijk is de opslagruimte op je telefoon vol. Maak ruimte vrij en probeer het opnieuw.";
 "roomName" = "Naam van de ruimte";
 "suggestedName" = "Ruimte %d";
 "savedRooms" = "Bewaarde ruimtes";
@@ -83,7 +84,7 @@
 "helpHowTitle" = "Zo werkt de meting";
 "helpHow" = "De toon stijgt van 100 Hz naar 16 kHz. Uit de opname berekent de app de impulsrespons van de ruimte. De app splitst die op in octaafbanden en meet per band hoe snel het niveau 30 dB (T30) of 20 dB (T20) daalt. T10 is alleen een ruwe schatting.";
 "helpBandsTitle" = "Ontbrekende banden";
-"helpBands" = "Per band moet het signaal minstens 35 dB boven het achtergrondgeluid uitkomen voor T20 en 45 dB voor T30. Bij een kleiner verschil laat de app de waarde weg omdat die onbetrouwbaar zou zijn. De luidspreker van een telefoon geeft tonen onder 250 Hz nauwelijks weer.";
+"helpBands" = "Per band moet het signaal minstens 45 dB boven het achtergrondgeluid uitkomen voor T30, 35 dB voor T20 en 25 dB voor een globale T10. Bij een kleiner verschil laat de app de waarde weg omdat die onbetrouwbaar zou zijn. De luidspreker van een telefoon geeft tonen onder 250 Hz nauwelijks weer.";
 "helpSentenceTitle" = "Waarop is het oordeel gebaseerd?";
 "helpSentence" = "Gangbare richtwaarden zijn maximaal 0,6 s voor klaslokalen (ANSI S12.60) en ongeveer 2 s voor grote concertzalen. Voor een zaal van 1000 m³ geldt ongeveer 1 s voor lezingen en 1,4 s voor muziek (DIN 18041).";
 "helpLimitsTitle" = "Beperkingen";

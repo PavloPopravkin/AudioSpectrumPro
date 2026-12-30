@@ -50,6 +50,7 @@
 "save" = "Shrani";
 "saveTitle" = "Poimenujte prostor";
 "saveFailed" = "Prostor ni bil shranjen. Pomnilnik telefona je morda poln. Sprostite nekaj prostora in poskusite znova.";
+"deleteFailed" = "Prostor ni bil izbrisan. Pomnilnik telefona je morda poln. Sprostite nekaj prostora in poskusite znova.";
 "roomName" = "Ime prostora";
 "suggestedName" = "Prostor %d";
 "savedRooms" = "Shranjeni prostori";
@@ -83,7 +84,7 @@
 "helpHowTitle" = "Kako poteka meritev";
 "helpHow" = "Frekvenca tona narašča od 100 Hz do 16 kHz. Aplikacija iz posnetka izračuna impulzni odziv prostora, ga razdeli na oktavne pasove in izmeri upad ravni za 30 dB (T30) ali 20 dB (T20). T10 je prikazan le kot groba ocena.";
 "helpBandsTitle" = "Pasovi brez rezultata";
-"helpBands" = "V vsakem pasu mora raven zvoka presegati raven hrupa za 35 dB pri T20 in za 45 dB pri T30. Če je razlika manjša, se rezultat ne prikaže, ker bi bil napačen. Zvočnik telefona težko predvaja tone pod 250 Hz.";
+"helpBands" = "V vsakem pasu mora raven zvoka presegati raven hrupa za 45 dB pri T30, za 35 dB pri T20 in za 25 dB pri približnem T10. Če je razlika manjša, se rezultat ne prikaže, ker bi bil napačen. Zvočnik telefona težko predvaja tone pod 250 Hz.";
 "helpSentenceTitle" = "Na čem temelji ocena prostora";
 "helpSentence" = "Običajne referenčne vrednosti so do 0,6 s za učilnice (ANSI S12.60), v dvorani s prostornino 1000 m³ okoli 1 s za govor in 1,4 s za glasbo (DIN 18041), v velikih koncertnih dvoranah pa okoli 2 s.";
 "helpLimitsTitle" = "Omejitve";

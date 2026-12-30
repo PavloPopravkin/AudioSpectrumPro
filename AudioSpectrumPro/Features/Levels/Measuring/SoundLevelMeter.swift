@@ -32,6 +32,15 @@ struct LevelReading {
         var history: [Slot?]
 
         func trace(_ speed: TimeWeighting) -> Trace { speed == .fast ? fast : slow }
+
+        /// The average of the last five seconds, for a comparison with another meter. Sound from before a pause does not
+        /// count: the other meter shows what sounds now.
+        var recentAverage: Double {
+            let start = history.lastIndex { $0 == nil }.map { $0 + 1 } ?? 0
+            let recent = history[start...].suffix(10).compactMap { $0?.average }
+            guard !recent.isEmpty else { return slow.now }
+            return 10 * log10(recent.reduce(0) { $0 + pow(10, $1 / 10) } / Double(recent.count))
+        }
     }
 
     /// Empty during the first half second.

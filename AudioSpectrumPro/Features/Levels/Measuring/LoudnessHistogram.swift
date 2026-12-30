@@ -67,25 +67,27 @@ struct LoudnessHistogram {
 struct LoudnessTimeline {
     private static let capacity = 600
 
-    /// LUFS; nil where nothing could be measured.
-    private(set) var points: [Double?] = []
+    /// LUFS; nil where nothing could be measured. The last point may still be growing: a loud moment at the very end counts.
+    var points: [Double?] { pendingCount > 0 ? whole + [pending] : whole }
+
+    private var whole: [Double?] = []
     private var stride = 1
     private var pending: Double?
     private var pendingCount = 0
 
     init() {}
 
-    init(points: [Double?]) { self.points = points }
+    init(points: [Double?]) { whole = points }
 
     mutating func append(_ loudness: Double?) {
         pending = Self.louder(pending, loudness)
         pendingCount += 1
         guard pendingCount == stride else { return }
-        points.append(pending)
+        whole.append(pending)
         pending = nil
         pendingCount = 0
-        if points.count == Self.capacity {
-            points = Swift.stride(from: 0, to: points.count, by: 2).map { Self.louder(points[$0], points[$0 + 1]) }
+        if whole.count == Self.capacity {
+            whole = Swift.stride(from: 0, to: whole.count, by: 2).map { Self.louder(whole[$0], whole[$0 + 1]) }
             stride *= 2
         }
     }

@@ -43,7 +43,7 @@ struct RoomStrings {
     var stepFade: String { table["stepFade"] }
     /// Working out the result
     var stepComputing: String { table["stepComputing"] }
-    /// Two or three metres from the phone is best. A loud noise that you switch off works too.
+    /// Two or three meters from the phone is best. A loud noise that you switch off works too.
     var armedNote: String { table["armedNote"] }
     /// Loud enough
     var loudEnough: String { table["loudEnough"] }
@@ -107,6 +107,8 @@ struct RoomStrings {
     var saveTitle: String { table["saveTitle"] }
     /// The room was not saved. The phone may be full: free some space and try again.
     var saveFailed: String { table["saveFailed"] }
+    /// The room was not deleted. The phone may be full: free some space and try again.
+    var deleteFailed: String { table["deleteFailed"] }
     /// Room name
     var roomName: String { table["roomName"] }
     /// Room %d
@@ -173,7 +175,7 @@ struct RoomStrings {
     var helpHow: String { table["helpHow"] }
     /// Missing bands
     var helpBandsTitle: String { table["helpBandsTitle"] }
-    /// A band needs 35 dB between sound and noise for T20 and 45 dB for T30. With less there is no number instead of a wrong one. The speaker of a phone hardly reaches below 250 Hz.
+    /// A band needs 45 dB between sound and noise for T30, 35 dB for T20 and 25 dB for a rough T10. With less there is no number instead of a wrong one. The speaker of a phone hardly reaches below 250 Hz.
     var helpBands: String { table["helpBands"] }
     /// What the sentence is based on
     var helpSentenceTitle: String { table["helpSentenceTitle"] }

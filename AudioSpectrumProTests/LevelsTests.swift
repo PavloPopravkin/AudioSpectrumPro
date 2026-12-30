@@ -114,6 +114,17 @@ final class LevelsSoundLevelTests: XCTestCase {
         XCTAssertEqual(last.fast.upperBound, -43.01, accuracy: 0.05, "the loud end is not in the next half second")
     }
 
+    func testRecentAverageBeginsAfterThePause() throws {
+        let meter = SoundLevelMeter(sampleRate: rate)
+        meter.hear(sine(1_000, peak: -10, seconds: 6))
+        XCTAssertEqual(try XCTUnwrap(meter.reading.channels[.z]).recentAverage, -13.01, accuracy: 0.05)
+        meter.interrupt()
+        meter.hear(sine(1_000, peak: -40, seconds: 0.7))
+        XCTAssertEqual(try XCTUnwrap(meter.reading.channels[.z]).recentAverage, -43.01, accuracy: 0.05, "no whole half second yet")
+        meter.hear(sine(1_000, peak: -40, seconds: 2))
+        XCTAssertEqual(try XCTUnwrap(meter.reading.channels[.z]).recentAverage, -43.01, accuracy: 0.05)
+    }
+
     func testClippingIsReportedAndForgotten() {
         let meter = SoundLevelMeter(sampleRate: rate)
         meter.hear(sine(1_000, peak: -0.5, seconds: 1))
@@ -247,6 +258,24 @@ final class LevelsLoudnessTests: XCTestCase {
         }
     }
 
+    /// A shout right before the tap on "Start over" is not in the new measurement, even when no beat has read it yet.
+    @MainActor func testStartOverLeavesOutWhatWasHeardBefore() async throws {
+        let hub = AudioHub()
+        var reading = LoudnessReading()
+        let feed = MeterFeed<LoudnessMeter>("test", hub: hub) { reading = $0 }
+        defer { feed.stop() }
+        feed.start()
+        let shout = sine(1_000, peak: -6, seconds: 0.04), nothing = [Float](repeating: 0, count: 24_000)
+        for _ in 0..<5 {
+            try await Task.sleep(nanoseconds: 230_000_000)
+            hub.ring.write(shout, count: shout.count)
+            feed.reset()
+            hub.ring.write(nothing, count: nothing.count)
+            try await Task.sleep(nanoseconds: 400_000_000)
+            XCTAssertNil(reading.truePeak)
+        }
+    }
+
     func testSilenceHasNoLoudness() {
         let meter = LoudnessMeter(sampleRate: 48_000)
         meter.hear([Float](repeating: 0, count: 200_000))
@@ -274,6 +303,18 @@ final class LevelsLoudnessTests: XCTestCase {
         XCTAssertLessThan(timeline.points.count, 600)
         XCTAssertGreaterThanOrEqual(timeline.points.count, 300)
         XCTAssertEqual(timeline.points.compactMap { $0 }.max(), -5)
+    }
+
+    func testTimelineShowsAnUnfinishedEnd() {
+        var timeline = LoudnessTimeline()
+        for _ in 0..<600 { timeline.append(-20) }
+        XCTAssertEqual(timeline.points.count, 300, "from here on a point stands for two values")
+        timeline.append(-5)
+        XCTAssertEqual(timeline.points.count, 301)
+        XCTAssertEqual(timeline.points.last, -5)
+        timeline.append(-20)
+        XCTAssertEqual(timeline.points.count, 301)
+        XCTAssertEqual(timeline.points.last, -5)
     }
 }
 
@@ -344,6 +385,14 @@ final class LevelsFileTests: XCTestCase {
         try Data("words".utf8).write(to: text)
         let damaged = await error(text)
         XCTAssertEqual(damaged, .unreadable)
+    }
+
+    @MainActor func testAFileThatDidNotArriveIsReported() {
+        let session = FileSession()
+        session.receive(.failure(CocoaError(.userCancelled)))
+        guard case .empty = session.state else { return XCTFail("closing the browser is not an error") }
+        session.receive(.failure(CocoaError(.ubiquitousFileUnavailable)))
+        guard case .failed(.unreadable) = session.state else { return XCTFail("nothing is said") }
     }
 
     func testCancelling() async throws {
@@ -425,6 +474,26 @@ final class LevelsMeaningTests: XCTestCase {
         restarted.remove()
         XCTAssertNil(restarted.current)
         XCTAssertNil(CalibrationStore(defaults: defaults, model: "iPhone2,2").current)
+    }
+
+    @MainActor func testCalibrationSurvivesTheUpdateButNotAnotherPhoneOfTheSameModel() throws {
+        let name = "levels-test-\(UUID().uuidString)"
+        let defaults = try XCTUnwrap(UserDefaults(suiteName: name))
+        defer { defaults.removePersistentDomain(forName: name) }
+        // As version 2.0 wrote it: without a phone.
+        let old = try JSONEncoder().encode([Calibration(offset: 98.5, date: Date(), model: "iPhone1,1", input: "built-in")])
+        XCTAssertFalse(String(decoding: old, as: UTF8.self).contains("device"))
+        defaults.set(old, forKey: "levels_calibrations")
+
+        XCTAssertEqual(CalibrationStore(defaults: defaults, model: "iPhone1,1", device: nil).offset, 98.5, "a silent keychain loses nothing")
+        XCTAssertEqual(CalibrationStore(defaults: defaults, model: "iPhone1,1", device: "A").offset, 98.5)
+        XCTAssertEqual(CalibrationStore(defaults: defaults, model: "iPhone1,1", device: "A").offset, 98.5, "after a restart")
+        XCTAssertNil(CalibrationStore(defaults: defaults, model: "iPhone1,1", device: "B").current)
+
+        let other = CalibrationStore(defaults: defaults, model: "iPhone1,1", device: "B")
+        other.save(offset: 110)
+        XCTAssertEqual(CalibrationStore(defaults: defaults, model: "iPhone1,1", device: "B").offset, 110)
+        XCTAssertEqual(CalibrationStore(defaults: defaults, model: "iPhone1,1", device: "A").offset, 98.5)
     }
 
     func testMicrophonesOfOneNameAreToldApart() {

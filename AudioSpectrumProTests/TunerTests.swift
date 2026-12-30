@@ -260,6 +260,22 @@ final class TunerInstrumentTests: XCTestCase {
         XCTAssertEqual(NoteName.label(39), Pitch(frequency: Pitch.frequency(midi: 39))?.label)
     }
 
+    func testTheLastNoteGoesAwayWhileThePhonePlays() {
+        let ring = SampleRing(capacity: 1 << 16)
+        let tone = (0..<48_000).map { Float(0.1 * sin(2 * .pi * 110 * Double($0) / 48_000)) }
+        ring.write(tone, count: tone.count)
+        let analyzer = TunerAnalyzer(ring: ring)
+        let heard = expectation(description: "a note"), gone = expectation(description: "no note")
+        heard.assertForOverFulfill = false
+        gone.assertForOverFulfill = false
+        analyzer.onFrame = { frame, _ in (frame == nil ? gone : heard).fulfill() }
+        defer { analyzer.stop() }
+        analyzer.start(sampleRate: 48_000)
+        wait(for: [heard], timeout: 5)
+        analyzer.isDeaf = true
+        wait(for: [gone], timeout: 5)
+    }
+
     @MainActor func testCapoRaisesTheStringsOnlyWhereThereIsOne() throws {
         let defaults = try XCTUnwrap(UserDefaults(suiteName: "TunerTests"))
         defaults.removePersistentDomain(forName: "TunerTests")

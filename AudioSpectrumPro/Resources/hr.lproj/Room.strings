@@ -50,6 +50,7 @@
 "save" = "Spremi";
 "saveTitle" = "Dodijelite naziv prostoru";
 "saveFailed" = "Prostor nije spremljen. Memorija telefona možda je puna. Oslobodite malo prostora i pokušajte ponovno.";
+"deleteFailed" = "Prostor nije izbrisan. Memorija telefona možda je puna. Oslobodite malo prostora i pokušajte ponovno.";
 "roomName" = "Naziv prostora";
 "suggestedName" = "Prostor %d";
 "savedRooms" = "Spremljeni prostori";
@@ -83,7 +84,7 @@
 "helpHowTitle" = "Kako se mjeri vrijeme odjeka";
 "helpHow" = "Frekvencija tona raste od 100 Hz do 16 kHz. Aplikacija iz snimke izračuna impulsni odziv prostora, podijeli ga na oktavne pojaseve i mjeri pad razine od 30 dB (T30) ili 20 dB (T20). T10 se prikazuje samo kao gruba procjena.";
 "helpBandsTitle" = "Pojasevi bez rezultata";
-"helpBands" = "U svakom pojasu razlika između razine zvuka i razine buke mora biti najmanje 35 dB za T20, odnosno 45 dB za T30. Ako je razlika manja, rezultat se ne prikazuje jer bi bio pogrešan. Zvučnik telefona teško reproducira tonove ispod 250 Hz.";
+"helpBands" = "U svakom pojasu razlika između razine zvuka i razine buke mora biti najmanje 45 dB za T30, 35 dB za T20, odnosno 25 dB za približni T10. Ako je razlika manja, rezultat se ne prikazuje jer bi bio pogrešan. Zvučnik telefona teško reproducira tonove ispod 250 Hz.";
 "helpSentenceTitle" = "Na čemu se temelji ocjena prostora";
 "helpSentence" = "Uobičajene referentne vrijednosti za učionice iznose do 0,6 s (ANSI S12.60), za dvoranu obujma 1000 m³ oko 1 s za govor i 1,4 s za glazbu (DIN 18041), a za velike koncertne dvorane oko 2 s.";
 "helpLimitsTitle" = "Ograničenja";
