@@ -22,6 +22,9 @@ fun TestOptions.forPictures(project: Project) {
             it.maxHeapSize = "3g"
             it.systemProperty("robolectric.graphicsMode", "NATIVE")
             it.systemProperty("robolectric.pixelCopyRenderMode", "hardware")
+            // The system images, for the same reason as in settings.gradle.kts.
+            it.systemProperty("robolectric.dependency.repo.id", "MavenCentralCopy")
+            it.systemProperty("robolectric.dependency.repo.url", "https://maven-central.storage-download.googleapis.com/maven2")
             it.systemProperty("roborazzi.test.record", "true")
             it.systemProperty("shots.dir", shots.asFile.path)
             it.outputs.dir(shots)

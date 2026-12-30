@@ -3,7 +3,16 @@ pluginManagement {
 }
 dependencyResolutionManagement {
     repositoriesMode = RepositoriesMode.FAIL_ON_PROJECT_REPOS
-    repositories { google(); mavenCentral() }
+    repositories {
+        // Robolectric brings files of 150 to 200 MB, and Maven Central refuses them to busy build machines (429).
+        // This is the copy of Maven Central that Google keeps.
+        exclusiveContent {
+            forRepository { maven("https://maven-central.storage-download.googleapis.com/maven2/") { name = "MavenCentralCopy" } }
+            filter { includeGroup("org.robolectric") }
+        }
+        google()
+        mavenCentral()
+    }
 }
 rootProject.name = "AudioSpectrumPro"
 include(":app")

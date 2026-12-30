@@ -37,8 +37,9 @@ import kotlin.math.sin
 fun WelcomeScreen(onContinue: () -> Unit) {
     val palette = LocalPalette.current
     BoxWithConstraints(Modifier.fillMaxSize()) {
-        Column(Modifier.verticalScroll(rememberScrollState()).fillMaxWidth().heightIn(min = maxHeight), horizontalAlignment = Alignment.CenterHorizontally) {
-            SoundHills(Modifier.fillMaxWidth().height(maxOf(180.dp, maxHeight * 0.42f)))
+        val height = maxHeight
+        Column(Modifier.verticalScroll(rememberScrollState()).fillMaxWidth().heightIn(min = height), horizontalAlignment = Alignment.CenterHorizontally) {
+            SoundHills(Modifier.fillMaxWidth().height(maxOf(180.dp, height * 0.42f)))
             Column(Modifier.widthIn(max = 420.dp).padding(Space.xl), Arrangement.spacedBy(Space.m)) {
                 AppText(textOf(R.string.app_mic_ask_title), Modifier.fillMaxWidth().semantics { heading() }, Type.largeTitle, align = TextAlign.Center)
                 AppText(textOf(R.string.app_mic_ask_text), Modifier.fillMaxWidth(), color = palette.secondary, align = TextAlign.Center)
