@@ -33,8 +33,8 @@ internal class Microphone(
     interface Events {
         /** Before the first sample goes into the ring, on the thread of the microphone. */
         fun willDeliver(sampleRate: Double, channels: Int)
-        /** The first sample is there. */
-        fun opened(isUnprocessed: Boolean)
+        /** The first sample is there. [device] is what it came from: the system may refuse the wished one. */
+        fun opened(isUnprocessed: Boolean, device: AudioDeviceInfo?)
         /** Another app took the sound, or gave it back. */
         fun silenced(isSilent: Boolean)
         /** It worked and stopped working. */
@@ -147,7 +147,8 @@ internal class Microphone(
                 ring.write(first, frames, second)
                 if (!hasStarted) {
                     hasStarted = true
-                    tell { opened(source == MediaRecorder.AudioSource.UNPROCESSED) }
+                    val routed = record.routedDevice
+                    tell { opened(source == MediaRecorder.AudioSource.UNPROCESSED, routed) }
                 }
             }
             return End.CLOSED

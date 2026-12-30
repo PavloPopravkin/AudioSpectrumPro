@@ -18,6 +18,7 @@ import com.croscor.audiospectrumpro.audio.AudioHub.Phase
 import com.croscor.audiospectrumpro.audio.DemoAudioHub
 import com.croscor.audiospectrumpro.audio.Player
 import com.croscor.audiospectrumpro.dsp.TestTone
+import com.croscor.audiospectrumpro.testing.HALF_A_SCREEN
 import com.croscor.audiospectrumpro.testing.PHONE
 import com.croscor.audiospectrumpro.testing.PHONE_ON_ITS_SIDE
 import com.croscor.audiospectrumpro.testing.shootScreen
@@ -86,6 +87,18 @@ class ShellTest {
         shootScreen("tab-tuner-side")
     }
 
+    @Test @Config(qualifiers = HALF_A_SCREEN) fun halfOfASplitScreenKeepsTheTabs() {
+        picture("tab-spectrum-split", "section" to "spectrum")
+        compose.onNodeWithText("Levels").assertIsDisplayed()
+    }
+
+    @Test @Config(qualifiers = "fa-$PHONE") fun anUnknownLanguageFromRightToLeftIsPlainEnglish() {
+        open("demo" to "music", "section" to "generator")
+        val first = compose.onNodeWithText("Spectrum").fetchSemanticsNode().positionInRoot.x
+        val last = compose.onNodeWithText("Tuner").fetchSemanticsNode().positionInRoot.x
+        assertTrue("$first $last", first < last)
+    }
+
     @Test fun settings() {
         picture("settings", "demo_state" to "settings")
         compose.onNodeWithText("Language").performClick()
@@ -111,6 +124,17 @@ class ShellTest {
         }
         settle()
         assertTrue(env.hub.phase.name, env.hub.phase == Phase.STARTING || env.hub.phase == Phase.LISTENING)
+    }
+
+    @Test fun aTurnOfThePhoneDoesNotAskTwice() {
+        open("demo_state" to "welcome")
+        compose.onNodeWithText("Continue").performScrollTo().performClick()
+        settle()
+        scenario.onActivity { assertNotNull(shadowOf(it).lastRequestedPermission) }
+        scenario.recreate()
+        settle()
+        scenario.onActivity { assertNull(shadowOf(it).lastRequestedPermission) }
+        assertEquals(Phase.IDLE, env.hub.phase)
     }
 
     @Test fun deniedAndFailed() {

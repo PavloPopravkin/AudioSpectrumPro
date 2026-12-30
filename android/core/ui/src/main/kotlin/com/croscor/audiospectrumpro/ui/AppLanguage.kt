@@ -1,6 +1,7 @@
 package com.croscor.audiospectrumpro.ui
 
 import android.content.Context
+import android.content.res.Resources
 import android.os.Build
 import androidx.appcompat.app.AppCompatDelegate
 import androidx.core.os.LocaleListCompat
@@ -12,9 +13,9 @@ import org.xmlpull.v1.XmlPullParser
 /** The language of the app, which may be another one than that of the phone. */
 object AppLanguage {
     /** Languages the app ships with, "en", "pt-BR", "zh-Hans": English first, then by their own names. */
-    fun available(context: Context): List<String> {
+    fun available(resources: Resources): List<String> {
         val codes = ArrayList<String>()
-        context.resources.getXml(R.xml.locales_config).use { xml ->
+        resources.getXml(R.xml.locales_config).use { xml ->
             while (xml.next() != XmlPullParser.END_DOCUMENT) {
                 if (xml.eventType == XmlPullParser.START_TAG && xml.name == "locale") codes += xml.getAttributeValue(ANDROID, "name")
             }
@@ -34,17 +35,21 @@ object AppLanguage {
     }
 
     /**
-     * Call when the app starts. Since Android 13 the phone keeps the choice and has a page for it in its own settings;
+     * Call when a screen starts. Since Android 13 the phone keeps the choice and has a page for it in its own settings;
      * older versions leave that to the app.
      */
     fun restore(context: Context, settings: Settings) {
         if (Build.VERSION.SDK_INT >= 33) {
             val chosen = context.getSystemService(android.app.LocaleManager::class.java).applicationLocales
-            settings.language.value = if (chosen.isEmpty) "" else match(available(context), chosen[0])
+            settings.language.value = if (chosen.isEmpty) "" else match(available(context.resources), chosen[0])
         } else if (settings.language.value.isNotEmpty()) {
             AppCompatDelegate.setApplicationLocales(LocaleListCompat.forLanguageTags(settings.language.value))
         }
     }
+
+    /** The locale of the texts in sight. In a language the app does not have they are English, and so are numbers and direction. */
+    internal fun locale(resources: Resources): Locale =
+        resources.configuration.locales[0].takeIf { match(available(resources), it).isNotEmpty() } ?: Locale.ENGLISH
 
     /** The phone may write "pt-BR" as "pt-Latn-BR". */
     internal fun match(codes: List<String>, chosen: Locale): String {

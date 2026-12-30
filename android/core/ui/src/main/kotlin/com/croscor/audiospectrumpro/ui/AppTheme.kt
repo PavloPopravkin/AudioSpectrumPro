@@ -25,8 +25,10 @@ import androidx.compose.ui.graphics.drawscope.ContentDrawScope
 import androidx.compose.ui.node.DelegatableNode
 import androidx.compose.ui.node.DrawModifierNode
 import androidx.compose.ui.platform.LocalConfiguration
-import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalLayoutDirection
+import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.platform.LocalView
+import androidx.compose.ui.unit.LayoutDirection
 import kotlinx.coroutines.launch
 
 /** True = the person asked the phone for less motion: nothing grows, glides or breathes; measured values still move. */
@@ -37,8 +39,8 @@ val LocalReducedMotion = staticCompositionLocalOf { false }
 fun AppTheme(theme: Theme = Theme.SYSTEM, haptics: Haptics? = null, reducedMotion: Boolean = false, content: @Composable () -> Unit) {
     val palette = Palette.of(theme, isSystemInDarkTheme())
     val configuration = LocalConfiguration.current
-    val context = LocalContext.current
-    val fmt = remember(configuration.locales) { Fmt(context.resources) }
+    val resources = LocalResources.current
+    val fmt = remember(configuration.locales) { Fmt(resources) }
     val answers = haptics ?: remember { Haptics() }
     val view = LocalView.current
     DisposableEffect(answers, view) {
@@ -59,6 +61,7 @@ fun AppTheme(theme: Theme = Theme.SYSTEM, haptics: Haptics? = null, reducedMotio
         CompositionLocalProvider(
             LocalPalette provides palette,
             LocalFmt provides fmt,
+            LocalLayoutDirection provides if (fmt.locale.isRightToLeft) LayoutDirection.Rtl else LayoutDirection.Ltr,
             LocalHaptics provides answers,
             LocalReducedMotion provides reducedMotion,
             LocalIndication provides PressIndication(palette),

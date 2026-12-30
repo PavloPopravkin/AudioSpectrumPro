@@ -17,7 +17,7 @@ import kotlin.math.pow
  * Digits are always 0-9: a measuring instrument is read together with mixers and documents that use them.
  */
 class Fmt(val locale: Locale, private val hz: String, private val kiloHz: String, private val decibel: String, private val second: String) {
-    constructor(resources: Resources) : this(resources.configuration.locales[0], resources.getString(R.string.app_unit_hz),
+    constructor(resources: Resources) : this(AppLanguage.locale(resources), resources.getString(R.string.app_unit_hz),
         resources.getString(R.string.app_unit_k_hz), resources.getString(R.string.app_unit_d_b), resources.getString(R.string.app_unit_seconds))
 
     private val latin = Locale.Builder().setLocale(locale.stripExtensions()).setUnicodeLocaleKeyword("nu", "latn").build()
