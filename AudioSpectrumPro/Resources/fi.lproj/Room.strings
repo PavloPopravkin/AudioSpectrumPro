@@ -50,6 +50,7 @@
 "save" = "Tallenna";
 "saveTitle" = "Nimeä huone";
 "saveFailed" = "Huonetta ei voitu tallentaa. Puhelimen tallennustila saattaa olla täynnä. Vapauta tilaa ja yritä uudelleen.";
+"deleteFailed" = "Huonetta ei voitu poistaa. Puhelimen tallennustila saattaa olla täynnä. Vapauta tilaa ja yritä uudelleen.";
 "roomName" = "Huoneen nimi";
 "suggestedName" = "Huone %d";
 "savedRooms" = "Tallennetut huoneet";
@@ -83,7 +84,7 @@
 "helpHowTitle" = "Näin mittaus toimii";
 "helpHow" = "Äänen taajuus nousee 100 Hz:stä 16 kHz:iin. Sovellus laskee tallenteesta huoneen impulssivasteen eli sen, miten huoneessa kuuluisi lyhyt napsahdus. Se jakaa vasteen oktaavikaistoihin ja mittaa vaimenemista 30 dB:n (T30) tai 20 dB:n (T20) alueella. T10 on vain karkea arvio.";
 "helpBandsTitle" = "Puuttuvat kaistat";
-"helpBands" = "Äänen ja taustamelun tasoeron on oltava kullakin kaistalla vähintään 35 dB (T20) tai 45 dB (T30). Jos ero jää pienemmäksi, lukema jätetään pois virheiden välttämiseksi. Puhelimen kaiutin toistaa heikosti alle 250 Hz:n taajuuksia.";
+"helpBands" = "Äänen ja taustamelun tasoeron on oltava kullakin kaistalla vähintään 45 dB (T30), 35 dB (T20) tai 25 dB (suuntaa antava T10). Jos ero jää pienemmäksi, lukema jätetään pois virheiden välttämiseksi. Puhelimen kaiutin toistaa heikosti alle 250 Hz:n taajuuksia.";
 "helpSentenceTitle" = "Mihin arvio perustuu?";
 "helpSentence" = "Tyypillisiä viitearvoja ovat enintään 0,6 s luokkahuoneessa (ANSI S12.60) ja noin 2 s suuressa konserttisalissa. Tilavuudeltaan 1000 m³:n salissa suositus on noin 1 s puheelle ja 1,4 s musiikille (DIN 18041).";
 "helpLimitsTitle" = "Rajoitukset";

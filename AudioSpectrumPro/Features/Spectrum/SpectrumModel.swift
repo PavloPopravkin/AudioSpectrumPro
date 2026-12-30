@@ -125,6 +125,8 @@ final class SpectrumModel: ObservableObject {
     func toggleCompare() {
         guard reference == nil else { reference = nil; return }
         let frame = frame.value
+        // Before the first picture there is only silence to keep.
+        guard frame.began != nil else { return }
         reference = SpectrumReference(line: isFrozen ? frame.line : frame.average, bands: isFrozen ? frame.bands : frame.bandAverage)
         Analytics.shared.event("spectrum_compare")
     }

@@ -54,8 +54,10 @@ final class GeneratorSourceTests: XCTestCase {
         for frequency in [20.0, 82.4, 440, 1_000, 9_999, 20_000] {
             for shape in [WaveShape.sine, .square] {
                 let sound = play(SignalSource(core: ToneCore(shape: shape), settings: .init(frequency: frequency)), seconds: 20).left
-                let rising = zip(sound.indices, zip(sound, sound.dropFirst())).filter { $0.1.0 < 0 && $0.1.1 >= 0 }.map { index, pair in
-                    Double(index) + Double(-pair.0 / (pair.1 - pair.0))
+                var rising: [Double] = []
+                for (index, (before, after)) in zip(sound.indices, zip(sound, sound.dropFirst())) where before < 0 && after >= 0 {
+                    let fraction = Double(-before / (after - before))
+                    rising.append(Double(index) + fraction)
                 }
                 let measured = Double(rising.count - 1) * rate / ((rising.last ?? 1) - (rising.first ?? 0))
                 XCTAssertEqual(measured / frequency, 1, accuracy: 1e-5, "\(shape) \(frequency)")
@@ -277,11 +279,20 @@ final class GeneratorModelTests: XCTestCase {
         XCTAssertEqual(GeneratorModel.parse("440"), 440)
         XCTAssertEqual(GeneratorModel.parse(" 82,4 "), 82.4)
         XCTAssertEqual(GeneratorModel.parse("1.5k"), 1_500)
+        XCTAssertEqual(GeneratorModel.parse("٨٢٫٤"), 82.4)
+        XCTAssertEqual(GeneratorModel.parse("۴۴۰"), 440)
+        XCTAssertEqual(GeneratorModel.parse("४४०"), 440)
         XCTAssertNil(GeneratorModel.parse("abc"))
         XCTAssertNil(GeneratorModel.parse(""))
         XCTAssertNil(GeneratorModel.parse("-5"))
         XCTAssertEqual(GeneratorModel.rounded(5), 20)
         XCTAssertEqual(GeneratorModel.rounded(99_999), 20_000)
+    }
+
+    func testTheSpokenNoteFollowsTheConcertPitch() {
+        let l10n = L10n(code: "en")
+        XCTAssertTrue(FrequencyText.spoken(415, l10n, a4: 415).hasSuffix("A4"))
+        XCTAssertFalse(FrequencyText.spoken(415, l10n, a4: 440).hasSuffix("A4"))
     }
 
     /// Another tab takes the speaker: the generator must not claim that it still plays.

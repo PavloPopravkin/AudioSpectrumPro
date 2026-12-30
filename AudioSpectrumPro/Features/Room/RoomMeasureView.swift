@@ -52,7 +52,7 @@ struct RoomMeasureView: View {
     }
 
     private var strip: some View {
-        LevelStrip(trace: model.trace, method: isMeasuring ? method : .sweep, isRunning: isMeasuring)
+        LevelStrip(trace: model.trace, method: isMeasuring ? method : .sweep, sweep: model.sweep, isRunning: isMeasuring)
     }
 
     // MARK: - Texts

@@ -50,6 +50,7 @@
 "save" = "Sichern";
 "saveTitle" = "Raum benennen";
 "saveFailed" = "Der Raum konnte nicht gesichert werden. Der Speicher deines Telefons ist möglicherweise voll. Gib etwas Speicherplatz frei und versuche es erneut.";
+"deleteFailed" = "Der Raum konnte nicht gelöscht werden. Der Speicher deines Telefons ist möglicherweise voll. Gib etwas Speicherplatz frei und versuche es erneut.";
 "roomName" = "Raumname";
 "suggestedName" = "Raum %d";
 "savedRooms" = "Gesicherte Räume";
@@ -83,7 +84,7 @@
 "helpHowTitle" = "So funktioniert die Messung";
 "helpHow" = "Die Tonfrequenz steigt von 100 Hz auf 16 kHz. Aus der Aufnahme berechnet die App die Impulsantwort des Raums und zerlegt sie in Oktavbänder. Für jedes Band wertet sie einen Pegelabfall von 30 dB (T30) oder 20 dB (T20) aus. T10 ist nur ein Näherungswert.";
 "helpBandsTitle" = "Fehlende Oktavbänder";
-"helpBands" = "In jedem Band muss der Signalpegel für T20 mindestens 35 dB und für T30 mindestens 45 dB über dem Störpegel liegen. Sonst wäre der Wert unzuverlässig und wird weggelassen. Der Lautsprecher eines Smartphones gibt Frequenzen unter 250 Hz kaum wieder.";
+"helpBands" = "In jedem Band muss der Signalpegel für T30 mindestens 45 dB, für T20 mindestens 35 dB und für einen Näherungswert (T10) mindestens 25 dB über dem Störpegel liegen. Sonst wäre der Wert unzuverlässig und wird weggelassen. Der Lautsprecher eines Smartphones gibt Frequenzen unter 250 Hz kaum wieder.";
 "helpSentenceTitle" = "Worauf beruht die Einschätzung?";
 "helpSentence" = "Übliche Richtwerte sind bis zu 0,6 s für Klassenräume (ANSI S12.60) und rund 2 s für große Konzertsäle. Für einen Saal mit 1000 m³ gelten etwa 1 s für Vorträge und 1,4 s für Musik (DIN 18041).";
 "helpLimitsTitle" = "Grenzen";

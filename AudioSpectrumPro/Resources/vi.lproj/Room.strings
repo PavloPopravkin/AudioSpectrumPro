@@ -50,6 +50,7 @@
 "save" = "Lưu";
 "saveTitle" = "Đặt tên cho phòng này";
 "saveFailed" = "Không thể lưu phòng. Bộ nhớ điện thoại có thể đã đầy. Hãy giải phóng dung lượng rồi thử lại.";
+"deleteFailed" = "Không thể xóa phòng. Bộ nhớ điện thoại có thể đã đầy. Hãy giải phóng dung lượng rồi thử lại.";
 "roomName" = "Tên phòng";
 "suggestedName" = "Phòng %d";
 "savedRooms" = "Phòng đã lưu";
@@ -83,7 +84,7 @@
 "helpHowTitle" = "Cách đo thời gian vang";
 "helpHow" = "Điện thoại phát một âm có tần số tăng từ 100 Hz đến 16 kHz. Từ bản thu, ứng dụng tính đáp ứng xung của phòng, chia thành các dải quãng tám rồi đo thời gian mức âm giảm 30 dB (T30) hoặc 20 dB (T20). T10 chỉ là giá trị ước tính sơ bộ.";
 "helpBandsTitle" = "Dải tần không có kết quả";
-"helpBands" = "Ở mỗi dải tần, mức âm phải cao hơn mức ồn nền ít nhất 35 dB để đo T20 và 45 dB để đo T30. Nếu chênh lệch nhỏ hơn, ứng dụng sẽ bỏ trống để tránh đưa ra kết quả sai. Loa điện thoại hầu như không phát được âm dưới 250 Hz.";
+"helpBands" = "Ở mỗi dải tần, mức âm phải cao hơn mức ồn nền ít nhất 45 dB để đo T30, 35 dB để đo T20 và 25 dB để ước lượng T10. Nếu chênh lệch nhỏ hơn, ứng dụng sẽ bỏ trống để tránh đưa ra kết quả sai. Loa điện thoại hầu như không phát được âm dưới 250 Hz.";
 "helpSentenceTitle" = "Cơ sở của nhận xét";
 "helpSentence" = "Các mốc tham khảo phổ biến là tối đa 0,6 s cho phòng học (ANSI S12.60), khoảng 1 s cho thuyết trình và 1,4 s cho âm nhạc trong hội trường 1000 m³ (DIN 18041) và khoảng 2 s trong phòng hòa nhạc lớn.";
 "helpLimitsTitle" = "Giới hạn";

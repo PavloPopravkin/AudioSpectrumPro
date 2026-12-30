@@ -16,16 +16,37 @@ struct SavedRoom: Codable, Hashable, Identifiable {
 final class RoomStore: ObservableObject {
     @Published private(set) var rooms: [SavedRoom] = []
     private let file: URL
+    /// False while the file holds something that could be neither read nor put aside: saving would destroy it.
+    private var canWrite = true
 
     init(file: URL = URL.applicationSupportDirectory.appending(path: "rooms.json")) {
         self.file = file
-        guard let data = try? Data(contentsOf: file) else { return }
+        guard FileManager.default.fileExists(atPath: file.path) else { return }
+        guard let data = try? Data(contentsOf: file) else { canWrite = false; return }
         do {
             rooms = try JSONDecoder().decode([SavedRoom].self, from: data)
         } catch {
             // Keep what cannot be read instead of writing over it.
-            try? FileManager.default.moveItem(at: file, to: file.appendingPathExtension("unreadable"))
+            do { try FileManager.default.moveItem(at: file, to: placeAside) } catch { canWrite = false }
         }
+    }
+
+    /// The first free name: an older file that was put aside stays too.
+    private var placeAside: URL {
+        var place = file.appendingPathExtension("unreadable"), number = 1
+        while FileManager.default.fileExists(atPath: place.path) {
+            number += 1
+            place = file.appendingPathExtension("unreadable\(number)")
+        }
+        return place
+    }
+
+    /// The first numbered name that no room has. After a deletion the count alone would repeat one.
+    func freeName(_ name: (Int) -> String) -> String {
+        let taken = Set(rooms.map(\.name))
+        var number = rooms.count + 1
+        while taken.contains(name(number)) { number += 1 }
+        return name(number)
     }
 
     @discardableResult
@@ -36,6 +57,7 @@ final class RoomStore: ObservableObject {
 
     /// The list shows only what is really on the disk. False when the phone is full.
     private func keep(_ new: [SavedRoom]) -> Bool {
+        guard canWrite else { return false }
         do {
             try FileManager.default.createDirectory(at: file.deletingLastPathComponent(), withIntermediateDirectories: true)
             try JSONEncoder().encode(new).write(to: file, options: .atomic)

@@ -55,12 +55,7 @@ final class LevelSession: ObservableObject {
     }
 
     /// A-weighted level averaged over the last five seconds, dBFS: what another meter is compared with.
-    var recentAverage: Double? {
-        guard let channel = reading.channels[.a] else { return nil }
-        let recent = channel.history.suffix(10).compactMap { $0?.average }
-        guard !recent.isEmpty else { return channel.slow.now }
-        return 10 * log10(recent.reduce(0) { $0 + pow(10, $1 / 10) } / Double(recent.count))
-    }
+    var recentAverage: Double? { reading.channels[.a]?.recentAverage }
 
     private func show(_ new: LevelReading) {
         reading = new
@@ -121,6 +116,18 @@ final class FileSession: ObservableObject {
         #if DEBUG
         if DemoSignal.state == "file" { state = .done(.example) }
         #endif
+    }
+
+    /// The answer of the file browser. A file can fail before it is here, for example when it is still in the cloud.
+    func receive(_ choice: Result<URL, Error>) {
+        switch choice {
+        case .success(let url):
+            open(url)
+        case .failure(let error):
+            guard (error as? CocoaError)?.code != .userCancelled else { return }
+            work?.cancel()
+            state = .failed(.unreadable)
+        }
     }
 
     func open(_ url: URL) {

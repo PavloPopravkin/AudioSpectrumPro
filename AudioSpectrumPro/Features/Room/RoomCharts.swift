@@ -10,6 +10,8 @@ struct BandBars: View {
     @Environment(\.dynamicTypeSize) private var typeSize
     let measurement: RoomMeasurement
     var other: RoomMeasurement?
+    /// For VoiceOver, which cannot tell the rooms apart by colour.
+    var names: (own: String, other: String)?
 
     private struct Row: Identifiable {
         let hz: Double
@@ -36,7 +38,12 @@ struct BandBars: View {
         .instrument()
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(l10n.room.perBand)
-        .accessibilityValue(spoken(measurement))
+        .accessibilityValue(spokenRooms)
+    }
+
+    private var spokenRooms: String {
+        guard let other, let names else { return spoken(measurement) }
+        return "\(names.own): \(spoken(measurement)). \(names.other): \(spoken(other))"
     }
 
     private func spoken(_ measurement: RoomMeasurement) -> String {
