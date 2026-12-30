@@ -63,7 +63,13 @@ internal class Loudspeaker(private val slot: OutputSlot, private val main: Handl
             val isSounding = slot.render(left, right, BLOCK, rate) || slot.isActive
             silence = if (isSounding) track.bufferSizeInFrames else silence - BLOCK
             for (i in 0 until BLOCK) { mixed[2 * i] = left[i]; mixed[2 * i + 1] = right[i] }
-            if (track.write(mixed, 0, mixed.size, AudioTrack.WRITE_BLOCKING) < 0) return false
+            // A track that is going away may take only a part.
+            var written = 0
+            while (written < mixed.size) {
+                val count = track.write(mixed, written, mixed.size - written, AudioTrack.WRITE_BLOCKING)
+                if (count <= 0) return false
+                written += count
+            }
         }
         track.stop()
         return true

@@ -143,6 +143,15 @@ class WavFileTest {
         assertEquals(FileProblem.UNREADABLE, problem(File(context.cacheDir, "gone.wav")))
     }
 
+    /** 32767 channels in the header would ask for half a gigabyte. */
+    @Test fun aDamagedHeaderTakesNoMemory() {
+        val bytes = wav(sine(1_000.0, -20.0, 1.0), tag = 1, bytes = 2).readBytes()
+        val format = String(bytes, 0, 100, Charsets.ISO_8859_1).indexOf("fmt ") + 8
+        ByteBuffer.wrap(bytes).order(ByteOrder.LITTLE_ENDIAN).putShort(format + 2, 0x7FFF).putShort(format + 12, 0xFFFE.toShort())
+        val file = file().apply { writeBytes(bytes) }
+        assertEquals(null, WavFile.open(context, Uri.fromFile(file)))
+    }
+
     /** A recorder that lost its power has not written the length. */
     @Test fun aFileThatWasCutOffIsMeasuredToItsEnd() {
         val whole = wav(sine(1_000.0, -20.0, 4.0)).readBytes()

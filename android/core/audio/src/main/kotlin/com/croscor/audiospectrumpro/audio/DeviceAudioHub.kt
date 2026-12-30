@@ -183,6 +183,8 @@ class DeviceAudioHub(private val context: Context) : AudioHub, Microphone.Events
             } else if (phase == AudioHub.Phase.INTERRUPTED && !isSilenced) {
                 rebuild()
             }
+            // Nor about the sound moving between two outputs that are both connected.
+            readRoute()
             if (wantsMicrophone || playing != null) main.postDelayed(this, 500)
         }
     }

@@ -93,7 +93,7 @@ internal class WavFile private constructor(private val input: InputStream, priva
                 mask = part.getInt(20) shl 2
                 tag = part.getShort(24).toInt() and 0xFFFF
             }
-            if (channels == 0 || sampleRate <= 0) return null
+            if (channels !in 1..MAX_CHANNELS || frameBytes % channels != 0 || sampleRate <= 0) return null
             val format = when (tag to frameBytes / channels) {
                 1 to 1 -> SampleFormat.UNSIGNED_8
                 1 to 2 -> SampleFormat.INT_16
@@ -131,5 +131,7 @@ internal class WavFile private constructor(private val input: InputStream, priva
 
         private const val UNKNOWN = 0xFFFF_FFFFL
         private const val EXTENSIBLE = 0xFFFE
+        /** More is a damaged header, and memory is taken for each. */
+        private const val MAX_CHANNELS = 64
     }
 }
