@@ -14,6 +14,9 @@ from l10n import RES, ROOT, SPEC, TABLES, load, specs
 OUT = ROOT / "android/core/ui/src/main/res"
 FOLDERS = {"en": "values", "es-419": "values-b+es+419", "pt-BR": "values-pt-rBR", "pt-PT": "values-pt-rPT",
            "zh-Hans": "values-b+zh+Hans", "zh-Hant": "values-b+zh+Hant", "he": "values-iw", "id": "values-in"}
+# Where a translation names the iPhone, Android says "phone". The longer spelling first: Greek changes the word with its article.
+PHONE = {"de": [("iPhone", "Smartphone")], "el": [("του iPhone", "του τηλεφώνου"), ("iPhone", "τηλέφωνο")],
+         "pt-BR": [("iPhone", "celular")], "pt-PT": [("iPhone", "telemóvel")]}
 HEAD = '<?xml version="1.0" encoding="utf-8"?>\n<!-- Made by tools/strings2android.py from {}. Do not edit. -->\n'
 
 
@@ -39,6 +42,12 @@ def text(source):
     return "\\" + out if out[0] in "@?" else out
 
 
+def on_android(language, source):
+    for apple, word in PHONE.get(language, []):
+        source = source.replace(apple, word)
+    return source
+
+
 def tables(language):
     """(prefix, file, key as Android sees it) of every table; the microphone text comes last and joins the App table."""
     for table in TABLES:
@@ -55,7 +64,7 @@ def build():
         for prefix, source, renamed in tables(language):
             english, notes = load(RES / "en.lproj" / source)
             path = RES / f"{language}.lproj" / source
-            texts = load(path)[0] if path.exists() else {}
+            texts = {key: on_android(language, value) for key, value in load(path)[0].items()} if path.exists() else {}
             lines = rows.setdefault(prefix, [])
             for key in english:
                 if not texts.get(key, "").strip():
@@ -63,6 +72,9 @@ def build():
                     continue
                 if specs(texts[key]) != specs(english[key]):
                     problems.append(f"{language}: other placeholders in {key} of {source}")
+                    continue
+                if re.search("iPhone|iPad", texts[key]):
+                    problems.append(f"{language}: {key} of {source} names an Apple device; add a word to PHONE")
                     continue
                 if language == "en" and notes[key]:
                     lines.append("    <!-- " + re.sub(r"--+", "-", notes[key]) + " -->")

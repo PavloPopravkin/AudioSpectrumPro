@@ -32,13 +32,13 @@
     <string name="levels_now">Jetzt</string>
     <string name="levels_level_chart">Schallpegel im Zeitverlauf</string>
     <string name="levels_calibrate_title">Kalibrieren</string>
-    <string name="levels_calibrate_step_place">Halte das iPhone neben ein Schallpegelmessgerät. Die Mikrofone sollten dicht beieinander sein.</string>
+    <string name="levels_calibrate_step_place">Halte das Smartphone neben ein Schallpegelmessgerät. Die Mikrofone sollten dicht beieinander sein.</string>
     <string name="levels_calibrate_step_noise">Spiele ein gleichmäßiges Rauschen mit 70 bis 80 dB ab, zum Beispiel rosa Rauschen über einen Lautsprecher.</string>
     <string name="levels_calibrate_step_settings">Stelle das Messgerät auf A und Slow und gib den angezeigten Wert ein.</string>
     <string name="levels_meter_shows">Messgerät</string>
-    <string name="levels_phone_shows">iPhone</string>
+    <string name="levels_phone_shows">Smartphone</string>
     <string name="levels_calibrate_too_far">Die Messwerte weichen zu stark voneinander ab. Prüfe, ob beide Mikrofone denselben Schall aufnehmen und das Messgerät auf A eingestellt ist.</string>
-    <string name="levels_calibrate_note">Die Kalibrierung wird für dieses iPhone und das verwendete Mikrofon gespeichert. Das iPhone ist damit kein zertifiziertes Messgerät.</string>
+    <string name="levels_calibrate_note">Die Kalibrierung wird für dieses Smartphone und das verwendete Mikrofon gespeichert. Das Smartphone ist damit kein zertifiziertes Messgerät.</string>
     <string name="levels_save">Sichern</string>
     <string name="levels_remove_calibration">Kalibrierung entfernen</string>
     <string name="levels_unit_l_u_f_s">LUFS</string>
@@ -67,7 +67,7 @@
     <string name="levels_start">Start</string>
     <string name="levels_loudness_chart">Lautheit im Zeitverlauf</string>
     <string name="levels_file_title">Wie laut ist deine Datei?</string>
-    <string name="levels_file_text">Wähle eine Audio- oder Videodatei. Dein iPhone misst die Lautheit und vergleicht sie mit den Zielwerten für Streaming, Podcasts und Rundfunk. Es wird nichts hochgeladen.</string>
+    <string name="levels_file_text">Wähle eine Audio- oder Videodatei. Dein Smartphone misst die Lautheit und vergleicht sie mit den Zielwerten für Streaming, Podcasts und Rundfunk. Es wird nichts hochgeladen.</string>
     <string name="levels_choose_file">Datei auswählen</string>
     <string name="levels_choose_another">Andere Datei auswählen</string>
     <string name="levels_measuring_file">Messung läuft</string>
@@ -90,7 +90,7 @@
     <string name="levels_help_speed_title">Fast und Slow</string>
     <string name="levels_help_speed_text">Fast reagiert mit einer Zeitkonstante von 0,125 s auf einzelne Schläge und Wörter. Slow zeigt mit 1 s einen ruhigeren Verlauf. Der Mittelwert ist der Leq, also der konstante Pegel mit derselben Schallenergie.</string>
     <string name="levels_help_accuracy_title">Wie genau ist die Messung?</string>
-    <string name="levels_help_accuracy_text">Ohne Kalibrierung kann die Anzeige um 10 dB abweichen. Nach einmaligem Abgleich mit einem Schallpegelmessgerät liegt die Abweichung meist bei höchstens 2 dB. Das iPhone ist trotzdem kein zertifiziertes Messgerät.</string>
+    <string name="levels_help_accuracy_text">Ohne Kalibrierung kann die Anzeige um 10 dB abweichen. Nach einmaligem Abgleich mit einem Schallpegelmessgerät liegt die Abweichung meist bei höchstens 2 dB. Das Smartphone ist trotzdem kein zertifiziertes Messgerät.</string>
     <string name="levels_help_safe_title">Sichere Dauer</string>
     <string name="levels_help_safe_text">Bei 85 dBA gelten 8 Stunden pro Tag als unbedenklich. Mit jeder Erhöhung um 3 dB halbiert sich diese Zeit. Das empfiehlt das NIOSH für den Arbeitsplatz.</string>
     <string name="levels_help_loudness_title">Lautheit in LUFS</string>

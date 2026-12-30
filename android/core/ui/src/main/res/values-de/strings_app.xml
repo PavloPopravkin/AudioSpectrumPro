@@ -15,7 +15,7 @@
     <string name="app_try_again">Erneut versuchen</string>
     <string name="app_continue_button">Weiter</string>
     <string name="app_mic_ask_title">Sieh, was du hörst</string>
-    <string name="app_mic_ask_text">Die App misst den Schall über das Mikrofon. Der Ton bleibt auf deinem iPhone. Er wird weder aufgezeichnet noch übertragen.</string>
+    <string name="app_mic_ask_text">Die App misst den Schall über das Mikrofon. Der Ton bleibt auf deinem Smartphone. Er wird weder aufgezeichnet noch übertragen.</string>
     <string name="app_mic_denied_title">Mikrofon ist aus</string>
     <string name="app_mic_denied_text">Erlaube Audio Spectrum Pro in den Einstellungen den Zugriff auf das Mikrofon. Der Generator funktioniert auch ohne Mikrofon.</string>
     <string name="app_mic_failed_title">Kein Mikrofonsignal</string>

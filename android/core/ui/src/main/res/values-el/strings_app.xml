@@ -17,7 +17,7 @@
     <string name="app_mic_ask_title">Δείτε τον ήχο γύρω σας</string>
     <string name="app_mic_ask_text">Η εφαρμογή μετρά τον ήχο που λαμβάνει το μικρόφωνο. Ο ήχος παραμένει στο τηλέφωνό σας. Δεν ηχογραφείται ούτε αποστέλλεται πουθενά.</string>
     <string name="app_mic_denied_title">Το μικρόφωνο είναι απενεργοποιημένο</string>
-    <string name="app_mic_denied_text">Στις Ρυθμίσεις του iPhone, επιτρέψτε στο Audio Spectrum Pro να χρησιμοποιεί το μικρόφωνο. Η γεννήτρια λειτουργεί και χωρίς μικρόφωνο.</string>
+    <string name="app_mic_denied_text">Στις Ρυθμίσεις του τηλεφώνου, επιτρέψτε στο Audio Spectrum Pro να χρησιμοποιεί το μικρόφωνο. Η γεννήτρια λειτουργεί και χωρίς μικρόφωνο.</string>
     <string name="app_mic_failed_title">Το μικρόφωνο δεν λαμβάνει ήχο</string>
     <string name="app_mic_failed_text">Ίσως το χρησιμοποιεί άλλη εφαρμογή. Τερματίστε τυχόν κλήσεις, κλείστε τις εφαρμογές ηχογράφησης και δοκιμάστε ξανά.</string>
     <string name="app_open_settings">Άνοιγμα Ρυθμίσεων</string>
@@ -26,9 +26,9 @@
     <string name="app_unit_d_b">dB</string>
     <string name="app_unit_seconds">s</string>
     <string name="app_language">Γλώσσα</string>
-    <string name="app_language_system">Όπως στο iPhone</string>
+    <string name="app_language_system">Όπως στο τηλέφωνο</string>
     <string name="app_theme">Θέμα</string>
-    <string name="app_theme_system">Όπως στο iPhone</string>
+    <string name="app_theme_system">Όπως στο τηλέφωνο</string>
     <string name="app_theme_light">Φωτεινό</string>
     <string name="app_theme_dark">Σκούρο</string>
     <string name="app_theme_stage">Σκηνή</string>
