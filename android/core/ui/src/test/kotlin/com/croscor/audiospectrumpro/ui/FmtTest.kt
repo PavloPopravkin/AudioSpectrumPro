@@ -40,7 +40,7 @@ class FmtTest {
     }
 
     @Test fun noLanguageBringsOtherDigits() {
-        for (code in AppLanguage.available(context)) {
+        for (code in AppLanguage.available(context.resources)) {
             val fmt = fmt(code)
             for (text in listOf(fmt.number(1_234.5, 1), fmt.percent(0.45), fmt.date(Date(0)), fmt.db(-12.3))) {
                 assertTrue("$code: $text", text.none { it.isDigit() && it !in '0'..'9' })
@@ -67,7 +67,7 @@ class FmtTest {
 
     /** `strings2android.py --check` compares the files; this one makes sure that Android finds every language. */
     @Test fun everyLanguageIsInTheApp() {
-        val codes = AppLanguage.available(context)
+        val codes = AppLanguage.available(context.resources)
         assertEquals(46, codes.size)
         assertEquals("en", codes.first())
         val english = inLanguage("en").getString(R.string.app_mic_ask_text)
@@ -84,7 +84,7 @@ class FmtTest {
     }
 
     @Test fun theLanguageOfThePhoneSettingsIsRecognised() {
-        val codes = AppLanguage.available(context)
+        val codes = AppLanguage.available(context.resources)
         for (code in codes) assertEquals(code, AppLanguage.match(codes, Locale.forLanguageTag(code)))
         assertEquals("pt-BR", AppLanguage.match(codes, Locale.forLanguageTag("pt-Latn-BR")))
         assertEquals("de", AppLanguage.match(codes, Locale.forLanguageTag("de-AT")))
@@ -122,5 +122,12 @@ class FmtTest {
         assertEquals(Intent.ACTION_SEND_MULTIPLE, two.action)
         assertEquals(2, two.clipData!!.itemCount)
         assertTrue(two.flags and Intent.FLAG_GRANT_READ_URI_PERMISSION != 0)
+    }
+
+    @Test fun aLanguageTheAppDoesNotHaveIsEnglishThroughout() {
+        assertEquals(Locale.ENGLISH, fmt("fa").locale)
+        assertEquals("1.25", fmt("fa").number(1.25, 2))
+        assertEquals("ar", fmt("ar").locale.language)
+        assertEquals("de-AT", fmt("de-AT").locale.toLanguageTag())
     }
 }

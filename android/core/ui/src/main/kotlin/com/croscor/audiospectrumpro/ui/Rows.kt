@@ -10,6 +10,7 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.defaultMinSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -39,8 +40,8 @@ fun RowButton(text: String, onClick: () -> Unit, modifier: Modifier = Modifier, 
             .defaultMinSize(minHeight = 52.dp).padding(horizontal = 16.dp, vertical = Space.s),
         Arrangement.spacedBy(Space.m), Alignment.CenterVertically,
     ) {
-        AppText(text, Modifier.weight(1f, fill = value == null))
-        if (value != null) AppText(value, Modifier.weight(1f), color = palette.secondary, align = TextAlign.End)
+        AppText(text, Modifier.weight(1f))
+        if (value != null) AppText(value, Modifier.widthIn(max = 180.dp), color = palette.secondary, align = TextAlign.End)
         if (isChosen == true) AppIcon(R.drawable.ic_check, null, size = 20.dp)
         if (icon != null) AppIcon(icon, null, size = 18.dp, tint = palette.tertiary)
     }

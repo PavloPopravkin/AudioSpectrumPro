@@ -9,14 +9,16 @@ import kotlin.enums.enumEntries
  *
  *     var isSlow by env.settings.spectrumSlow
  *
- * Reading costs nothing: the file is read once, when the app starts.
+ * Reading costs nothing: the file is read once, when the app starts. A number outside of its range becomes the nearest
+ * one inside.
  */
-class Setting<T> internal constructor(stored: T, private val save: (T) -> Unit) : MutableState<T> {
+class Setting<T> internal constructor(stored: T, private val fitted: (T) -> T = { it }, private val save: (T) -> Unit) : MutableState<T> {
     private val state = mutableStateOf(stored)
 
     override var value: T
         get() = state.value
-        set(new) {
+        set(wanted) {
+            val new = fitted(wanted)
             if (new == state.value) return
             state.value = new
             save(new)

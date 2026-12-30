@@ -22,10 +22,10 @@ class Settings(context: Context) {
 
     /** Concert pitch in Hz, shared by the tuner, the note names on the spectrum and the generator. */
     val a4 = number("tuner_reference_a4", 440.0, 400.0..480.0)
-    val tunerInstrument = text("tuner_instrument", "guitar")
+    val tunerInstrument = text("tuner_instrument", "chromatic")
     val tunerTuning = whole("tuner_tuning_index", 0)
-    val tunerCapo = whole("tuner_capo", 0)
-    val tunerNoiseGate = number("tuner_noise_gate", -60.0)
+    val tunerCapo = whole("tuner_capo", 0, 0..9)
+    val tunerNoiseGate = number("tuner_noise_gate", -60.0, -70.0..-20.0)
 
     val spectrumMode = text("spectrum_mode", "spectrum")
     val spectrumSlow = flag("spectrum_slow", false)
@@ -34,8 +34,10 @@ class Settings(context: Context) {
     val spectrumGain = number("spectrum_gain", 0.0)
     val spectrumRange = text("spectrum_range", "automatic")
 
-    /** Milliseconds per screen and full height. 0 = automatic. */
+    /** Seconds per screen. 0 = automatic. */
     val scopeTime = number("spectrum_scope_time", 0.0)
+
+    /** Enlargement of the wave. 0 = automatic. */
     val scopeHeight = number("spectrum_scope_height", 0.0)
 
     /** level, loudness or file. The shell reads it too: a file needs no microphone. */
@@ -75,12 +77,12 @@ class Settings(context: Context) {
     private fun flag(key: String, default: Boolean, file: SharedPreferences = store) =
         Setting(file.getBoolean(key, default)) { new -> file.edit { putBoolean(key, new) } }
 
-    private fun whole(key: String, default: Int) =
-        Setting(store.getInt(key, default)) { new -> store.edit { putInt(key, new) } }
+    private fun whole(key: String, default: Int, range: IntRange = Int.MIN_VALUE..Int.MAX_VALUE) =
+        Setting(store.getInt(key, default).coerceIn(range), { it.coerceIn(range) }) { new -> store.edit { putInt(key, new) } }
 
     /** Preferences have no Double: the text keeps every digit. */
-    private fun number(key: String, default: Double, range: ClosedRange<Double>? = null): Setting<Double> {
+    private fun number(key: String, default: Double, range: ClosedRange<Double> = -Double.MAX_VALUE..Double.MAX_VALUE): Setting<Double> {
         val stored = store.getString(key, null)?.toDoubleOrNull()?.takeIf { it.isFinite() } ?: default
-        return Setting(if (range == null) stored else stored.coerceIn(range)) { new -> store.edit { putString(key, new.toString()) } }
+        return Setting(stored.coerceIn(range), { it.coerceIn(range) }) { new -> store.edit { putString(key, new.toString()) } }
     }
 }

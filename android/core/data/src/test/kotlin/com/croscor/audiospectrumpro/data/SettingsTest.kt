@@ -66,4 +66,13 @@ class SettingsTest {
         assertEquals("room", payload.getJSONObject("data").getString("screen"))
         assertEquals("uk", payload.getString("language"))
     }
+
+    @Test fun aNumberStaysInsideItsRange() {
+        val settings = Settings(context)
+        settings.a4.value = 481.0
+        settings.tunerCapo.value = -1
+        assertEquals(480.0, settings.a4.value, 0.0)
+        assertEquals(0, settings.tunerCapo.value)
+        assertEquals(480.0, Settings(context).a4.value, 0.0)
+    }
 }
