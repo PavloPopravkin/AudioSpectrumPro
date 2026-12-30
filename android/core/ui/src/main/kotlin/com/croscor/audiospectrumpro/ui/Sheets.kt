@@ -1,0 +1,219 @@
+@file:OptIn(ExperimentalMaterial3Api::class)
+
+package com.croscor.audiospectrumpro.ui
+
+import androidx.annotation.DrawableRes
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ColumnScope
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.defaultMinSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.text.BasicTextField
+import androidx.compose.foundation.text.KeyboardActions
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.DropdownMenu
+import androidx.compose.material3.DropdownMenuItem
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.ModalBottomSheet
+import androidx.compose.material3.rememberModalBottomSheetState
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.focus.FocusRequester
+import androidx.compose.ui.focus.focusRequester
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.heading
+import androidx.compose.ui.semantics.selected
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.text.TextRange
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.input.ImeAction
+import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.text.input.TextFieldValue
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.window.Dialog
+import kotlinx.coroutines.launch
+
+/**
+ * Something that comes up from below over a screen: a title, a way to close it, and [content] in a scrolling column.
+ * Show it while a state of yours is true and set that to false in [onClose]. [start] stands before the title, for a way back.
+ */
+@Composable
+fun AppSheet(
+    title: String,
+    onClose: () -> Unit,
+    isFullHeight: Boolean = false,
+    start: (@Composable () -> Unit)? = null,
+    end: (@Composable () -> Unit)? = null,
+    content: @Composable ColumnScope.() -> Unit,
+) {
+    val state = rememberModalBottomSheetState(skipPartiallyExpanded = isFullHeight)
+    val scope = rememberCoroutineScope()
+    // Slides down first, then the caller forgets it.
+    val close: () -> Unit = { scope.launch { state.hide() }.invokeOnCompletion { onClose() } }
+    ModalBottomSheet(
+        onDismissRequest = onClose, sheetState = state, sheetMaxWidth = 640.dp, shape = Space.block,
+        containerColor = LocalPalette.current.background, tonalElevation = 0.dp, dragHandle = null,
+    ) {
+        TitleBar(start = start, end = { end?.invoke(); TextAction(textOf(R.string.app_done), onClick = close) }) { ScreenTitle(title) }
+        Column(
+            (if (isFullHeight) Modifier.weight(1f) else Modifier.weight(1f, fill = false)).fillMaxWidth()
+                .verticalScroll(rememberScrollState()).padding(horizontal = Space.edge).padding(top = Space.s, bottom = Space.xl),
+            Arrangement.spacedBy(Space.l), content = content,
+        )
+    }
+}
+
+/** A word that acts, without a ground: "Done", "Cancel". */
+@Composable
+fun TextAction(text: String, modifier: Modifier = Modifier, isMain: Boolean = true, onClick: () -> Unit) {
+    val palette = LocalPalette.current
+    CappedText {
+        Box(modifier.clickable(role = Role.Button, onClick = onClick).defaultMinSize(Space.touch, Space.touch).padding(horizontal = Space.m), Alignment.Center) {
+            AppText(text, style = Type.body.copy(fontWeight = if (isMain) FontWeight.SemiBold else FontWeight.Normal),
+                color = if (isMain) palette.accent else palette.secondary, maxLines = 1)
+        }
+    }
+}
+
+class HelpTopic(@DrawableRes val icon: Int, val title: String, val text: String)
+
+/** The "?" of a screen: what the numbers mean and how to get good ones. */
+@Composable
+fun HelpButton(title: String, topics: List<HelpTopic>) {
+    var isOpen by rememberSaveable { mutableStateOf(false) }
+    BarButton(R.drawable.ic_question, textOf(R.string.app_help), { isOpen = true })
+    if (isOpen) HelpSheet(title, topics) { isOpen = false }
+}
+
+@Composable
+fun HelpSheet(title: String, topics: List<HelpTopic>, onClose: () -> Unit) = AppSheet(title, onClose) {
+    val palette = LocalPalette.current
+    for (topic in topics) {
+        Row(horizontalArrangement = Arrangement.spacedBy(16.dp)) {
+            AppIcon(topic.icon, null, tint = palette.accent)
+            Column(Modifier.weight(1f), Arrangement.spacedBy(Space.xs)) {
+                Heading(topic.title)
+                AppText(topic.text, color = palette.secondary)
+            }
+        }
+    }
+}
+
+/**
+ * A choice among many that opens over the screen. [anchor] is the button; call its argument to open the menu.
+ *
+ *     ChoiceMenu(tuning, tunings, { it.title }, onSelect = { tuning = it }) { open -> QuietButton(tuning.title, open) }
+ */
+@Composable
+fun <T> ChoiceMenu(selection: T?, choices: List<T>, name: @Composable (T) -> String, onSelect: (T) -> Unit, anchor: @Composable (open: () -> Unit) -> Unit) {
+    val palette = LocalPalette.current
+    val haptics = LocalHaptics.current
+    var isOpen by remember { mutableStateOf(false) }
+    Box {
+        anchor { isOpen = true }
+        DropdownMenu(isOpen, { isOpen = false }, containerColor = palette.raised, shape = Space.block, tonalElevation = 0.dp, shadowElevation = 0.dp) {
+            for (choice in choices) {
+                DropdownMenuItem(
+                    text = { AppText(name(choice)) },
+                    trailingIcon = { if (choice == selection) AppIcon(R.drawable.ic_check, null, size = 18.dp) },
+                    onClick = { isOpen = false; if (choice != selection) { haptics.tick(); onSelect(choice) } },
+                    modifier = Modifier.semantics { this.selected = choice == selection },
+                )
+            }
+        }
+    }
+}
+
+/** A question in the middle of the screen. [confirm] is the main answer; [isHarmful] writes it in the colour of trouble. */
+@Composable
+fun AppDialog(
+    title: String,
+    confirm: String,
+    onConfirm: () -> Unit,
+    onCancel: () -> Unit,
+    text: String? = null,
+    isHarmful: Boolean = false,
+    isEnabled: Boolean = true,
+    content: (@Composable ColumnScope.() -> Unit)? = null,
+) = Dialog(onCancel) {
+    val palette = LocalPalette.current
+    Column(
+        Modifier.widthIn(max = 420.dp).fillMaxWidth().background(palette.surface, Space.block).padding(Space.l).verticalScroll(rememberScrollState()),
+        Arrangement.spacedBy(Space.m),
+    ) {
+        AppText(title, Modifier.semantics { heading() }, Type.headline)
+        if (text != null) AppText(text, style = Type.subheadline, color = palette.secondary)
+        content?.invoke(this)
+        Row(Modifier.fillMaxWidth(), Arrangement.spacedBy(Space.s)) {
+            QuietButton(textOf(R.string.app_cancel), onCancel, Modifier.weight(1f))
+            if (isHarmful) {
+                Box(
+                    Modifier.weight(1f).background(palette.bad, Space.block).clickable(role = Role.Button, onClick = onConfirm)
+                        .defaultMinSize(minHeight = Space.touch).padding(horizontal = 14.dp), Alignment.Center,
+                ) { AppText(confirm, style = Type.subheadline.semibold(), color = palette.background, maxLines = 1, shrinkTo = 0.75f) }
+            } else {
+                QuietButton(confirm, onConfirm, Modifier.weight(1f), isOn = if (isEnabled) true else null, isEnabled = isEnabled)
+            }
+        }
+    }
+}
+
+/**
+ * Asks for a number. [note] says what is allowed; the button works only while the number lies in [range].
+ * [initial] is selected, so typing replaces it.
+ */
+@Composable
+fun NumberDialog(
+    title: String,
+    initial: String,
+    range: ClosedFloatingPointRange<Double>,
+    confirm: String,
+    onCancel: () -> Unit,
+    note: String? = null,
+    unit: String? = null,
+    onSet: (Double) -> Unit,
+) {
+    val palette = LocalPalette.current
+    var field by remember { mutableStateOf(TextFieldValue(initial, TextRange(0, initial.length))) }
+    val value = Fmt.parse(field.text)?.takeIf { it in range }
+    val focus = remember { FocusRequester() }
+    AppDialog(title, confirm, { value?.let(onSet) }, onCancel, note, isEnabled = value != null) {
+        Instrument {
+            Row(
+                Modifier.fillMaxWidth().background(palette.raised, Space.block).padding(horizontal = 14.dp),
+                Arrangement.spacedBy(Space.s), Alignment.CenterVertically,
+            ) {
+                BasicTextField(
+                    field, { field = it },
+                    Modifier.weight(1f).defaultMinSize(minHeight = Space.touch).focusRequester(focus).padding(vertical = Space.m)
+                        .semantics { contentDescription = title },
+                    textStyle = Type.title3.copy(color = palette.ink, textAlign = TextAlign.Start),
+                    keyboardOptions = KeyboardOptions(keyboardType = if (range.start < 0) KeyboardType.Text else KeyboardType.Decimal, imeAction = ImeAction.Done),
+                    keyboardActions = KeyboardActions(onDone = { value?.let(onSet) }),
+                    singleLine = true, cursorBrush = SolidColor(palette.accent),
+                )
+                if (unit != null) AppText(unit, color = palette.secondary)
+            }
+        }
+    }
+    LaunchedEffect(focus) { focus.requestFocus() }
+}

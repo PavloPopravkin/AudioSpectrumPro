@@ -74,7 +74,7 @@ class DeviceAudioHub(private val context: Context) : AudioHub, Microphone.Events
     }
 
     override fun stop() {
-        if (!wantsMicrophone && phase == AudioHub.Phase.IDLE) return
+        if (!wantsMicrophone) return
         wantsMicrophone = false
         rebuild()
     }

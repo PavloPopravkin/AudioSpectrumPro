@@ -4,3 +4,5 @@ plugins {
 }
 
 android { namespace = "com.croscor.audiospectrumpro.settings" }
+
+dependencies { implementation(libs.core.ktx) }

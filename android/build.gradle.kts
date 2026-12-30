@@ -40,10 +40,14 @@ subprojects {
                 targetCompatibility = JavaVersion.VERSION_17
             }
             testOptions.forPictures(this@subprojects)
+            lint.ignoreTestSources = true
         }
     }
     plugins.withId("com.android.application") {
-        extensions.configure<ApplicationExtension> { testOptions.forPictures(this@subprojects) }
+        extensions.configure<ApplicationExtension> {
+            testOptions.forPictures(this@subprojects)
+            lint.ignoreTestSources = true
+        }
     }
     plugins.withId(catalog.plugins.kotlin.compose.get().pluginId) {
         dependencies.add("implementation", dependencies.platform(catalog.compose.bom))

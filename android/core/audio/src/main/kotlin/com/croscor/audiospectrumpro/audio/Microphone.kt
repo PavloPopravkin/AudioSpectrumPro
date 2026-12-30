@@ -46,7 +46,7 @@ internal class Microphone(
     private enum class End { CLOSED, SILENT, LOST }
 
     @Volatile private var isOpen = true
-    private val thread = Thread({
+    private val thread: Thread = Thread({
         Process.setThreadPriority(Process.THREAD_PRIORITY_URGENT_AUDIO)
         previous?.thread?.join(JOIN_MS)
         run()

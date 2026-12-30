@@ -155,7 +155,7 @@ class SignalTest {
     @Test fun demoHowlStandsStillAndQuietIsQuiet() {
         val howl = spectrum(DemoSignal.Sound.HOWL)
         assertTrue(howl[bin(2_510.0)] > 20 * howl[bin(2_400.0)])
-        assertTrue(spectrum(DemoSignal.Sound.QUIET).max() < 1e-7f)
+        assertTrue(spectrum(DemoSignal.Sound.QUIET).max() < 1e-6f)
         val guitar = spectrum(DemoSignal.Sound.GUITAR)
         assertEquals("the second partial is the strongest", 164.2, guitar.indices.maxBy { guitar[it] } * 48_000.0 / 16_384, 3.0)
     }

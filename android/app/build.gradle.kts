@@ -12,17 +12,26 @@ android {
         targetSdk = 37
         versionCode = 1
         versionName = "2.0"
+        // Not in the source: this repository is public. See gradle.properties.
+        for ((field, property) in listOf("STATISTICS_ENDPOINT" to "analytics.endpoint", "STATISTICS_WEBSITE" to "analytics.website")) {
+            buildConfigField("String", field, "\"${providers.gradleProperty(property).getOrElse("")}\"")
+        }
     }
     buildTypes {
         release { isMinifyEnabled = true; isShrinkResources = true; proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt")) }
     }
-    buildFeatures { compose = true }
+    buildFeatures { compose = true; buildConfig = true }
+    // The language can be changed inside the app, so the store must not leave the others out.
+    bundle { language { enableSplit = false } }
     compileOptions { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 }
 }
 
 dependencies {
-    implementation(platform(libs.compose.bom))
-    implementation(libs.compose.foundation)
-    implementation(libs.activity.compose)
-    testImplementation(libs.junit)
+    implementation(project(":core:ui"))
+    for (feature in listOf("spectrum", "levels", "room", "tuner", "generator", "settings")) implementation(project(":feature:$feature"))
+    implementation(libs.appcompat)
+    implementation(libs.core.ktx)
+    testImplementation(project(":core:testing"))
+    testImplementation(testFixtures(project(":core:dsp")))
+    debugImplementation(libs.compose.ui.test.manifest)
 }

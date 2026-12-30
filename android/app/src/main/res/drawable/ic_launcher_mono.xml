@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The seven bars of the iPhone icon. The outer ones and the feet run on under the mask. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFFFFF" android:pathData="M0.00,68.41H26.30V108H0.00Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M28.62,56.18H36.91V108H28.62Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M39.23,61.17H47.53V108H39.23Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M49.85,33.82H58.15V108H49.85Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M60.47,50.41H68.77V108H60.47Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M71.09,45.35H79.38V108H71.09Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M81.70,64.05H108.00V108H81.70Z" />
+</vector>
