@@ -180,7 +180,7 @@ fun AppDialog(
 
 /**
  * Asks for a number. [note] says what is allowed; the button works only while the number lies in [range].
- * [initial] is selected, so typing replaces it.
+ * [initial] is selected, so typing replaces it. [parse] reads what was typed, for a screen that knows more ways to write a number.
  */
 @Composable
 fun NumberDialog(
@@ -191,11 +191,12 @@ fun NumberDialog(
     onCancel: () -> Unit,
     note: String? = null,
     unit: String? = null,
+    parse: (String) -> Double? = { Fmt.parse(it) },
     onSet: (Double) -> Unit,
 ) {
     val palette = LocalPalette.current
     val field = rememberTextFieldState(initial, TextRange(0, initial.length))
-    val value = Fmt.parse(field.text.toString())?.takeIf { it in range }
+    val value = parse(field.text.toString())?.takeIf { it in range }
     val focus = remember { FocusRequester() }
     AppDialog(title, confirm, { value?.let(onSet) }, onCancel, note, isEnabled = value != null) {
         Instrument {
