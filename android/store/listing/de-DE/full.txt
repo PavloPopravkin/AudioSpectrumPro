@@ -1,0 +1,29 @@
+Mit Audio Spectrum Pro wird dein Smartphone oder Tablet zum Messgerät für Ton und Raumakustik: Dezibelmesser, Spektrumanalysator, Oszilloskop, Stimmgerät und Tongenerator. Die App hört sofort beim Öffnen zu. Innerhalb einer Sekunde siehst du die stärkste Frequenz, die zugehörige Note und den Pegel.
+
+Die App ist für dich, wenn du live mischst, die Tontechnik in einer Kirche oder auf einer Bühne betreust, ein Instrument spielst, zu Hause aufnimmst oder einfach wissen willst, wie laut es irgendwo ist.
+
+SPEKTRUM
+Sieh alle Frequenzen von 20 Hz bis 20 kHz als fließende, farbige Kurve. Derselbe Ton hat überall in der App dieselbe Farbe. Tippe auf die Kurve, um den Wert an einer beliebigen Stelle abzulesen. Du kannst die Kurve einfrieren, Spitzen halten oder eine Kurve zum Vergleich mit der nächsten speichern. Wechsle zu 31 Terzbändern oder zum Oszilloskop. Sticht eine Frequenz heraus, zeigt dir die App, welche es ist, um wie viel sie herausragt und was du am Equalizer ausprobieren kannst. Sie warnt dich auch vor beginnenden Rückkopplungen.
+
+SCHALLPEGEL UND LAUTHEIT
+Lies den Pegel in dBA, dBC oder dBZ in großen Ziffern ab. Dazu siehst du Minimum, Mittelwert, Maximum und Verlauf sowie die Zeit, die du diesem Pegel ohne Gefahr für dein Gehör ausgesetzt sein kannst. Mit einem zweiten Messgerät kannst du die Anzeige kalibrieren. Für Aufnahmen und Streams misst die App die Lautheit nach EBU R 128. Sie zeigt dir Lautheit in LUFS, Lautheitsbereich und True Peak an, live oder für eine fertige Audio- oder Videodatei.
+
+RAUM (RT60)
+Leg dein Smartphone ab und tippe auf „Messen“. Die App spielt einen Sweep ab und misst, wie der Raum darauf reagiert. Du siehst die Nachhallzeit für den ganzen Raum und für jedes Oktavband. Ein kurzer Satz erklärt, was das für Sprache und Musik bedeutet. Du kannst auch in die Hände klatschen oder einen Luftballon platzen lassen. Speichere Räume und vergleiche die Messwerte vor und nach einer Änderung.
+
+STIMMGERÄT
+Stimme Gitarre, Bass, Ukulele, Geige, Bratsche, Cello, Mandoline oder Banjo. Du kannst auch chromatisch stimmen. Das Stimmgerät reicht bis zum tiefen H. Die Anzeige lässt sich auch auf dem Notenständer gut ablesen. Tippe auf eine Saite, um ihren Ton zu hören. Du kannst alternative Stimmungen wählen, einen Kapodaster verwenden und den Kammerton selbst festlegen.
+
+GENERATOR
+Zur Wahl stehen ein reiner Ton von 20 Hz bis 20 kHz, ein Sweep sowie rosa und weißes Rauschen. Der Generator läuft weiter, während du das Spektrum ansiehst. So kannst du direkt vor Ort einen Lautsprecher testen.
+
+FÜR DIE PRAXIS
+- Helles und dunkles Design sowie der Modus „Bühne“ in tiefem Rot, der dein Gesicht im dunklen Saal nicht anstrahlt
+- Hoch- und Querformat auf dem Smartphone und ein eigenes Layout für Tablets
+- 46 Sprachen
+- Funktioniert ohne Internet. Die App analysiert den Ton auf dem Gerät, zeichnet ihn nie auf und sendet ihn nie weiter
+- Kostenlos, ohne Werbung und ohne Konto
+
+Das Mikrofon eines Smartphones ist kein zertifiziertes Messgerät. Die App sagt dir offen, wann ein Wert geschätzt ist und wie du genauer messen kannst.
+
+Die App ist kein Medizinprodukt. Sie dient nicht dazu, Krankheiten zu diagnostizieren, zu behandeln, zu heilen oder zu verhindern. Wenn du dir Sorgen um dein Gehör machst, sprich mit einer Ärztin oder einem Arzt.

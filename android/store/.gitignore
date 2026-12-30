@@ -1,0 +1,6 @@
+# Pictures of all languages are made anew by android/tools/play_shots.mjs; four stay as samples.
+/out/*
+!/out/en-US/
+!/out/uk/
+!/out/de-DE/
+!/out/ar/

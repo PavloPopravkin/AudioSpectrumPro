@@ -1,0 +1,1 @@
+Analitzador d’espectre, sonòmetre, afinador, RT60 i generador de tons

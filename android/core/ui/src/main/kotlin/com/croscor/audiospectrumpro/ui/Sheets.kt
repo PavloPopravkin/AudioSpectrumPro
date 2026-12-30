@@ -2,6 +2,7 @@
 
 package com.croscor.audiospectrumpro.ui
 
+import android.os.Build
 import androidx.annotation.DrawableRes
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -10,8 +11,10 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.defaultMinSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.ime
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
@@ -27,6 +30,7 @@ import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.SheetValue
 import androidx.compose.material3.rememberBottomSheetState
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -34,11 +38,15 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
+import androidx.compose.runtime.snapshotFlow
+import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
+import androidx.compose.ui.focus.focusTarget
 import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
@@ -57,12 +65,14 @@ import kotlinx.coroutines.launch
 /**
  * Something that comes up from below over a screen: a title, a way to close it, and [content] in a scrolling column.
  * Show it while a state of yours is true and set that to false in [onClose]. [start] stands before the title, for a way back.
+ * With [canCancel] the way out says "Cancel": the content has a button of its own that keeps the work. It calls [LocalCloseSheet].
  */
 @Composable
 fun AppSheet(
     title: String,
     onClose: () -> Unit,
     isFullHeight: Boolean = false,
+    canCancel: Boolean = false,
     start: (@Composable () -> Unit)? = null,
     end: (@Composable () -> Unit)? = null,
     content: @Composable ColumnScope.() -> Unit,
@@ -77,14 +87,28 @@ fun AppSheet(
         onDismissRequest = onClose, sheetState = state, sheetMaxWidth = 640.dp, shape = Space.block,
         containerColor = LocalPalette.current.background, tonalElevation = 0.dp, dragHandle = null,
     ) {
-        TitleBar(start = start, end = { end?.invoke(); TextAction(textOf(R.string.app_done), onClick = close) }) { ScreenTitle(title) }
-        Column(
-            (if (isFullHeight) Modifier.weight(1f) else Modifier.weight(1f, fill = false)).fillMaxWidth()
-                .verticalScroll(rememberScrollState()).padding(horizontal = Space.edge).padding(top = Space.s, bottom = Space.xl),
-            Arrangement.spacedBy(Space.l), content = content,
-        )
+        // At half the height the keyboard would cover the field that is written in.
+        val keyboard = WindowInsets.ime
+        val density = LocalDensity.current
+        LaunchedEffect(state, density) {
+            snapshotFlow { keyboard.getBottom(density) > 0 }.collect { isTyping -> if (isTyping) launch { state.expand() } }
+        }
+        // Before Android 9 a new window gives the focus to the first place that takes it: a text field, and the keyboard opens.
+        Box(if (Build.VERSION.SDK_INT < 28) Modifier.focusTarget() else Modifier) {
+            TitleBar(start = start, end = { end?.invoke(); TextAction(textOf(if (canCancel) R.string.app_cancel else R.string.app_done), isMain = !canCancel, onClick = close) }) { ScreenTitle(title) }
+        }
+        CompositionLocalProvider(LocalCloseSheet provides close) {
+            Column(
+                (if (isFullHeight) Modifier.weight(1f) else Modifier.weight(1f, fill = false)).fillMaxWidth()
+                    .verticalScroll(rememberScrollState()).padding(horizontal = Space.edge).padding(top = Space.s, bottom = Space.xl),
+                Arrangement.spacedBy(Space.l), content = content,
+            )
+        }
     }
 }
+
+/** Closes the [AppSheet] around, the way its own button does. */
+val LocalCloseSheet = staticCompositionLocalOf<() -> Unit> { {} }
 
 /** A word that acts, without a ground: "Done", "Cancel". */
 @Composable

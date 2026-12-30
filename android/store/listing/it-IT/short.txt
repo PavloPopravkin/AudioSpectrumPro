@@ -1,0 +1,1 @@
+Analizzatore di spettro, fonometro, accordatore, riverbero e generatore di toni

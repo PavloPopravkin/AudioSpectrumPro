@@ -1,0 +1,29 @@
+Audio Spectrum Pro convierte tu celular o tableta en un equipo de medición de sonido: sonómetro en decibeles, analizador de espectro, osciloscopio, afinador y generador de tonos. En cuanto abres la app, empieza a escuchar. En un segundo ves la frecuencia dominante, la nota que le corresponde y su nivel.
+
+Está pensada para quienes mezclan sonido en vivo, se encargan del sonido de una iglesia o un escenario, tocan un instrumento, graban en casa o simplemente quieren saber cuánto ruido hay en un lugar.
+
+ESPECTRO
+La curva muestra todas las frecuencias de 20 Hz a 20 kHz con un trazo fluido y en color. Cada tono tiene siempre el mismo color en toda la app. Toca cualquier punto de la curva para ver su valor. Puedes congelarla, retener los picos o guardar una curva para compararla con la siguiente. Cambia a la vista de 31 bandas de tercio de octava o usa el osciloscopio en la vista Onda. Si una frecuencia sobresale, la app te dice cuál es, cuánto destaca y qué ajuste puedes probar en el ecualizador. También te avisa cuando empieza a producirse un acople.
+
+NIVEL SONORO Y SONORIDAD
+El nivel se muestra en grande en dBA, dBC o dBZ. Consulta el mínimo, el promedio, el máximo, el historial y cuánto tiempo puedes exponerte a ese nivel sin riesgo para el oído. Calibra el sonómetro con otro de referencia. Para grabaciones y transmisiones en vivo, mide la sonoridad según la norma EBU R 128. Consulta la sonoridad en LUFS, el rango y el pico real en tiempo real o analiza un archivo de audio o video ya terminado.
+
+ECO DE LA SALA (RT60)
+Deja el celular sobre una superficie y toca Medir. El celular reproduce un barrido de frecuencias y escucha cómo responde la sala. Verás el tiempo de reverberación de la sala y el de cada banda de octava, con una breve explicación de lo que significan para la voz hablada y la música. También puedes dar una palmada o reventar un globo. Guarda las salas y compara las mediciones de antes y después.
+
+AFINADOR
+Afina la guitarra, el bajo, el ukelele, el violín, la viola, el violonchelo, la mandolina o el banjo. También tienes un modo cromático. El afinador llega hasta el si grave y las cifras se leen incluso desde el atril. Toca una cuerda para escuchar su nota. Puedes usar afinaciones alternativas, indicar la posición del capotraste y elegir tu frecuencia de referencia.
+
+GENERADOR DE TONOS
+Reproduce un tono puro de 20 Hz a 20 kHz, un barrido, ruido rosa o ruido blanco. El sonido continúa mientras consultas el espectro para que puedas probar una bocina al instante.
+
+PARA EL TRABAJO DIARIO
+- Temas Claro y Oscuro y un tema Escenario en rojo oscuro que no te ilumina la cara en una sala a oscuras
+- Celular en vertical y horizontal y diseño propio para tabletas
+- 46 idiomas
+- Funciona sin internet. El sonido se analiza en el dispositivo y nunca se graba ni se envía
+- Gratis, sin anuncios y sin cuenta
+
+El micrófono de un celular no es un instrumento certificado. La app te indica cuándo un valor es aproximado y cómo mejorar la precisión.
+
+La app no es un dispositivo médico y no diagnostica, trata, cura ni previene ninguna enfermedad. Si te preocupa tu audición, consulta a un médico.

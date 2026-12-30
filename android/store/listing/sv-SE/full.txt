@@ -1,0 +1,29 @@
+Med Audio Spectrum Pro får du en hel uppsättning verktyg för att mäta ljud på din telefon eller surfplatta: decibelmätare, spektrumanalysator, oscilloskop, stämapparat och tongenerator. Appen börjar lyssna så fort du öppnar den. Inom en sekund ser du den starkaste frekvensen, vilken ton den motsvarar och hur stark den är.
+
+Appen är till för dig som mixar liveljud, sköter ljudet i en kyrka eller på en scen, spelar ett instrument, spelar in hemma eller bara vill veta hur hög ljudnivån är där du är.
+
+SPEKTRUM
+Se alla frekvenser från 20 Hz till 20 kHz i en jämn kurva i färg. Samma ton har alltid samma färg i hela appen. Tryck var som helst på kurvan för att läsa av ett värde. Frys bilden, håll kvar topparna eller spara en kurva och jämför den med nästa. Växla till 31 tersband eller till oscilloskopet. Om en frekvens sticker ut visar appen vilken det är, hur mycket den avviker och hur du kan justera din EQ. Appen varnar också när en ton börjar ge rundgång.
+
+LJUDNIVÅ OCH LOUDNESS
+Läs av ljudnivån i dBA, dBC eller dBZ med stora siffror. Du ser också minimi-, medel- och maxvärden, hur nivån har varierat över tid och hur länge du kan lyssna på den nivån utan att skada hörseln. Kalibrera mot en annan ljudnivåmätare. För inspelningar och strömning kan du mäta loudness enligt EBU R 128. Se loudness i LUFS, omfång och true peak i realtid eller för en färdig ljud- eller videofil.
+
+RUMMETS EFTERKLANG (RT60)
+Lägg ner telefonen och tryck på Mät. Telefonen spelar upp ett frekvenssvep och lyssnar på hur rummet svarar. Du får efterklangstiden för hela rummet och för varje oktavband, med en kort förklaring av vad resultatet betyder för tal och musik. Du kan också klappa i händerna eller spräcka en ballong. Spara rum och jämför mätningar före och efter.
+
+STÄMAPPARAT
+Stäm gitarr, bas, ukulele, violin, viola, cello, mandolin och banjo eller välj kromatisk stämning. Stämapparaten klarar toner ända ner till låga B. Du kan läsa av den även när telefonen står på ett notställ. Tryck på en sträng för att höra tonen. Välj bland alternativa stämningar, använd kapo och ställ in din egen referenston.
+
+GENERATOR
+Spela upp en ren ton från 20 Hz till 20 kHz, ett frekvenssvep, rosa brus eller vitt brus. Ljudet fortsätter medan du tittar på spektrumet så att du kan testa en högtalare på plats.
+
+GJORD FÖR JOBBET
+- Mörkt och ljust tema samt ett djuprött scentema som inte lyser upp ansiktet i en mörk sal
+- Stående och liggande läge på telefonen och en egen layout på surfplattor
+- 46 språk
+- Fungerar utan internet. Ljudet analyseras på enheten och spelas aldrig in eller skickas vidare
+- Gratis, utan reklam eller konto
+
+Telefonens mikrofon är inget certifierat mätinstrument. Appen visar tydligt när ett värde är en uppskattning och hur du kan få ett mer exakt resultat.
+
+Appen är inte en medicinteknisk produkt och varken diagnostiserar, behandlar, botar eller förebygger sjukdomar. Kontakta en läkare om du är orolig för din hörsel.
