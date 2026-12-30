@@ -380,8 +380,8 @@ class SpectrumEngineTest {
         assertTrue(!seen.last())
     }
 
-    /** The time of one step, written down where the report of the build keeps it. A phone is several times slower than this. */
     /**
+     * The time of one step, written down where the report of the build keeps it. A phone is several times slower than this.
      * Every round does the same work, so the fastest of them says what a step costs, without the moments in which the
      * machine did something else.
      */
@@ -399,10 +399,31 @@ class SpectrumEngineTest {
                 times[step] = minOf(times[step], System.nanoTime() - start)
             }
         }
+        println("SPECTRUM SLOWEST " + times.indices.sortedByDescending { times[it] }.take(40).joinToString { "$it:%.1f".format(times[it] / 1e6) })
         times.sort()
         val (middle, late, worst) = listOf(times[300], times[594], times.last()).map { it / 1e6 }
         println("SPECTRUM STEP ms: median %.3f, 99%% %.3f, longest %.3f of 16.667".format(middle, late, worst))
         assertTrue("$middle ms", middle < 16.667 / 4)
         assertTrue("$late ms", late < 16.667 / 2)
+    }
+
+    @Test fun whatTheRareStepsAreMadeOf() {
+        val sound = TestSound.pinkNoise(2.0)
+        val analyzer = SpectrumAnalyzer(RATE)
+        analyzer.process(sound, 800)
+        val line = SpectrumLine(analyzer).apply { update(analyzer.slow) }
+        val finder = PeriodFinder()
+        val resonances = ResonanceFinder(analyzer)
+        val feedback = FeedbackDetector(RATE)
+        for ((name, part) in listOf<Pair<String, () -> Unit>>(
+            "period" to { finder.frequency(sound, RATE) },
+            "resonances" to { resonances.find(analyzer.slow) },
+            "peaks" to { PeakFinder.find(line, PeakFinder.CALM_EXCESS) },
+            "feedback" to { feedback.add(analyzer.newest) },
+            "transforms" to { analyzer.process(sound, 800) },
+        )) {
+            val times = LongArray(400) { val start = System.nanoTime(); part(); System.nanoTime() - start }
+            println("SPECTRUM PART $name ms: early %.3f, late %.3f".format(times.copyOfRange(20, 60).sorted()[20] / 1e6, times.copyOfRange(300, 400).sorted()[50] / 1e6))
+        }
     }
 }
