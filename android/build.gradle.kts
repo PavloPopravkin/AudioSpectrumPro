@@ -37,7 +37,10 @@ subprojects {
     plugins.withId("com.android.library") {
         extensions.configure<LibraryExtension> {
             compileSdk { version = release(37) { minorApiLevel = 2 } }
-            defaultConfig { minSdk = 26 }
+            defaultConfig {
+                minSdk = 26
+                testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+            }
             compileOptions {
                 sourceCompatibility = JavaVersion.VERSION_17
                 targetCompatibility = JavaVersion.VERSION_17
@@ -62,6 +65,9 @@ subprojects {
             dependencies.add("testImplementation", project(":core:testing"))
             dependencies.add("testImplementation", dependencies.testFixtures(project(":core:dsp")))
             dependencies.add("debugImplementation", catalog.compose.ui.test.manifest)
+            // For what only a real Android can do, such as decoding. The walk runs them in its emulators.
+            dependencies.add("androidTestImplementation", catalog.androidx.test.runner)
+            dependencies.add("androidTestImplementation", catalog.androidx.test.junit)
         }
     }
 }
