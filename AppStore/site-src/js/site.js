@@ -649,16 +649,19 @@
   }
   if (gen) {
     play.addEventListener("click", () => player ? stopTone() : startTone());
-    freq.addEventListener("input", () => {
-      if (kindNow() !== "tone") { $("[name=kind][value=tone]").checked = true; if (player) { stopTone(); startTone(); } }
-      showTone(hzAt(freq.value / 1000));
-    });
-    exact.addEventListener("input", () => { if (+exact.value >= 20 && +exact.value <= 20000) showTone(+exact.value, true); });
+    /* Whoever picks a frequency wants to hear it: noise and sweep give way to the tone. */
+    const toTone = () => {
+      if (kindNow() === "tone") return;
+      $("[name=kind][value=tone]").checked = true;
+      if (player) { stopTone(); startTone(); }
+    };
+    freq.addEventListener("input", () => { toTone(); showTone(hzAt(freq.value / 1000)); });
+    exact.addEventListener("input", () => { toTone(); if (+exact.value >= 20 && +exact.value <= 20000) showTone(+exact.value, true); });
     exact.addEventListener("change", () => showTone(+exact.value || 440));
     volume.addEventListener("input", () => player?.gain.gain.setTargetAtTime(loudness(), audio.ctx.currentTime, 0.02));
     $$("[name=kind]").forEach(k => k.addEventListener("change", () => { const on = !!player; stopTone(); showTone(tone); if (on) startTone(); }));
     $$(".set").forEach(b => b.addEventListener("click", () => {
-      $("[name=kind][value=tone]").checked = true;
+      toTone();
       showTone(+b.dataset.hz);
       gen.scrollIntoView({ behavior: calm.matches ? "auto" : "smooth" });
     }));
