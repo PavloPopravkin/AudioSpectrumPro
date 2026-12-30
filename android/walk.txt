@@ -1,2 +1,9 @@
 # name|arguments of "am start"|seconds to wait
 start||3
+spectrum|-e demo music -e section spectrum|6
+spectrum-cursor-frozen|-e demo music -e section spectrum -e demo_state frozen|5
+spectrum-compare|-e demo music -e section spectrum -e demo_state compare -e theme light|5
+spectrum-advice|-e demo music -e section spectrum -e demo_state advice -e language uk|6
+spectrum-bars|-e demo music -e section spectrum -e demo_state bars -e theme stage|4
+spectrum-scope|-e demo guitar -e section spectrum -e demo_state scope -e language ar|4
+spectrum-feedback|-e demo howl -e section spectrum -e language de|6
