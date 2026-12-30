@@ -28,7 +28,7 @@ class Fmt(val locale: Locale, private val hz: String, private val kiloHz: String
         // The minus of typography, as wide as a plus: a hyphen gets lost in front of a large number.
         minusSign = MINUS
     }
-    private val formats = List(4) { digits -> DecimalFormat(if (digits == 0) "0" else "0." + "0".repeat(digits), symbols) }
+    private val formats = List(6) { digits -> DecimalFormat(if (digits == 0) "0" else "0." + "0".repeat(digits), symbols) }
 
     fun number(value: Double, digits: Int = 0): String {
         if (!value.isFinite()) return NONE
