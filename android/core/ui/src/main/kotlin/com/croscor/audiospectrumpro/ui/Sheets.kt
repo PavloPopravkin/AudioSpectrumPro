@@ -64,6 +64,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
 import androidx.compose.ui.window.DialogWindowProvider
+import androidx.core.view.WindowCompat
 import kotlinx.coroutines.launch
 
 /**
@@ -112,13 +113,23 @@ fun AppSheet(
     }
 }
 
-/** A sheet at half its height runs on below the edge of the screen, so its text would show through the system buttons. */
+/**
+ * A sheet at half its height runs on below the edge of the screen, so its text would show through the system buttons.
+ * And the sheet takes the red words of the stage for dark ones, as on a light ground, and would draw the signs of the system black on black.
+ */
 @Suppress("DEPRECATION") // Android 15 ignores the colour, and the contrast below does the same work from Android 10 on.
 @Composable
 private fun GroundUnderSystemButtons() {
-    val ground = LocalPalette.current.background.toArgb()
-    val window = (LocalView.current.parent as? DialogWindowProvider)?.window ?: return
-    SideEffect { if (Build.VERSION.SDK_INT >= 29) window.isNavigationBarContrastEnforced = true else window.navigationBarColor = ground }
+    val palette = LocalPalette.current
+    val view = LocalView.current
+    val window = (view.parent as? DialogWindowProvider)?.window ?: return
+    SideEffect {
+        if (Build.VERSION.SDK_INT >= 29) window.isNavigationBarContrastEnforced = true else window.navigationBarColor = palette.background.toArgb()
+        WindowCompat.getInsetsController(window, view).run {
+            isAppearanceLightNavigationBars = !palette.isDark
+            isAppearanceLightStatusBars = !palette.isDark
+        }
+    }
 }
 
 /** Closes the [AppSheet] around, the way its own button does. */
