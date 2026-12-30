@@ -24,8 +24,8 @@ There are two kinds of release build, and they get different answers:
 | Government app | No | It is not made for or by an authority. NIOSH is named as the source of a recommendation, not as a partner | string `levels_help_safe_text` in `core/ui/src/main/res/values/strings_levels.xml` |
 | Financial features | My app doesn't provide any financial features | No payments, loans, trade or advice about money | no billing library in the build files |
 | Health apps | My app doesn't provide any health features | See the section "Health" | see there |
-| Content rating | See the section "Content rating" | | |
-| Data safety | See the section "Data safety" | | |
+| Content rating | Lowest rating, answers in the section "Content rating" | Nothing in the app needs an age limit | reasons there, line by line |
+| Data safety | No data collected; with statistics on, see the last section | Sound never leaves the phone | sections "Data safety" and "[statistics]" |
 
 ## Permissions
 
@@ -43,7 +43,7 @@ There are two kinds of release build, and they get different answers:
 | Question | Answer | Reason | Proof |
 |---|---|---|---|
 | Does your app collect or share any of the required user data types? | No | "Collect" means to send off the device (10787469). Sound is worked out in memory and thrown away; it is never written to a file or sent. A file chosen for the loudness test is read on the phone | `core/audio/kt/audio/Microphone.kt`; `Analytics.kt` is the only code that opens a connection |
-| Independent security review | No | There was none | |
+| Independent security review | No | There was none | nothing to show |
 | Ways to create an account | My app does not allow users to create an account | There are no accounts | `app/kt/Shell.kt` |
 
 Not data collection: a picture or table the person shares goes where that person sends it. Rooms a person saves (name, date and echo times, no sound) stay in the storage of the app. The Android backup (settings and saved rooms, without the calibrations, `app/src/main/res/xml/backup.xml`) goes to the person's own Google account, not to us.
