@@ -27,6 +27,7 @@ import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.ModalBottomSheet
+import androidx.compose.material3.ModalBottomSheetProperties
 import androidx.compose.material3.SheetValue
 import androidx.compose.material3.rememberBottomSheetState
 import androidx.compose.runtime.Composable
@@ -64,7 +65,6 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
 import androidx.compose.ui.window.DialogWindowProvider
-import androidx.core.view.WindowCompat
 import kotlinx.coroutines.launch
 
 /**
@@ -86,11 +86,14 @@ fun AppSheet(
     // when that happens while the sheet still moves there.
     val state = rememberBottomSheetState(SheetValue.Hidden, if (isFullHeight) setOf(SheetValue.Hidden, SheetValue.Expanded) else SheetValue.entries.toSet())
     val scope = rememberCoroutineScope()
+    val palette = LocalPalette.current
     // Slides down first, then the caller forgets it.
     val close: () -> Unit = { scope.launch { state.hide() }.invokeOnCompletion { onClose() } }
     ModalBottomSheet(
         onDismissRequest = onClose, sheetState = state, sheetMaxWidth = 640.dp, shape = Space.block,
-        containerColor = LocalPalette.current.background, contentColor = LocalPalette.current.ink, tonalElevation = 0.dp, dragHandle = null,
+        containerColor = palette.background, contentColor = palette.ink, tonalElevation = 0.dp, dragHandle = null,
+        // By itself the sheet takes the red words of the stage for dark ones, as on a light ground, and draws the signs of the system black on black.
+        properties = ModalBottomSheetProperties(isAppearanceLightStatusBars = !palette.isDark, isAppearanceLightNavigationBars = !palette.isDark),
     ) {
         GroundUnderSystemButtons()
         // At half the height the keyboard would cover the field that is written in.
@@ -113,22 +116,14 @@ fun AppSheet(
     }
 }
 
-/**
- * A sheet at half its height runs on below the edge of the screen, so its text would show through the system buttons.
- * And the sheet takes the red words of the stage for dark ones, as on a light ground, and would draw the signs of the system black on black.
- */
+/** A sheet at half its height runs on below the edge of the screen, so its text would show through the system buttons. */
 @Suppress("DEPRECATION") // Android 15 ignores the colour, and the contrast below does the same work from Android 10 on.
 @Composable
 private fun GroundUnderSystemButtons() {
-    val palette = LocalPalette.current
-    val view = LocalView.current
-    val window = (view.parent as? DialogWindowProvider)?.window ?: return
+    val ground = LocalPalette.current.background.toArgb()
+    val window = (LocalView.current.parent as? DialogWindowProvider)?.window ?: return
     SideEffect {
-        if (Build.VERSION.SDK_INT >= 29) window.isNavigationBarContrastEnforced = true else window.navigationBarColor = palette.background.toArgb()
-        WindowCompat.getInsetsController(window, view).run {
-            isAppearanceLightNavigationBars = !palette.isDark
-            isAppearanceLightStatusBars = !palette.isDark
-        }
+        if (Build.VERSION.SDK_INT >= 29) window.isNavigationBarContrastEnforced = true else window.navigationBarColor = ground
     }
 }
 
