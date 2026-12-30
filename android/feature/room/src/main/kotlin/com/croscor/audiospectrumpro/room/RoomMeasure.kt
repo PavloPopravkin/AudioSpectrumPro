@@ -31,6 +31,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.croscor.audiospectrumpro.room.RoomMeasurement.Method
 import com.croscor.audiospectrumpro.ui.AppText
+import com.croscor.audiospectrumpro.ui.Instrument
 import com.croscor.audiospectrumpro.ui.LocalFmt
 import com.croscor.audiospectrumpro.ui.LocalPalette
 import com.croscor.audiospectrumpro.ui.LocalReducedMotion
@@ -49,7 +50,7 @@ import kotlin.math.max
 @Composable
 internal fun RoomMeasure(model: RoomModel) {
     val strip = @Composable { modifier: Modifier ->
-        LevelStrip(model.trace, model.sweep, if (model.isMeasuring) model.method else Method.SWEEP, model.isMeasuring, modifier)
+        Instrument { LevelStrip(model.trace, model.sweep, if (model.isMeasuring) model.method else Method.SWEEP, model.isMeasuring, modifier) }
     }
     BoxWithConstraints(Modifier.fillMaxSize(), Alignment.TopCenter) {
         val height = maxHeight

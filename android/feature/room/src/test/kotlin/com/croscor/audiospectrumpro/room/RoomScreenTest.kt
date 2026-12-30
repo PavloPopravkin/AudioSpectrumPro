@@ -288,10 +288,11 @@ class RoomScreenTest : PictureTest() {
         compose.onNodeWithText("Mixing").performClick()
         settle()
         shoot("target-outside")
-        for ((title, value) in listOf("Length" to "6", "Width" to "4", "Height" to "2,7")) compose.onNodeWithContentDescription(title).performTextReplacement(value)
+        for ((title, value) in listOf("Length" to "20", "Width" to "13", "Height" to "8,9")) compose.onNodeWithContentDescription(title).performTextReplacement(value)
         settle()
         shoot("target-long")
-        assertEquals(2.7, Settings(context).roomHeight.value, 1e-9)
+        // A phone from the US measures in feet, the settings keep metres.
+        assertEquals(8.9 * 0.3048, Settings(context).roomHeight.value, 1e-9)
     }
 
     private fun targetSheet(measured: Double, usesFeet: Boolean = false) {
