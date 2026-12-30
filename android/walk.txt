@@ -1,2 +1,11 @@
 # name|arguments of "am start"|seconds to wait
 start||3
+room-ready|-e demo quiet -e section room -e theme light|4
+room-measuring|-e demo quiet -e section room -e demo_state measuring|6
+room-measured|-e demo quiet -e section room -e demo_state measuring|25
+room-clap|-e demo quiet -e section room -e demo_state clap -e theme stage|6
+room-rough|-e demo quiet -e section room -e demo_state rough -e language de|12
+room-failed|-e demo quiet -e section room -e demo_state failed -e language uk|12
+room-list|-e demo quiet -e section room -e demo_state history|25
+room-saved|-e demo quiet -e section room -e demo_state saved -e language ar|25
+room-target|-e demo quiet -e section room -e demo_state target -e theme light|25

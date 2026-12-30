@@ -14,7 +14,7 @@ import kotlin.math.sin
  *
  * It is a function of time and not a table, so the speaker and the analysis can each sample it at their own rate.
  */
-internal class ExponentialSweep(val low: Double = 100.0, val high: Double = 16_000.0, val duration: Double = 7.0, val amplitude: Double = 0.501) {
+internal data class ExponentialSweep(val low: Double = 100.0, val high: Double = 16_000.0, val duration: Double = 7.0, val amplitude: Double = 0.501) {
     /** Time in which the frequency grows by the factor e. */
     private val growth = duration / ln(high / low)
 

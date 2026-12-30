@@ -75,11 +75,11 @@ class RoomAnalysisTest {
      * A decay of noise scatters around its reverberation time, by about 5 % at 0.4 s and 500 Hz (ISO 3382-2). One room
      * must stay within three standard deviations, and the average of six shows whether the method itself is right.
      */
-    private fun check(seconds: Double, measure: (SyntheticRoom) -> RoomMeasurement) {
+    private fun check(way: String, seconds: Double, measure: (SyntheticRoom) -> RoomMeasurement) {
         val rooms = 6
         val results = (1..rooms).map { measure(SyntheticRoom(seconds, seed = it.toLong())) }
         val times = results.map { it.seconds!! }
-        println("RT60 $seconds s: average ${"%.4f".format(times.average())}, worst ${"%.4f".format(times.maxBy { abs(it - seconds) })}")
+        println("RT60 by $way, $seconds s: average ${"%.4f".format(times.average())}, worst ${"%.4f".format(times.maxBy { abs(it - seconds) })}")
         assertEquals("$times", seconds, times.average(), 0.03 * seconds)
         for (result in results) assertEquals(seconds, result.seconds!!, max(0.05 * seconds, 3.2 * (result.deviation ?: 0.0)))
         for (hz in listOf(250.0, 500.0, 1_000.0, 2_000.0, 4_000.0, 8_000.0)) {
@@ -92,7 +92,7 @@ class RoomAnalysisTest {
     }
 
     @Test fun sweepFindsTheReverberationTimeOfARoom() {
-        for (seconds in listOf(0.4, 1.0, 2.0)) check(seconds) { measure(it, noise = -75.0) }
+        for (seconds in listOf(0.4, 1.0, 2.0)) check("sweep", seconds) { measure(it, noise = -75.0) }
     }
 
     @Test fun everyBandGetsItsOwnTime() {
@@ -155,7 +155,7 @@ class RoomAnalysisTest {
     }
 
     @Test fun clapFindsTheReverberationTimeOfARoom() {
-        for (seconds in listOf(0.4, 1.0, 2.0)) check(seconds) { room ->
+        for (seconds in listOf(0.4, 1.0, 2.0)) check("clap", seconds) { room ->
             val take = catchClap(room.clap(noise = -85.0))
             assertTrue(take.isComplete)
             take.analyse() as RoomMeasurement
