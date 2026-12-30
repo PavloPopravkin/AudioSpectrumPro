@@ -19,7 +19,7 @@ adb logcat -c || true   # Android 8 refuses to clear the main buffer; the check 
 
 while IFS='|' read -r name args wait; do
   case "$name" in ''|'#'*) continue ;; esac
-  adb shell am force-stop "$app"
+  adb shell am force-stop "$app" < /dev/null   # or it reads the rest of the lines
   # shellcheck disable=SC2086 -- the arguments are meant to split
   adb shell am start -W -n "$app/.MainActivity" $args < /dev/null > /dev/null
   sleep "${wait:-3}"
