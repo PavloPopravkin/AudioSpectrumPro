@@ -11,7 +11,7 @@
 
 ## Every release
 
-1. **Commit.** The store never takes a `versionCode` twice, so a build gets it from its time: `-PversionCode=$(date -u +%y%j%H%M)`. The workflow "Android" does so by itself and keeps the bundle. It "Android" must be green: build, tests, lint.
+1. **Commit.** The store never takes a `versionCode` twice, so a build gets it from its time: `-PversionCode=$(date -u +%y%j%H%M)`. The workflow "Android" does so by itself and keeps the bundle. It must be green: build, tests, lint.
 2. **Texts and pictures.**
    ```
    python3 android/tools/play_listing.py            # writes android/store/listing
