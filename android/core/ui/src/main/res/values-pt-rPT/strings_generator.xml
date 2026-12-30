@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from pt-PT.lproj/Generator.strings. Do not edit. -->
+<resources>
+    <string name="generator_title">Gerador</string>
+    <string name="generator_kind_tone">Tom</string>
+    <string name="generator_kind_sweep">Varrimento</string>
+    <string name="generator_kind_pink">Rosa</string>
+    <string name="generator_kind_white">Branco</string>
+    <string name="generator_play">Reproduzir</string>
+    <string name="generator_stop">Parar</string>
+    <string name="generator_frequency">Frequência</string>
+    <string name="generator_enter_frequency">Introduza uma frequência</string>
+    <string name="generator_enter_frequency_note">De 20 a 20000 Hz</string>
+    <string name="generator_set">Definir</string>
+    <string name="generator_edit_hint">Toque para introduzir um número</string>
+    <string name="generator_third_down">−⅓ oit.</string>
+    <string name="generator_third_up">+⅓ oit.</string>
+    <string name="generator_third_down_spoken">Descer um terço de oitava</string>
+    <string name="generator_third_up_spoken">Subir um terço de oitava</string>
+    <string name="generator_shape">Forma de onda</string>
+    <string name="generator_shape_sine">Sinusoidal</string>
+    <string name="generator_shape_square">Quadrada</string>
+    <string name="generator_shape_triangle">Triangular</string>
+    <string name="generator_shape_saw">Dente de serra</string>
+    <string name="generator_level">Nível</string>
+    <string name="generator_output">Colunas</string>
+    <string name="generator_output_both">Ambas</string>
+    <string name="generator_output_left">Esquerda</string>
+    <string name="generator_output_right">Direita</string>
+    <string name="generator_output_opposite">Dir. invertida</string>
+    <string name="generator_sweep_from">De</string>
+    <string name="generator_sweep_to">Até</string>
+    <string name="generator_sweep_time">Duração</string>
+    <string name="generator_sweep_repeat">Repetir</string>
+    <string name="generator_pink_title">Ruído rosa</string>
+    <string name="generator_pink_text">Cada oitava tem a mesma energia. Esta distribuição é semelhante à da música. Use para ajustar as colunas e avaliar a acústica da sala.</string>
+    <string name="generator_white_title">Ruído branco</string>
+    <string name="generator_white_text">A energia é igual em todas as frequências, o que dá brilho ao som. Use para testar a cadeia de sinal.</string>
+    <string name="generator_phone_speaker_note">A frequências tão baixas, mal se ouve o altifalante do telemóvel. Ligue uns auscultadores ou uma coluna.</string>
+    <string name="generator_help_level_title">Nível</string>
+    <string name="generator_help_level_text">0 dB é o nível máximo que o telemóvel consegue reproduzir sem distorcer a onda sinusoidal. O gerador começa sempre a −20 dB. Aumente o volume do amplificador gradualmente. Os sinais de teste podem prejudicar a audição e danificar os tweeters.</string>
+    <string name="generator_help_sweep_title">Varrimento</string>
+    <string name="generator_help_sweep_text">O tom sobe o mesmo número de oitavas por segundo. Ouvem-se, à vez, vibrações, ressonâncias e zonas em que o som quase desaparece.</string>
+    <string name="generator_help_noise_title">Ruído rosa e ruído branco</string>
+    <string name="generator_help_noise_text">Reproduza o ruído rosa e abra o separador Espectro. Selecione «Barras». Num sistema bem ajustado, ficam todas quase à mesma altura.</string>
+    <string name="generator_help_output_title">Colunas</string>
+    <string name="generator_help_output_text">Alterne entre «Esquerda» e «Direita» para verificar se os cabos estão trocados. Com «Dir. invertida», o som entre as duas colunas deve ficar fraco e oco. Se ganhar corpo, uma das colunas está ligada com a polaridade invertida.</string>
+    <string name="generator_help_tabs_title">Como medir com o gerador ligado</string>
+    <string name="generator_help_tabs_text">O sinal continua a ser emitido quando abre outro separador. Para o parar, toque no botão do altifalante na parte superior do ecrã.</string>
+</resources>

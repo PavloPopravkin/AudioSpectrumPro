@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from nl.lproj/Generator.strings. Do not edit. -->
+<resources>
+    <string name="generator_title">Generator</string>
+    <string name="generator_kind_tone">Toon</string>
+    <string name="generator_kind_sweep">Sweep</string>
+    <string name="generator_kind_pink">Roze</string>
+    <string name="generator_kind_white">Wit</string>
+    <string name="generator_play">Afspelen</string>
+    <string name="generator_stop">Stop</string>
+    <string name="generator_frequency">Frequentie</string>
+    <string name="generator_enter_frequency">Voer een frequentie in</string>
+    <string name="generator_enter_frequency_note">Van 20 tot 20000 Hz</string>
+    <string name="generator_set">Stel in</string>
+    <string name="generator_edit_hint">Tik om een getal in te voeren</string>
+    <string name="generator_third_down">−⅓ oct.</string>
+    <string name="generator_third_up">+⅓ oct.</string>
+    <string name="generator_third_down_spoken">Een derde van een octaaf omlaag</string>
+    <string name="generator_third_up_spoken">Een derde van een octaaf omhoog</string>
+    <string name="generator_shape">Golfvorm</string>
+    <string name="generator_shape_sine">Sinus</string>
+    <string name="generator_shape_square">Blok</string>
+    <string name="generator_shape_triangle">Driehoek</string>
+    <string name="generator_shape_saw">Zaagtand</string>
+    <string name="generator_level">Niveau</string>
+    <string name="generator_output">Luidsprekers</string>
+    <string name="generator_output_both">Beide</string>
+    <string name="generator_output_left">Links</string>
+    <string name="generator_output_right">Rechts</string>
+    <string name="generator_output_opposite">Rechts omgepoold</string>
+    <string name="generator_sweep_from">Van</string>
+    <string name="generator_sweep_to">Tot</string>
+    <string name="generator_sweep_time">Duur</string>
+    <string name="generator_sweep_repeat">Herhaal</string>
+    <string name="generator_pink_title">Roze ruis</string>
+    <string name="generator_pink_text">Elk octaaf bevat evenveel energie, net als bij veel muziek. Gebruik roze ruis om luidsprekers af te stellen en de akoestiek van een ruimte te meten.</string>
+    <string name="generator_white_title">Witte ruis</string>
+    <string name="generator_white_text">Elke frequentie bevat evenveel energie. Daardoor klinkt witte ruis helder. Gebruik witte ruis om de signaalweg te controleren.</string>
+    <string name="generator_phone_speaker_note">Bij zo’n lage frequentie hoor je de luidspreker van je telefoon nauwelijks. Sluit een koptelefoon of een externe luidspreker aan.</string>
+    <string name="generator_help_level_title">Niveau</string>
+    <string name="generator_help_level_text">0 dB is het hoogste niveau waarop je telefoon een onvervormde sinustoon kan weergeven. De generator start altijd op −20 dB. Draai het volume van de versterker langzaam omhoog. Testsignalen kunnen je gehoor en de tweeters beschadigen.</string>
+    <string name="generator_help_sweep_title">Sweep</string>
+    <string name="generator_help_sweep_text">De toon stijgt elke seconde evenveel octaven. Zo hoor je achtereenvolgens waar iets rammelt, resonanties optreden of de toon wegvalt.</string>
+    <string name="generator_help_noise_title">Roze en witte ruis</string>
+    <string name="generator_help_noise_text">Speel roze ruis af en open ‘Spectrum’. Bij een goed systeem zijn de balken in de weergave ‘Balken’ ongeveer even hoog.</string>
+    <string name="generator_help_output_title">Luidsprekers</string>
+    <string name="generator_help_output_text">Met ‘Links’ en ‘Rechts’ controleer je of de kabels verwisseld zijn. Bij ‘Rechts omgepoold’ hoort het geluid midden tussen de luidsprekers dun en hol te klinken. Klinkt het dan voller, dan zijn de plus en min van één luidspreker verwisseld.</string>
+    <string name="generator_help_tabs_title">Tijdens het meten</string>
+    <string name="generator_help_tabs_text">Het signaal blijft klinken als je een ander tabblad opent. Tik bovenaan op de luidsprekerknop om het te stoppen.</string>
+</resources>

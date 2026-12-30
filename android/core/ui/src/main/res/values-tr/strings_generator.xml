@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from tr.lproj/Generator.strings. Do not edit. -->
+<resources>
+    <string name="generator_title">Üreteç</string>
+    <string name="generator_kind_tone">Ton</string>
+    <string name="generator_kind_sweep">Tarama</string>
+    <string name="generator_kind_pink">Pembe</string>
+    <string name="generator_kind_white">Beyaz</string>
+    <string name="generator_play">Çal</string>
+    <string name="generator_stop">Durdur</string>
+    <string name="generator_frequency">Frekans</string>
+    <string name="generator_enter_frequency">Frekans girin</string>
+    <string name="generator_enter_frequency_note">20 ile 20000 Hz arasında</string>
+    <string name="generator_set">Ayarla</string>
+    <string name="generator_edit_hint">Sayı girmek için dokunun</string>
+    <string name="generator_third_down">−⅓ okt</string>
+    <string name="generator_third_up">+⅓ okt</string>
+    <string name="generator_third_down_spoken">Üçte bir oktav aşağı</string>
+    <string name="generator_third_up_spoken">Üçte bir oktav yukarı</string>
+    <string name="generator_shape">Dalga şekli</string>
+    <string name="generator_shape_sine">Sinüs</string>
+    <string name="generator_shape_square">Kare</string>
+    <string name="generator_shape_triangle">Üçgen</string>
+    <string name="generator_shape_saw">Testere dişi</string>
+    <string name="generator_level">Seviye</string>
+    <string name="generator_output">Hoparlörler</string>
+    <string name="generator_output_both">İkisi</string>
+    <string name="generator_output_left">Sol</string>
+    <string name="generator_output_right">Sağ</string>
+    <string name="generator_output_opposite">Sağ ters</string>
+    <string name="generator_sweep_from">Başlangıç</string>
+    <string name="generator_sweep_to">Bitiş</string>
+    <string name="generator_sweep_time">Süre</string>
+    <string name="generator_sweep_repeat">Yinele</string>
+    <string name="generator_pink_title">Pembe gürültü</string>
+    <string name="generator_pink_text">Her oktavda eşit enerji vardır. Bu dağılım müziğinkine yakındır. Hoparlörleri ayarlamak ve oda akustiğini incelemek için kullanın.</string>
+    <string name="generator_white_title">Beyaz gürültü</string>
+    <string name="generator_white_text">Her frekansta eşit enerji olduğu için ses parlak gelir. Sinyal yolunu kontrol etmek için kullanın.</string>
+    <string name="generator_phone_speaker_note">Bu kadar düşük frekanslarda telefonun hoparlöründen neredeyse hiç ses gelmez. Kulaklık veya harici hoparlör bağlayın.</string>
+    <string name="generator_help_level_title">Seviye</string>
+    <string name="generator_help_level_text">0 dB, telefonun bozulma olmadan üretebildiği en yüksek sinüs tonu seviyesidir. Üreteç her zaman −20 dB ile başlar. Amplifikatörün sesini yavaşça açın. Test sinyalleri işitmenize ve tiz hoparlörlere zarar verebilir.</string>
+    <string name="generator_help_sweep_title">Tarama</string>
+    <string name="generator_help_sweep_text">Ton her saniye aynı sayıda oktav yükselir. Tıkırtıları, rezonansları ve sesin zayıfladığı frekansları sırayla duyarsınız.</string>
+    <string name="generator_help_noise_title">Pembe ve beyaz gürültü</string>
+    <string name="generator_help_noise_text">Pembe gürültü çalın ve Spektrum sekmesini açın. İyi bir sistemde Çubuklar görünümünde tüm çubuklar hemen hemen aynı boyda olur.</string>
+    <string name="generator_help_output_title">Hoparlörler</string>
+    <string name="generator_help_output_text">Kabloların karışıp karışmadığını Sol ve Sağ ile kontrol edin. \"Sağ ters\" seçildiğinde iki hoparlörün ortasında ses ince ve boş gelmelidir. Ses daha dolgun geliyorsa hoparlörlerden birinin kutupları ters bağlanmıştır.</string>
+    <string name="generator_help_tabs_title">Ölçüm sırasında da çalışır</string>
+    <string name="generator_help_tabs_text">Başka bir sekmeye geçtiğinizde sinyal devam eder. Durdurmak için üstteki hoparlör düğmesine dokunun.</string>
+</resources>

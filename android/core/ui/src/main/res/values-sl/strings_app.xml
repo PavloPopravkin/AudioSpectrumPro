@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from sl.lproj/App.strings. Do not edit. -->
+<resources>
+    <string name="app_tab_spectrum">Spekter</string>
+    <string name="app_tab_levels">Ravni</string>
+    <string name="app_tab_room">Prostor</string>
+    <string name="app_tab_tuner">Uglaševalnik</string>
+    <string name="app_tab_generator">Generator</string>
+    <string name="app_settings">Nastavitve</string>
+    <string name="app_help">Pomoč</string>
+    <string name="app_done">Končano</string>
+    <string name="app_cancel">Prekliči</string>
+    <string name="app_share">Deli</string>
+    <string name="app_delete">Izbriši</string>
+    <string name="app_try_again">Poskusi znova</string>
+    <string name="app_continue_button">Nadaljuj</string>
+    <string name="app_mic_ask_title">Oglejte si zvok okoli sebe</string>
+    <string name="app_mic_ask_text">Aplikacija meri zvok, ki ga zazna mikrofon. Zvok ostane v tem telefonu. Aplikacija ga ne snema in ga nikamor ne pošilja.</string>
+    <string name="app_mic_denied_title">Mikrofon je izklopljen</string>
+    <string name="app_mic_denied_text">V nastavitvah telefona aplikaciji Audio Spectrum Pro dovolite dostop do mikrofona. Generator deluje tudi brez mikrofona.</string>
+    <string name="app_mic_failed_title">Iz mikrofona ni zvoka</string>
+    <string name="app_mic_failed_text">Mikrofon morda uporablja druga aplikacija. Končajte klice in zaprite aplikacije za snemanje, nato poskusite znova.</string>
+    <string name="app_open_settings">Odpri nastavitve telefona</string>
+    <string name="app_unit_hz">Hz</string>
+    <string name="app_unit_k_hz">kHz</string>
+    <string name="app_unit_d_b">dB</string>
+    <string name="app_unit_seconds">s</string>
+    <string name="app_language">Jezik</string>
+    <string name="app_language_system">Kot v telefonu</string>
+    <string name="app_theme">Tema</string>
+    <string name="app_theme_system">Kot v telefonu</string>
+    <string name="app_theme_light">Svetla</string>
+    <string name="app_theme_dark">Temna</string>
+    <string name="app_theme_stage">Oder</string>
+    <string name="app_theme_stage_note">Oder je tema v zamolkli rdeči barvi za temne prostore. Zaslon vam ne osvetli obraza in ne utruja oči.</string>
+    <string name="app_statistics">Pošiljaj anonimno statistiko</string>
+    <string name="app_statistics_note">Pošiljajo se le podatki o tem, katere zaslone in funkcije uporabljate, ter o jeziku in vrsti naprave. Brez zvoka, imen, lokacije in oglasov.</string>
+    <string name="app_rate">Oceni aplikacijo</string>
+    <string name="app_recommend">Priporoči prijatelju</string>
+    <string name="app_support">Pomoč in stik</string>
+    <string name="app_privacy_policy">Pravilnik o zasebnosti</string>
+    <string name="app_stop_generator">Ustavi generator</string>
+    <string name="app_microphone_usage">Aplikacija uporablja mikrofon za merjenje spektra in ravni zvoka, odmeva v prostoru in višine tona. Zvok obdeluje samo v tej napravi. Ne snema ga in ga ne deli z drugimi.</string>
+</resources>

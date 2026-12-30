@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from ms.lproj/Generator.strings. Do not edit. -->
+<resources>
+    <string name="generator_title">Penjana</string>
+    <string name="generator_kind_tone">Nada</string>
+    <string name="generator_kind_sweep">Sapuan</string>
+    <string name="generator_kind_pink">Merah jambu</string>
+    <string name="generator_kind_white">Putih</string>
+    <string name="generator_play">Main</string>
+    <string name="generator_stop">Hentikan</string>
+    <string name="generator_frequency">Frekuensi</string>
+    <string name="generator_enter_frequency">Masukkan frekuensi</string>
+    <string name="generator_enter_frequency_note">20 hingga 20000 Hz</string>
+    <string name="generator_set">Tetapkan</string>
+    <string name="generator_edit_hint">Ketik untuk memasukkan nombor</string>
+    <string name="generator_third_down">−⅓ oktaf</string>
+    <string name="generator_third_up">+⅓ oktaf</string>
+    <string name="generator_third_down_spoken">Turun satu pertiga oktaf</string>
+    <string name="generator_third_up_spoken">Naik satu pertiga oktaf</string>
+    <string name="generator_shape">Bentuk</string>
+    <string name="generator_shape_sine">Sinus</string>
+    <string name="generator_shape_square">Segi empat</string>
+    <string name="generator_shape_triangle">Segi tiga</string>
+    <string name="generator_shape_saw">Gigi gergaji</string>
+    <string name="generator_level">Aras</string>
+    <string name="generator_output">Pembesar suara</string>
+    <string name="generator_output_both">Kedua-dua</string>
+    <string name="generator_output_left">Kiri</string>
+    <string name="generator_output_right">Kanan</string>
+    <string name="generator_output_opposite">Kanan songsang</string>
+    <string name="generator_sweep_from">Dari</string>
+    <string name="generator_sweep_to">Hingga</string>
+    <string name="generator_sweep_time">Masa</string>
+    <string name="generator_sweep_repeat">Ulang</string>
+    <string name="generator_pink_title">Hingar merah jambu</string>
+    <string name="generator_pink_text">Setiap oktaf mempunyai tenaga yang sama. Taburan ini hampir menyerupai taburan tenaga muzik. Gunakan untuk melaras pembesar suara dan menilai akustik bilik.</string>
+    <string name="generator_white_title">Hingar putih</string>
+    <string name="generator_white_text">Bunyinya terang kerana setiap frekuensi mempunyai tenaga yang sama. Gunakan untuk memeriksa laluan isyarat.</string>
+    <string name="generator_phone_speaker_note">Pada frekuensi serendah ini, bunyi daripada pembesar suara telefon hampir tidak kedengaran. Sambungkan fon kepala atau pembesar suara luaran.</string>
+    <string name="generator_help_level_title">Aras</string>
+    <string name="generator_help_level_text">0 dB ialah aras tertinggi gelombang sinus yang boleh dihasilkan oleh telefon tanpa herotan. Penjana sentiasa bermula pada −20 dB. Naikkan kelantangan penguat perlahan-lahan. Isyarat ujian boleh merosakkan pendengaran dan tweeter.</string>
+    <string name="generator_help_sweep_title">Sapuan</string>
+    <string name="generator_help_sweep_text">Nada naik dengan bilangan oktaf yang sama setiap saat. Anda akan mendengar bunyi berkeretak, resonans dan frekuensi yang hampir tidak kedengaran satu demi satu.</string>
+    <string name="generator_help_noise_title">Hingar merah jambu dan putih</string>
+    <string name="generator_help_noise_text">Mainkan hingar merah jambu dan buka tab Spektrum. Jika sistem audio baik, semua bar dalam paparan Bar hampir sama tinggi.</string>
+    <string name="generator_help_output_title">Pembesar suara</string>
+    <string name="generator_help_output_text">Pilih Kiri dan Kanan secara bergilir untuk mengesan kabel yang tertukar. Apabila anda memilih \"Kanan songsang\", bunyi di tengah antara dua pembesar suara sepatutnya nipis dan berongga. Jika bunyi lebih penuh, kekutuban sambungan salah satu pembesar suara terbalik.</string>
+    <string name="generator_help_tabs_title">Boleh digunakan semasa mengukur</string>
+    <string name="generator_help_tabs_text">Isyarat terus dimainkan apabila anda membuka tab lain. Ketik butang pembesar suara di bahagian atas untuk menghentikannya.</string>
+</resources>

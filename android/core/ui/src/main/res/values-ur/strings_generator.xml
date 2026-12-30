@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from ur.lproj/Generator.strings. Do not edit. -->
+<resources>
+    <string name="generator_title">جنریٹر</string>
+    <string name="generator_kind_tone">سُر</string>
+    <string name="generator_kind_sweep">سوئپ</string>
+    <string name="generator_kind_pink">پنک</string>
+    <string name="generator_kind_white">وائٹ</string>
+    <string name="generator_play">چلائیں</string>
+    <string name="generator_stop">بند کریں</string>
+    <string name="generator_frequency">فریکوئنسی</string>
+    <string name="generator_enter_frequency">فریکوئنسی درج کریں</string>
+    <string name="generator_enter_frequency_note">20 سے 20000 Hz تک</string>
+    <string name="generator_set">سیٹ کریں</string>
+    <string name="generator_edit_hint">نمبر درج کرنے کے لیے ٹیپ کریں</string>
+    <string name="generator_third_down">−⅓ oct</string>
+    <string name="generator_third_up">+⅓ oct</string>
+    <string name="generator_third_down_spoken">ایک آکٹیو کا تہائی حصہ نیچے</string>
+    <string name="generator_third_up_spoken">ایک آکٹیو کا تہائی حصہ اوپر</string>
+    <string name="generator_shape">موج کی شکل</string>
+    <string name="generator_shape_sine">سائن</string>
+    <string name="generator_shape_square">مربع</string>
+    <string name="generator_shape_triangle">مثلث</string>
+    <string name="generator_shape_saw">آری نما</string>
+    <string name="generator_level">سطح</string>
+    <string name="generator_output">اسپیکر</string>
+    <string name="generator_output_both">دونوں</string>
+    <string name="generator_output_left">بایاں</string>
+    <string name="generator_output_right">دایاں</string>
+    <string name="generator_output_opposite">دایاں الٹا</string>
+    <string name="generator_sweep_from">آغاز</string>
+    <string name="generator_sweep_to">اختتام</string>
+    <string name="generator_sweep_time">وقت</string>
+    <string name="generator_sweep_repeat">دہرائیں</string>
+    <string name="generator_pink_title">پنک نوائز</string>
+    <string name="generator_pink_text">ہر آکٹیو میں یکساں توانائی ہوتی ہے، تقریباً موسیقی کی طرح۔ اسپیکر سیٹ کرنے اور کمرے کی صوتیات جانچنے کے لیے استعمال کریں۔</string>
+    <string name="generator_white_title">وائٹ نوائز</string>
+    <string name="generator_white_text">ہر فریکوئنسی پر یکساں توانائی ہوتی ہے، اس لیے آواز میں اونچے سُر نمایاں ہوتے ہیں۔ سگنل کا پورا راستہ جانچنے کے لیے استعمال کریں۔</string>
+    <string name="generator_phone_speaker_note">اتنا نیچا سُر فون کے اسپیکر سے بمشکل سنائی دیتا ہے۔ ہیڈفون یا بیرونی اسپیکر لگائیں۔</string>
+    <string name="generator_help_level_title">سطح</string>
+    <string name="generator_help_level_text">0 dB وہ بلند ترین سطح ہے جس پر فون صاف سائن ویو پیدا کر سکتا ہے۔ جنریٹر ہمیشہ −20 dB سے شروع ہوتا ہے۔ ایمپلی فائر کا والیوم آہستہ آہستہ بڑھائیں۔ ٹیسٹ سگنل سماعت اور ٹویٹرز کو نقصان پہنچا سکتے ہیں۔</string>
+    <string name="generator_help_sweep_title">سوئپ</string>
+    <string name="generator_help_sweep_text">سُر ہر سیکنڈ یکساں تعداد میں آکٹیو اوپر جاتا ہے۔ یوں مختلف فریکوئنسیوں پر کھڑکھڑاہٹ، گونج اور آواز میں کمی باری باری سنائی دیتی ہے۔</string>
+    <string name="generator_help_noise_title">پنک اور وائٹ نوائز</string>
+    <string name="generator_help_noise_text">پنک نوائز چلائیں اور “اسپیکٹرم” کھولیں۔ “بارز” میں اچھے سسٹم کی تمام بارز تقریباً ایک ہی اونچائی کی نظر آتی ہیں۔</string>
+    <string name="generator_help_output_title">اسپیکر</string>
+    <string name="generator_help_output_text">“بایاں” اور “دایاں” باری باری منتخب کر کے دیکھیں کہ کہیں کیبلز آپس میں بدل تو نہیں گئیں۔ “دایاں الٹا” منتخب کرنے پر دونوں اسپیکروں کے درمیان آواز پتلی اور کھوکھلی لگنی چاہیے۔ اگر آواز زیادہ بھرپور لگے تو ایک اسپیکر کی تاریں الٹی جڑی ہیں۔</string>
+    <string name="generator_help_tabs_title">میٹرز کے ساتھ بھی چلتا ہے</string>
+    <string name="generator_help_tabs_text">دوسرا ٹیب کھولنے پر بھی سگنل چلتا رہتا ہے۔ اسے بند کرنے کے لیے اوپر اسپیکر کے بٹن پر ٹیپ کریں۔</string>
+</resources>

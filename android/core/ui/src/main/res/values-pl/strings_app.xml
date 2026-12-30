@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from pl.lproj/App.strings. Do not edit. -->
+<resources>
+    <string name="app_tab_spectrum">Widmo</string>
+    <string name="app_tab_levels">Poziomy</string>
+    <string name="app_tab_room">Pogłos</string>
+    <string name="app_tab_tuner">Tuner</string>
+    <string name="app_tab_generator">Generator</string>
+    <string name="app_settings">Ustawienia</string>
+    <string name="app_help">Pomoc</string>
+    <string name="app_done">Gotowe</string>
+    <string name="app_cancel">Anuluj</string>
+    <string name="app_share">Udostępnij</string>
+    <string name="app_delete">Usuń</string>
+    <string name="app_try_again">Spróbuj ponownie</string>
+    <string name="app_continue_button">Dalej</string>
+    <string name="app_mic_ask_title">Zobacz dźwięki wokół siebie</string>
+    <string name="app_mic_ask_text">Aplikacja mierzy dźwięk z mikrofonu. Przetwarza go tylko na tym telefonie. Nie nagrywa go ani nigdzie nie wysyła.</string>
+    <string name="app_mic_denied_title">Mikrofon jest wyłączony</string>
+    <string name="app_mic_denied_text">W ustawieniach telefonu zezwól aplikacji Audio Spectrum Pro na dostęp do mikrofonu. Generator działa też bez mikrofonu.</string>
+    <string name="app_mic_failed_title">Brak dźwięku z mikrofonu</string>
+    <string name="app_mic_failed_text">Być może inna aplikacja używa mikrofonu. Zakończ rozmowy, zamknij aplikacje do nagrywania i spróbuj ponownie.</string>
+    <string name="app_open_settings">Otwórz ustawienia telefonu</string>
+    <string name="app_unit_hz">Hz</string>
+    <string name="app_unit_k_hz">kHz</string>
+    <string name="app_unit_d_b">dB</string>
+    <string name="app_unit_seconds">s</string>
+    <string name="app_language">Język</string>
+    <string name="app_language_system">Jak w telefonie</string>
+    <string name="app_theme">Motyw</string>
+    <string name="app_theme_system">Jak w telefonie</string>
+    <string name="app_theme_light">Jasny</string>
+    <string name="app_theme_dark">Ciemny</string>
+    <string name="app_theme_stage">Scena</string>
+    <string name="app_theme_stage_note">Scena to motyw w odcieniach przygaszonej czerwieni. W ciemnej sali ekran nie oświetla twarzy ani nie męczy oczu.</string>
+    <string name="app_statistics">Wysyłaj anonimowe statystyki</string>
+    <string name="app_statistics_note">Tylko informacje o tym, z których ekranów i funkcji korzystasz, a także o języku i typie urządzenia. Bez dźwięku, nazwisk, lokalizacji i reklam.</string>
+    <string name="app_rate">Oceń aplikację</string>
+    <string name="app_recommend">Poleć znajomym</string>
+    <string name="app_support">Pomoc i kontakt</string>
+    <string name="app_privacy_policy">Polityka prywatności</string>
+    <string name="app_stop_generator">Zatrzymaj generator</string>
+    <string name="app_microphone_usage">Aplikacja używa mikrofonu do analizy widma, pomiaru poziomu i wysokości dźwięku oraz pogłosu w pomieszczeniu. Przetwarza dźwięk na tym urządzeniu. Nie nagrywa go ani nie udostępnia.</string>
+</resources>

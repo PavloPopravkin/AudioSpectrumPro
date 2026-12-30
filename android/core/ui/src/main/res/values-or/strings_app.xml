@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from or.lproj/App.strings. Do not edit. -->
+<resources>
+    <string name="app_tab_spectrum">ସ୍ପେକ୍ଟ୍ରମ୍</string>
+    <string name="app_tab_levels">ଲେଭେଲ୍</string>
+    <string name="app_tab_room">କୋଠରି</string>
+    <string name="app_tab_tuner">ଟ୍ୟୁନର୍</string>
+    <string name="app_tab_generator">ଜେନେରେଟର୍</string>
+    <string name="app_settings">ସେଟିଂସ୍</string>
+    <string name="app_help">ସହାୟତା</string>
+    <string name="app_done">ହୋଇଗଲା</string>
+    <string name="app_cancel">ବାତିଲ୍ କରନ୍ତୁ</string>
+    <string name="app_share">ସେୟାର୍ କରନ୍ତୁ</string>
+    <string name="app_delete">ଡିଲିଟ୍ କରନ୍ତୁ</string>
+    <string name="app_try_again">ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ</string>
+    <string name="app_continue_button">ଆଗକୁ ବଢ଼ନ୍ତୁ</string>
+    <string name="app_mic_ask_title">ଆଖପାଖର ଶବ୍ଦ ଦେଖନ୍ତୁ</string>
+    <string name="app_mic_ask_text">ମାଇକ୍ରୋଫୋନ୍ ଧରୁଥିବା ଶବ୍ଦକୁ ଏହି ଆପ୍ ମାପେ। ଶବ୍ଦ ଏହି ଫୋନ୍‌ରେ ହିଁ ରହେ। ଏହାକୁ ରେକର୍ଡ କରାଯାଏ ନାହିଁ କି କେଉଁଠିକୁ ପଠାଯାଏ ନାହିଁ।</string>
+    <string name="app_mic_denied_title">ମାଇକ୍ରୋଫୋନ୍ ବନ୍ଦ ଅଛି</string>
+    <string name="app_mic_denied_text">ଫୋନ୍‌ର ସେଟିଂସ୍‌ରେ Audio Spectrum Pro କୁ ମାଇକ୍ରୋଫୋନ୍ ବ୍ୟବହାର କରିବାକୁ ଅନୁମତି ଦିଅନ୍ତୁ। ମାଇକ୍ରୋଫୋନ୍ ବିନା ମଧ୍ୟ ଜେନେରେଟର୍ କାମ କରେ।</string>
+    <string name="app_mic_failed_title">ମାଇକ୍ରୋଫୋନ୍‌ରୁ ଶବ୍ଦ ଆସୁନାହିଁ</string>
+    <string name="app_mic_failed_text">ଅନ୍ୟ କୌଣସି ଆପ୍ ହୁଏତ ମାଇକ୍ରୋଫୋନ୍ ବ୍ୟବହାର କରୁଛି। କଲ୍ ଶେଷ କରି ରେକର୍ଡର୍ ବନ୍ଦ କରନ୍ତୁ। ତା’ପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</string>
+    <string name="app_open_settings">ଫୋନ୍‌ର ସେଟିଂସ୍ ଖୋଲନ୍ତୁ</string>
+    <string name="app_unit_hz">Hz</string>
+    <string name="app_unit_k_hz">kHz</string>
+    <string name="app_unit_d_b">dB</string>
+    <string name="app_unit_seconds">s</string>
+    <string name="app_language">ଭାଷା</string>
+    <string name="app_language_system">ଫୋନ୍ ପରି</string>
+    <string name="app_theme">ଥିମ୍</string>
+    <string name="app_theme_system">ଫୋନ୍ ପରି</string>
+    <string name="app_theme_light">ଲାଇଟ୍</string>
+    <string name="app_theme_dark">ଡାର୍କ</string>
+    <string name="app_theme_stage">ମଞ୍ଚ</string>
+    <string name="app_theme_stage_note">ଅନ୍ଧାରରେ ବ୍ୟବହାର ପାଇଁ ‘ମଞ୍ଚ’ ଥିମ୍‌ରେ ମୃଦୁ ଲାଲ୍ ଆଲୋକ ଥାଏ। ଏଥିରେ ମୁହଁରେ ଆଲୋକ ପଡ଼େ ନାହିଁ କି ଆଖିକୁ କଷ୍ଟ ହୁଏ ନାହିଁ।</string>
+    <string name="app_statistics">ପରିଚୟ ଗୋପନ ରଖି ପରିସଂଖ୍ୟାନ ପଠାନ୍ତୁ</string>
+    <string name="app_statistics_note">କେବଳ କେଉଁ ସ୍କ୍ରିନ୍ ଓ ଫିଚର୍ ବ୍ୟବହାର ହୁଏ, ଭାଷା ଏବଂ ଡିଭାଇସ୍‌ର ପ୍ରକାର ବିଷୟରେ ତଥ୍ୟ ପଠାଯାଏ। ଶବ୍ଦ, ନାମ କିମ୍ବା ଅବସ୍ଥାନ ପଠାଯାଏ ନାହିଁ। କୌଣସି ବିଜ୍ଞାପନ ନାହିଁ।</string>
+    <string name="app_rate">ଆପ୍‌କୁ ରେଟିଂ ଦିଅନ୍ତୁ</string>
+    <string name="app_recommend">ସାଙ୍ଗକୁ ଏହି ଆପ୍ ବିଷୟରେ କୁହନ୍ତୁ</string>
+    <string name="app_support">ସହାୟତା ଓ ଯୋଗାଯୋଗ</string>
+    <string name="app_privacy_policy">ଗୋପନୀୟତା ନୀତି</string>
+    <string name="app_stop_generator">ଜେନେରେଟର୍ ବନ୍ଦ କରନ୍ତୁ</string>
+    <string name="app_microphone_usage">ଶବ୍ଦର ସ୍ପେକ୍ଟ୍ରମ୍, ଲେଭେଲ୍, ପିଚ୍ ଓ କୋଠରିର ପ୍ରତିଧ୍ୱନି ମାପିବାକୁ ମାଇକ୍ରୋଫୋନ୍ ଦରକାର। ଶବ୍ଦକୁ ଏହି ଡିଭାଇସ୍‌ରେ ହିଁ ବିଶ୍ଳେଷଣ କରାଯାଏ। ଏହାକୁ ରେକର୍ଡ କିମ୍ବା ସେୟାର୍ କରାଯାଏ ନାହିଁ।</string>
+</resources>

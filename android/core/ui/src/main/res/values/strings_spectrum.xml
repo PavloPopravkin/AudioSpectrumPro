@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from en.lproj/Spectrum.strings. Do not edit. -->
+<resources>
+    <string name="spectrum_title">Spectrum</string>
+    <!-- One of three segments: a fine curve of all frequencies. One short word. -->
+    <string name="spectrum_mode_spectrum">Spectrum</string>
+    <!-- One of three segments: 31 bars, one per third-octave band. One short word. -->
+    <string name="spectrum_mode_bars">Bars</string>
+    <!-- One of three segments: oscilloscope, the wave itself over time. One short word. -->
+    <string name="spectrum_mode_scope">Scope</string>
+    <!-- What the three segments choose. Read aloud only. -->
+    <string name="spectrum_mode">View</string>
+    <!-- Button: stops the moving picture so that it can be read. Short. -->
+    <string name="spectrum_freeze">Freeze</string>
+    <!-- Button on a frozen picture: it moves again. Short. -->
+    <string name="spectrum_resume">Resume</string>
+    <!-- Switch: a second curve keeps the highest level every frequency has reached. Short. -->
+    <string name="spectrum_hold">Peak hold</string>
+    <!-- Switch: keeps the present curve as a thin line to compare the live one with. Short. -->
+    <string name="spectrum_compare">Compare</string>
+    <!-- Menu with averaging, tilt, sensitivity and range of the chart. Read aloud only. -->
+    <string name="spectrum_options">Chart settings</string>
+    <string name="spectrum_averaging">Averaging</string>
+    <!-- Averaging time. %@ is a time, for example 0.125 s. -->
+    <string name="spectrum_averaging_fast">Fast, %s</string>
+    <string name="spectrum_averaging_slow">Slow, %s</string>
+    <!-- Turns the whole curve so that treble is lifted against bass; music then looks level. -->
+    <string name="spectrum_tilt">Tilt</string>
+    <string name="spectrum_tilt_none">None</string>
+    <!-- %@ is a level, for example 3 dB. -->
+    <string name="spectrum_tilt_per_octave">%s per octave</string>
+    <!-- Lifts or lowers the shown level, like a gain knob. -->
+    <string name="spectrum_sensitivity">Sensitivity</string>
+    <!-- The levels between the lower and the upper end of the chart. -->
+    <string name="spectrum_range">Level range</string>
+    <!-- The app chooses the range, the time or the height by itself. -->
+    <string name="spectrum_automatic">Automatic</string>
+    <!-- Two levels: from -90 to 0 dB. -->
+    <string name="spectrum_range_from_to">%1$s to %2$s</string>
+    <!-- Oscilloscope: how much time fits from the left to the right edge. -->
+    <string name="spectrum_scope_time">Time per screen</string>
+    <!-- Oscilloscope: how much the wave is enlarged upwards. -->
+    <string name="spectrum_scope_height">Height</string>
+    <!-- Under a large frequency: it is the strongest tone right now. Short. -->
+    <string name="spectrum_strongest">Strongest</string>
+    <!-- Under a large frequency: it is the place the person touched on the chart. Short. -->
+    <string name="spectrum_cursor">Cursor</string>
+    <!-- Button with a cross. Read aloud only. -->
+    <string name="spectrum_remove_cursor">Remove the cursor</string>
+    <!-- Oscilloscope, instead of a frequency: the sound has no fixed pitch. -->
+    <string name="spectrum_no_tone">No steady tone</string>
+    <!-- Milliseconds, short symbol. -->
+    <string name="spectrum_unit_ms">ms</string>
+    <!-- Cents, hundredths of a semitone. %@ is a number such as +12. Use the usual symbol. -->
+    <string name="spectrum_cents">%s ¢</string>
+    <!-- How much louder or quieter than the kept curve. %@ is a level such as +3.2 dB. Tight space. -->
+    <string name="spectrum_to_reference">%s to reference</string>
+    <!-- The time one repetition of the wave takes. -->
+    <string name="spectrum_period">Period</string>
+    <!-- The microphone gets more sound than it can take. Short warning. -->
+    <string name="spectrum_clipping">Too loud, clipping</string>
+    <!-- Name of the list of suggestions for the equalizer. -->
+    <string name="spectrum_advice">Advice</string>
+    <!-- In place of suggestions: no frequency is louder than its surroundings. -->
+    <string name="spectrum_advice_none">Nothing stands out</string>
+    <string name="spectrum_advice_none_text">No frequency rises clearly above its surroundings. Play the music or speak as usual and watch this list for a few seconds.</string>
+    <!-- %@ is a level such as 9 dB. -->
+    <string name="spectrum_advice_excess">%s above its surroundings</string>
+    <!-- A suggestion for the equalizer: 1 how much to turn down, 2 the frequency, 3 the quality (Q) of the band, a number. -->
+    <string name="spectrum_advice_try">Try %1$s at %2$s, Q %3$s</string>
+    <string name="spectrum_advice_note">These are places to listen to, not orders. Move the phone and look again: what stays is the room or the loudspeaker, what goes away was only the spot. Turn down a little, compare, and trust your ears.</string>
+    <!-- Warning with a frequency such as 2.51 kHz. Feedback is the howling of a microphone in front of its own loudspeaker. Tight space. -->
+    <string name="spectrum_feedback">Feedback? %s</string>
+    <!-- %@ is a frequency. -->
+    <string name="spectrum_feedback_text">Possible feedback at %s. A pure tone stands still or grows there. If a loudspeaker starts to howl, turn this frequency down first. An organ, a flute or a test tone can look the same.</string>
+    <!-- List of the strongest tones with their frequency, note and level. -->
+    <string name="spectrum_peaks">Peaks</string>
+    <string name="spectrum_peaks_none">No clear tones</string>
+    <!-- Names of sound regions, one short word each, as sound engineers say it. The word stands after a frequency. Region below 60 Hz. -->
+    <string name="spectrum_region_rumble">rumble</string>
+    <!-- 60-200 Hz -->
+    <string name="spectrum_region_boom">boom</string>
+    <!-- 200-400 Hz -->
+    <string name="spectrum_region_mud">mud</string>
+    <!-- 400-800 Hz, sounds like from a cardboard box -->
+    <string name="spectrum_region_box">boxy</string>
+    <!-- 800-2000 Hz -->
+    <string name="spectrum_region_nose">nasal</string>
+    <!-- 2-5 kHz -->
+    <string name="spectrum_region_harsh">harsh</string>
+    <!-- 5-9 kHz, sharp S sounds -->
+    <string name="spectrum_region_sibilance">sibilance</string>
+    <!-- above 9 kHz -->
+    <string name="spectrum_region_hiss">hiss</string>
+    <string name="spectrum_text_rumble">Rumble: steps on the stage, traffic, ventilation. A low cut on everything except kick and bass often helps more than a narrow band.</string>
+    <string name="spectrum_text_boom">Boom: a room usually adds this itself. Bass notes swell and hang, words lose their edges.</string>
+    <string name="spectrum_text_mud">Mud: too much of it covers voices and guitars like a blanket.</string>
+    <string name="spectrum_text_box">Boxy: sounds as if it came out of a cardboard box, typical for drums and small loudspeakers.</string>
+    <string name="spectrum_text_nose">Nasal: voices sound as if through a telephone or a horn.</string>
+    <string name="spectrum_text_harsh">Harsh: the ear is most sensitive here. It gives clarity, but too much of it tires quickly and is the first to howl.</string>
+    <string name="spectrum_text_sibilance">Sibilance: sharp S sounds and splashing cymbals.</string>
+    <string name="spectrum_text_hiss">Hiss: air and noise. Often it is the noise of the equipment and not the music.</string>
+    <!-- Read aloud for the chart. 1 frequency, 2 note, 3 level. -->
+    <string name="spectrum_spoken_strongest">Strongest %1$s, %2$s, %3$s</string>
+    <!-- Read aloud for the chart. 1 frequency, 2 note, 3 level. -->
+    <string name="spectrum_spoken_cursor">Cursor at %1$s, %2$s, %3$s</string>
+    <!-- Read aloud for the chart when there is no sound. -->
+    <string name="spectrum_spoken_nothing">No sound yet</string>
+    <string name="spectrum_help_touch_title">Touch the chart</string>
+    <string name="spectrum_help_touch_text">Slide a finger along the curve to read frequency, note and level at any place. The cursor catches a peak when it is near one. It stays until you remove it.</string>
+    <string name="spectrum_help_freeze_title">Freeze, hold, compare</string>
+    <string name="spectrum_help_freeze_text">Freeze stops the picture and names the strongest tones. Peak hold keeps the highest level of every frequency. Compare keeps the present curve as a thin line and shows the difference, for example before and after a change on the equalizer.</string>
+    <string name="spectrum_help_level_title">What the level means</string>
+    <string name="spectrum_help_level_text">0 dB is the loudest the microphone can take. All levels are below it. They are good for comparing frequencies with each other. For loudness in the room use Levels.</string>
+    <string name="spectrum_help_tilt_title">Tilt</string>
+    <string name="spectrum_help_tilt_text">Music has less energy in the treble. A tilt of 3 dB per octave shows it level. Only the picture is turned: the numbers stay as measured. Bars need no tilt.</string>
+    <string name="spectrum_help_advice_title">Advice</string>
+    <string name="spectrum_help_advice_text">The app compares every frequency with its surroundings and names what stands out for longer than a second. The microphone of a phone is made for speech and hears the lowest and highest tones less exactly.</string>
+    <string name="spectrum_help_scope_title">Scope</string>
+    <string name="spectrum_help_scope_text">Shows the wave itself. A steady tone stands still, and its period and frequency are measured. Parts that reach full scale are marked as clipping.</string>
+</resources>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from nl.lproj/App.strings. Do not edit. -->
+<resources>
+    <string name="app_tab_spectrum">Spectrum</string>
+    <string name="app_tab_levels">Niveaus</string>
+    <string name="app_tab_room">Ruimte</string>
+    <string name="app_tab_tuner">Tuner</string>
+    <string name="app_tab_generator">Generator</string>
+    <string name="app_settings">Instellingen</string>
+    <string name="app_help">Help</string>
+    <string name="app_done">Gereed</string>
+    <string name="app_cancel">Annuleer</string>
+    <string name="app_share">Deel</string>
+    <string name="app_delete">Verwijder</string>
+    <string name="app_try_again">Probeer opnieuw</string>
+    <string name="app_continue_button">Ga door</string>
+    <string name="app_mic_ask_title">Zie het geluid om je heen</string>
+    <string name="app_mic_ask_text">De app meet het geluid dat je microfoon opvangt. Het geluid blijft op je telefoon en wordt niet opgenomen of verstuurd.</string>
+    <string name="app_mic_denied_title">De microfoon staat uit</string>
+    <string name="app_mic_denied_text">Geef Audio Spectrum Pro in de instellingen van je telefoon toegang tot de microfoon. De generator werkt ook zonder microfoon.</string>
+    <string name="app_mic_failed_title">Geen signaal van de microfoon</string>
+    <string name="app_mic_failed_text">Misschien gebruikt een andere app de microfoon. Beëindig je gesprek of stop de opname en probeer het opnieuw.</string>
+    <string name="app_open_settings">Open Instellingen</string>
+    <string name="app_unit_hz">Hz</string>
+    <string name="app_unit_k_hz">kHz</string>
+    <string name="app_unit_d_b">dB</string>
+    <string name="app_unit_seconds">s</string>
+    <string name="app_language">Taal</string>
+    <string name="app_language_system">Volg systeem</string>
+    <string name="app_theme">Thema</string>
+    <string name="app_theme_system">Volg systeem</string>
+    <string name="app_theme_light">Licht</string>
+    <string name="app_theme_dark">Donker</string>
+    <string name="app_theme_stage">Podium</string>
+    <string name="app_theme_stage_note">Het thema ‘Podium’ geeft het scherm een zachte rode gloed. Zo verlicht het scherm in het donker je gezicht niet en raken je ogen niet vermoeid.</string>
+    <string name="app_statistics">Stuur anonieme statistieken</string>
+    <string name="app_statistics_note">Alleen gegevens over welke schermen en functies je gebruikt, de taal en het type apparaat. Geen geluid, namen of locatiegegevens. Geen reclame.</string>
+    <string name="app_rate">Beoordeel de app</string>
+    <string name="app_recommend">Tip een vriend</string>
+    <string name="app_support">Help en contact</string>
+    <string name="app_privacy_policy">Privacybeleid</string>
+    <string name="app_stop_generator">Stop de generator</string>
+    <string name="app_microphone_usage">De app gebruikt de microfoon om het spectrum, het geluidsniveau, de nagalmtijd in de ruimte en de toonhoogte te meten. Het geluid wordt op dit apparaat verwerkt en wordt niet opgenomen of gedeeld.</string>
+</resources>

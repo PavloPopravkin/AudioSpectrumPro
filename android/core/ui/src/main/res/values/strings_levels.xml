@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from en.lproj/Levels.strings. Do not edit. -->
+<resources>
+    <!-- Three parts of the tab, in a narrow switch: one or two short words each. -->
+    <string name="levels_mode_level">Sound level</string>
+    <!-- Loudness of music and speech in LUFS, as used in broadcasting. -->
+    <string name="levels_mode_loudness">Loudness</string>
+    <!-- Measures an audio or video file. -->
+    <string name="levels_mode_file">File</string>
+    <!-- Read aloud for the switch A / C / Z. -->
+    <string name="levels_frequency_weighting">Frequency weighting</string>
+    <!-- Read aloud for the switch Fast / Slow. -->
+    <string name="levels_time_weighting">Time weighting</string>
+    <!-- Standard name of the quick time weighting of a sound level meter, stands after "dBA". -->
+    <string name="levels_fast">Fast</string>
+    <!-- Standard name of the slow time weighting of a sound level meter. -->
+    <string name="levels_slow">Slow</string>
+    <string name="levels_estimate">Estimate, not calibrated</string>
+    <!-- %@ is a date. -->
+    <string name="levels_calibrated_on">Calibrated on %s</string>
+    <!-- Button that opens the comparison with another sound level meter. -->
+    <string name="levels_calibrate">Calibrate</string>
+    <!-- What the sound around is about as loud as. Short, one line. -->
+    <string name="levels_like_bedroom">Like a bedroom at night</string>
+    <string name="levels_like_library">Like a library</string>
+    <string name="levels_like_office">Like a quiet office</string>
+    <string name="levels_like_conversation">Like a conversation</string>
+    <string name="levels_like_restaurant">Like a busy restaurant</string>
+    <string name="levels_like_street">Like a busy street</string>
+    <string name="levels_like_mower">Like a lawn mower</string>
+    <string name="levels_like_concert">Like a loud concert</string>
+    <string name="levels_like_siren">Like a siren close by</string>
+    <!-- How long a person can stay in this sound without risk for the hearing. %@ is a time such as "2 hours". -->
+    <string name="levels_safe_time">Safe for about %s a day</string>
+    <string name="levels_clipping">Too loud for this microphone. The real level is higher.</string>
+    <string name="levels_below_microphone">Close to the noise of the microphone itself. The real level can be lower.</string>
+    <!-- Lowest value, above a number. Very short. -->
+    <string name="levels_minimum">Min</string>
+    <!-- Average value, above a number. Short. -->
+    <string name="levels_average">Average</string>
+    <!-- Highest value, above a number. Very short. -->
+    <string name="levels_maximum">Max</string>
+    <!-- How long the measurement has been running, above a number like 2:34. Very short. -->
+    <string name="levels_time">Time</string>
+    <!-- Button that forgets the measurement and begins a new one. -->
+    <string name="levels_start_over">Start over</string>
+    <!-- Under the left end of a chart. -->
+    <string name="levels_last_minutes">Last %d minutes</string>
+    <!-- Under the right end of a chart: this moment. -->
+    <string name="levels_now">Now</string>
+    <!-- Read aloud: name of the chart. -->
+    <string name="levels_level_chart">Sound level over time</string>
+    <string name="levels_calibrate_title">Calibrate</string>
+    <string name="levels_calibrate_step_place">Hold the phone beside a sound level meter, microphones together.</string>
+    <string name="levels_calibrate_step_noise">Play a steady noise of 70 to 80 dB, for example pink noise from a speaker.</string>
+    <!-- A and Slow are settings of the meter and are usually printed like this on it. -->
+    <string name="levels_calibrate_step_settings">Set the meter to A and Slow, then enter what it shows.</string>
+    <!-- Before a number that the person types. -->
+    <string name="levels_meter_shows">Your meter shows</string>
+    <!-- Before the live number of the app. -->
+    <string name="levels_phone_shows">This phone shows</string>
+    <string name="levels_calibrate_too_far">The meter and the phone are too far apart. Check that both hear the same sound and the meter is set to A.</string>
+    <string name="levels_calibrate_note">The calibration is kept for this phone and the microphone in use. The phone does not become a certified meter.</string>
+    <string name="levels_save">Save</string>
+    <string name="levels_remove_calibration">Remove calibration</string>
+    <!-- Unit of loudness. Usually not translated. -->
+    <string name="levels_unit_l_u_f_s">LUFS</string>
+    <!-- Unit of a difference in loudness. Usually not translated. -->
+    <string name="levels_unit_l_u">LU</string>
+    <!-- Unit of the true peak level. Usually not translated. -->
+    <string name="levels_unit_d_b_t_p">dBTP</string>
+    <!-- Loudness of the last 0.4 seconds, standard term. -->
+    <string name="levels_momentary">Momentary</string>
+    <!-- Loudness of the last 3 seconds, standard term. -->
+    <string name="levels_short_term">Short-term</string>
+    <!-- Loudness of the whole measurement, standard term (integrated loudness). -->
+    <string name="levels_integrated">Integrated</string>
+    <!-- Loudness range (LRA), above a number. Short. -->
+    <string name="levels_range">Range</string>
+    <!-- Highest level between the samples, standard term, above a number. Short. -->
+    <string name="levels_true_peak">True peak</string>
+    <string name="levels_loudest_short_term">Loudest 3 s</string>
+    <!-- %@ is a number with a unit: "2.3 LU". The target is the loudness a service asks for. -->
+    <string name="levels_above_target">%s above the target</string>
+    <string name="levels_below_target">%s below the target</string>
+    <string name="levels_on_target">On the target</string>
+    <!-- Read aloud: name of the menu with the targets. -->
+    <string name="levels_target">Target</string>
+    <!-- Names of the targets. Music services such as Spotify. -->
+    <string name="levels_target_streaming">Streaming</string>
+    <string name="levels_target_podcast">Podcast</string>
+    <string name="levels_target_europe">Broadcast, Europe</string>
+    <string name="levels_target_america">Broadcast, America</string>
+    <string name="levels_pause">Pause</string>
+    <string name="levels_resume">Resume</string>
+    <string name="levels_paused">Paused</string>
+    <string name="levels_too_quiet">Waiting for sound</string>
+    <string name="levels_microphone_loudness">The microphone hears the room and the distance too. For a finished mix use File.</string>
+    <string name="levels_peak_too_high">Peaks above −1 dBTP can distort after encoding.</string>
+    <!-- Under the left end of a chart: beginning of the measurement or of the file. -->
+    <string name="levels_start">Start</string>
+    <!-- Read aloud: name of the chart. -->
+    <string name="levels_loudness_chart">Loudness over time</string>
+    <string name="levels_file_title">How loud is your file</string>
+    <string name="levels_file_text">Choose audio or video. It is measured on this phone and compared with streaming, podcasts and broadcast. Nothing is uploaded.</string>
+    <string name="levels_choose_file">Choose a file</string>
+    <string name="levels_choose_another">Choose another file</string>
+    <string name="levels_measuring_file">Measuring</string>
+    <string name="levels_mono">Mono</string>
+    <string name="levels_stereo">Stereo</string>
+    <!-- %d is the number of channels, 3 or more, for example 6. -->
+    <string name="levels_mixed_channels">%d channels, mixed to stereo</string>
+    <!-- What a service does with this file. %@ is a number with a unit: "3.1 dB". Short, one line. -->
+    <string name="levels_turned_down">Turned down by %s</string>
+    <string name="levels_turned_up">Can go up by %s</string>
+    <string name="levels_turned_up_to_peak">Can go up by %s, then peaks reach the limit</string>
+    <string name="levels_no_room_to_turn_up">Cannot go up, peaks are at the limit</string>
+    <string name="levels_unchanged">Plays as it is</string>
+    <string name="levels_file_failed_title">This file could not be measured</string>
+    <string name="levels_file_unreadable">The format is not supported or the file is damaged. Try WAV, MP3, M4A, FLAC, MP4 or MOV.</string>
+    <string name="levels_file_no_sound">There is no sound track in this file.</string>
+    <string name="levels_file_protected">The file is copy-protected and cannot be read.</string>
+    <string name="levels_file_silent">The file is silent or shorter than half a second.</string>
+    <string name="levels_help_title">About levels</string>
+    <string name="levels_help_weighting_title">A, C and Z</string>
+    <string name="levels_help_weighting_text">A follows the ear and is used in noise rules. C is nearly flat and shows bass at concerts. Z changes nothing. Changing them does not restart the measurement.</string>
+    <string name="levels_help_speed_title">Fast and Slow</string>
+    <string name="levels_help_speed_text">Fast follows single beats and words, 0.125 s. Slow is calmer, 1 s. Average is Leq, the steady level with the same energy.</string>
+    <string name="levels_help_accuracy_title">How exact it is</string>
+    <string name="levels_help_accuracy_text">Without calibration the number can be off by 10 dB. Compare the phone once with a real meter and it usually stays within 2 dB. It is still not a certified meter.</string>
+    <string name="levels_help_safe_title">Safe time</string>
+    <string name="levels_help_safe_text">85 dBA is considered safe for 8 hours a day, and every 3 dB more halves the time. This is the NIOSH recommendation for people at work.</string>
+    <string name="levels_help_loudness_title">Loudness in LUFS</string>
+    <string name="levels_help_loudness_text">Measured by ITU-R BS.1770 and EBU R 128. Integrated is the whole programme without the silent parts, momentary the last 0.4 s, short-term the last 3 s. Range is the distance between quiet and loud passages.</string>
+    <string name="levels_help_targets_title">Targets</string>
+    <string name="levels_help_targets_text">−14 LUFS is used by most music services, −16 for podcasts, −23 in European and −24 in American broadcasting. A file that is louder is turned down, so extra loudness is lost.</string>
+    <string name="levels_help_peak_title">True peak</string>
+    <string name="levels_help_peak_text">The wave between two samples can be higher than both. Keep it below −1 dBTP so that MP3 or AAC does not distort.</string>
+</resources>

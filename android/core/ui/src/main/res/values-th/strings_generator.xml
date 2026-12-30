@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from th.lproj/Generator.strings. Do not edit. -->
+<resources>
+    <string name="generator_title">สร้างสัญญาณ</string>
+    <string name="generator_kind_tone">โทน</string>
+    <string name="generator_kind_sweep">กวาด</string>
+    <string name="generator_kind_pink">Pink</string>
+    <string name="generator_kind_white">White</string>
+    <string name="generator_play">เล่น</string>
+    <string name="generator_stop">หยุด</string>
+    <string name="generator_frequency">ความถี่</string>
+    <string name="generator_enter_frequency">ป้อนความถี่</string>
+    <string name="generator_enter_frequency_note">ตั้งแต่ 20 ถึง 20000 Hz</string>
+    <string name="generator_set">ตั้งค่า</string>
+    <string name="generator_edit_hint">แตะเพื่อป้อนตัวเลข</string>
+    <string name="generator_third_down">−⅓ oct</string>
+    <string name="generator_third_up">+⅓ oct</string>
+    <string name="generator_third_down_spoken">ลงหนึ่งในสามอ็อกเทฟ</string>
+    <string name="generator_third_up_spoken">ขึ้นหนึ่งในสามอ็อกเทฟ</string>
+    <string name="generator_shape">รูปคลื่น</string>
+    <string name="generator_shape_sine">ไซน์</string>
+    <string name="generator_shape_square">สี่เหลี่ยม</string>
+    <string name="generator_shape_triangle">สามเหลี่ยม</string>
+    <string name="generator_shape_saw">ฟันเลื่อย</string>
+    <string name="generator_level">ระดับเสียง</string>
+    <string name="generator_output">ลำโพง</string>
+    <string name="generator_output_both">ทั้งคู่</string>
+    <string name="generator_output_left">ซ้าย</string>
+    <string name="generator_output_right">ขวา</string>
+    <string name="generator_output_opposite">กลับขั้วขวา</string>
+    <string name="generator_sweep_from">จาก</string>
+    <string name="generator_sweep_to">ถึง</string>
+    <string name="generator_sweep_time">เวลา</string>
+    <string name="generator_sweep_repeat">เล่นซ้ำ</string>
+    <string name="generator_pink_title">Pink Noise</string>
+    <string name="generator_pink_text">มีพลังงานเท่ากันในแต่ละอ็อกเทฟ คล้ายกับเสียงดนตรี ใช้ปรับตั้งลำโพงและตรวจสอบสภาพเสียงในห้อง</string>
+    <string name="generator_white_title">White Noise</string>
+    <string name="generator_white_text">มีพลังงานเท่ากันทุกความถี่ จึงให้เสียงใสสว่าง ใช้ตรวจสอบเส้นทางสัญญาณ</string>
+    <string name="generator_phone_speaker_note">ที่ความถี่ต่ำขนาดนี้ ลำโพงโทรศัพท์แทบไม่ส่งเสียง ให้ต่อหูฟังหรือลำโพงภายนอก</string>
+    <string name="generator_help_level_title">ระดับเสียง</string>
+    <string name="generator_help_level_text">0 dB คือระดับเสียงสูงสุดที่โทรศัพท์เล่นคลื่นไซน์ได้โดยไม่ผิดเพี้ยน เครื่องกำเนิดสัญญาณจะเริ่มที่ −20 dB เสมอ ค่อยๆ เพิ่มระดับเสียงที่แอมป์ เพราะสัญญาณทดสอบอาจทำลายการได้ยินและทำให้ทวีตเตอร์เสียหายได้</string>
+    <string name="generator_help_sweep_title">กวาด</string>
+    <string name="generator_help_sweep_text">เสียงจะสูงขึ้นเป็นจำนวนอ็อกเทฟเท่ากันทุกวินาที คุณจะได้ยินเสียงสั่นกระพือ เสียงสั่นพ้อง และช่วงที่เสียงเบาลงทีละจุด</string>
+    <string name="generator_help_noise_title">Pink Noise และ White Noise</string>
+    <string name="generator_help_noise_text">เล่น Pink Noise แล้วเปิดแท็บสเปกตรัม เลือกมุมมองแบบแท่ง ถ้าระบบเสียงดี แท่งต่างๆ จะสูงใกล้เคียงกัน</string>
+    <string name="generator_help_output_title">ลำโพง</string>
+    <string name="generator_help_output_text">เลือกซ้ายและขวาทีละข้างเพื่อตรวจว่าต่อสายสลับข้างหรือไม่ เมื่อเลือก “กลับขั้วขวา” เสียงตรงกลางระหว่างลำโพงทั้งสองควรฟังดูบางและโหวง ถ้าเสียงกลับอิ่มขึ้น แสดงว่าลำโพงข้างหนึ่งต่อสายกลับขั้ว</string>
+    <string name="generator_help_tabs_title">ใช้ร่วมกับมิเตอร์</string>
+    <string name="generator_help_tabs_text">เมื่อเปิดแท็บอื่น แอปจะยังคงสร้างสัญญาณต่อไป แตะปุ่มลำโพงด้านบนเพื่อหยุดเล่น</string>
+</resources>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from ca.lproj/Generator.strings. Do not edit. -->
+<resources>
+    <string name="generator_title">Generador</string>
+    <string name="generator_kind_tone">To</string>
+    <string name="generator_kind_sweep">Escombratge</string>
+    <string name="generator_kind_pink">Rosa</string>
+    <string name="generator_kind_white">Blanc</string>
+    <string name="generator_play">Reprodueix</string>
+    <string name="generator_stop">Atura</string>
+    <string name="generator_frequency">Freqüència</string>
+    <string name="generator_enter_frequency">Introdueix una freqüència</string>
+    <string name="generator_enter_frequency_note">De 20 a 20000 Hz</string>
+    <string name="generator_set">Aplica</string>
+    <string name="generator_edit_hint">Toca per introduir un número</string>
+    <string name="generator_third_down">−⅓ oct</string>
+    <string name="generator_third_up">+⅓ oct</string>
+    <string name="generator_third_down_spoken">Un terç d’octava avall</string>
+    <string name="generator_third_up_spoken">Un terç d’octava amunt</string>
+    <string name="generator_shape">Forma d’ona</string>
+    <string name="generator_shape_sine">Sinusoïdal</string>
+    <string name="generator_shape_square">Quadrada</string>
+    <string name="generator_shape_triangle">Triangular</string>
+    <string name="generator_shape_saw">Dent de serra</string>
+    <string name="generator_level">Nivell</string>
+    <string name="generator_output">Altaveus</string>
+    <string name="generator_output_both">Tots dos</string>
+    <string name="generator_output_left">Esquerre</string>
+    <string name="generator_output_right">Dret</string>
+    <string name="generator_output_opposite">Dret invertit</string>
+    <string name="generator_sweep_from">De</string>
+    <string name="generator_sweep_to">A</string>
+    <string name="generator_sweep_time">Durada</string>
+    <string name="generator_sweep_repeat">Repeteix</string>
+    <string name="generator_pink_title">Soroll rosa</string>
+    <string name="generator_pink_text">Té la mateixa energia a cada octava i un espectre semblant al de la música. Serveix per ajustar els altaveus i analitzar l’acústica d’una sala.</string>
+    <string name="generator_white_title">Soroll blanc</string>
+    <string name="generator_white_text">Té la mateixa energia a totes les freqüències i per això sona brillant. Serveix per comprovar el recorregut del senyal.</string>
+    <string name="generator_phone_speaker_note">A freqüències tan baixes, l’altaveu del telèfon gairebé no se sent. Connecta-hi uns auriculars o un altaveu extern.</string>
+    <string name="generator_help_level_title">Nivell</string>
+    <string name="generator_help_level_text">0 dB és el nivell màxim que pot emetre el telèfon amb una ona sinusoïdal sense distorsió. El generador sempre s’inicia a −20 dB. Apuja el volum de l’amplificador a poc a poc. Els senyals de prova poden danyar l’oïda i els altaveus d’aguts.</string>
+    <string name="generator_help_sweep_title">Escombratge</string>
+    <string name="generator_help_sweep_text">El to puja el mateix nombre d’octaves cada segon. A mesura que puja, sentiràs vibracions paràsites i ressonàncies i notaràs on el so perd força.</string>
+    <string name="generator_help_noise_title">Soroll rosa i soroll blanc</string>
+    <string name="generator_help_noise_text">Reprodueix soroll rosa i obre la pestanya «Espectre». Si l’equip està ben ajustat, les barres de la vista «Barres» tindran una alçada semblant.</string>
+    <string name="generator_help_output_title">Altaveus</string>
+    <string name="generator_help_output_text">Toca «Esquerre» i «Dret» per comprovar si els cables estan intercanviats. Amb «Dret invertit», el so al centre ha de ser prim i buit. Si així té més cos, un dels altaveus té la polaritat invertida.</string>
+    <string name="generator_help_tabs_title">Mesura mentre sona el senyal</string>
+    <string name="generator_help_tabs_text">El senyal continua sonant quan canvies de pestanya. Per aturar-lo, toca el botó de l’altaveu de la part superior.</string>
+</resources>

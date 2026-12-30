@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from zh-Hant.lproj/App.strings. Do not edit. -->
+<resources>
+    <string name="app_tab_spectrum">頻譜</string>
+    <string name="app_tab_levels">聲級</string>
+    <string name="app_tab_room">室內聲學</string>
+    <string name="app_tab_tuner">調音器</string>
+    <string name="app_tab_generator">訊號產生器</string>
+    <string name="app_settings">設定</string>
+    <string name="app_help">輔助說明</string>
+    <string name="app_done">完成</string>
+    <string name="app_cancel">取消</string>
+    <string name="app_share">分享</string>
+    <string name="app_delete">刪除</string>
+    <string name="app_try_again">再試一次</string>
+    <string name="app_continue_button">繼續</string>
+    <string name="app_mic_ask_title">看見身邊的聲音</string>
+    <string name="app_mic_ask_text">此 App 會測量麥克風接收到的聲音。聲音只會在這部裝置上處理，不會錄音，也不會傳送到其他地方。</string>
+    <string name="app_mic_denied_title">麥克風已關閉</string>
+    <string name="app_mic_denied_text">請在手機的「設定」中允許 Audio Spectrum Pro 取用麥克風。沒有麥克風也能使用訊號產生器。</string>
+    <string name="app_mic_failed_title">麥克風未收到聲音</string>
+    <string name="app_mic_failed_text">其他 App 可能正在使用麥克風。請結束通話並關閉錄音 App，然後再試一次。</string>
+    <string name="app_open_settings">前往設定</string>
+    <string name="app_unit_hz">Hz</string>
+    <string name="app_unit_k_hz">kHz</string>
+    <string name="app_unit_d_b">dB</string>
+    <string name="app_unit_seconds">s</string>
+    <string name="app_language">語言</string>
+    <string name="app_language_system">跟隨系統</string>
+    <string name="app_theme">主題</string>
+    <string name="app_theme_system">跟隨系統</string>
+    <string name="app_theme_light">淺色</string>
+    <string name="app_theme_dark">深色</string>
+    <string name="app_theme_stage">舞台</string>
+    <string name="app_theme_stage_note">「舞台」主題適合昏暗的場地。螢幕發出微弱的紅光，不會照亮你的臉，眼睛也不容易疲勞。</string>
+    <string name="app_statistics">傳送匿名統計資料</string>
+    <string name="app_statistics_note">只會傳送你使用的畫面和功能、語言及裝置類型的資訊。不收集聲音、姓名或位置資訊。沒有廣告。</string>
+    <string name="app_rate">為 App 評分</string>
+    <string name="app_recommend">推薦給朋友</string>
+    <string name="app_support">輔助說明與聯絡方式</string>
+    <string name="app_privacy_policy">隱私權政策</string>
+    <string name="app_stop_generator">停止訊號產生器</string>
+    <string name="app_microphone_usage">麥克風用於測量頻譜、聲級、室內殘響時間和音高。聲音會在這部裝置上處理，不會錄製或分享。</string>
+</resources>

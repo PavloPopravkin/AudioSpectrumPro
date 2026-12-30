@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from el.lproj/App.strings. Do not edit. -->
+<resources>
+    <string name="app_tab_spectrum">Φάσμα</string>
+    <string name="app_tab_levels">Στάθμες</string>
+    <string name="app_tab_room">Χώρος</string>
+    <string name="app_tab_tuner">Κουρδιστήρι</string>
+    <string name="app_tab_generator">Γεννήτρια</string>
+    <string name="app_settings">Ρυθμίσεις</string>
+    <string name="app_help">Βοήθεια</string>
+    <string name="app_done">Τέλος</string>
+    <string name="app_cancel">Ακύρωση</string>
+    <string name="app_share">Κοινοποίηση</string>
+    <string name="app_delete">Διαγραφή</string>
+    <string name="app_try_again">Δοκιμάστε ξανά</string>
+    <string name="app_continue_button">Συνέχεια</string>
+    <string name="app_mic_ask_title">Δείτε τον ήχο γύρω σας</string>
+    <string name="app_mic_ask_text">Η εφαρμογή μετρά τον ήχο που λαμβάνει το μικρόφωνο. Ο ήχος παραμένει στο τηλέφωνό σας. Δεν ηχογραφείται ούτε αποστέλλεται πουθενά.</string>
+    <string name="app_mic_denied_title">Το μικρόφωνο είναι απενεργοποιημένο</string>
+    <string name="app_mic_denied_text">Στις Ρυθμίσεις του iPhone, επιτρέψτε στο Audio Spectrum Pro να χρησιμοποιεί το μικρόφωνο. Η γεννήτρια λειτουργεί και χωρίς μικρόφωνο.</string>
+    <string name="app_mic_failed_title">Το μικρόφωνο δεν λαμβάνει ήχο</string>
+    <string name="app_mic_failed_text">Ίσως το χρησιμοποιεί άλλη εφαρμογή. Τερματίστε τυχόν κλήσεις, κλείστε τις εφαρμογές ηχογράφησης και δοκιμάστε ξανά.</string>
+    <string name="app_open_settings">Άνοιγμα Ρυθμίσεων</string>
+    <string name="app_unit_hz">Hz</string>
+    <string name="app_unit_k_hz">kHz</string>
+    <string name="app_unit_d_b">dB</string>
+    <string name="app_unit_seconds">s</string>
+    <string name="app_language">Γλώσσα</string>
+    <string name="app_language_system">Όπως στο iPhone</string>
+    <string name="app_theme">Θέμα</string>
+    <string name="app_theme_system">Όπως στο iPhone</string>
+    <string name="app_theme_light">Φωτεινό</string>
+    <string name="app_theme_dark">Σκούρο</string>
+    <string name="app_theme_stage">Σκηνή</string>
+    <string name="app_theme_stage_note">Το θέμα «Σκηνή» έχει απαλό κόκκινο χρώμα και χαμηλή φωτεινότητα. Σε σκοτεινούς χώρους, η οθόνη δεν φωτίζει το πρόσωπό σας ούτε κουράζει τα μάτια σας.</string>
+    <string name="app_statistics">Αποστολή ανώνυμων στατιστικών</string>
+    <string name="app_statistics_note">Στέλνουμε μόνο πληροφορίες για το ποιες οθόνες και λειτουργίες χρησιμοποιείτε, τη γλώσσα και τον τύπο της συσκευής. Χωρίς ήχο, ονόματα, στοιχεία τοποθεσίας ή διαφημίσεις.</string>
+    <string name="app_rate">Αξιολόγηση εφαρμογής</string>
+    <string name="app_recommend">Προτείνετε την εφαρμογή σε φίλο</string>
+    <string name="app_support">Βοήθεια και επικοινωνία</string>
+    <string name="app_privacy_policy">Πολιτική απορρήτου</string>
+    <string name="app_stop_generator">Διακοπή γεννήτριας</string>
+    <string name="app_microphone_usage">Η εφαρμογή χρησιμοποιεί το μικρόφωνο για να μετρά το φάσμα, τη στάθμη και το τονικό ύψος του ήχου, καθώς και την αντήχηση του χώρου. Η επεξεργασία του ήχου γίνεται στη συσκευή σας, χωρίς ηχογράφηση ή κοινοποίηση.</string>
+</resources>

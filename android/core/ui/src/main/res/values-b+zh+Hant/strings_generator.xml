@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from zh-Hant.lproj/Generator.strings. Do not edit. -->
+<resources>
+    <string name="generator_title">訊號產生器</string>
+    <string name="generator_kind_tone">固定音</string>
+    <string name="generator_kind_sweep">掃頻</string>
+    <string name="generator_kind_pink">粉紅</string>
+    <string name="generator_kind_white">白</string>
+    <string name="generator_play">播放</string>
+    <string name="generator_stop">停止</string>
+    <string name="generator_frequency">頻率</string>
+    <string name="generator_enter_frequency">輸入頻率</string>
+    <string name="generator_enter_frequency_note">20 到 20000 Hz</string>
+    <string name="generator_set">設定</string>
+    <string name="generator_edit_hint">點一下以輸入數值</string>
+    <string name="generator_third_down">−⅓ 倍頻程</string>
+    <string name="generator_third_up">+⅓ 倍頻程</string>
+    <string name="generator_third_down_spoken">降低三分之一個倍頻程</string>
+    <string name="generator_third_up_spoken">升高三分之一個倍頻程</string>
+    <string name="generator_shape">波形</string>
+    <string name="generator_shape_sine">正弦波</string>
+    <string name="generator_shape_square">方波</string>
+    <string name="generator_shape_triangle">三角波</string>
+    <string name="generator_shape_saw">鋸齒波</string>
+    <string name="generator_level">位準</string>
+    <string name="generator_output">揚聲器</string>
+    <string name="generator_output_both">左右</string>
+    <string name="generator_output_left">左</string>
+    <string name="generator_output_right">右</string>
+    <string name="generator_output_opposite">右聲道反相</string>
+    <string name="generator_sweep_from">起始頻率</string>
+    <string name="generator_sweep_to">結束頻率</string>
+    <string name="generator_sweep_time">持續時間</string>
+    <string name="generator_sweep_repeat">重複</string>
+    <string name="generator_pink_title">粉紅噪聲</string>
+    <string name="generator_pink_text">各倍頻程的能量相同，能量分布與音樂相近。適合調整揚聲器和測量房間的聲學特性。</string>
+    <string name="generator_white_title">白噪聲</string>
+    <string name="generator_white_text">各頻率的能量相同，聽起來很明亮。適合檢查訊號路徑。</string>
+    <string name="generator_phone_speaker_note">頻率太低，手機揚聲器幾乎發不出聲音。請連接耳機或外接揚聲器。</string>
+    <string name="generator_help_level_title">位準</string>
+    <string name="generator_help_level_text">0 dB 是手機輸出無失真正弦波的最高位準。訊號產生器每次都從 −20 dB 開始播放。請慢慢調高擴大機音量，測試訊號可能會傷害聽力或燒壞高音單體。</string>
+    <string name="generator_help_sweep_title">掃頻</string>
+    <string name="generator_help_sweep_text">掃頻音每秒上升相同的倍頻程數。你會依序聽到振動雜音、共振和音量驟降。</string>
+    <string name="generator_help_noise_title">粉紅噪聲和白噪聲</string>
+    <string name="generator_help_noise_text">播放粉紅噪聲，打開「頻譜」，切換到「長條圖」。如果系統的頻率響應平坦，各長條的高度就會大致相同。</string>
+    <string name="generator_help_output_title">揚聲器</string>
+    <string name="generator_help_output_text">分別選擇「左」和「右」，檢查左右聲道是否接反。選擇「右聲道反相」後，兩支揚聲器之間的聲音應該會變得單薄、空洞。如果聲音反而更飽滿，表示其中一支揚聲器的正負極接反了。</string>
+    <string name="generator_help_tabs_title">可邊播放邊測量</string>
+    <string name="generator_help_tabs_text">切換到其他標籤頁後，訊號會繼續播放。點一下上方的揚聲器按鈕即可停止。</string>
+</resources>

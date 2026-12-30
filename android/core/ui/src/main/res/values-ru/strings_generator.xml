@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from ru.lproj/Generator.strings. Do not edit. -->
+<resources>
+    <string name="generator_title">Генератор</string>
+    <string name="generator_kind_tone">Тон</string>
+    <string name="generator_kind_sweep">Свип</string>
+    <string name="generator_kind_pink">Розовый</string>
+    <string name="generator_kind_white">Белый</string>
+    <string name="generator_play">Пуск</string>
+    <string name="generator_stop">Стоп</string>
+    <string name="generator_frequency">Частота</string>
+    <string name="generator_enter_frequency">Введите частоту</string>
+    <string name="generator_enter_frequency_note">От 20 до 20000 Гц</string>
+    <string name="generator_set">Задать</string>
+    <string name="generator_edit_hint">Коснитесь, чтобы ввести число</string>
+    <string name="generator_third_down">−⅓ окт.</string>
+    <string name="generator_third_up">+⅓ окт.</string>
+    <string name="generator_third_down_spoken">На треть октавы ниже</string>
+    <string name="generator_third_up_spoken">На треть октавы выше</string>
+    <string name="generator_shape">Форма сигнала</string>
+    <string name="generator_shape_sine">Синус</string>
+    <string name="generator_shape_square">Меандр</string>
+    <string name="generator_shape_triangle">Треугольник</string>
+    <string name="generator_shape_saw">Пила</string>
+    <string name="generator_level">Уровень</string>
+    <string name="generator_output">Колонки</string>
+    <string name="generator_output_both">Обе</string>
+    <string name="generator_output_left">Левая</string>
+    <string name="generator_output_right">Правая</string>
+    <string name="generator_output_opposite">Правая в противофазе</string>
+    <string name="generator_sweep_from">От</string>
+    <string name="generator_sweep_to">До</string>
+    <string name="generator_sweep_time">Время</string>
+    <string name="generator_sweep_repeat">Повтор</string>
+    <string name="generator_pink_title">Розовый шум</string>
+    <string name="generator_pink_text">В каждой октаве поровну энергии. По спектру этот шум близок к музыке. Помогает настроить колонки и оценить акустику комнаты.</string>
+    <string name="generator_white_title">Белый шум</string>
+    <string name="generator_white_text">Энергия распределена равномерно по всем частотам, поэтому шум звучит ярко. Подходит для проверки сигнального тракта.</string>
+    <string name="generator_phone_speaker_note">На такой низкой частоте динамик телефона почти не слышен. Подключите наушники или колонку.</string>
+    <string name="generator_help_level_title">Уровень</string>
+    <string name="generator_help_level_text">0 дБ соответствует самому громкому синусоидальному сигналу, который телефон выдаёт без искажений. Генератор всегда начинает с −20 дБ. Прибавляйте громкость усилителя понемногу. Тестовые сигналы могут повредить слух и высокочастотные динамики.</string>
+    <string name="generator_help_sweep_title">Свип</string>
+    <string name="generator_help_sweep_text">Каждую секунду тон повышается на одно и то же число октав. По мере роста частоты слышно, где что-то дребезжит, где возникает резонанс, а где звук затихает.</string>
+    <string name="generator_help_noise_title">Розовый и белый шум</string>
+    <string name="generator_help_noise_text">Включите розовый шум и откройте вкладку \"Спектр\". В режиме \"Полосы\" у хорошо настроенной системы все полосы примерно одной высоты.</string>
+    <string name="generator_help_output_title">Колонки</string>
+    <string name="generator_help_output_text">По очереди выберите \"Левая\" и \"Правая\", чтобы проверить, не перепутаны ли кабели. В режиме \"Правая в противофазе\" звук в центре между колонками должен стать тонким и пустым. Если он становится объёмнее, у одной колонки перепутана полярность.</string>
+    <string name="generator_help_tabs_title">Во время измерений</string>
+    <string name="generator_help_tabs_text">При переходе на другую вкладку сигнал продолжает звучать. Чтобы остановить его, нажмите кнопку с динамиком вверху экрана.</string>
+</resources>

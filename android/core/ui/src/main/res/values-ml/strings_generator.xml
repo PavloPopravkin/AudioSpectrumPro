@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from ml.lproj/Generator.strings. Do not edit. -->
+<resources>
+    <string name="generator_title">ജനറേറ്റർ</string>
+    <string name="generator_kind_tone">സ്വരം</string>
+    <string name="generator_kind_sweep">സ്വീപ്പ്</string>
+    <string name="generator_kind_pink">പിങ്ക്</string>
+    <string name="generator_kind_white">വൈറ്റ്</string>
+    <string name="generator_play">പ്ലേ ചെയ്യുക</string>
+    <string name="generator_stop">നിർത്തുക</string>
+    <string name="generator_frequency">ഫ്രീക്വൻസി</string>
+    <string name="generator_enter_frequency">ഫ്രീക്വൻസി നൽകുക</string>
+    <string name="generator_enter_frequency_note">20 മുതൽ 20000 Hz വരെ</string>
+    <string name="generator_set">സജ്ജമാക്കുക</string>
+    <string name="generator_edit_hint">സംഖ്യ നൽകാൻ ടാപ്പ് ചെയ്യുക</string>
+    <string name="generator_third_down">−⅓ ഒക്ടേ.</string>
+    <string name="generator_third_up">+⅓ ഒക്ടേ.</string>
+    <string name="generator_third_down_spoken">ഒക്ടേവിന്റെ മൂന്നിലൊന്ന് താഴെ</string>
+    <string name="generator_third_up_spoken">ഒക്ടേവിന്റെ മൂന്നിലൊന്ന് മുകളിൽ</string>
+    <string name="generator_shape">തരംഗരൂപം</string>
+    <string name="generator_shape_sine">സൈൻ</string>
+    <string name="generator_shape_square">സ്ക്വയർ</string>
+    <string name="generator_shape_triangle">ത്രികോണം</string>
+    <string name="generator_shape_saw">സോടൂത്ത്</string>
+    <string name="generator_level">ലെവൽ</string>
+    <string name="generator_output">സ്പീക്കറുകൾ</string>
+    <string name="generator_output_both">രണ്ടും</string>
+    <string name="generator_output_left">ഇടത്</string>
+    <string name="generator_output_right">വലത്</string>
+    <string name="generator_output_opposite">വലത് പോളാരിറ്റി മാറ്റുക</string>
+    <string name="generator_sweep_from">തുടക്കം</string>
+    <string name="generator_sweep_to">അവസാനം</string>
+    <string name="generator_sweep_time">സമയം</string>
+    <string name="generator_sweep_repeat">ആവർത്തിക്കുക</string>
+    <string name="generator_pink_title">പിങ്ക് നോയ്‌സ്</string>
+    <string name="generator_pink_text">സംഗീതത്തിലേതുപോലെ ഓരോ ഒക്ടേവിലും തുല്യ ഊർജമുണ്ട്. സ്പീക്കറുകൾ ക്രമീകരിക്കാനും മുറിയിൽ ശബ്ദം എങ്ങനെ കേൾക്കുന്നുവെന്ന് പരിശോധിക്കാനും ഉപയോഗിക്കാം.</string>
+    <string name="generator_white_title">വൈറ്റ് നോയ്‌സ്</string>
+    <string name="generator_white_text">എല്ലാ ഫ്രീക്വൻസികളിലും തുല്യ ഊർജമുള്ളതിനാൽ ശബ്ദത്തിന് മൂർച്ച കൂടുതലാണ്. സിഗ്നൽ കടന്നുപോകുന്ന പാത പരിശോധിക്കാൻ ഉപയോഗിക്കാം.</string>
+    <string name="generator_phone_speaker_note">ഇത്രയും കുറഞ്ഞ ഫ്രീക്വൻസിയിൽ ഫോൺ സ്പീക്കറിൽ നിന്ന് ശബ്ദം കഷ്ടിച്ചേ കേൾക്കാനാകൂ. ഹെഡ്‌ഫോണോ സ്പീക്കറോ ബന്ധിപ്പിക്കുക.</string>
+    <string name="generator_help_level_title">ലെവൽ</string>
+    <string name="generator_help_level_text">ഫോണിൽ ശബ്ദവൈകല്യമില്ലാതെ പ്ലേ ചെയ്യാവുന്ന സൈൻ തരംഗത്തിന്റെ പരമാവധി ലെവലാണ് 0 dB. ജനറേറ്റർ എപ്പോഴും −20 dB-ലാണ് തുടങ്ങുന്നത്. ആംപ്ലിഫയറിന്റെ വോളിയം പതുക്കെ കൂട്ടുക. ടെസ്റ്റ് സിഗ്നലുകൾ കേൾവിക്കും ട്വീറ്ററുകൾക്കും തകരാറുണ്ടാക്കാം.</string>
+    <string name="generator_help_sweep_title">സ്വീപ്പ്</string>
+    <string name="generator_help_sweep_text">ഓരോ സെക്കൻഡിലും ഒരേ എണ്ണം ഒക്ടേവുകൾ വീതം സ്വരം ഉയരുന്നു. വിറയൽ മൂലമുള്ള ശബ്ദവും അനുനാദവും ശബ്ദം ക്ഷയിക്കുന്ന ഇടങ്ങളും ഒന്നൊന്നായി തിരിച്ചറിയാം.</string>
+    <string name="generator_help_noise_title">പിങ്ക് നോയ്‌സും വൈറ്റ് നോയ്‌സും</string>
+    <string name="generator_help_noise_text">പിങ്ക് നോയ്‌സ് പ്ലേ ചെയ്ത് സ്പെക്ട്രം തുറക്കുക. നല്ലൊരു ഓഡിയോ സിസ്റ്റത്തിൽ “ബാറുകൾ” തിരഞ്ഞെടുക്കുമ്പോൾ എല്ലാ ബാറുകൾക്കും ഏകദേശം ഒരേ ഉയരമായിരിക്കും.</string>
+    <string name="generator_help_output_title">സ്പീക്കറുകൾ</string>
+    <string name="generator_help_output_text">കേബിളുകൾ മാറി ബന്ധിപ്പിച്ചിട്ടുണ്ടോ എന്നറിയാൻ “ഇടത്”, “വലത്” എന്നിവ മാറിമാറി തിരഞ്ഞെടുക്കുക. “വലത് പോളാരിറ്റി മാറ്റുക” തിരഞ്ഞെടുക്കുമ്പോൾ സ്പീക്കറുകൾക്കിടയിൽ ശബ്ദം നേർത്തും പൊള്ളയായും കേൾക്കണം. പകരം ശബ്ദം കൂടുതൽ നിറവോടെ കേട്ടാൽ ഒരു സ്പീക്കറിലെ വയറുകൾ തിരിച്ചാണ് ബന്ധിപ്പിച്ചിരിക്കുന്നത്.</string>
+    <string name="generator_help_tabs_title">മീറ്ററുകൾക്കൊപ്പവും ഉപയോഗിക്കാം</string>
+    <string name="generator_help_tabs_text">മറ്റൊരു ടാബ് തുറന്നാലും സിഗ്നൽ തുടരും. നിർത്താൻ മുകളിലെ സ്പീക്കർ ബട്ടൺ ടാപ്പ് ചെയ്യുക.</string>
+</resources>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from ru.lproj/App.strings. Do not edit. -->
+<resources>
+    <string name="app_tab_spectrum">Спектр</string>
+    <string name="app_tab_levels">Уровень</string>
+    <string name="app_tab_room">Комната</string>
+    <string name="app_tab_tuner">Тюнер</string>
+    <string name="app_tab_generator">Генератор</string>
+    <string name="app_settings">Настройки</string>
+    <string name="app_help">Справка</string>
+    <string name="app_done">Готово</string>
+    <string name="app_cancel">Отмена</string>
+    <string name="app_share">Поделиться</string>
+    <string name="app_delete">Удалить</string>
+    <string name="app_try_again">Повторить</string>
+    <string name="app_continue_button">Продолжить</string>
+    <string name="app_mic_ask_title">Увидьте звуки вокруг вас</string>
+    <string name="app_mic_ask_text">Приложение измеряет звук, который улавливает микрофон. Звук обрабатывается на телефоне. Приложение его не записывает и никуда не отправляет.</string>
+    <string name="app_mic_denied_title">Микрофон выключен</string>
+    <string name="app_mic_denied_text">В настройках телефона разрешите приложению Audio Spectrum Pro доступ к микрофону. Генератор работает и без микрофона.</string>
+    <string name="app_mic_failed_title">Нет сигнала с микрофона</string>
+    <string name="app_mic_failed_text">Возможно, микрофон использует другое приложение. Завершите вызов или остановите запись и попробуйте ещё раз.</string>
+    <string name="app_open_settings">Открыть настройки</string>
+    <string name="app_unit_hz">Гц</string>
+    <string name="app_unit_k_hz">кГц</string>
+    <string name="app_unit_d_b">дБ</string>
+    <string name="app_unit_seconds">с</string>
+    <string name="app_language">Язык</string>
+    <string name="app_language_system">Как на телефоне</string>
+    <string name="app_theme">Тема</string>
+    <string name="app_theme_system">Как на телефоне</string>
+    <string name="app_theme_light">Светлая</string>
+    <string name="app_theme_dark">Тёмная</string>
+    <string name="app_theme_stage">Сцена</string>
+    <string name="app_theme_stage_note">В теме \"Сцена\" экран становится тёмно-красным. В темноте он не освещает лицо и не утомляет глаза.</string>
+    <string name="app_statistics">Отправлять анонимную статистику</string>
+    <string name="app_statistics_note">Только данные о том, какие экраны и функции вы используете, а также о языке и типе устройства. Без звука, имён и данных о местоположении. Без рекламы.</string>
+    <string name="app_rate">Оценить приложение</string>
+    <string name="app_recommend">Посоветовать другу</string>
+    <string name="app_support">Справка и контакты</string>
+    <string name="app_privacy_policy">Политика конфиденциальности</string>
+    <string name="app_stop_generator">Остановить генератор</string>
+    <string name="app_microphone_usage">С помощью микрофона приложение измеряет спектр, уровень звука, время реверберации в помещении и высоту тона. Звук обрабатывается на устройстве, не записывается и никуда не отправляется.</string>
+</resources>

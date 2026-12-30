@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from es.lproj/App.strings. Do not edit. -->
+<resources>
+    <string name="app_tab_spectrum">Espectro</string>
+    <string name="app_tab_levels">Niveles</string>
+    <string name="app_tab_room">Sala</string>
+    <string name="app_tab_tuner">Afinador</string>
+    <string name="app_tab_generator">Generador</string>
+    <string name="app_settings">Ajustes</string>
+    <string name="app_help">Ayuda</string>
+    <string name="app_done">Hecho</string>
+    <string name="app_cancel">Cancelar</string>
+    <string name="app_share">Compartir</string>
+    <string name="app_delete">Eliminar</string>
+    <string name="app_try_again">Reintentar</string>
+    <string name="app_continue_button">Continuar</string>
+    <string name="app_mic_ask_title">Visualiza el sonido que te rodea</string>
+    <string name="app_mic_ask_text">La app mide el sonido que capta el micrófono. El audio se procesa en este dispositivo y no se graba ni se envía a ningún sitio.</string>
+    <string name="app_mic_denied_title">Micrófono desactivado</string>
+    <string name="app_mic_denied_text">En Ajustes, permite que Audio Spectrum Pro acceda al micrófono. El generador funciona sin él.</string>
+    <string name="app_mic_failed_title">El micrófono no capta sonido</string>
+    <string name="app_mic_failed_text">Puede que otra app esté usando el micrófono. Finaliza las llamadas y detén las grabaciones antes de volver a intentarlo.</string>
+    <string name="app_open_settings">Abrir Ajustes</string>
+    <string name="app_unit_hz">Hz</string>
+    <string name="app_unit_k_hz">kHz</string>
+    <string name="app_unit_d_b">dB</string>
+    <string name="app_unit_seconds">s</string>
+    <string name="app_language">Idioma</string>
+    <string name="app_language_system">Del sistema</string>
+    <string name="app_theme">Tema</string>
+    <string name="app_theme_system">Del sistema</string>
+    <string name="app_theme_light">Claro</string>
+    <string name="app_theme_dark">Oscuro</string>
+    <string name="app_theme_stage">Escenario</string>
+    <string name="app_theme_stage_note">El tema Escenario usa tonos rojos tenues para salas oscuras. Así, la pantalla no te ilumina la cara ni te cansa la vista.</string>
+    <string name="app_statistics">Enviar estadísticas anónimas</string>
+    <string name="app_statistics_note">Solo se indica qué pantallas y funciones se usan, el idioma y el tipo de dispositivo. No se envían audio, nombres ni datos de ubicación. No hay publicidad.</string>
+    <string name="app_rate">Valorar la app</string>
+    <string name="app_recommend">Recomendar a un amigo</string>
+    <string name="app_support">Ayuda y contacto</string>
+    <string name="app_privacy_policy">Política de privacidad</string>
+    <string name="app_stop_generator">Detener el generador</string>
+    <string name="app_microphone_usage">La app usa el micrófono para medir el espectro y el nivel del sonido, la reverberación de la sala y el tono. El audio se procesa en este dispositivo y no se graba ni se comparte.</string>
+</resources>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from sv.lproj/App.strings. Do not edit. -->
+<resources>
+    <string name="app_tab_spectrum">Spektrum</string>
+    <string name="app_tab_levels">Nivåer</string>
+    <string name="app_tab_room">Rum</string>
+    <string name="app_tab_tuner">Stämapparat</string>
+    <string name="app_tab_generator">Generator</string>
+    <string name="app_settings">Inställningar</string>
+    <string name="app_help">Hjälp</string>
+    <string name="app_done">Klar</string>
+    <string name="app_cancel">Avbryt</string>
+    <string name="app_share">Dela</string>
+    <string name="app_delete">Radera</string>
+    <string name="app_try_again">Försök igen</string>
+    <string name="app_continue_button">Fortsätt</string>
+    <string name="app_mic_ask_title">Se ljudet omkring dig</string>
+    <string name="app_mic_ask_text">Appen mäter ljudet som mikrofonen fångar upp. Ljudet stannar i telefonen. Det spelas inte in och skickas inte vidare.</string>
+    <string name="app_mic_denied_title">Mikrofonen är avstängd</string>
+    <string name="app_mic_denied_text">Ge Audio Spectrum Pro tillgång till mikrofonen i Inställningar. Generatorn fungerar utan mikrofon.</string>
+    <string name="app_mic_failed_title">Inget ljud från mikrofonen</string>
+    <string name="app_mic_failed_text">En annan app kanske använder mikrofonen. Avsluta pågående samtal och inspelningar och försök igen.</string>
+    <string name="app_open_settings">Öppna Inställningar</string>
+    <string name="app_unit_hz">Hz</string>
+    <string name="app_unit_k_hz">kHz</string>
+    <string name="app_unit_d_b">dB</string>
+    <string name="app_unit_seconds">s</string>
+    <string name="app_language">Språk</string>
+    <string name="app_language_system">Som på telefonen</string>
+    <string name="app_theme">Tema</string>
+    <string name="app_theme_system">Som på telefonen</string>
+    <string name="app_theme_light">Ljust</string>
+    <string name="app_theme_dark">Mörkt</string>
+    <string name="app_theme_stage">Scen</string>
+    <string name="app_theme_stage_note">Scen är ett tema med dämpat rött ljus för mörka lokaler. Det lyser inte upp ansiktet och är skonsamt för ögonen.</string>
+    <string name="app_statistics">Skicka anonym statistik</string>
+    <string name="app_statistics_note">Statistiken visar bara vilka vyer och funktioner som används samt språk och enhetstyp. Inget ljud, inga namn, inga platsuppgifter och ingen reklam.</string>
+    <string name="app_rate">Betygsätt appen</string>
+    <string name="app_recommend">Tipsa en vän</string>
+    <string name="app_support">Hjälp och kontakt</string>
+    <string name="app_privacy_policy">Integritetspolicy</string>
+    <string name="app_stop_generator">Stoppa generatorn</string>
+    <string name="app_microphone_usage">Appen använder mikrofonen för att mäta ljudspektrum, ljudnivå, rummets efterklang och tonhöjd. Ljudet bearbetas på den här enheten och varken spelas in eller delas.</string>
+</resources>

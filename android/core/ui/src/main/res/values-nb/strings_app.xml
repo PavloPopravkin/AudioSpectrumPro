@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from nb.lproj/App.strings. Do not edit. -->
+<resources>
+    <string name="app_tab_spectrum">Spekter</string>
+    <string name="app_tab_levels">Nivåer</string>
+    <string name="app_tab_room">Rom</string>
+    <string name="app_tab_tuner">Tuner</string>
+    <string name="app_tab_generator">Generator</string>
+    <string name="app_settings">Innstillinger</string>
+    <string name="app_help">Hjelp</string>
+    <string name="app_done">Ferdig</string>
+    <string name="app_cancel">Avbryt</string>
+    <string name="app_share">Del</string>
+    <string name="app_delete">Slett</string>
+    <string name="app_try_again">Prøv igjen</string>
+    <string name="app_continue_button">Fortsett</string>
+    <string name="app_mic_ask_title">Se lyden rundt deg</string>
+    <string name="app_mic_ask_text">Appen måler lyden mikrofonen fanger opp. Lyden blir på telefonen. Den blir verken tatt opp eller sendt videre.</string>
+    <string name="app_mic_denied_title">Mikrofonen er slått av</string>
+    <string name="app_mic_denied_text">Gi Audio Spectrum Pro tilgang til mikrofonen i Innstillinger. Generatoren fungerer også uten mikrofon.</string>
+    <string name="app_mic_failed_title">Ingen lyd fra mikrofonen</string>
+    <string name="app_mic_failed_text">En annen app bruker kanskje mikrofonen. Avslutt samtaler og opptak, og prøv igjen.</string>
+    <string name="app_open_settings">Åpne Innstillinger</string>
+    <string name="app_unit_hz">Hz</string>
+    <string name="app_unit_k_hz">kHz</string>
+    <string name="app_unit_d_b">dB</string>
+    <string name="app_unit_seconds">s</string>
+    <string name="app_language">Språk</string>
+    <string name="app_language_system">Som på telefonen</string>
+    <string name="app_theme">Tema</string>
+    <string name="app_theme_system">Som på telefonen</string>
+    <string name="app_theme_light">Lyst</string>
+    <string name="app_theme_dark">Mørkt</string>
+    <string name="app_theme_stage">Scene</string>
+    <string name="app_theme_stage_note">Temaet Scene er laget for mørke konsertlokaler. Det svake røde lyset er skånsomt for øynene og lyser ikke opp ansiktet ditt.</string>
+    <string name="app_statistics">Send anonym statistikk</string>
+    <string name="app_statistics_note">Bare informasjon om hvilke skjermbilder og funksjoner du bruker, samt språk og enhetstype. Ingen lyd, navn, stedsdata eller reklame.</string>
+    <string name="app_rate">Vurder appen</string>
+    <string name="app_recommend">Anbefal til en venn</string>
+    <string name="app_support">Hjelp og kontakt</string>
+    <string name="app_privacy_policy">Personvernerklæring</string>
+    <string name="app_stop_generator">Stopp generatoren</string>
+    <string name="app_microphone_usage">Appen bruker mikrofonen til å måle frekvensspekter, lydnivå, etterklang i rommet og tonehøyde. Lyden behandles på enheten og blir verken tatt opp eller delt.</string>
+</resources>

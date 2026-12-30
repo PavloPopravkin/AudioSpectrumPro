@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from fr.lproj/Generator.strings. Do not edit. -->
+<resources>
+    <string name="generator_title">Générateur</string>
+    <string name="generator_kind_tone">Tonalité</string>
+    <string name="generator_kind_sweep">Balayage</string>
+    <string name="generator_kind_pink">Rose</string>
+    <string name="generator_kind_white">Blanc</string>
+    <string name="generator_play">Lecture</string>
+    <string name="generator_stop">Arrêter</string>
+    <string name="generator_frequency">Fréquence</string>
+    <string name="generator_enter_frequency">Saisissez une fréquence</string>
+    <string name="generator_enter_frequency_note">De 20 à 20 000 Hz</string>
+    <string name="generator_set">Valider</string>
+    <string name="generator_edit_hint">Touchez pour saisir un nombre</string>
+    <string name="generator_third_down">−⅓ oct</string>
+    <string name="generator_third_up">+⅓ oct</string>
+    <string name="generator_third_down_spoken">Descendre d’un tiers d’octave</string>
+    <string name="generator_third_up_spoken">Monter d’un tiers d’octave</string>
+    <string name="generator_shape">Forme d’onde</string>
+    <string name="generator_shape_sine">Sinusoïde</string>
+    <string name="generator_shape_square">Carré</string>
+    <string name="generator_shape_triangle">Triangle</string>
+    <string name="generator_shape_saw">Dents de scie</string>
+    <string name="generator_level">Niveau</string>
+    <string name="generator_output">Enceintes</string>
+    <string name="generator_output_both">Les deux</string>
+    <string name="generator_output_left">Gauche</string>
+    <string name="generator_output_right">Droite</string>
+    <string name="generator_output_opposite">Droite inversée</string>
+    <string name="generator_sweep_from">De</string>
+    <string name="generator_sweep_to">À</string>
+    <string name="generator_sweep_time">Durée</string>
+    <string name="generator_sweep_repeat">Répéter</string>
+    <string name="generator_pink_title">Bruit rose</string>
+    <string name="generator_pink_text">Chaque octave contient la même énergie. Cette répartition est proche de celle de la musique. Utile pour régler les enceintes et analyser l’acoustique d’une salle.</string>
+    <string name="generator_white_title">Bruit blanc</string>
+    <string name="generator_white_text">L’énergie est la même à toutes les fréquences, d’où un son brillant. Utile pour vérifier le trajet du signal.</string>
+    <string name="generator_phone_speaker_note">À une fréquence aussi basse, le haut-parleur du téléphone est presque inaudible. Branchez un casque ou une enceinte.</string>
+    <string name="generator_help_level_title">Niveau</string>
+    <string name="generator_help_level_text">0 dB correspond au niveau maximal d’un signal sinusoïdal que le téléphone peut émettre sans distorsion. Le générateur démarre toujours à −20 dB. Augmentez lentement le volume de l’ampli. Les signaux de test peuvent endommager votre audition et les tweeters.</string>
+    <string name="generator_help_sweep_title">Balayage</string>
+    <string name="generator_help_sweep_text">Le son monte du même nombre d’octaves chaque seconde. Vous entendez tour à tour les vibrations parasites, les résonances et les creux de niveau.</string>
+    <string name="generator_help_noise_title">Bruit rose et bruit blanc</string>
+    <string name="generator_help_noise_text">Diffusez du bruit rose et ouvrez l’onglet Spectre. Si le système est bien réglé, le spectre est presque plat dans la vue Barres.</string>
+    <string name="generator_help_output_title">Enceintes</string>
+    <string name="generator_help_output_text">Sélectionnez « Gauche » puis « Droite » pour vérifier que les câbles ne sont pas intervertis. Avec « Droite inversée », le son doit être maigre et creux au centre. S’il gagne en ampleur, la polarité d’une des enceintes est inversée.</string>
+    <string name="generator_help_tabs_title">Pendant les mesures</string>
+    <string name="generator_help_tabs_text">Le générateur continue d’émettre quand vous changez d’onglet. Pour l’arrêter, touchez le bouton en forme de haut-parleur en haut de l’écran.</string>
+</resources>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from ja.lproj/App.strings. Do not edit. -->
+<resources>
+    <string name="app_tab_spectrum">スペクトラム</string>
+    <string name="app_tab_levels">レベル</string>
+    <string name="app_tab_room">室内音響</string>
+    <string name="app_tab_tuner">チューナー</string>
+    <string name="app_tab_generator">信号発生器</string>
+    <string name="app_settings">設定</string>
+    <string name="app_help">ヘルプ</string>
+    <string name="app_done">完了</string>
+    <string name="app_cancel">キャンセル</string>
+    <string name="app_share">共有</string>
+    <string name="app_delete">削除</string>
+    <string name="app_try_again">再試行</string>
+    <string name="app_continue_button">続ける</string>
+    <string name="app_mic_ask_title">周りの音を目で見てみましょう</string>
+    <string name="app_mic_ask_text">マイクで拾った音を測定します。音はこの端末内だけで処理され、録音されたり外部に送信されたりすることはありません。</string>
+    <string name="app_mic_denied_title">マイクがオフです</string>
+    <string name="app_mic_denied_text">端末の「設定」で、Audio Spectrum Proにマイクへのアクセスを許可してください。信号発生器はマイクなしでも使えます。</string>
+    <string name="app_mic_failed_title">マイクから音が入力されません</string>
+    <string name="app_mic_failed_text">ほかのアプリがマイクを使用している可能性があります。通話を終了し、録音アプリを閉じてから、もう一度お試しください。</string>
+    <string name="app_open_settings">設定を開く</string>
+    <string name="app_unit_hz">Hz</string>
+    <string name="app_unit_k_hz">kHz</string>
+    <string name="app_unit_d_b">dB</string>
+    <string name="app_unit_seconds">s</string>
+    <string name="app_language">言語</string>
+    <string name="app_language_system">端末に合わせる</string>
+    <string name="app_theme">テーマ</string>
+    <string name="app_theme_system">端末に合わせる</string>
+    <string name="app_theme_light">ライト</string>
+    <string name="app_theme_dark">ダーク</string>
+    <string name="app_theme_stage">ステージ</string>
+    <string name="app_theme_stage_note">「ステージ」は暗い会場向けのテーマです。画面がほのかに赤く光るので、顔を照らさず、目も疲れにくくなります。</string>
+    <string name="app_statistics">匿名の統計情報を送信</string>
+    <string name="app_statistics_note">送信するのは、どの画面や機能を使ったか、使用言語、デバイスの種類に関する情報だけです。音声、名前、位置情報は含まれません。広告は表示されません。</string>
+    <string name="app_rate">アプリを評価</string>
+    <string name="app_recommend">友達にすすめる</string>
+    <string name="app_support">ヘルプとお問い合わせ</string>
+    <string name="app_privacy_policy">プライバシーポリシー</string>
+    <string name="app_stop_generator">信号発生器を停止</string>
+    <string name="app_microphone_usage">音のスペクトラムとレベル、室内の残響時間、音の高さを測定するためにマイクを使用します。音はこの端末内で処理され、録音も共有もされません。</string>
+</resources>

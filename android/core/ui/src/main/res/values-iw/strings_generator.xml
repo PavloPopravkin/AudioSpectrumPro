@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from he.lproj/Generator.strings. Do not edit. -->
+<resources>
+    <string name="generator_title">מחולל</string>
+    <string name="generator_kind_tone">צליל</string>
+    <string name="generator_kind_sweep">סריקה</string>
+    <string name="generator_kind_pink">ורוד</string>
+    <string name="generator_kind_white">לבן</string>
+    <string name="generator_play">השמעה</string>
+    <string name="generator_stop">עצירה</string>
+    <string name="generator_frequency">תדר</string>
+    <string name="generator_enter_frequency">הזנת תדר</string>
+    <string name="generator_enter_frequency_note">מ־‎20 עד ‎20000 Hz</string>
+    <string name="generator_set">קביעה</string>
+    <string name="generator_edit_hint">הקישו כדי להזין מספר</string>
+    <string name="generator_third_down">‎−⅓ אוק׳</string>
+    <string name="generator_third_up">‎+⅓ אוק׳</string>
+    <string name="generator_third_down_spoken">שליש אוקטבה למטה</string>
+    <string name="generator_third_up_spoken">שליש אוקטבה למעלה</string>
+    <string name="generator_shape">צורת הגל</string>
+    <string name="generator_shape_sine">סינוס</string>
+    <string name="generator_shape_square">ריבועי</string>
+    <string name="generator_shape_triangle">משולש</string>
+    <string name="generator_shape_saw">שן מסור</string>
+    <string name="generator_level">מפלס</string>
+    <string name="generator_output">רמקולים</string>
+    <string name="generator_output_both">שניהם</string>
+    <string name="generator_output_left">שמאל</string>
+    <string name="generator_output_right">ימין</string>
+    <string name="generator_output_opposite">ימין הפוך</string>
+    <string name="generator_sweep_from">התחלה</string>
+    <string name="generator_sweep_to">סיום</string>
+    <string name="generator_sweep_time">משך</string>
+    <string name="generator_sweep_repeat">חזרה</string>
+    <string name="generator_pink_title">רעש ורוד</string>
+    <string name="generator_pink_text">בכל אוקטבה יש אותה כמות אנרגיה, בדומה למוזיקה. מתאים לכיוון רמקולים ולבדיקת האקוסטיקה בחדר.</string>
+    <string name="generator_white_title">רעש לבן</string>
+    <string name="generator_white_text">בכל תדר יש אותה כמות אנרגיה, ולכן הצליל בהיר. מתאים לבדיקת מסלול האות.</string>
+    <string name="generator_phone_speaker_note">בתדר נמוך כל כך כמעט לא שומעים את הרמקול של הטלפון. חברו אוזניות או רמקול חיצוני.</string>
+    <string name="generator_help_level_title">מפלס</string>
+    <string name="generator_help_level_text">‎0 dB הוא המפלס הגבוה ביותר שבו הטלפון יכול להפיק גל סינוס ללא עיוות. המחולל תמיד מתחיל ב־‎−20 dB. הגבירו את עוצמת הקול במגבר בהדרגה. אותות בדיקה עלולים לפגוע בשמיעה ובטוויטרים.</string>
+    <string name="generator_help_sweep_title">סריקה</string>
+    <string name="generator_help_sweep_text">הצליל עולה בכל שנייה באותו מספר אוקטבות. לאורך הסריקה אפשר לשמוע בזה אחר זה רשרושים, תהודות ונפילות בעוצמה.</string>
+    <string name="generator_help_noise_title">רעש ורוד ורעש לבן</string>
+    <string name="generator_help_noise_text">השמיעו רעש ורוד ועברו ללשונית ״ספקטרום״. אם המערכת מכוונת היטב, כל העמודות בתצוגת ״עמודות״ יהיו בגובה דומה.</string>
+    <string name="generator_help_output_title">רמקולים</string>
+    <string name="generator_help_output_text">בחרו ב״שמאל״ וב״ימין״ לסירוגין כדי לבדוק אם הכבלים הוחלפו זה בזה. במצב ״ימין הפוך״ הקוטביות של האות בצד ימין מתהפכת. במרכז בין הרמקולים הצליל אמור להישמע דק וחלול. אם הוא נשמע מלא יותר במצב הזה, אחד הרמקולים מחובר בקוטביות הפוכה.</string>
+    <string name="generator_help_tabs_title">מדידה בזמן השמעה</string>
+    <string name="generator_help_tabs_text">המחולל ממשיך להשמיע את האות גם כשעוברים ללשונית אחרת. כדי לעצור את ההשמעה, הקישו על כפתור הרמקול בראש המסך.</string>
+</resources>

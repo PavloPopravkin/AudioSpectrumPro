@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from hu.lproj/Generator.strings. Do not edit. -->
+<resources>
+    <string name="generator_title">Jelgenerátor</string>
+    <string name="generator_kind_tone">Hang</string>
+    <string name="generator_kind_sweep">Söprés</string>
+    <string name="generator_kind_pink">Rózsaszín</string>
+    <string name="generator_kind_white">Fehér</string>
+    <string name="generator_play">Lejátszás</string>
+    <string name="generator_stop">Leállítás</string>
+    <string name="generator_frequency">Frekvencia</string>
+    <string name="generator_enter_frequency">Frekvencia megadása</string>
+    <string name="generator_enter_frequency_note">20 és 20 000 Hz között</string>
+    <string name="generator_set">Beállítás</string>
+    <string name="generator_edit_hint">Szám beírásához koppintson ide</string>
+    <string name="generator_third_down">−⅓ okt.</string>
+    <string name="generator_third_up">+⅓ okt.</string>
+    <string name="generator_third_down_spoken">Egyharmad oktávval lejjebb</string>
+    <string name="generator_third_up_spoken">Egyharmad oktávval feljebb</string>
+    <string name="generator_shape">Jelalak</string>
+    <string name="generator_shape_sine">Szinusz</string>
+    <string name="generator_shape_square">Négyszög</string>
+    <string name="generator_shape_triangle">Háromszög</string>
+    <string name="generator_shape_saw">Fűrészfog</string>
+    <string name="generator_level">Szint</string>
+    <string name="generator_output">Hangszórók</string>
+    <string name="generator_output_both">Mindkettő</string>
+    <string name="generator_output_left">Bal</string>
+    <string name="generator_output_right">Jobb</string>
+    <string name="generator_output_opposite">Jobb fordítva</string>
+    <string name="generator_sweep_from">Kezdet</string>
+    <string name="generator_sweep_to">Vég</string>
+    <string name="generator_sweep_time">Idő</string>
+    <string name="generator_sweep_repeat">Ismétlés</string>
+    <string name="generator_pink_title">Rózsaszín zaj</string>
+    <string name="generator_pink_text">Minden oktávra ugyanannyi energia jut. Spektruma a zenééhez hasonló. Hangszórók beállítására és a terem akusztikájának vizsgálatára alkalmas.</string>
+    <string name="generator_white_title">Fehér zaj</string>
+    <string name="generator_white_text">Minden frekvencián ugyanannyi az energiája, ezért fényesen szól. A jelút ellenőrzésére alkalmas.</string>
+    <string name="generator_phone_speaker_note">Ilyen mély hangot a telefon hangszórója alig tud megszólaltatni. Csatlakoztasson fejhallgatót vagy külső hangszórót.</string>
+    <string name="generator_help_level_title">Szint</string>
+    <string name="generator_help_level_text">A 0 dB a legnagyobb szint, amelyen a telefon még torzítás nélkül ad ki szinuszjelet. A jelgenerátor mindig −20 dB-ről indul. Lassan növelje az erősítő hangerejét, mert a tesztjelek károsíthatják a hallását és a magassugárzókat.</string>
+    <string name="generator_help_sweep_title">Söprés</string>
+    <string name="generator_help_sweep_text">A hang másodpercenként ugyanannyi oktávval emelkedik. Egymás után hallhatja, hol zörög vagy rezonál valami, és hol halkul el a hang.</string>
+    <string name="generator_help_noise_title">Rózsaszín és fehér zaj</string>
+    <string name="generator_help_noise_text">Játsszon le rózsaszín zajt, majd nyissa meg a Spektrum lapot. Az Oszlopok nézetben egy jól beállított rendszer oszlopai nagyjából egyforma magasak.</string>
+    <string name="generator_help_output_title">Hangszórók</string>
+    <string name="generator_help_output_text">A Bal és a Jobb gombbal ellenőrizheti, nem cserélte-e fel a kábeleket. A „Jobb fordítva” beállítással középen, a két hangszóró között vékonyan és üresen kell szólnia a jelnek. Ha így teltebben szól, az egyik hangszóró fordított polaritással van bekötve.</string>
+    <string name="generator_help_tabs_title">Mérés közben is működik</string>
+    <string name="generator_help_tabs_text">A jel akkor is tovább szól, ha másik lapra vált. A képernyő tetején lévő hangszórógombbal állíthatja le.</string>
+</resources>

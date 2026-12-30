@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from cs.lproj/Generator.strings. Do not edit. -->
+<resources>
+    <string name="generator_title">Generátor</string>
+    <string name="generator_kind_tone">Tón</string>
+    <string name="generator_kind_sweep">Sweep</string>
+    <string name="generator_kind_pink">Růžový</string>
+    <string name="generator_kind_white">Bílý</string>
+    <string name="generator_play">Přehrát</string>
+    <string name="generator_stop">Zastavit</string>
+    <string name="generator_frequency">Frekvence</string>
+    <string name="generator_enter_frequency">Zadejte frekvenci</string>
+    <string name="generator_enter_frequency_note">Od 20 do 20 000 Hz</string>
+    <string name="generator_set">Nastavit</string>
+    <string name="generator_edit_hint">Klepnutím zadáte číslo</string>
+    <string name="generator_third_down">−⅓ okt.</string>
+    <string name="generator_third_up">+⅓ okt.</string>
+    <string name="generator_third_down_spoken">O třetinu oktávy níž</string>
+    <string name="generator_third_up_spoken">O třetinu oktávy výš</string>
+    <string name="generator_shape">Tvar</string>
+    <string name="generator_shape_sine">Sinus</string>
+    <string name="generator_shape_square">Obdélník</string>
+    <string name="generator_shape_triangle">Trojúhelník</string>
+    <string name="generator_shape_saw">Pila</string>
+    <string name="generator_level">Úroveň</string>
+    <string name="generator_output">Reproduktory</string>
+    <string name="generator_output_both">Oba</string>
+    <string name="generator_output_left">Levý</string>
+    <string name="generator_output_right">Pravý</string>
+    <string name="generator_output_opposite">Pravý v protifázi</string>
+    <string name="generator_sweep_from">Od</string>
+    <string name="generator_sweep_to">Do</string>
+    <string name="generator_sweep_time">Čas</string>
+    <string name="generator_sweep_repeat">Opakovat</string>
+    <string name="generator_pink_title">Růžový šum</string>
+    <string name="generator_pink_text">V každé oktávě má stejné množství energie. Spektrem se blíží hudbě. Hodí se k nastavení reproduktorů a měření akustiky místnosti.</string>
+    <string name="generator_white_title">Bílý šum</string>
+    <string name="generator_white_text">Na každé frekvenci má stejné množství energie, proto zní jasně. Hodí se ke kontrole signálové cesty.</string>
+    <string name="generator_phone_speaker_note">Tak hluboký tón z reproduktoru telefonu skoro neuslyšíte. Připojte sluchátka nebo externí reproduktor.</string>
+    <string name="generator_help_level_title">Úroveň</string>
+    <string name="generator_help_level_text">0 dB je nejvyšší úroveň, při které telefon přehraje sinusový tón bez zkreslení. Generátor vždy začíná na −20 dB. Hlasitost na zesilovači zvyšujte pomalu. Testovací signály mohou poškodit sluch i výškové reproduktory.</string>
+    <string name="generator_help_sweep_title">Sweep</string>
+    <string name="generator_help_sweep_text">Tón stoupá každou sekundu o stejný počet oktáv. Postupně uslyšíte, kde něco drnčí, kde zvuk rezonuje a kde slábne.</string>
+    <string name="generator_help_noise_title">Růžový a bílý šum</string>
+    <string name="generator_help_noise_text">Pusťte růžový šum a otevřete panel Spektrum. V režimu Sloupce by u dobře nastavené soustavy měly být všechny sloupce přibližně stejně vysoké.</string>
+    <string name="generator_help_output_title">Reproduktory</string>
+    <string name="generator_help_output_text">Volbami Levý a Pravý odhalíte přehozené kabely. Při volbě „Pravý v protifázi“ má zvuk uprostřed mezi reproduktory znít slabě a dutě. Pokud zní plněji, má jeden z reproduktorů obrácenou polaritu.</string>
+    <string name="generator_help_tabs_title">Generátor při měření</string>
+    <string name="generator_help_tabs_text">Signál hraje dál, i když přepnete na jiný panel. Zastavíte ho tlačítkem s ikonou reproduktoru nahoře.</string>
+</resources>

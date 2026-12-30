@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from pa.lproj/Generator.strings. Do not edit. -->
+<resources>
+    <string name="generator_title">ਜਨਰੇਟਰ</string>
+    <string name="generator_kind_tone">ਸੁਰ</string>
+    <string name="generator_kind_sweep">ਸਵੀਪ</string>
+    <string name="generator_kind_pink">ਪਿੰਕ</string>
+    <string name="generator_kind_white">ਵਾਈਟ</string>
+    <string name="generator_play">ਚਲਾਓ</string>
+    <string name="generator_stop">ਬੰਦ ਕਰੋ</string>
+    <string name="generator_frequency">ਫ੍ਰੀਕੁਐਂਸੀ</string>
+    <string name="generator_enter_frequency">ਫ੍ਰੀਕੁਐਂਸੀ ਦਰਜ ਕਰੋ</string>
+    <string name="generator_enter_frequency_note">20 ਤੋਂ 20000 Hz ਤੱਕ</string>
+    <string name="generator_set">ਸੈੱਟ ਕਰੋ</string>
+    <string name="generator_edit_hint">ਨੰਬਰ ਦਰਜ ਕਰਨ ਲਈ ਟੈਪ ਕਰੋ</string>
+    <string name="generator_third_down">−⅓ oct</string>
+    <string name="generator_third_up">+⅓ oct</string>
+    <string name="generator_third_down_spoken">ਇੱਕ ਔਕਟੇਵ ਦਾ ਤੀਜਾ ਹਿੱਸਾ ਹੇਠਾਂ</string>
+    <string name="generator_third_up_spoken">ਇੱਕ ਔਕਟੇਵ ਦਾ ਤੀਜਾ ਹਿੱਸਾ ਉੱਪਰ</string>
+    <string name="generator_shape">ਤਰੰਗ ਦਾ ਆਕਾਰ</string>
+    <string name="generator_shape_sine">ਸਾਈਨ</string>
+    <string name="generator_shape_square">ਵਰਗ</string>
+    <string name="generator_shape_triangle">ਤਿਕੋਣ</string>
+    <string name="generator_shape_saw">ਆਰੀਦਾਰ</string>
+    <string name="generator_level">ਪੱਧਰ</string>
+    <string name="generator_output">ਸਪੀਕਰ</string>
+    <string name="generator_output_both">ਦੋਵੇਂ</string>
+    <string name="generator_output_left">ਖੱਬਾ</string>
+    <string name="generator_output_right">ਸੱਜਾ</string>
+    <string name="generator_output_opposite">ਸੱਜਾ ਉਲਟਾ</string>
+    <string name="generator_sweep_from">ਸ਼ੁਰੂ</string>
+    <string name="generator_sweep_to">ਅੰਤ</string>
+    <string name="generator_sweep_time">ਸਮਾਂ</string>
+    <string name="generator_sweep_repeat">ਦੁਹਰਾਓ</string>
+    <string name="generator_pink_title">ਪਿੰਕ ਨੌਇਜ਼</string>
+    <string name="generator_pink_text">ਹਰ ਔਕਟੇਵ ਵਿੱਚ ਇੱਕੋ ਜਿੰਨੀ ਊਰਜਾ ਹੁੰਦੀ ਹੈ, ਲਗਭਗ ਸੰਗੀਤ ਵਾਂਗ। ਸਪੀਕਰ ਸੈੱਟ ਕਰਨ ਤੇ ਕਮਰੇ ਵਿੱਚ ਆਵਾਜ਼ ਦੀ ਪਰਖ ਕਰਨ ਲਈ ਵਰਤੋ।</string>
+    <string name="generator_white_title">ਵਾਈਟ ਨੌਇਜ਼</string>
+    <string name="generator_white_text">ਹਰ ਫ੍ਰੀਕੁਐਂਸੀ ’ਤੇ ਇੱਕੋ ਜਿੰਨੀ ਊਰਜਾ ਹੁੰਦੀ ਹੈ, ਇਸ ਲਈ ਆਵਾਜ਼ ਤਿੱਖੀ ਲੱਗਦੀ ਹੈ। ਸਿਗਨਲ ਦਾ ਪੂਰਾ ਰਸਤਾ ਜਾਂਚਣ ਲਈ ਵਰਤੋ।</string>
+    <string name="generator_phone_speaker_note">ਐਨਾ ਨੀਵਾਂ ਸੁਰ ਫ਼ੋਨ ਦੇ ਸਪੀਕਰ ਤੋਂ ਮੁਸ਼ਕਲ ਨਾਲ ਸੁਣਾਈ ਦਿੰਦਾ ਹੈ। ਹੈੱਡਫ਼ੋਨ ਜਾਂ ਬਾਹਰੀ ਸਪੀਕਰ ਜੋੜੋ।</string>
+    <string name="generator_help_level_title">ਪੱਧਰ</string>
+    <string name="generator_help_level_text">0 dB ਸਭ ਤੋਂ ਉੱਚਾ ਪੱਧਰ ਹੈ ਜਿਸ ’ਤੇ ਫ਼ੋਨ ਬਿਨਾਂ ਵਿਗਾੜ ਦੇ ਸਾਈਨ ਤਰੰਗ ਪੈਦਾ ਕਰ ਸਕਦਾ ਹੈ। ਜਨਰੇਟਰ ਹਮੇਸ਼ਾ −20 dB ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ। ਐਂਪਲੀਫਾਇਰ ਦਾ ਵਾਲਿਊਮ ਹੌਲੀ-ਹੌਲੀ ਵਧਾਓ। ਟੈਸਟ ਸਿਗਨਲ ਕੰਨਾਂ ਤੇ ਟਵੀਟਰਾਂ ਨੂੰ ਨੁਕਸਾਨ ਪਹੁੰਚਾ ਸਕਦੇ ਹਨ।</string>
+    <string name="generator_help_sweep_title">ਸਵੀਪ</string>
+    <string name="generator_help_sweep_text">ਸੁਰ ਹਰ ਸਕਿੰਟ ਇੱਕੋ ਜਿੰਨੇ ਔਕਟੇਵ ਉੱਪਰ ਜਾਂਦਾ ਹੈ। ਇਸ ਨਾਲ ਵਾਰੀ-ਵਾਰੀ ਖੜਖੜਾਹਟ, ਗੂੰਜ ਤੇ ਆਵਾਜ਼ ਵਿੱਚ ਗਿਰਾਵਟ ਸੁਣਾਈ ਦਿੰਦੀ ਹੈ।</string>
+    <string name="generator_help_noise_title">ਪਿੰਕ ਤੇ ਵਾਈਟ ਨੌਇਜ਼</string>
+    <string name="generator_help_noise_text">ਪਿੰਕ ਨੌਇਜ਼ ਚਲਾਓ ਤੇ “ਸਪੈਕਟ੍ਰਮ” ਖੋਲ੍ਹੋ। “ਬਾਰ” ਵਿੱਚ ਚੰਗੇ ਸਿਸਟਮ ਦੀਆਂ ਸਾਰੀਆਂ ਬਾਰਾਂ ਲਗਭਗ ਇੱਕੋ ਉਚਾਈ ਦੀਆਂ ਦਿਸਦੀਆਂ ਹਨ।</string>
+    <string name="generator_help_output_title">ਸਪੀਕਰ</string>
+    <string name="generator_help_output_text">“ਖੱਬਾ” ਤੇ “ਸੱਜਾ” ਵਾਰੀ-ਵਾਰੀ ਚੁਣ ਕੇ ਵੇਖੋ ਕਿ ਕੇਬਲਾਂ ਆਪਸ ਵਿੱਚ ਬਦਲੀਆਂ ਤਾਂ ਨਹੀਂ। “ਸੱਜਾ ਉਲਟਾ” ਚੁਣਨ ’ਤੇ ਦੋਵਾਂ ਸਪੀਕਰਾਂ ਦੇ ਵਿਚਕਾਰ ਆਵਾਜ਼ ਪਤਲੀ ਤੇ ਖੋਖਲੀ ਲੱਗਣੀ ਚਾਹੀਦੀ ਹੈ। ਜੇ ਆਵਾਜ਼ ਹੋਰ ਭਰਵੀਂ ਲੱਗੇ ਤਾਂ ਇੱਕ ਸਪੀਕਰ ਦੀਆਂ ਤਾਰਾਂ ਉਲਟੀਆਂ ਜੁੜੀਆਂ ਹਨ।</string>
+    <string name="generator_help_tabs_title">ਮੀਟਰਾਂ ਨਾਲ ਵੀ ਚੱਲਦਾ ਹੈ</string>
+    <string name="generator_help_tabs_text">ਦੂਜੀ ਟੈਬ ਖੋਲ੍ਹਣ ’ਤੇ ਵੀ ਸਿਗਨਲ ਚੱਲਦਾ ਰਹਿੰਦਾ ਹੈ। ਇਸ ਨੂੰ ਬੰਦ ਕਰਨ ਲਈ ਉੱਪਰ ਸਪੀਕਰ ਵਾਲੇ ਬਟਨ ’ਤੇ ਟੈਪ ਕਰੋ।</string>
+</resources>

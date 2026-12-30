@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from ms.lproj/App.strings. Do not edit. -->
+<resources>
+    <string name="app_tab_spectrum">Spektrum</string>
+    <string name="app_tab_levels">Aras</string>
+    <string name="app_tab_room">Bilik</string>
+    <string name="app_tab_tuner">Penala</string>
+    <string name="app_tab_generator">Penjana</string>
+    <string name="app_settings">Seting</string>
+    <string name="app_help">Bantuan</string>
+    <string name="app_done">Selesai</string>
+    <string name="app_cancel">Batal</string>
+    <string name="app_share">Kongsi</string>
+    <string name="app_delete">Padam</string>
+    <string name="app_try_again">Cuba lagi</string>
+    <string name="app_continue_button">Teruskan</string>
+    <string name="app_mic_ask_title">Lihat bunyi di sekeliling anda</string>
+    <string name="app_mic_ask_text">App ini mengukur bunyi yang dikesan oleh mikrofon. Bunyi hanya diproses pada telefon ini dan tidak dirakam atau dihantar ke mana-mana.</string>
+    <string name="app_mic_denied_title">Mikrofon dimatikan</string>
+    <string name="app_mic_denied_text">Benarkan Audio Spectrum Pro mengakses mikrofon dalam Seting telefon. Penjana boleh digunakan tanpa mikrofon.</string>
+    <string name="app_mic_failed_title">Tiada bunyi daripada mikrofon</string>
+    <string name="app_mic_failed_text">App lain mungkin sedang menggunakan mikrofon. Tamatkan panggilan dan tutup app rakaman, kemudian cuba lagi.</string>
+    <string name="app_open_settings">Buka Seting</string>
+    <string name="app_unit_hz">Hz</string>
+    <string name="app_unit_k_hz">kHz</string>
+    <string name="app_unit_d_b">dB</string>
+    <string name="app_unit_seconds">s</string>
+    <string name="app_language">Bahasa</string>
+    <string name="app_language_system">Ikut telefon</string>
+    <string name="app_theme">Tema</string>
+    <string name="app_theme_system">Ikut telefon</string>
+    <string name="app_theme_light">Cerah</string>
+    <string name="app_theme_dark">Gelap</string>
+    <string name="app_theme_stage">Pentas</string>
+    <string name="app_theme_stage_note">Tema Pentas sesuai untuk tempat gelap. Cahaya merah yang malap tidak menerangi wajah anda atau meletihkan mata.</string>
+    <string name="app_statistics">Hantar statistik tanpa nama</string>
+    <string name="app_statistics_note">Hanya maklumat tentang skrin dan ciri yang digunakan, bahasa serta jenis peranti dihantar. Tiada bunyi, nama atau lokasi dikumpulkan. Tiada iklan.</string>
+    <string name="app_rate">Nilai app</string>
+    <string name="app_recommend">Syorkan kepada rakan</string>
+    <string name="app_support">Bantuan dan hubungi kami</string>
+    <string name="app_privacy_policy">Dasar privasi</string>
+    <string name="app_stop_generator">Hentikan penjana</string>
+    <string name="app_microphone_usage">Mikrofon digunakan untuk mengukur spektrum bunyi, aras bunyi, masa dengung bilik dan pic. Bunyi diproses pada peranti ini dan tidak dirakam atau dikongsi.</string>
+</resources>

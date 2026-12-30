@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from ta.lproj/Generator.strings. Do not edit. -->
+<resources>
+    <string name="generator_title">ஜெனரேட்டர்</string>
+    <string name="generator_kind_tone">சுரம்</string>
+    <string name="generator_kind_sweep">ஸ்வீப்</string>
+    <string name="generator_kind_pink">பிங்க்</string>
+    <string name="generator_kind_white">வைட்</string>
+    <string name="generator_play">இயக்கு</string>
+    <string name="generator_stop">நிறுத்து</string>
+    <string name="generator_frequency">அதிர்வெண்</string>
+    <string name="generator_enter_frequency">அதிர்வெண்ணை உள்ளிடவும்</string>
+    <string name="generator_enter_frequency_note">20 முதல் 20000 Hz வரை</string>
+    <string name="generator_set">அமை</string>
+    <string name="generator_edit_hint">எண்ணை உள்ளிடத் தட்டவும்</string>
+    <string name="generator_third_down">−⅓ oct</string>
+    <string name="generator_third_up">+⅓ oct</string>
+    <string name="generator_third_down_spoken">ஒரு ஆக்டேவில் மூன்றில் ஒரு பங்கு கீழே</string>
+    <string name="generator_third_up_spoken">ஒரு ஆக்டேவில் மூன்றில் ஒரு பங்கு மேலே</string>
+    <string name="generator_shape">அலை வடிவம்</string>
+    <string name="generator_shape_sine">சைன்</string>
+    <string name="generator_shape_square">சதுரம்</string>
+    <string name="generator_shape_triangle">முக்கோணம்</string>
+    <string name="generator_shape_saw">ரம்பப் பல்</string>
+    <string name="generator_level">ஒலியளவு</string>
+    <string name="generator_output">ஸ்பீக்கர்கள்</string>
+    <string name="generator_output_both">இரண்டும்</string>
+    <string name="generator_output_left">இடது</string>
+    <string name="generator_output_right">வலது</string>
+    <string name="generator_output_opposite">வலது தலைகீழ்</string>
+    <string name="generator_sweep_from">தொடக்கம்</string>
+    <string name="generator_sweep_to">முடிவு</string>
+    <string name="generator_sweep_time">நேரம்</string>
+    <string name="generator_sweep_repeat">ரிப்பீட்</string>
+    <string name="generator_pink_title">பிங்க் நாய்ஸ்</string>
+    <string name="generator_pink_text">ஒவ்வொரு ஆக்டேவிலும் ஒரே அளவு ஆற்றல் இருக்கும். இது இசைக்கு நெருக்கமானது. ஸ்பீக்கர்களைச் சரிசெய்யவும் அறையின் ஒலியியலை ஆராயவும் உதவும்.</string>
+    <string name="generator_white_title">வைட் நாய்ஸ்</string>
+    <string name="generator_white_text">எல்லா அதிர்வெண்களிலும் சமமான ஆற்றல் இருப்பதால் ஒலி பளிச்சென்று கேட்கும். சிக்னல் செல்லும் பாதையைச் சோதிக்க உதவும்.</string>
+    <string name="generator_phone_speaker_note">இவ்வளவு குறைந்த அதிர்வெண்ணில் ஃபோன் ஸ்பீக்கரின் ஒலி கிட்டத்தட்டக் கேட்காது. ஹெட்ஃபோன் அல்லது ஸ்பீக்கரை இணைக்கவும்.</string>
+    <string name="generator_help_level_title">ஒலியளவு</string>
+    <string name="generator_help_level_text">ஃபோன் சிதைவின்றி வெளியிடக்கூடிய சைன் அலையின் அதிகபட்ச ஒலியளவு 0 dB. ஜெனரேட்டர் எப்போதும் −20 dB இல் தொடங்கும். ஆம்ப்ளிஃபையரின் ஒலியளவை மெதுவாக அதிகரிக்கவும். சோதனை ஒலிகள் செவித்திறனையும் ட்வீட்டர்களையும் பாதிக்கலாம்.</string>
+    <string name="generator_help_sweep_title">ஸ்வீப்</string>
+    <string name="generator_help_sweep_text">ஒவ்வொரு வினாடியும் சுரம் ஒரே எண்ணிக்கையிலான ஆக்டேவுகள் உயரும். பொருட்கள் அதிர்ந்து எழுப்பும் சத்தம், ஒத்ததிர்வு, ஒலி மங்கும் இடங்கள் ஆகியவற்றை வரிசையாகக் கேட்டு அறியலாம்.</string>
+    <string name="generator_help_noise_title">பிங்க் நாய்ஸும் வைட் நாய்ஸும்</string>
+    <string name="generator_help_noise_text">பிங்க் நாய்ஸை இயக்கி ஸ்பெக்ட்ரத்தைத் திறக்கவும். ஒலி அமைப்பு நன்றாக இருந்தால் “பட்டைகள்” காட்சியில் எல்லாப் பட்டைகளும் ஒரே உயரத்தில் தெரியும்.</string>
+    <string name="generator_help_output_title">ஸ்பீக்கர்கள்</string>
+    <string name="generator_help_output_text">“இடது”, “வலது” ஆகியவற்றைத் தனித்தனியாக இயக்கினால் கேபிள்கள் இடம் மாறியுள்ளதா எனத் தெரியும். “வலது தலைகீழ்” என்பதைத் தேர்ந்தெடுத்தால் இரு ஸ்பீக்கர்களுக்கும் நடுவில் ஒலி மெலிந்து வெறுமையாகக் கேட்க வேண்டும். ஒலி இன்னும் நிறைவாகக் கேட்டால் ஒரு ஸ்பீக்கரின் கம்பிகள் மாற்றி இணைக்கப்பட்டுள்ளன.</string>
+    <string name="generator_help_tabs_title">அளவிடும்போதும் ஒலி தொடரும்</string>
+    <string name="generator_help_tabs_text">வேறொரு தாவலைத் திறந்தாலும் சிக்னல் தொடர்ந்து ஒலிக்கும். நிறுத்த மேலே உள்ள ஸ்பீக்கர் பட்டனைத் தட்டவும்.</string>
+</resources>

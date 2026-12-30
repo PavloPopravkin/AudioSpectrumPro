@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from ml.lproj/App.strings. Do not edit. -->
+<resources>
+    <string name="app_tab_spectrum">സ്പെക്ട്രം</string>
+    <string name="app_tab_levels">ലെവലുകൾ</string>
+    <string name="app_tab_room">മുറി</string>
+    <string name="app_tab_tuner">ട്യൂണർ</string>
+    <string name="app_tab_generator">ജനറേറ്റർ</string>
+    <string name="app_settings">ക്രമീകരണങ്ങൾ</string>
+    <string name="app_help">സഹായം</string>
+    <string name="app_done">പൂർത്തിയായി</string>
+    <string name="app_cancel">റദ്ദാക്കുക</string>
+    <string name="app_share">പങ്കിടുക</string>
+    <string name="app_delete">ഇല്ലാതാക്കുക</string>
+    <string name="app_try_again">വീണ്ടും ശ്രമിക്കുക</string>
+    <string name="app_continue_button">തുടരുക</string>
+    <string name="app_mic_ask_title">ചുറ്റുമുള്ള ശബ്ദം കാണൂ</string>
+    <string name="app_mic_ask_text">മൈക്രോഫോണിൽ ലഭിക്കുന്ന ശബ്ദം ആപ്പ് അളക്കുന്നു. ഈ ഫോണിൽ തന്നെയാണ് ശബ്ദം വിശകലനം ചെയ്യുന്നത്. ശബ്ദം റെക്കോർഡ് ചെയ്യുകയോ എവിടേക്കും അയയ്ക്കുകയോ ഇല്ല.</string>
+    <string name="app_mic_denied_title">മൈക്രോഫോൺ ഓഫാണ്</string>
+    <string name="app_mic_denied_text">ഫോണിലെ ക്രമീകരണങ്ങളിൽ Audio Spectrum Pro ആപ്പിന് മൈക്രോഫോൺ ഉപയോഗിക്കാൻ അനുമതി നൽകുക. മൈക്രോഫോൺ ഇല്ലാതെയും ജനറേറ്റർ പ്രവർത്തിക്കും.</string>
+    <string name="app_mic_failed_title">മൈക്രോഫോണിൽ നിന്ന് ശബ്ദം ലഭിക്കുന്നില്ല</string>
+    <string name="app_mic_failed_text">മറ്റൊരു ആപ്പ് മൈക്രോഫോൺ ഉപയോഗിക്കുന്നുണ്ടാകാം. കോളുകൾ അവസാനിപ്പിച്ച് റെക്കോർഡറുകൾ അടച്ച ശേഷം വീണ്ടും ശ്രമിക്കുക.</string>
+    <string name="app_open_settings">ഫോണിലെ ക്രമീകരണങ്ങൾ തുറക്കുക</string>
+    <string name="app_unit_hz">Hz</string>
+    <string name="app_unit_k_hz">kHz</string>
+    <string name="app_unit_d_b">dB</string>
+    <string name="app_unit_seconds">s</string>
+    <string name="app_language">ഭാഷ</string>
+    <string name="app_language_system">ഫോണിലേതുപോലെ</string>
+    <string name="app_theme">തീം</string>
+    <string name="app_theme_system">ഫോണിലേതുപോലെ</string>
+    <string name="app_theme_light">ലൈറ്റ്</string>
+    <string name="app_theme_dark">ഡാർക്ക്</string>
+    <string name="app_theme_stage">സ്റ്റേജ്</string>
+    <string name="app_theme_stage_note">വെളിച്ചം കുറഞ്ഞ ഇടങ്ങൾക്കുള്ള തീമാണ് സ്റ്റേജ്. ഇതിന്റെ മങ്ങിയ ചുവപ്പ് വെളിച്ചം മുഖത്ത് തട്ടുകയോ കണ്ണുകൾക്ക് ക്ഷീണമുണ്ടാക്കുകയോ ഇല്ല.</string>
+    <string name="app_statistics">തിരിച്ചറിയൽ വിവരങ്ങളില്ലാതെ കണക്കുകൾ അയയ്ക്കുക</string>
+    <string name="app_statistics_note">ഉപയോഗിക്കുന്ന സ്ക്രീനുകൾ, ഫീച്ചറുകൾ, ഭാഷ, ഉപകരണത്തിന്റെ തരം എന്നിവയെക്കുറിച്ചുള്ള വിവരം മാത്രം. ശബ്ദമോ പേരോ ലൊക്കേഷനോ അയയ്ക്കില്ല. പരസ്യങ്ങളില്ല.</string>
+    <string name="app_rate">ആപ്പിന് റേറ്റിങ് നൽകുക</string>
+    <string name="app_recommend">സുഹൃത്തിന് ശുപാർശ ചെയ്യുക</string>
+    <string name="app_support">സഹായവും സമ്പർക്ക വിവരങ്ങളും</string>
+    <string name="app_privacy_policy">സ്വകാര്യതാ നയം</string>
+    <string name="app_stop_generator">ജനറേറ്റർ നിർത്തുക</string>
+    <string name="app_microphone_usage">ശബ്ദത്തിന്റെ സ്പെക്ട്രം, ലെവൽ, മുറിയിലെ പ്രതിധ്വനി, പിച്ച് എന്നിവ അളക്കാൻ മൈക്രോഫോൺ ഉപയോഗിക്കുന്നു. ഈ ഉപകരണത്തിൽ തന്നെയാണ് ശബ്ദം വിശകലനം ചെയ്യുന്നത്. ശബ്ദം റെക്കോർഡ് ചെയ്യുകയോ പങ്കിടുകയോ ഇല്ല.</string>
+</resources>

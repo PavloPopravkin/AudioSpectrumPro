@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from ur.lproj/App.strings. Do not edit. -->
+<resources>
+    <string name="app_tab_spectrum">اسپیکٹرم</string>
+    <string name="app_tab_levels">سطحیں</string>
+    <string name="app_tab_room">کمرہ</string>
+    <string name="app_tab_tuner">ٹیونر</string>
+    <string name="app_tab_generator">جنریٹر</string>
+    <string name="app_settings">سیٹنگز</string>
+    <string name="app_help">مدد</string>
+    <string name="app_done">ہو گیا</string>
+    <string name="app_cancel">منسوخ کریں</string>
+    <string name="app_share">شیئر کریں</string>
+    <string name="app_delete">حذف کریں</string>
+    <string name="app_try_again">دوبارہ کوشش کریں</string>
+    <string name="app_continue_button">جاری رکھیں</string>
+    <string name="app_mic_ask_title">اپنے اردگرد کی آواز دیکھیں</string>
+    <string name="app_mic_ask_text">ایپ مائیکروفون کے ذریعے آواز کی پیمائش کرتی ہے۔ آواز اسی فون پر رہتی ہے۔ اسے نہ ریکارڈ کیا جاتا ہے اور نہ ہی کہیں بھیجا جاتا ہے۔</string>
+    <string name="app_mic_denied_title">مائیکروفون بند ہے</string>
+    <string name="app_mic_denied_text">فون کی سیٹنگز میں Audio Spectrum Pro کو مائیکروفون استعمال کرنے کی اجازت دیں۔ جنریٹر مائیکروفون کے بغیر بھی کام کرتا ہے۔</string>
+    <string name="app_mic_failed_title">مائیکروفون سے آواز نہیں آ رہی</string>
+    <string name="app_mic_failed_text">شاید کوئی اور ایپ مائیکروفون استعمال کر رہی ہے۔ کال ختم کریں، ریکارڈنگ روکیں اور دوبارہ کوشش کریں۔</string>
+    <string name="app_open_settings">فون کی سیٹنگز کھولیں</string>
+    <string name="app_unit_hz">Hz</string>
+    <string name="app_unit_k_hz">kHz</string>
+    <string name="app_unit_d_b">dB</string>
+    <string name="app_unit_seconds">s</string>
+    <string name="app_language">زبان</string>
+    <string name="app_language_system">فون جیسی</string>
+    <string name="app_theme">تھیم</string>
+    <string name="app_theme_system">فون جیسی</string>
+    <string name="app_theme_light">لائٹ</string>
+    <string name="app_theme_dark">ڈارک</string>
+    <string name="app_theme_stage">اسٹیج</string>
+    <string name="app_theme_stage_note">اسٹیج تھیم کم روشنی والی جگہوں کے لیے ہے۔ اس کی مدھم سرخ روشنی سے چہرہ روشن نہیں ہوتا اور آنکھیں نہیں تھکتیں۔</string>
+    <string name="app_statistics">گمنام اعداد و شمار بھیجیں</string>
+    <string name="app_statistics_note">صرف یہ معلومات بھیجی جاتی ہیں کہ کون سی اسکرینیں اور فیچر استعمال ہوتے ہیں، زبان کون سی ہے اور ڈیوائس کس قسم کی ہے۔ آواز، نام یا مقام نہیں بھیجا جاتا۔ کوئی اشتہار نہیں۔</string>
+    <string name="app_rate">ایپ کو ریٹ کریں</string>
+    <string name="app_recommend">دوست کو ایپ تجویز کریں</string>
+    <string name="app_support">مدد اور رابطہ</string>
+    <string name="app_privacy_policy">رازداری کی پالیسی</string>
+    <string name="app_stop_generator">جنریٹر بند کریں</string>
+    <string name="app_microphone_usage">مائیکروفون سے آواز کے اسپیکٹرم، سطح، کمرے کی گونج اور سُر کی بلندی کی پیمائش کی جاتی ہے۔ آواز اسی ڈیوائس پر پراسیس ہوتی ہے۔ اسے نہ ریکارڈ کیا جاتا ہے اور نہ ہی شیئر کیا جاتا ہے۔</string>
+</resources>

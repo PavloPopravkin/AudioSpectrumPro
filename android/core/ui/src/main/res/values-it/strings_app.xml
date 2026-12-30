@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from it.lproj/App.strings. Do not edit. -->
+<resources>
+    <string name="app_tab_spectrum">Spettro</string>
+    <string name="app_tab_levels">Livelli</string>
+    <string name="app_tab_room">Ambiente</string>
+    <string name="app_tab_tuner">Accordatore</string>
+    <string name="app_tab_generator">Generatore</string>
+    <string name="app_settings">Impostazioni</string>
+    <string name="app_help">Aiuto</string>
+    <string name="app_done">Fine</string>
+    <string name="app_cancel">Annulla</string>
+    <string name="app_share">Condividi</string>
+    <string name="app_delete">Elimina</string>
+    <string name="app_try_again">Riprova</string>
+    <string name="app_continue_button">Continua</string>
+    <string name="app_mic_ask_title">Visualizza i suoni intorno a te</string>
+    <string name="app_mic_ask_text">L’app misura i suoni captati dal microfono. L’audio resta sul telefono e non viene registrato né inviato a nessuno.</string>
+    <string name="app_mic_denied_title">Microfono disattivato</string>
+    <string name="app_mic_denied_text">In Impostazioni, consenti ad Audio Spectrum Pro di accedere al microfono. Il generatore funziona anche senza microfono.</string>
+    <string name="app_mic_failed_title">Il microfono non rileva suoni</string>
+    <string name="app_mic_failed_text">Un’altra app potrebbe usare il microfono. Termina le chiamate e interrompi le registrazioni, poi riprova.</string>
+    <string name="app_open_settings">Apri Impostazioni</string>
+    <string name="app_unit_hz">Hz</string>
+    <string name="app_unit_k_hz">kHz</string>
+    <string name="app_unit_d_b">dB</string>
+    <string name="app_unit_seconds">s</string>
+    <string name="app_language">Lingua</string>
+    <string name="app_language_system">Come sul telefono</string>
+    <string name="app_theme">Tema</string>
+    <string name="app_theme_system">Come sul telefono</string>
+    <string name="app_theme_light">Chiaro</string>
+    <string name="app_theme_dark">Scuro</string>
+    <string name="app_theme_stage">Palco</string>
+    <string name="app_theme_stage_note">Il tema Palco usa toni di rosso tenue per gli ambienti bui. Lo schermo non ti illumina il viso e non affatica gli occhi.</string>
+    <string name="app_statistics">Invia statistiche anonime</string>
+    <string name="app_statistics_note">Le statistiche riguardano solo le schermate che apri, le funzioni che usi, la lingua e il tipo di dispositivo. Non vengono inviati né l’audio né il tuo nome né la tua posizione. Nessuna pubblicità.</string>
+    <string name="app_rate">Valuta l’app</string>
+    <string name="app_recommend">Consiglia a un amico</string>
+    <string name="app_support">Aiuto e contatti</string>
+    <string name="app_privacy_policy">Informativa sulla privacy</string>
+    <string name="app_stop_generator">Ferma il generatore</string>
+    <string name="app_microphone_usage">Il microfono serve a misurare lo spettro, il livello e l’altezza dei suoni e il tempo di riverberazione dell’ambiente. L’audio viene elaborato su questo dispositivo e non viene registrato né condiviso.</string>
+</resources>

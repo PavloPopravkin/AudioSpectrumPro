@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from en.lproj/Tuner.strings. Do not edit. -->
+<resources>
+    <string name="tuner_title">Tuner</string>
+    <!-- Name of a tuner mode: every note of the scale, not the strings of one instrument. -->
+    <string name="tuner_instr_chromatic">Chromatic</string>
+    <string name="tuner_instr_guitar">Guitar</string>
+    <!-- Bass guitar. -->
+    <string name="tuner_instr_bass">Bass</string>
+    <string name="tuner_instr_ukulele">Ukulele</string>
+    <string name="tuner_instr_violin">Violin</string>
+    <string name="tuner_instr_viola">Viola</string>
+    <string name="tuner_instr_cello">Cello</string>
+    <string name="tuner_instr_mandolin">Mandolin</string>
+    <string name="tuner_instr_banjo">Banjo</string>
+    <string name="tuner_instr_bouzouki">Bouzouki</string>
+    <string name="tuner_instr_balalaika">Balalaika</string>
+    <!-- Names of tunings, all of them, are ways to tune the strings. Use the words players in your country use. Letters of notes stay A to G. -->
+    <string name="tuner_tuning_standard">Standard</string>
+    <!-- Only the lowest string goes down, to D. Often left in English. -->
+    <string name="tuner_tuning_drop_d">Drop D</string>
+    <!-- The open strings form a G major chord. -->
+    <string name="tuner_tuning_open_g">Open G</string>
+    <!-- The notes of the strings. Leave as it is. -->
+    <string name="tuner_tuning_dadgad">DADGAD</string>
+    <!-- Every string a semitone lower. -->
+    <string name="tuner_tuning_half_step_down">Half step down</string>
+    <!-- Every string two semitones lower. -->
+    <string name="tuner_tuning_whole_step_down">Whole step down</string>
+    <string name="tuner_tuning_drop_c">Drop C</string>
+    <string name="tuner_tuning_open_d">Open D</string>
+    <string name="tuner_tuning_open_e">Open E</string>
+    <string name="tuner_tuning_seven_string">7 strings</string>
+    <string name="tuner_tuning_four_string">4 strings</string>
+    <string name="tuner_tuning_five_string">5 strings</string>
+    <string name="tuner_tuning_six_string">6 strings</string>
+    <!-- Ukulele whose G string is an octave lower than usual. -->
+    <string name="tuner_tuning_low_g">Low G</string>
+    <!-- Ukulele tuning one tone higher than the standard one. -->
+    <string name="tuner_tuning_d_tuning">D tuning</string>
+    <!-- Baritone ukulele. -->
+    <string name="tuner_tuning_baritone">Baritone</string>
+    <string name="tuner_tuning_double_c">Double C</string>
+    <!-- Tenor banjo. -->
+    <string name="tuner_tuning_tenor">Tenor</string>
+    <!-- Octave mandolin. -->
+    <string name="tuner_tuning_octave">Octave</string>
+    <!-- Greek bouzouki. -->
+    <string name="tuner_tuning_greek">Greek</string>
+    <!-- Irish bouzouki. -->
+    <string name="tuner_tuning_irish">Irish</string>
+    <!-- Balalaika as in concert halls: E E A. -->
+    <string name="tuner_tuning_academic">Academic</string>
+    <!-- Balalaika as in folk music: a major chord. -->
+    <string name="tuner_tuning_folk">Folk</string>
+    <!-- Under the dial while there is no sound. Very little space. -->
+    <string name="tuner_play_note">Play a note</string>
+    <!-- After a string was chosen by a tap. %@ is a note, for example E2. Little space. -->
+    <string name="tuner_play_string">Play %s</string>
+    <!-- While the phone plays the note of a string. %@ is a note. -->
+    <string name="tuner_listen_to">This is %s</string>
+    <!-- The verdict under the dial, readable from two metres: keep it very short. The string has the right pitch. -->
+    <string name="tuner_in_tune">In tune</string>
+    <!-- The sound is too low; the string must be tightened. Keep it very short. -->
+    <string name="tuner_flat">Too low</string>
+    <!-- The sound is too high; the string must be loosened. Keep it very short. -->
+    <string name="tuner_sharp">Too high</string>
+    <string name="tuner_all_in_tune">All strings are in tune</string>
+    <!-- Unit under a number: a hundredth of a semitone. Short. -->
+    <string name="tuner_cents">cents</string>
+    <!-- VoiceOver. %1$@ note, %2$@ number of cents, %3$@ "Too low" or "Too high". -->
+    <string name="tuner_spoken_reading">%1$s, %2$s cents, %3$s</string>
+    <!-- VoiceOver: name of the dial. -->
+    <string name="tuner_dial">Tuning</string>
+    <!-- VoiceOver. A string of the instrument; %1$d its number, %2$@ its note. -->
+    <string name="tuner_string_label">String %1$d, %2$s</string>
+    <!-- VoiceOver: what a tap on a string does. -->
+    <string name="tuner_string_hint">Plays the note and tunes only this string</string>
+    <!-- VoiceOver: the tuner listens only to this string. -->
+    <string name="tuner_locked">Locked</string>
+    <!-- VoiceOver: buttons of the small piano keyboard. -->
+    <string name="tuner_octave_down">Octave down</string>
+    <string name="tuner_octave_up">Octave up</string>
+    <!-- %d is a number from 0 to 8. -->
+    <string name="tuner_octave">Octave %d</string>
+    <!-- Title of the sheet with the settings below. -->
+    <string name="tuner_setup">Instrument</string>
+    <string name="tuner_tuning_section">Tuning</string>
+    <string name="tuner_reference_pitch">Reference pitch</string>
+    <string name="tuner_reference_pitch_note">The frequency of A4. Orchestras often use 442 Hz. The spectrum and the generator name notes by it as well.</string>
+    <!-- The clamp on the neck of a guitar. -->
+    <string name="tuner_capo">Capo</string>
+    <string name="tuner_capo_note">The fret the capo sits on. The strings are shown as they sound with it.</string>
+    <string name="tuner_capo_none">None</string>
+    <!-- %d is the number of a fret. -->
+    <string name="tuner_capo_fret">Fret %d</string>
+    <!-- Sounds quieter than this are ignored. -->
+    <string name="tuner_noise_gate">Quietest sound</string>
+    <string name="tuner_noise_gate_note">Anything quieter is ignored. Raise it if the needle moves while nobody plays. The noise of the room is taken into account by itself.</string>
+    <string name="tuner_help_strings_title">Strings</string>
+    <string name="tuner_help_strings_text">The nearest string lights up by itself. Tap a string to hear its note and to tune only that one. Tap it again to go back.</string>
+    <string name="tuner_help_cents_title">Cents</string>
+    <string name="tuner_help_cents_text">A cent is a hundredth of a semitone. Within 3 cents hardly anyone hears a difference, and the tuner says the string is in tune.</string>
+    <string name="tuner_help_sound_title">A clean reading</string>
+    <string name="tuner_help_sound_text">Pluck one string, not too hard, and mute the others. Hold the phone close to the instrument. Come up to the note from below: a string holds better when it was tightened last.</string>
+</resources>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from ta.lproj/App.strings. Do not edit. -->
+<resources>
+    <string name="app_tab_spectrum">ஸ்பெக்ட்ரம்</string>
+    <string name="app_tab_levels">ஒலியளவு</string>
+    <string name="app_tab_room">அறை</string>
+    <string name="app_tab_tuner">ட்யூனர்</string>
+    <string name="app_tab_generator">ஜெனரேட்டர்</string>
+    <string name="app_settings">அமைப்புகள்</string>
+    <string name="app_help">உதவி</string>
+    <string name="app_done">முடிந்தது</string>
+    <string name="app_cancel">ரத்துசெய்</string>
+    <string name="app_share">பகிர்</string>
+    <string name="app_delete">நீக்கு</string>
+    <string name="app_try_again">மீண்டும் முயல்</string>
+    <string name="app_continue_button">தொடர்</string>
+    <string name="app_mic_ask_title">உங்களைச் சுற்றியுள்ள ஒலியைக் காணுங்கள்</string>
+    <string name="app_mic_ask_text">மைக்ரோஃபோனில் கேட்கும் ஒலியை இந்தச் செயலி அளவிடும். ஒலி இந்த ஃபோனிலேயே இருக்கும். அது பதிவு செய்யப்படாது, எங்கும் அனுப்பப்படாது.</string>
+    <string name="app_mic_denied_title">மைக்ரோஃபோன் முடக்கப்பட்டுள்ளது</string>
+    <string name="app_mic_denied_text">ஃபோனின் அமைப்புகளில் Audio Spectrum Pro செயலி மைக்ரோஃபோனைப் பயன்படுத்த அனுமதிக்கவும். இந்த அனுமதி இல்லாமலும் ஜெனரேட்டர் இயங்கும்.</string>
+    <string name="app_mic_failed_title">மைக்ரோஃபோனிலிருந்து ஒலி வரவில்லை</string>
+    <string name="app_mic_failed_text">வேறொரு செயலி மைக்ரோஃபோனைப் பயன்படுத்திக் கொண்டிருக்கலாம். அழைப்புகளை முடித்து, ஒலிப்பதிவு செயலிகளை மூடிவிட்டு மீண்டும் முயலவும்.</string>
+    <string name="app_open_settings">ஃபோன் அமைப்புகளைத் திற</string>
+    <string name="app_unit_hz">Hz</string>
+    <string name="app_unit_k_hz">kHz</string>
+    <string name="app_unit_d_b">dB</string>
+    <string name="app_unit_seconds">s</string>
+    <string name="app_language">மொழி</string>
+    <string name="app_language_system">ஃபோனின் மொழி</string>
+    <string name="app_theme">தீம்</string>
+    <string name="app_theme_system">ஃபோனின் தீம்</string>
+    <string name="app_theme_light">வெளிர்</string>
+    <string name="app_theme_dark">அடர்</string>
+    <string name="app_theme_stage">மேடை</string>
+    <string name="app_theme_stage_note">இருண்ட அரங்குகளுக்கான “மேடை” தீமில் மங்கலான சிவப்பு ஒளி இருக்கும். திரையின் வெளிச்சம் உங்கள் முகத்தில் படாது, கண்களும் சோர்வடையாது.</string>
+    <string name="app_statistics">அடையாளம் தெரியாமல் புள்ளிவிவரங்களை அனுப்பு</string>
+    <string name="app_statistics_note">நீங்கள் பயன்படுத்தும் திரைகள், அம்சங்கள், மொழி மற்றும் சாதனத்தின் வகை பற்றிய தகவல் மட்டுமே அனுப்பப்படும். ஒலி, பெயர், இருப்பிடம் ஆகியவை அனுப்பப்படாது. விளம்பரங்கள் இல்லை.</string>
+    <string name="app_rate">செயலியை மதிப்பிடு</string>
+    <string name="app_recommend">நண்பருக்குப் பரிந்துரை</string>
+    <string name="app_support">உதவியும் தொடர்பும்</string>
+    <string name="app_privacy_policy">தனியுரிமைக் கொள்கை</string>
+    <string name="app_stop_generator">ஜெனரேட்டரை நிறுத்து</string>
+    <string name="app_microphone_usage">ஒலியின் ஸ்பெக்ட்ரம், ஒலியளவு, அறையின் எதிரொலி, சுருதி ஆகியவற்றை அளவிட மைக்ரோஃபோன் பயன்படும். ஒலி இந்தச் சாதனத்திலேயே செயலாக்கப்படும். அது பதிவு செய்யப்படாது, பகிரப்படாது.</string>
+</resources>
