@@ -1,5 +1,6 @@
 # name|arguments of "am start"|seconds to wait
 start||3
+# The emulator of the newest Android takes 5 s to start the app and hears the demo slower than it is: spectrum waits long.
 spectrum|-e demo music -e section spectrum|14
 spectrum-cursor-frozen|-e demo music -e section spectrum -e demo_state frozen|14
 spectrum-compare|-e demo music -e section spectrum -e demo_state compare -e theme light|14
