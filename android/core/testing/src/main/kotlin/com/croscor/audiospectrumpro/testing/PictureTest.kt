@@ -95,6 +95,7 @@ fun shootScreen(name: String) = captureScreenRoboImage(File(System.getProperty("
 
 /** Statistics that stay here, to be looked at. */
 class EventList : Analytics {
+    override val isOn = true
     val all = ArrayList<String>()
     override fun screen(path: String) { all += path }
     override fun event(name: String, data: Map<String, String>) { all += if (data.isEmpty()) name else "$name $data" }

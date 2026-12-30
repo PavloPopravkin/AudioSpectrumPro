@@ -13,6 +13,9 @@ import org.json.JSONObject
 
 /** Anonymous statistics: which screens and functions are used. Never sound, a name, a place or a number of the device. */
 interface Analytics {
+    /** Whether anything can leave the phone. Without it the settings have nothing to ask about. */
+    val isOn: Boolean
+
     /** A screen came up: "/spectrum". Later events belong to it. */
     fun screen(path: String)
 
@@ -21,6 +24,7 @@ interface Analytics {
 
 /** Debug builds, demos and tests must not count as people. */
 object SilentAnalytics : Analytics {
+    override val isOn = false
     override fun screen(path: String) = Unit
     override fun event(name: String, data: Map<String, String>) = Unit
 }
@@ -37,6 +41,8 @@ class UmamiAnalytics(
     screen: String,
     private val language: () -> String = { Locale.getDefault().toLanguageTag() },
 ) : Analytics {
+    override val isOn = endpoint.isNotEmpty() && website.isNotEmpty()
+
     // Umami drops what does not look like a phone without a word.
     private val agent = "Mozilla/5.0 (Linux; Android ${Build.VERSION.RELEASE}) AudioSpectrumPro/$version Mobile"
     private val size = screen
@@ -56,7 +62,7 @@ class UmamiAnalytics(
     override fun event(name: String, data: Map<String, String>) = send(path, name, data)
 
     private fun send(path: String, name: String?, data: Map<String, String>) {
-        if (settings.isOptedOut.value || endpoint.isEmpty() || website.isEmpty()) return
+        if (settings.isOptedOut.value || !isOn) return
         val body = body(path, name, data)
         // Asked again when its turn comes: what waited must not leave after a "no".
         sender.execute { if (!settings.isOptedOut.value) runCatching { post(body) } }

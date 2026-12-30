@@ -67,6 +67,11 @@ class SettingsTest {
         assertEquals("uk", payload.getString("language"))
     }
 
+    @Test fun aBuildWithoutAServerHasNothingToAskAbout() {
+        fun isOn(endpoint: String, website: String) = UmamiAnalytics(endpoint, website, Settings(context), "2.0", "1080x2400").isOn
+        assertTrue(isOn("https://example.org/api/send", "id")); assertFalse(isOn("", "")); assertFalse(isOn("https://example.org/api/send", ""))
+    }
+
     @Test fun aNumberStaysInsideItsRange() {
         val settings = Settings(context)
         settings.a4.value = 481.0

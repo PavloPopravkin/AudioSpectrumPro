@@ -6,7 +6,7 @@ For version 2.0 (code 1), checked against the rules of Google on 30 December 202
 
 There are two kinds of release build, and they get different answers:
 
-- **Statistics off**: built without `-Panalytics.endpoint` and `-Panalytics.website`. Both are empty in `gradle.properties`, and `send()` in `core/data/kt/data/Analytics.kt` returns at once. Nothing leaves the phone.
+- **Statistics off**: built without `-Panalytics.endpoint` and `-Panalytics.website`. Both are empty in `gradle.properties`, and `send()` in `core/data/kt/data/Analytics.kt` returns at once. Nothing leaves the phone, and the settings have no switch for it.
 - **Statistics on**: built with both values. The answers that change are marked **[statistics]** and stand together in the last section.
 
 ## App content

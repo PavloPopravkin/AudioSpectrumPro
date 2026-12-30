@@ -81,7 +81,8 @@ private fun SettingsList(env: AppEnvironment, version: String, openLanguages: ()
             RowButton(textOf(R.string.app_theme), open, value = nameOf(theme), icon = R.drawable.ic_caret_down)
         }
     }
-    RowGroup(note = textOf(R.string.app_statistics_note)) {
+    // A build without a server sends nothing: a switch for it would say the opposite.
+    if (env.analytics.isOn) RowGroup(note = textOf(R.string.app_statistics_note)) {
         SquareToggle(textOf(R.string.app_statistics), !isOptedOut, Modifier.padding(horizontal = 16.dp)) { isOptedOut = !it }
     }
     RowGroup {
