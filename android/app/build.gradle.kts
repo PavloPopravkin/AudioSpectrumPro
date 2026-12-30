@@ -5,7 +5,7 @@ plugins {
 
 android {
     namespace = "com.croscor.audiospectrumpro"
-    compileSdk = 37
+    compileSdk { version = release(37) { minorApiLevel = 2 } }
     defaultConfig {
         applicationId = "com.croscor.audiospectrumpro"
         minSdk = 26

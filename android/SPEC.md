@@ -12,7 +12,7 @@ Source: the iPhone code of this repository at commit `75f3e2d`. The numbers come
 | Dependencies of the app | AndroidX, Compose and the Kotlin library only | Oboe, PFFFT and any SDK for statistics or ads: the project has no third-party code. `AudioRecord` and `AudioTrack` in float are enough, because the room analysis finds the start of the sweep by itself |
 | Dependencies of the tests | JUnit, Robolectric and Roborazzi are allowed, they never reach the app | |
 | Native code | None. If a slow phone misses the time budget of the tuner, FFT and correlation move to C++ | NDK from the first day |
-| Identity | `com.croscor.audiospectrumpro`, `minSdk 26`, `targetSdk 37`, `compileSdk 37` | |
+| Identity | `com.croscor.audiospectrumpro`, `minSdk 26`, `targetSdk 37`, `compileSdk 37.2` (Compose 1.13 asks for 37.1 or later) | |
 | Place | Folder `android/` of this repository. `.strings` files of the iPhone app stay the only source of texts | A second repository: 46 languages would drift apart |
 | Icons | Phosphor (MIT), as vector drawables | SF Symbols: the licence forbids them outside Apple systems |
 | Numbers font | Roboto Flex (OFL) with the width axis | SF Pro: may not be shipped |
