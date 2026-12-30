@@ -6,6 +6,7 @@ import SwiftUI
 /// A thumb wheel with the frequencies on its rim, in their colours. It turns under the finger, runs on when it is let go
 /// and ticks at every mark it passes.
 struct FrequencyWheel: View {
+    @EnvironmentObject private var settings: AppSettings
     @Environment(\.l10n) private var l10n
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     let frequency: Double
@@ -34,7 +35,7 @@ struct FrequencyWheel: View {
             .onDisappear { spin?.cancel(); settle() }
             .accessibilityElement()
             .accessibilityLabel(l10n.generator.frequency)
-            .accessibilityValue(FrequencyText.spoken(frequency, l10n))
+            .accessibilityValue(FrequencyText.spoken(frequency, l10n, a4: settings.a4))
             .accessibilityAdjustableAction { direction in
                 set(frequency * pow(2, direction == .increment ? 1.0 / 3 : -1.0 / 3))
             }
@@ -143,7 +144,8 @@ enum FrequencyText {
     /// The generator shows every hertz it can be set to: "82.4", "1250", "12500".
     static func number(_ hz: Double, _ l10n: L10n) -> String { l10n.fmt.number(hz, digits: hz < 100 ? 1 : 0) }
 
-    static func spoken(_ hz: Double, _ l10n: L10n) -> String {
-        "\(number(hz, l10n)) \(l10n.app.unitHz)" + (Pitch(frequency: hz).map { ", \($0.label)" } ?? "")
+    /// With the note, by the concert pitch of the person.
+    static func spoken(_ hz: Double, _ l10n: L10n, a4: Double) -> String {
+        "\(number(hz, l10n)) \(l10n.app.unitHz)" + (Pitch(frequency: hz, a4: a4).map { ", \($0.label)" } ?? "")
     }
 }

@@ -28,6 +28,14 @@ final class RoomStoreTests: XCTestCase {
         XCTAssertEqual(RoomStore(file: file).rooms.map(\.name), ["Main hall"])
     }
 
+    func testASuggestedNameIsNotTakenYet() {
+        let store = RoomStore(file: file)
+        for _ in 0..<3 { store.add(SavedRoom(name: store.freeName { "Room \($0)" }, measurement: measurement)) }
+        XCTAssertEqual(store.rooms.map(\.name), ["Room 3", "Room 2", "Room 1"])
+        store.delete(store.rooms[2])
+        XCTAssertEqual(store.freeName { "Room \($0)" }, "Room 4")
+    }
+
     func testAnUnreadableFileIsKeptAside() throws {
         try FileManager.default.createDirectory(at: file.deletingLastPathComponent(), withIntermediateDirectories: true)
         try Data("not json".utf8).write(to: file)
@@ -38,12 +46,42 @@ final class RoomStoreTests: XCTestCase {
         XCTAssertEqual(RoomStore(file: file).rooms.count, 1)
     }
 
+    func testASecondUnreadableFileDoesNotReplaceTheFirst() throws {
+        try FileManager.default.createDirectory(at: file.deletingLastPathComponent(), withIntermediateDirectories: true)
+        for text in ["first", "second"] {
+            try Data(text.utf8).write(to: file)
+            XCTAssertTrue(RoomStore(file: file).add(SavedRoom(name: "New", measurement: measurement)))
+        }
+        XCTAssertEqual(try String(contentsOf: file.appendingPathExtension("unreadable")), "first")
+        XCTAssertEqual(try String(contentsOf: file.appendingPathExtension("unreadable2")), "second")
+        XCTAssertEqual(RoomStore(file: file).rooms.count, 1)
+    }
+
     /// A folder that cannot be written to stands in for a full phone.
     func testARoomThatCouldNotBeWrittenIsNotInTheList() throws {
         try FileManager.default.createDirectory(at: file.deletingLastPathComponent(), withIntermediateDirectories: true)
         let store = RoomStore(file: file.appending(path: "rooms.json"))
         try Data().write(to: file)
         XCTAssertFalse(store.add(SavedRoom(name: "Main hall", measurement: measurement)))
+        XCTAssertTrue(store.rooms.isEmpty)
+    }
+
+    func testARoomThatCouldNotBeDeletedStaysOpen() throws {
+        let store = RoomStore(file: file), model = RoomModel(hub: AudioHub(), store: store)
+        model.save(measurement, name: "Main hall")
+        let room = try XCTUnwrap(model.opened)
+        // A file in place of the folder: nothing can be written.
+        let folder = URL(fileURLWithPath: file.deletingLastPathComponent().path)
+        try FileManager.default.removeItem(at: folder)
+        try Data().write(to: folder)
+        model.delete(room)
+        XCTAssertTrue(model.isDeleteFailed)
+        XCTAssertEqual(model.opened, room)
+        XCTAssertEqual(store.rooms, [room])
+
+        try FileManager.default.removeItem(at: folder)
+        model.delete(room)
+        XCTAssertNil(model.opened)
         XCTAssertTrue(store.rooms.isEmpty)
     }
 

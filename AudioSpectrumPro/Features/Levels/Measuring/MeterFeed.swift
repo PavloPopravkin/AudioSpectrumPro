@@ -60,6 +60,8 @@ final class MeterFeed<Meter: StreamMeter>: @unchecked Sendable {
     func reset() {
         loop.perform { [weak self] in
             guard let self, let meter = self.meter else { return }
+            // What was heard up to now belongs to the old measurement, also the part that still waits in the ring.
+            self.hear(with: meter)
             meter.reset()
             self.publish()
         }
@@ -93,10 +95,14 @@ final class MeterFeed<Meter: StreamMeter>: @unchecked Sendable {
     private func beat() {
         guard let meter else { return }
         lastBeat = Date()
-        if hub.ring.read(from: &position, into: &buffer, second: &second) > 0 { meter.interrupt() }
-        meter.process(meterChannels == 2 ? [buffer, second] : [buffer])
+        hear(with: meter)
         beats += 1
         if beats % 3 == 0 { publish() }
+    }
+
+    private func hear(with meter: Meter) {
+        if hub.ring.read(from: &position, into: &buffer, second: &second) > 0 { meter.interrupt() }
+        meter.process(meterChannels == 2 ? [buffer, second] : [buffer])
     }
 
     private func publish() {

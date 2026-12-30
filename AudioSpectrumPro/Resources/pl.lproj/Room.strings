@@ -50,6 +50,7 @@
 "save" = "Zachowaj";
 "saveTitle" = "Nazwij salę";
 "saveFailed" = "Nie udało się zachować sali. Pamięć telefonu może być pełna. Zwolnij trochę miejsca i spróbuj ponownie.";
+"deleteFailed" = "Nie udało się usunąć sali. Pamięć telefonu może być pełna. Zwolnij trochę miejsca i spróbuj ponownie.";
 "roomName" = "Nazwa sali";
 "suggestedName" = "Sala %d";
 "savedRooms" = "Zachowane sale";
@@ -83,7 +84,7 @@
 "helpHowTitle" = "Jak przebiega pomiar";
 "helpHow" = "Częstotliwość tonu rośnie od 100 Hz do 16 kHz. Na podstawie nagrania aplikacja oblicza odpowiedź impulsową pomieszczenia, dzieli ją na pasma oktawowe i mierzy czas spadku poziomu o 30 dB (T30) lub 20 dB (T20). Wartość T10 jest tylko orientacyjna.";
 "helpBandsTitle" = "Brakujące pasma";
-"helpBands" = "W danym paśmie poziom sygnału musi przekraczać poziom tła o 35 dB dla T20 i o 45 dB dla T30. Przy mniejszej różnicy aplikacja pomija wynik, bo byłby niewiarygodny. Głośnik telefonu słabo odtwarza częstotliwości poniżej 250 Hz.";
+"helpBands" = "W danym paśmie poziom sygnału musi przekraczać poziom tła o 45 dB dla T30, o 35 dB dla T20 i o 25 dB dla przybliżonego T10. Przy mniejszej różnicy aplikacja pomija wynik, bo byłby niewiarygodny. Głośnik telefonu słabo odtwarza częstotliwości poniżej 250 Hz.";
 "helpSentenceTitle" = "Na czym opiera się ocena";
 "helpSentence" = "Typowe wartości odniesienia: do 0,6 s w klasach (ANSI S12.60), około 1 s dla wystąpień i 1,4 s dla muzyki w sali o objętości 1000 m³ (DIN 18041) oraz około 2 s w dużych salach koncertowych.";
 "helpLimitsTitle" = "Ograniczenia";

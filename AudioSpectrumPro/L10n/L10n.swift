@@ -133,6 +133,16 @@ struct Fmt {
     }
 }
 
+extension String {
+    /// A number as people type it, made readable for `Double`: any digits, any decimal separator.
+    var plainNumber: String {
+        map { character -> String in
+            if let digit = character.wholeNumberValue { return String(digit) }
+            return [",", "٫"].contains(character) ? "." : String(character)
+        }.joined()
+    }
+}
+
 private struct L10nKey: EnvironmentKey { static let defaultValue = L10n(code: "en") }
 
 extension EnvironmentValues {

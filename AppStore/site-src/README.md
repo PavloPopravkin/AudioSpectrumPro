@@ -15,13 +15,15 @@ Python 3.9 or later, no packages.
 - `site.json`: address, App Store id, languages, the date for the sitemap.
 - `texts/<lang>.json`: all words. `en.json` is the source, every other file has the same keys.
 - `templates/`: one file per page, and the parts they share. `{{key}}` is a text, `{{=name}}` calls `f_name` in `build.py`, `{{>part}}` inserts a part.
-- `css/site.css`, `js/site.js`: styles and the instruments. The colors are those of the app, `Palette.swift`.
+- `css/site.css`, `js/site.js`: styles and the instruments. The colors are those of the app, `Palette.swift`. `--r0` to `--r9` are the frequency colors for text and thin lines, `--f0` to `--f9` for large areas.
 - `static/`: copied to `/assets` as it is: fonts, App Store badges, share images.
 - `tools/share-images.cjs`: draws the share images again after a change of the look (needs Node and Playwright).
 
 ## A new language
 
 Copy `texts/en.json` to `texts/<code>.json` (the codes are in `site.json`) and translate the values. A language is published when 95 % of its texts exist; a missing text falls back to English. Below that it is held back, and nothing links to it.
+
+A language that is already in `AppStore/site` cannot get lost that way: `build.py` stops and `--check` fails when its file is gone or less than 95 % complete. To take a language down on purpose, delete its folder in `AppStore/site` first.
 
 - Plain words. `home.h1` has seven words at most.
 - Straight quotes, no long dashes, no arrows.

@@ -10,6 +10,8 @@ struct LevelStrip: View {
     @Environment(\.l10n) private var l10n
     let trace: LiveBox<LevelTrace>
     let method: RoomMeasurement.Method
+    /// The tone that is played: a wired speaker starts lower than the one in the phone.
+    let sweep: ExponentialSweep
     let isRunning: Bool
 
     private static let bar: CGFloat = 4
@@ -17,8 +19,7 @@ struct LevelStrip: View {
     /// Level above the quiet room that fills the height, dB.
     private static let span: Float = 55
     private static let labels: CGFloat = 26
-    private static let sweep = ExponentialSweep()
-    private static let total = sweep.duration + SweepTake.tail
+    private var total: Double { sweep.duration + SweepTake.tail }
 
     var body: some View {
         TimelineView(.animation(paused: !isRunning)) { _ in
@@ -39,8 +40,8 @@ struct LevelStrip: View {
     // MARK: - Sweep
 
     private func drawSweep(_ trace: LevelTrace, in context: inout GraphicsContext, size: CGSize) {
-        let sweep = Self.sweep, now = isRunning ? trace.sweepTime : nil
-        let count = max(1, Int(size.width / Self.pitch)), slot = Self.total / Double(count)
+        let now = isRunning ? trace.sweepTime : nil
+        let count = max(1, Int(size.width / Self.pitch)), slot = total / Double(count)
         let middle = size.height / 2
         for index in 0..<count {
             let start = Double(index) * slot
@@ -55,12 +56,12 @@ struct LevelStrip: View {
             let hz = sweep.frequency(at: now)
             let label = context.resolve(Text(l10n.fmt.hz(hz)).font(.footnote.weight(.semibold).monospacedDigit()).foregroundColor(palette.hue(hz)))
             let half = label.measure(in: size).width / 2
-            context.draw(label, at: CGPoint(x: min(max(CGFloat(now / Self.total) * width, half), size.width - half), y: Self.labels / 2))
+            context.draw(label, at: CGPoint(x: min(max(CGFloat(now / total) * width, half), size.width - half), y: Self.labels / 2))
         } else if now == nil {
             var free: CGFloat = 0
             for hz in [125.0, 500, 2_000, 8_000] {
                 let label = context.resolve(Text(l10n.band(hz)).font(.caption).foregroundColor(palette.secondary))
-                let x = CGFloat(sweep.time(of: hz) / Self.total) * width
+                let x = CGFloat(sweep.time(of: hz) / total) * width
                 guard x >= free else { continue }       // large letters leave room for fewer names
                 context.draw(label, at: CGPoint(x: x, y: middle + 14), anchor: .topLeading)
                 free = x + label.measure(in: size).width + Space.s

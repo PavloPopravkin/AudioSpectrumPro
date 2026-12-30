@@ -50,6 +50,7 @@
 "save" = "Simpan";
 "saveTitle" = "Beri nama ruangan ini";
 "saveFailed" = "Ruangan tidak dapat disimpan. Penyimpanan ponsel mungkin penuh. Kosongkan sebagian ruang penyimpanan dan coba lagi.";
+"deleteFailed" = "Ruangan tidak dapat dihapus. Penyimpanan ponsel mungkin penuh. Kosongkan sebagian ruang penyimpanan dan coba lagi.";
 "roomName" = "Nama ruangan";
 "suggestedName" = "Ruangan %d";
 "savedRooms" = "Ruangan tersimpan";
@@ -83,7 +84,7 @@
 "helpHowTitle" = "Cara pengukuran";
 "helpHow" = "Frekuensi nada naik dari 100 Hz hingga 16 kHz. Dari rekaman, app menghitung respons ruangan terhadap bunyi klik, membaginya ke dalam pita oktaf, lalu mengukur peluruhan sebesar 30 dB (T30) atau 20 dB (T20). T10 hanya ditampilkan sebagai perkiraan kasar.";
 "helpBandsTitle" = "Pita tanpa hasil";
-"helpBands" = "Di tiap pita, level suara harus melebihi derau sebesar 35 dB untuk T20 dan 45 dB untuk T30. Jika selisihnya kurang, nilai tidak ditampilkan agar tidak menyesatkan. Speaker ponsel hampir tidak menghasilkan suara di bawah 250 Hz.";
+"helpBands" = "Di tiap pita, level suara harus melebihi derau sebesar 45 dB untuk T30, 35 dB untuk T20, dan 25 dB untuk perkiraan T10. Jika selisihnya kurang, nilai tidak ditampilkan agar tidak menyesatkan. Speaker ponsel hampir tidak menghasilkan suara di bawah 250 Hz.";
 "helpSentenceTitle" = "Dasar penilaian ruangan";
 "helpSentence" = "Acuan umum untuk ruang kelas adalah hingga 0.6 s (ANSI S12.60). Untuk aula berukuran 1000 m³, acuannya sekitar 1 s untuk pidato dan 1.4 s untuk musik (DIN 18041). Untuk gedung konser besar, sekitar 2 s.";
 "helpLimitsTitle" = "Batasan";

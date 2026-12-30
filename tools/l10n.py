@@ -2,7 +2,7 @@
 """Interface texts. Source: AudioSpectrumPro/Resources/<language>.lproj/<Table>.strings, English is the original.
 
     tools/l10n.py gen      write the typed accessors AudioSpectrumPro/L10n/<Table>Strings.swift from English
-    tools/l10n.py check    every language has every key, the same placeholders, nothing empty; exit 1 if not
+    tools/l10n.py check    every language of the project is there, with every key, the same placeholders, nothing empty; exit 1 if not
     tools/l10n.py missing LANG   print the English lines LANG does not have yet, ready to translate
 
 Placeholders: %d whole number, %@ text, %.1f is not used (numbers are formatted by Fmt and passed as %@).
@@ -14,6 +14,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 RES, OUT = ROOT / "AudioSpectrumPro/Resources", ROOT / "AudioSpectrumPro/L10n"
+PROJECT = ROOT / "AudioSpectrumPro.xcodeproj/project.pbxproj"
 LINE = re.compile(r'^"((?:[^"\\]|\\.)*)"\s*=\s*"((?:[^"\\]|\\.)*)";$')
 SPEC = re.compile(r"%(?:(\d)\$)?([d@])")
 TABLES = ["App", "Spectrum", "Levels", "Room", "Tuner", "Generator"]
@@ -71,8 +72,21 @@ def generate():
             f"struct {table}Strings {{\n    let table: StringTable\n\n{body}\n}}\n", encoding="utf-8")
 
 
+def lost():
+    """What the project counts on and the folder does not have. The app drops such a language from its menu without a word."""
+    regions = re.search(r"knownRegions = \((.*?)\);", PROJECT.read_text(encoding="utf-8"), re.S)
+    languages = [r.strip(' \t"') for r in regions[1].replace("\n", "").split(",")] if regions else []
+    if not languages:
+        sys.exit(f"{PROJECT}: no list of languages (knownRegions)")
+    return ([f"{l}.lproj: the whole language is missing" for l in languages if l and l != "Base" and not (RES / f"{l}.lproj").is_dir()]
+            + [f"en.lproj/{t}: the whole table is missing" for t in TABLES + ["InfoPlist"] if not (RES / "en.lproj" / f"{t}.strings").exists()])
+
+
 def check():
-    bad = 0
+    gone = lost()
+    for problem in gone:
+        print(problem)
+    bad = len(gone)
     for table in TABLES + ["InfoPlist"]:
         source = RES / "en.lproj" / f"{table}.strings"
         if not source.exists():

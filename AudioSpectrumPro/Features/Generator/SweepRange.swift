@@ -6,6 +6,7 @@ import SwiftUI
 /// The whole audible band with two handles for the ends of the sweep and a line where it is now.
 struct SweepRange: View {
     @EnvironmentObject private var model: GeneratorModel
+    @EnvironmentObject private var settings: AppSettings
     @Environment(\.palette) private var palette
     @Environment(\.l10n) private var l10n
 
@@ -69,7 +70,7 @@ struct SweepRange: View {
                 .onEnded { _ in model.sweepChanged() })
             .accessibilityElement()
             .accessibilityLabel(label)
-            .accessibilityValue(FrequencyText.spoken(value, l10n))
+            .accessibilityValue(FrequencyText.spoken(value, l10n, a4: settings.a4))
             .accessibilityAdjustableAction { direction in
                 set(value * pow(2, direction == .increment ? 1.0 / 3 : -1.0 / 3))
                 model.sweepChanged()

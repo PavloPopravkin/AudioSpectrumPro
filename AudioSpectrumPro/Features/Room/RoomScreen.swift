@@ -30,6 +30,10 @@ struct RoomScreen: View {
         .toolbar { tools }
         .sheet(isPresented: $isListOpen) { list }
         .onChange(of: model.opened) { _ in compared = nil }
+        // A room that was deleted cannot stay in the comparison.
+        .onReceive(model.store.$rooms) { rooms in
+            if let shown = compared, !rooms.contains(where: { $0.id == shown.id }) { compared = nil }
+        }
         .whileListening(start: model.appear, stop: model.disappear)
         .onAppear { if DemoSignal.state == "history" && !hasColumn { isListOpen = true } }
     }
@@ -81,7 +85,7 @@ struct RoomScreen: View {
     @ToolbarContentBuilder private var tools: some ToolbarContent {
         ToolbarItemGroup(placement: .navigationBarTrailing) {
             if let shown {
-                ShareButton(title: "RT60", date: shown.date, screen: "room", extras: { [table(shown)].compactMap { $0 } }) {
+                ShareButton(title: "RT60", date: shown.date, screen: "room", extras: { [table(shown)] }) {
                     RoomPicture(measurement: shown, room: model.opened, compared: compared)
                 }
             }
@@ -101,7 +105,9 @@ struct RoomScreen: View {
         .flat()
     }
 
-    private func table(_ measurement: RoomMeasurement) -> URL? {
-        RoomTable.file(measurement, name: model.opened?.name ?? l10n.room.title)
+    /// A file, or the same table as text when the file could not be written: it is never left out in silence.
+    private func table(_ measurement: RoomMeasurement) -> Any {
+        if let url = RoomTable.file(measurement, name: model.opened?.name ?? l10n.room.title) { return url }
+        return RoomTable.csv(measurement)
     }
 }

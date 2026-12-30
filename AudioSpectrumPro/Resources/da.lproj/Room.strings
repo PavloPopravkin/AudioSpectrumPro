@@ -50,6 +50,7 @@
 "save" = "Gem";
 "saveTitle" = "Giv rummet et navn";
 "saveFailed" = "Rummet blev ikke gemt. Telefonens lagringsplads er muligvis brugt op. Frigør plads, og prøv igen.";
+"deleteFailed" = "Rummet blev ikke slettet. Telefonens lagringsplads er muligvis brugt op. Frigør plads, og prøv igen.";
 "roomName" = "Rummets navn";
 "suggestedName" = "Rum %d";
 "savedRooms" = "Gemte rum";
@@ -83,7 +84,7 @@
 "helpHowTitle" = "Sådan foregår målingen";
 "helpHow" = "En tone stiger fra 100 Hz til 16 kHz. Ud fra optagelsen beregner appen rummets impulsrespons, opdeler den i oktavbånd og måler, hvor hurtigt niveauet falder 30 dB (T30) eller 20 dB (T20). T10 vises kun som et groft skøn.";
 "helpBandsTitle" = "Manglende oktavbånd";
-"helpBands" = "I hvert bånd skal signalet ligge 35 dB over støjen for T20 og 45 dB for T30. Er forskellen mindre, udelades værdien for at undgå fejl. Telefonens højttaler gengiver næsten ingen lyd under 250 Hz.";
+"helpBands" = "I hvert bånd skal signalet ligge 45 dB over støjen for T30, 35 dB for T20 og 25 dB for en omtrentlig T10. Er forskellen mindre, udelades værdien for at undgå fejl. Telefonens højttaler gengiver næsten ingen lyd under 250 Hz.";
 "helpSentenceTitle" = "Grundlaget for vurderingen";
 "helpSentence" = "Typiske efterklangstider er op til 0,6 s i klasselokaler (ANSI S12.60), ca. 1 s til foredrag og 1,4 s til musik i en sal på 1000 m³ (DIN 18041) og ca. 2 s i store koncertsale.";
 "helpLimitsTitle" = "Begrænsninger";
