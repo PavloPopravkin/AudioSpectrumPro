@@ -22,7 +22,9 @@ class Settings(context: Context) {
 
     /** Concert pitch in Hz, shared by the tuner, the note names on the spectrum and the generator. */
     val a4 = number("tuner_reference_a4", 440.0, 400.0..480.0)
-    val tunerInstrument = text("tuner_instrument", "guitar")
+
+    /** Empty = nothing chosen yet: the tuner then shows every note of the scale. */
+    val tunerInstrument = text("tuner_instrument", "")
     val tunerTuning = whole("tuner_tuning_index", 0)
     val tunerCapo = whole("tuner_capo", 0)
     val tunerNoiseGate = number("tuner_noise_gate", -60.0)
