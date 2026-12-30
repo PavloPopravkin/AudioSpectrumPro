@@ -2,7 +2,7 @@
 """Builds the public site from templates and texts. Standard library only.
 
     python3 AppStore/site-src/build.py                    write AppStore/site
-    python3 AppStore/site-src/build.py --check            only report missing and unknown texts
+    python3 AppStore/site-src/build.py --check            only report missing and unknown texts, and lost languages
     python3 AppStore/site-src/build.py --preview ar he --out /tmp/site
                                                           also build unfinished languages, with English in the gaps
 
@@ -547,8 +547,15 @@ def main():
         for label, keys in (("missing", t.missing), ("unknown", t.unknown)):
             if keys and lang not in args.preview:
                 print(f"         {label}: {', '.join(keys[:12])}{' ...' if len(keys) > 12 else ''}")
+    # What is online is in AppStore/site. A language must not disappear from there because its file is gone or fell behind.
+    online = {f.parent.name for f in (HERE.parent / "site").glob("*/index.html")} - set(PAGES.values())
+    lost = sorted(online - set(published))
+    for lang in lost:
+        print(f"{lang:8} is on the site and would disappear. To take it down on purpose, delete AppStore/site/{lang} first")
     if args.check:
-        sys.exit(1 if problems else 0)
+        sys.exit(1 if problems or lost else 0)
+    if lost and not args.preview:
+        sys.exit("Nothing was built")
 
     # Assets. The folder is written anew each time: everything in it comes from here.
     if args.out.exists():

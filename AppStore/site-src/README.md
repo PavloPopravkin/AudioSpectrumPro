@@ -23,6 +23,8 @@ Python 3.9 or later, no packages.
 
 Copy `texts/en.json` to `texts/<code>.json` (the codes are in `site.json`) and translate the values. A language is published when 95 % of its texts exist; a missing text falls back to English. Below that it is held back, and nothing links to it.
 
+A language that is already in `AppStore/site` cannot get lost that way: `build.py` stops and `--check` fails when its file is gone or less than 95 % complete. To take a language down on purpose, delete its folder in `AppStore/site` first.
+
 - Plain words. `home.h1` has seven words at most.
 - Straight quotes, no long dashes, no arrows.
 - `[words](room)` is a link: translate the words, keep the part in brackets.
