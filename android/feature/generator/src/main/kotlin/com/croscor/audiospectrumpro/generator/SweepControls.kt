@@ -50,7 +50,7 @@ internal fun SweepControls(model: GeneratorModel, isTight: Boolean) {
             // The fader says the same to TalkBack.
             Row(Modifier.fillMaxWidth().clearAndSetSemantics {}, Arrangement.spacedBy(Space.m)) {
                 AppText(title, Modifier.weight(1f), color = LocalPalette.current.secondary)
-                AppText(seconds, style = Type.body.copy(fontFeatureSettings = "tnum"))
+                Instrument { AppText(seconds, style = Type.body.copy(fontFeatureSettings = "tnum")) }
             }
             Fader(title, seconds, model.sweepDuration, 1.0..60.0, onEnd = model::sweepChanged) { model.sweepDuration = round(it) }
             SquareToggle(textOf(R.string.generator_sweep_repeat), model.sweepRepeats) { model.sweepRepeats = it }
