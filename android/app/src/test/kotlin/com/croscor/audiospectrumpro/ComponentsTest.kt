@@ -206,4 +206,13 @@ class ComponentsTest : PictureTest() {
         plus.performSemanticsAction(SemanticsActions.OnClick) { it() }
         assertTrue(value in 6..10)
     }
+
+    @Test fun aHeldStepButtonStopsAtTheEndOfTheRange() {
+        var value by mutableStateOf(0)
+        show { StepButtons("A4", "", canIncrease = value < 3) { value += it } }
+        settle(100)
+        compose.onNodeWithContentDescription("A4 +").performTouchInput { down(center) }
+        settle(2_000)
+        assertEquals(3, value)
+    }
 }

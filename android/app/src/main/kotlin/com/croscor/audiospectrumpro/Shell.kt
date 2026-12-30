@@ -18,12 +18,12 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.SideEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.saveable.rememberSaveableStateHolder
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalView
+import androidx.compose.ui.unit.dp
 import com.croscor.audiospectrumpro.audio.AudioHub.Phase
 import com.croscor.audiospectrumpro.audio.isPlaying
 import com.croscor.audiospectrumpro.generator.GeneratorScreen
@@ -39,6 +39,7 @@ import com.croscor.audiospectrumpro.ui.R
 import com.croscor.audiospectrumpro.ui.Section
 import com.croscor.audiospectrumpro.ui.isCompactHeight
 import com.croscor.audiospectrumpro.ui.textOf
+import com.croscor.audiospectrumpro.ui.windowWidth
 import kotlinx.coroutines.delay
 
 /** The five tabs, and what holds for all of them: when the microphone runs, when the screen stays on, what is counted. */
@@ -62,12 +63,12 @@ fun Shell(env: AppEnvironment, microphone: MicrophoneAccess, isVisible: Boolean)
         hub.stop()
     }
     KeepScreenOn(hub.phase == Phase.LISTENING || hub.isPlaying)
-    Statistics(env, isVisible)
+    Statistics(env)
 
     val palette = LocalPalette.current
     val edges = WindowInsets.systemBars.union(WindowInsets.displayCutout)
-    // The spectrum of a phone on its side takes the whole screen.
-    val isFullScreen = section == Section.SPECTRUM && isCompactHeight && microphone.isGateOpen(hub.phase)
+    // The spectrum of a phone on its side takes the whole screen. Half of a split screen is as low, but narrow: it keeps the tabs.
+    val isFullScreen = section == Section.SPECTRUM && isCompactHeight && windowWidth >= PHONE_LENGTH && microphone.isGateOpen(hub.phase)
     Column(Modifier.fillMaxSize().background(palette.background)) {
         val sides = WindowInsetsSides.Horizontal + WindowInsetsSides.Top
         Box(
@@ -93,6 +94,8 @@ fun Shell(env: AppEnvironment, microphone: MicrophoneAccess, isVisible: Boolean)
     }
     if (isSettingsOpen) SettingsSheet(env, BuildConfig.VERSION_NAME) { isSettingsOpen = false }
 }
+
+private val PHONE_LENGTH = 530.dp
 
 /** Whether a screen itself is shown and not what stands in for it. */
 private fun MicrophoneAccess.isGateOpen(phase: Phase) = when (phase) {
@@ -125,16 +128,31 @@ private fun KeepScreenOn(isNeeded: Boolean) {
     }
 }
 
+/** What has been counted. Lives as long as the app, so that a turn of the phone or a look into another app counts nothing again. */
+private class Counted {
+    var section: Section? = null
+    var phase: Phase? = null
+    var hasListened = false
+}
+
+/** As on the iPhone: a tab when it comes up, the first listening of a start, a refused microphone. */
 @Composable
-private fun Statistics(env: AppEnvironment, isVisible: Boolean) {
+private fun Statistics(env: AppEnvironment) {
+    val counted = env.model { Counted() }
+    val section = env.section
     val phase = env.hub.phase
-    var hasListened by remember { mutableStateOf(false) }
-    LaunchedEffect(env.section, isVisible) { if (isVisible) env.analytics.screen(env.section.route) }
+    LaunchedEffect(section) {
+        if (counted.section == section) return@LaunchedEffect
+        counted.section = section
+        env.analytics.screen(section.route)
+    }
     LaunchedEffect(phase) {
+        if (counted.phase == phase) return@LaunchedEffect
+        counted.phase = phase
         if (phase == Phase.DENIED) env.analytics.event("microphone_denied")
-        if (phase == Phase.LISTENING && !hasListened) {
-            hasListened = true
-            env.analytics.event("analysis_start", mapOf("mode" to env.section.name.lowercase()))
+        if (phase == Phase.LISTENING && !counted.hasListened) {
+            counted.hasListened = true
+            env.analytics.event("analysis_start", mapOf("mode" to section.name.lowercase()))
         }
     }
 }

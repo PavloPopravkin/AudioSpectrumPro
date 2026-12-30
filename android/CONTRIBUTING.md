@@ -152,7 +152,7 @@ GitHub does all three for every push to a branch `android/...` and keeps the pac
 A debug build opens with a made-up sound and in a given state, for emulators and pictures:
 
 ```
-adb shell am start -n com.croscor.audiospectrumpro/.MainActivity \
+adb shell am start -S -n com.croscor.audiospectrumpro/.MainActivity \
     -e demo guitar -e section tuner -e language uk -e theme stage -e demo_state some-word
 ```
 

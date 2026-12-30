@@ -116,7 +116,7 @@ private fun LanguageList(env: AppEnvironment) {
     val search = rememberTextFieldState()
     val chosen by env.settings.language
     // Found by its own name and by its name in the current language.
-    val languages = remember(locale) { AppLanguage.available(context).map { Triple(it, AppLanguage.name(it), AppLanguage.name(it, locale)) } }
+    val languages = remember(locale) { AppLanguage.available(context.resources).map { Triple(it, AppLanguage.name(it), AppLanguage.name(it, locale)) } }
     val choose = { code: String ->
         if (code != chosen) {
             env.analytics.event("language", mapOf("code" to code.ifEmpty { "system" }))

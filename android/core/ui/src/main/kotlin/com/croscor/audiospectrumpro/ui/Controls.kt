@@ -170,9 +170,13 @@ private fun StepKey(@DrawableRes icon: Int, description: String, spoken: String,
                 delay(450)
                 while (true) { hasRepeated = true; step(); delay(90) }
             }
-            val isTap = tryAwaitRelease()
-            repeats.cancel()
-            isPressed = false
+            // At the end of the range the key goes off under the finger, and that breaks this off too.
+            val isTap = try {
+                tryAwaitRelease()
+            } finally {
+                repeats.cancel()
+                isPressed = false
+            }
             if (isTap && !hasRepeated) step()
         })
     }
