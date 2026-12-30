@@ -13,8 +13,8 @@ echo no | avdmanager create avd -n walk -k "system-images;android-$api;google_ap
 emulator -avd walk -no-window -no-audio -no-snapshot -no-boot-anim -gpu swiftshader_indirect -memory 3072 > "$out/emulator.log" 2>&1 &
 timeout 300 adb wait-for-device shell 'while [ "$(getprop sys.boot_completed)" != 1 ]; do sleep 1; done'
 for scale in window_animation_scale transition_animation_scale animator_duration_scale; do adb shell settings put global $scale 0; done
-adb install -r -g "$apk" > /dev/null
-adb logcat -c
+adb install -r -g "$apk"
+adb logcat -c || true   # Android 8 refuses to clear the main buffer; the check below reads only this app
 
 while IFS='|' read -r name args wait; do
   case "$name" in ''|'#'*) continue ;; esac
@@ -27,6 +27,6 @@ while IFS='|' read -r name args wait; do
 done < android/walk.txt
 
 adb logcat -d > "$out/logcat.txt"
-if grep -E "FATAL EXCEPTION|ANR in $app|Fatal signal" "$out/logcat.txt"; then
-  grep -A 25 "FATAL EXCEPTION" "$out/logcat.txt" | head -60; exit 1
+if grep -E "Process: $app,|ANR in $app|>>> $app <<<" "$out/logcat.txt"; then
+  grep -B 1 -A 25 "Process: $app," "$out/logcat.txt" | head -60; exit 1
 fi
