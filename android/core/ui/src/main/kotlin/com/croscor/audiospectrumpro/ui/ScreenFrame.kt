@@ -14,7 +14,6 @@ import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
-import com.croscor.audiospectrumpro.audio.Player
 
 /**
  * The frame of every tab: the settings, the stop button of a generator that plays in the background, the title, and the
@@ -32,7 +31,7 @@ fun ScreenFrame(
     Column(Modifier.fillMaxSize()) {
         TitleBar(
             start = {
-                BarButton(R.drawable.ic_gear_six, textOf(R.string.app_settings), env.openSettings)
+                BarButton(R.drawable.ic_gear_six, textOf(R.string.app_settings), { env.openSettings() })
                 if (env.isGeneratorElsewhere) {
                     BarButton(R.drawable.ic_speaker_high_fill, textOf(R.string.app_stop_generator), { env.hub.stopPlaying() })
                 }

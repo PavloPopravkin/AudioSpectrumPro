@@ -13,6 +13,9 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.text.BasicTextField
 import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.foundation.text.input.TextFieldLineLimits
+import androidx.compose.foundation.text.input.TextFieldState
+import androidx.compose.foundation.text.input.rememberTextFieldState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -110,7 +113,7 @@ private fun nameOf(theme: Theme) = textOf(when (theme) {
 private fun LanguageList(env: AppEnvironment) {
     val context = LocalContext.current
     val locale = LocalFmt.current.locale
-    var search by rememberSaveable { mutableStateOf("") }
+    val search = rememberTextFieldState()
     val chosen by env.settings.language
     // Found by its own name and by its name in the current language.
     val languages = remember(locale) { AppLanguage.available(context).map { Triple(it, AppLanguage.name(it), AppLanguage.name(it, locale)) } }
@@ -121,8 +124,8 @@ private fun LanguageList(env: AppEnvironment) {
         }
     }
 
-    SearchField(search) { search = it }
-    val words = search.trim()
+    SearchField(search)
+    val words = search.text.toString().trim()
     val found = languages.filter { (_, own, translated) -> own.contains(words, ignoreCase = true) || translated.contains(words, ignoreCase = true) }
     if (words.isEmpty() || found.isNotEmpty()) RowGroup {
         if (words.isEmpty()) RowButton(textOf(R.string.app_language_system), { choose("") }, isChosen = chosen.isEmpty())
@@ -131,7 +134,7 @@ private fun LanguageList(env: AppEnvironment) {
 }
 
 @Composable
-private fun SearchField(text: String, onChange: (String) -> Unit) {
+private fun SearchField(text: TextFieldState) {
     val palette = LocalPalette.current
     val title = textOf(R.string.app_language)
     Row(
@@ -140,10 +143,11 @@ private fun SearchField(text: String, onChange: (String) -> Unit) {
     ) {
         AppIcon(R.drawable.ic_magnifying_glass, null, size = 20.dp, tint = palette.secondary)
         BasicTextField(
-            text, onChange,
+            text,
             Modifier.weight(1f).semantics { contentDescription = title },
-            textStyle = Type.body.copy(color = palette.ink), singleLine = true, cursorBrush = SolidColor(palette.accent),
+            textStyle = Type.body.copy(color = palette.ink), lineLimits = TextFieldLineLimits.SingleLine, cursorBrush = SolidColor(palette.accent),
             keyboardOptions = KeyboardOptions(imeAction = ImeAction.Search),
-        ) { field -> Box(Modifier.defaultMinSize(minHeight = Space.touch), Alignment.CenterStart) { field() } }
+            decorator = { field -> Box(Modifier.defaultMinSize(minHeight = Space.touch), Alignment.CenterStart) { field() } },
+        )
     }
 }

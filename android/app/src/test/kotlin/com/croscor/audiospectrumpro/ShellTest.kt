@@ -47,7 +47,7 @@ class ShellTest {
         compose.mainClock.autoAdvance = false
         val context = ApplicationProvider.getApplicationContext<Application>()
         val start = Intent(context, MainActivity::class.java)
-        for ((name, value) in extras) start.putExtra(name, value)
+        for ((name, value) in listOf("theme" to "dark") + extras) start.putExtra(name, value)
         scenario = ActivityScenario.launch(start)
         scenario.onActivity { env = it.app.environment(it.intent) }
         settle()
@@ -56,7 +56,7 @@ class ShellTest {
     private fun settle(milliseconds: Long = 500) {
         repeat((milliseconds / 50).toInt()) {
             Thread.sleep(20)
-            compose.mainClock.advanceTimeBy(50)
+            compose.mainClock.advanceTimeBy(50, ignoreFrameDuration = true)
             compose.waitForIdle()
         }
     }
