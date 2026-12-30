@@ -15,6 +15,7 @@ import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.SideEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -49,10 +50,7 @@ fun Shell(env: AppEnvironment, microphone: MicrophoneAccess, isVisible: Boolean)
     // Neither the generator nor the loudness of a file listens: opening them must not ask for the microphone.
     val needsMicrophone = section != Section.GENERATOR && !(section == Section.LEVELS && levelsMode == "file")
     var isSettingsOpen by rememberSaveable { mutableStateOf(env.demoState == "settings") }
-    remember(env, microphone) {
-        env.openSettings = { isSettingsOpen = true }
-        env.microphoneGate = { screen -> Gate(env, microphone, screen) }
-    }
+    SideEffect { env.openSettings = { isSettingsOpen = true } }
 
     // A tab starts measuring by itself once the microphone is allowed: half of all visits are shorter than a minute.
     LaunchedEffect(section, needsMicrophone, isVisible) { if (isVisible && needsMicrophone) microphone.listen() }
@@ -105,7 +103,7 @@ private fun MicrophoneAccess.isGateOpen(phase: Phase) = when (phase) {
 
 /** Stands in for a screen while there is no sound to work with: asks for the microphone or says what is wrong with it. */
 @Composable
-private fun Gate(env: AppEnvironment, microphone: MicrophoneAccess, screen: @Composable () -> Unit) {
+fun Gate(env: AppEnvironment, microphone: MicrophoneAccess, screen: @Composable () -> Unit) {
     val phase = env.hub.phase
     when {
         phase == Phase.DENIED -> Message(R.drawable.ic_microphone_slash, textOf(R.string.app_mic_denied_title), textOf(R.string.app_mic_denied_text),
