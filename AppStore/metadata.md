@@ -1199,7 +1199,7 @@ side button + volume up on device, or Cmd-S in Simulator. You need at least one 
 ## Required URLs — ✅ LIVE
 
 Landing site + legal pages are deployed (dark "instrument" design matching the app),
-served from Server 1 with Let's Encrypt TLS:
+served over HTTPS:
 
 - **Marketing URL:** https://audiospectrum.croscor.com/
 - **Support URL:** https://audiospectrum.croscor.com/support.html
