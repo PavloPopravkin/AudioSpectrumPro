@@ -2,10 +2,10 @@
 start||3
 room-ready|-e demo quiet -e section room -e theme light|4
 room-measuring|-e demo quiet -e section room -e demo_state measuring|6
-room-sweep|-e demo quiet -e section room -e demo_state measuring|12
+room-sweep|-e demo quiet -e section room -e demo_state measuring|20
 room-measured|-e demo quiet -e section room -e demo_state measuring|45
 room-clap|-e demo quiet -e section room -e demo_state clap -e theme stage|6
-room-clap-fades|-e demo quiet -e section room -e demo_state clap -e theme stage|11
+room-clap-fades|-e demo quiet -e section room -e demo_state clap -e theme stage|17
 room-rough|-e demo quiet -e section room -e demo_state rough -e language de|12
 room-failed|-e demo quiet -e section room -e demo_state failed -e language uk|12
 room-list|-e demo quiet -e section room -e demo_state history|25

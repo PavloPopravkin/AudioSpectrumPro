@@ -1,5 +1,9 @@
 package com.croscor.audiospectrumpro.room
 
+import android.app.LocaleManager
+import android.content.Context
+import android.content.res.Resources
+import android.os.Build
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -21,6 +25,7 @@ import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
@@ -48,7 +53,7 @@ private const val FOOT = 0.3048
 
 /** Which reverberation time a room of this size should have, and how far the measured one is from it. */
 @Composable
-internal fun TargetSheet(settings: Settings, measured: Double?, usesFeet: Boolean = remember { phoneUsesFeet() }, onClose: () -> Unit) = AppSheet(textOf(R.string.room_target), onClose) {
+internal fun TargetSheet(settings: Settings, measured: Double?, usesFeet: Boolean = LocalContext.current.let { remember { phoneUsesFeet(it) } }, onClose: () -> Unit) = AppSheet(textOf(R.string.room_target), onClose) {
     val palette = LocalPalette.current
     var use by settings.roomUse.choice<RoomUse>()
     // Metres, whatever unit is shown.
@@ -134,7 +139,11 @@ private val RoomUse.title get() = when (this) {
 }
 
 /** By the region of the phone and not of the app: someone in Texas who reads the app in Spanish still measures in feet. */
-private fun phoneUsesFeet() = usesFeet(android.content.res.Resources.getSystem().configuration.locales[0])
+private fun phoneUsesFeet(context: Context) = usesFeet(
+    // Since Android 13 the language chosen for the app reaches the system resources of its process too.
+    if (Build.VERSION.SDK_INT >= 33) context.getSystemService(LocaleManager::class.java).systemLocales[0]
+    else Resources.getSystem().configuration.locales[0],
+)
 
 internal fun usesFeet(locale: Locale) = when (locale.getUnicodeLocaleType("ms")) {
     "ussystem" -> true
