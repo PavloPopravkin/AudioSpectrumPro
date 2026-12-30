@@ -36,6 +36,7 @@ import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.dp
 import androidx.core.content.FileProvider
 import java.io.File
+import java.io.IOException
 import java.util.Date
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
@@ -52,7 +53,7 @@ class Sharing {
     suspend fun send(context: Context, title: String, picture: Bitmap, extras: ShareExtras) {
         val uris = withContext(Dispatchers.IO) {
             val folder = File(context.cacheDir, "shared").apply { deleteRecursively(); mkdirs() }
-            val image = File(folder, "AudioSpectrumPro.png").apply { outputStream().use { picture.compress(Bitmap.CompressFormat.PNG, 100, it) } }
+            val image = File(folder, "AudioSpectrumPro.png").apply { outputStream().use { if (!picture.compress(Bitmap.CompressFormat.PNG, 100, it)) throw IOException() } }
             val files = extras.files.map { file -> File(folder, file.name).apply { writeText(file.content) } }
             ArrayList((listOf(image) + files).map { FileProvider.getUriForFile(context, "${context.packageName}.share", it) })
         }
@@ -104,6 +105,8 @@ fun ShareButton(
                 val picture = layer.toImageBitmap().asAndroidBitmap()
                 env.share.send(context, title, picture, currentExtras())
                 env.analytics.event("share", mapOf("screen" to screen))
+            } catch (_: IOException) {
+                // The phone is full: there is nothing to hand over.
             } finally {
                 isAsked = false
             }
