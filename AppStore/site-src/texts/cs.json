@@ -276,7 +276,7 @@
   "tuner.faq.1.a": "Cent je setina rozdílu mezi tóny na dvou sousedních pražcích. Rozdíl do zhruba 3 centů skoro nikdo neslyší.",
   "tuner.faq.2.q": "Proč 440 Hz? Dá se to změnit?",
   "tuner.faq.2.a": "[440 Hz](gen) je běžná frekvence komorního a. Mnohé orchestry ladí na 442 Hz a soubory barokní hudby na 415 Hz. V aplikaci si referenční frekvenci nastavíte sami.",
-  "tuner.faq.3.q": "Zachytí ladička hluboké H pětistrunné baskytary?",
+  "tuner.faq.3.q": "Zachytí ladička hluboké H (B) pětistrunné baskytary?",
   "tuner.faq.3.a": "Ano, až do 30,9 Hz. Přidržte telefon blízko reproduktoru aparátu nebo zahrajte flažolet nad dvanáctým pražcem.",
   "tuner.faq.4.q": "Funguje i s kapodastrem?",
   "tuner.faq.4.a": "Ano. Nastavte pražec, na kterém máte kapodastr, a názvy strun se přizpůsobí.",

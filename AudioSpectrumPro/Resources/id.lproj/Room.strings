@@ -82,7 +82,7 @@
 "helpGoodTitle" = "Agar hasilnya akurat";
 "helpGood" = "Letakkan ponsel di dudukan atau meja, jauh dari dinding. Naikkan volume dan jangan bersuara. Ukur di beberapa titik di ruangan. Hasilnya sedikit berbeda di tiap titik. Angka setelah ± menunjukkan besarnya perbedaan.";
 "helpHowTitle" = "Cara pengukuran";
-"helpHow" = "Frekuensi nada naik dari 100 Hz hingga 16 kHz. Dari rekaman, app menghitung respons ruangan terhadap bunyi klik, membaginya ke dalam pita oktaf, lalu mengukur peluruhan sebesar 30 dB (T30) atau 20 dB (T20). T10 hanya ditampilkan sebagai perkiraan kasar.";
+"helpHow" = "Frekuensi nada naik dari 100 Hz hingga 16 kHz. Dengan speaker berkabel, nada dimulai dari 50 Hz. Dari rekaman, app menghitung respons ruangan terhadap bunyi klik, membaginya ke dalam pita oktaf, lalu mengukur peluruhan sebesar 30 dB (T30) atau 20 dB (T20). T10 hanya ditampilkan sebagai perkiraan kasar.";
 "helpBandsTitle" = "Pita tanpa hasil";
 "helpBands" = "Di tiap pita, level suara harus melebihi derau sebesar 45 dB untuk T30, 35 dB untuk T20, dan 25 dB untuk perkiraan T10. Jika selisihnya kurang, nilai tidak ditampilkan agar tidak menyesatkan. Speaker ponsel hampir tidak menghasilkan suara di bawah 250 Hz.";
 "helpSentenceTitle" = "Dasar penilaian ruangan";

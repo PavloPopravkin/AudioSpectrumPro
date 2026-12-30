@@ -276,7 +276,7 @@
   "tuner.faq.1.a": "Ein Cent ist ein Hundertstel des Tonabstands zwischen zwei benachbarten Bünden. Bei Abweichungen bis etwa 3 Cent hört kaum jemand einen Unterschied.",
   "tuner.faq.2.q": "Warum 440 Hz? Kann ich das ändern?",
   "tuner.faq.2.a": "[440 Hz](gen) ist die übliche Frequenz des Kammertons. Viele Orchester stimmen auf 442 Hz, Barockensembles auf 415 Hz. In der App legst du den Kammerton selbst fest.",
-  "tuner.faq.3.q": "Erkennt das Stimmgerät das tiefe H eines fünfsaitigen Basses?",
+  "tuner.faq.3.q": "Erkennt das Stimmgerät das tiefe H (B) eines fünfsaitigen Basses?",
   "tuner.faq.3.a": "Ja, bis hinunter zu 30,9 Hz. Halte dein iPhone nah an den Lautsprecher des Verstärkers oder spiel den Flageolettton am zwölften Bund.",
   "tuner.faq.4.q": "Funktioniert das auch mit Kapodaster?",
   "tuner.faq.4.a": "Ja. Stell den Bund ein, auf dem der Kapodaster sitzt. Die Saitennamen passen sich an.",

@@ -276,7 +276,7 @@
   "tuner.faq.1.a": "Sentti on kahden vierekkäisen nauhan välisen sävelaskeleen sadasosa. Vain harva kuulee noin 3 sentin tai sitä pienemmän eron.",
   "tuner.faq.2.q": "Miksi 440 Hz? Voinko muuttaa taajuutta?",
   "tuner.faq.2.a": "[440 Hz](gen) on tavallinen viritystaajuus. Monet orkesterit käyttävät taajuutta 442 Hz ja barokkiyhtyeet 415 Hz. Sovelluksessa voit valita vertailutaajuuden itse.",
-  "tuner.faq.3.q": "Tunnistaako viritin viisikielisen basson matalan H:n?",
+  "tuner.faq.3.q": "Tunnistaako viritin viisikielisen basson matalan H:n (B)?",
   "tuner.faq.3.a": "Kyllä, aina 30,9 Hz:iin asti. Pidä puhelinta lähellä bassovahvistimen kaiutinta tai soita huiluääni kahdennentoista nauhan kohdalta.",
   "tuner.faq.4.q": "Toimiiko viritin capon kanssa?",
   "tuner.faq.4.a": "Kyllä. Valitse nauha, jolla capo on, niin kielten nimet päivittyvät.",

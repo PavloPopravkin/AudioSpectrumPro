@@ -276,7 +276,7 @@
   "tuner.faq.1.a": "En cent er en hundrededel af toneafstanden mellem to nabobånd. Ved en afvigelse på op til ca. 3 cents kan næsten ingen høre forskel.",
   "tuner.faq.2.q": "Hvorfor 440 Hz, og kan jeg ændre det?",
   "tuner.faq.2.a": "[440 Hz](gen) er den sædvanlige stemmetone. Mange orkestre stemmer efter 442 Hz og barokensembler efter 415 Hz. I appen vælger du selv referencetonen.",
-  "tuner.faq.3.q": "Kan tuneren høre det dybe H på en femstrenget bas?",
+  "tuner.faq.3.q": "Kan tuneren høre det dybe H (B) på en femstrenget bas?",
   "tuner.faq.3.a": "Ja, helt ned til 30,9 Hz. Hold telefonen tæt på forstærkerens højttaler, eller spil flageoletten ved tolvte bånd.",
   "tuner.faq.4.q": "Virker den med en capo?",
   "tuner.faq.4.a": "Ja. Angiv, hvilket bånd capoen sidder på, så tilpasses strengenes tonenavne.",

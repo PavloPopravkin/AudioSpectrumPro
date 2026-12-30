@@ -82,7 +82,7 @@
 "helpGoodTitle" = "Sådan får du et godt resultat";
 "helpGood" = "Sæt telefonen på et stativ eller et bord et stykke fra væggene, skru op, og vær stille. Mål flere steder i rummet. Efterklangstiden varierer lidt fra sted til sted. ± viser hvor meget.";
 "helpHowTitle" = "Sådan foregår målingen";
-"helpHow" = "En tone stiger fra 100 Hz til 16 kHz. Ud fra optagelsen beregner appen rummets impulsrespons, opdeler den i oktavbånd og måler, hvor hurtigt niveauet falder 30 dB (T30) eller 20 dB (T20). T10 vises kun som et groft skøn.";
+"helpHow" = "En tone stiger fra 100 Hz til 16 kHz. Med en højttaler på kabel begynder den ved 50 Hz. Ud fra optagelsen beregner appen rummets impulsrespons, opdeler den i oktavbånd og måler, hvor hurtigt niveauet falder 30 dB (T30) eller 20 dB (T20). T10 vises kun som et groft skøn.";
 "helpBandsTitle" = "Manglende oktavbånd";
 "helpBands" = "I hvert bånd skal signalet ligge 45 dB over støjen for T30, 35 dB for T20 og 25 dB for en omtrentlig T10. Er forskellen mindre, udelades værdien for at undgå fejl. Telefonens højttaler gengiver næsten ingen lyd under 250 Hz.";
 "helpSentenceTitle" = "Grundlaget for vurderingen";

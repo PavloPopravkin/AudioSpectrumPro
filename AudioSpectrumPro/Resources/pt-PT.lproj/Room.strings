@@ -82,7 +82,7 @@
 "helpGoodTitle" = "Como melhorar a medição";
 "helpGood" = "Coloque o telemóvel num suporte ou numa mesa, longe das paredes. Aumente o volume e faça silêncio. Meça em vários pontos da sala. O resultado varia um pouco de um ponto para outro. O símbolo ± indica essa variação.";
 "helpHowTitle" = "Como funciona a medição";
-"helpHow" = "A frequência do tom sobe de 100 Hz a 16 kHz. A partir da gravação, a aplicação calcula a resposta da sala ao impulso, divide-a em bandas de oitava e mede o decaimento de 30 dB (T30) ou 20 dB (T20). O T10 é apenas uma estimativa.";
+"helpHow" = "A frequência do tom sobe de 100 Hz a 16 kHz. Com uma coluna com fios, começa nos 50 Hz. A partir da gravação, a aplicação calcula a resposta da sala ao impulso, divide-a em bandas de oitava e mede o decaimento de 30 dB (T30) ou 20 dB (T20). O T10 é apenas uma estimativa.";
 "helpBandsTitle" = "Bandas sem resultado";
 "helpBands" = "Em cada banda, o sinal tem de ficar 45 dB acima do ruído para o T30, 35 dB para o T20 e 25 dB para um T10 aproximado. Se a diferença for menor, a aplicação omite o resultado para evitar erros. O altifalante do telemóvel quase não emite som abaixo de 250 Hz.";
 "helpSentenceTitle" = "Critérios da avaliação";
