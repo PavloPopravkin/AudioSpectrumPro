@@ -10,7 +10,8 @@ android {
         applicationId = "com.croscor.audiospectrumpro"
         minSdk = 26
         targetSdk = 37
-        versionCode = 1
+        // A build for people brings its own number: -PversionCode=<year, day of the year, hour, minute>.
+        versionCode = providers.gradleProperty("versionCode").getOrElse("1").toInt()
         versionName = "2.0"
         // Not in the source: this repository is public. See gradle.properties.
         for ((field, property) in listOf("STATISTICS_ENDPOINT" to "analytics.endpoint", "STATISTICS_WEBSITE" to "analytics.website")) {

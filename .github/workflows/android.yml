@@ -19,7 +19,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { part: apk, goals: assembleDebug assembleRelease }
+          - { part: apk, goals: assembleDebug assembleRelease bundleRelease }
           - { part: test, goals: test }
           - { part: lint, goals: lint }
     defaults:
@@ -32,7 +32,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@d9d69bd53b82c40a04b07db222e699e178d0a04e # v6.5.0
       - name: Android SDK
         run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-37.2" "build-tools;37.0.0" > /dev/null
-      - run: ./gradlew --continue --console=plain ${{ matrix.goals }}
+      - run: ./gradlew --continue --console=plain -PversionCode=$(date -u +%y%j%H%M) ${{ matrix.goals }}
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: always()
         with:
@@ -41,6 +41,7 @@ jobs:
           if-no-files-found: ignore
           path: |
             android/app/build/outputs/apk/**/*.apk
+            android/app/build/outputs/bundle/**/*.aab
             android/**/build/reports/**
             android/**/build/test-results/**/*.xml
             android/shots/**

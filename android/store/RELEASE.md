@@ -11,7 +11,7 @@
 
 ## Every release
 
-1. **Commit.** Raise `versionCode` in `android/app/build.gradle.kts`; the store never takes a number twice. The workflow "Android" must be green: build, tests, lint.
+1. **Commit.** The store never takes a `versionCode` twice, so a build gets it from its time: `-PversionCode=$(date -u +%y%j%H%M)`. The workflow "Android" does so by itself and keeps the bundle. It "Android" must be green: build, tests, lint.
 2. **Texts and pictures.**
    ```
    python3 android/tools/play_listing.py            # writes android/store/listing
@@ -19,6 +19,7 @@
    node android/tools/play_shots.mjs --graphics
    node android/tools/play_shots.mjs --raw <raw pictures> --fonts <fonts>
    ```
+   The workflow "Android store pictures" does the last line in every language: push the commit to `pictures/<anything>`.
    The second script says which pictures are missing and which languages got the English one. Look at the result, at least in English, German, Arabic and Tamil.
 3. **Build and look into it.** Not on a machine that serves people. Leave out the two `-P` for a build without statistics.
    ```
@@ -34,6 +35,5 @@
 
 ## Not ready yet
 
-- Raw pictures of spectrum, levels, room and tuner. Their names stand in the table at the top of `play_shots.mjs`; change them there if the tools name them differently.
 - Release notes for Android. The App Store ones (`whatsNew`) are written for its version 2.0 and longer than Play allows.
 - Android wording of the privacy page and the terms.

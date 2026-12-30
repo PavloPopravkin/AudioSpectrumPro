@@ -32,6 +32,7 @@ import androidx.compose.material3.rememberBottomSheetState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.SideEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -46,7 +47,9 @@ import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.focus.focusTarget
 import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
@@ -60,6 +63,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
+import androidx.compose.ui.window.DialogWindowProvider
 import kotlinx.coroutines.launch
 
 /**
@@ -85,8 +89,9 @@ fun AppSheet(
     val close: () -> Unit = { scope.launch { state.hide() }.invokeOnCompletion { onClose() } }
     ModalBottomSheet(
         onDismissRequest = onClose, sheetState = state, sheetMaxWidth = 640.dp, shape = Space.block,
-        containerColor = LocalPalette.current.background, tonalElevation = 0.dp, dragHandle = null,
+        containerColor = LocalPalette.current.background, contentColor = LocalPalette.current.ink, tonalElevation = 0.dp, dragHandle = null,
     ) {
+        GroundUnderSystemButtons()
         // At half the height the keyboard would cover the field that is written in.
         val keyboard = WindowInsets.ime
         val density = LocalDensity.current
@@ -105,6 +110,15 @@ fun AppSheet(
             )
         }
     }
+}
+
+/** A sheet at half its height runs on below the edge of the screen, so its text would show through the system buttons. */
+@Suppress("DEPRECATION") // Android 15 ignores the colour, and the contrast below does the same work from Android 10 on.
+@Composable
+private fun GroundUnderSystemButtons() {
+    val ground = LocalPalette.current.background.toArgb()
+    val window = (LocalView.current.parent as? DialogWindowProvider)?.window ?: return
+    SideEffect { if (Build.VERSION.SDK_INT >= 29) window.isNavigationBarContrastEnforced = true else window.navigationBarColor = ground }
 }
 
 /** Closes the [AppSheet] around, the way its own button does. */

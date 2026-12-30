@@ -16,6 +16,9 @@ fun TestOptions.forPictures(project: Project) {
     // The tests of the app make the pictures of the base.
     val area = if (project.name == "app") "base" else project.name
     val shots = rootProject.layout.projectDirectory.dir("shots/$area")
+    // See StorePictures.kt.
+    val store = project.providers.gradleProperty("store.pictures").orNull?.let { project.rootProject.file(it) }
+    val languages = project.rootProject.file("../AppStore/listing/texts").list().orEmpty().map { it.removeSuffix(".json") }.sorted()
     unitTests {
         isIncludeAndroidResources = true
         all {
@@ -28,6 +31,12 @@ fun TestOptions.forPictures(project: Project) {
             it.systemProperty("roborazzi.test.record", "true")
             it.systemProperty("shots.dir", shots.asFile.path)
             it.outputs.dir(shots)
+            if (store == null) it.exclude("**/*StorePictures*") else {
+                it.include("**/*StorePictures*")
+                it.systemProperty("store.pictures", store.path)
+                it.systemProperty("store.languages", (project.providers.gradleProperty("store.languages").orNull ?: languages.joinToString(",")))
+                it.outputs.dir(store)
+            }
         }
     }
 }
