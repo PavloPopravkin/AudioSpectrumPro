@@ -1,2 +1,4 @@
 # name|arguments of "am start"|seconds to wait
 start||3
+generator|-e demo tone -e section generator -e demo_state playing|4
+generator-sweep|-e demo tone -e section generator -e demo_state sweep|4
