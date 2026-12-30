@@ -125,7 +125,7 @@
 "helpGoodTitle" = "Getting a good number";
 "helpGood" = "Put the phone on a stand or a table away from walls, turn the volume up and keep quiet. Measure at several places in the room: each differs a little, and ± says by how much.";
 "helpHowTitle" = "How it is measured";
-"helpHow" = "A tone rises from 100 Hz to 16 kHz. From the recording the app computes how the room answers to a click, splits it into octaves and reads the decay over 30 dB (T30) or 20 dB (T20). T10 is shown only as a rough value.";
+"helpHow" = "A tone rises from 100 Hz to 16 kHz. With a wired speaker it starts at 50 Hz. From the recording the app computes how the room answers to a click, splits it into octaves and reads the decay over 30 dB (T30) or 20 dB (T20). T10 is shown only as a rough value.";
 "helpBandsTitle" = "Missing bands";
 "helpBands" = "A band needs 45 dB between sound and noise for T30, 35 dB for T20 and 25 dB for a rough T10. With less there is no number instead of a wrong one. The speaker of a phone hardly reaches below 250 Hz.";
 "helpSentenceTitle" = "What the sentence is based on";

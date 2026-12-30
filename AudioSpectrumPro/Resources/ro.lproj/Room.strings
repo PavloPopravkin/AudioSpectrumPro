@@ -82,7 +82,7 @@
 "helpGoodTitle" = "Cum obțineți un rezultat precis";
 "helpGood" = "Așezați telefonul pe un suport sau pe o masă, departe de pereți. Măriți volumul și păstrați liniștea. Măsurați în mai multe locuri din sală. Rezultatele diferă puțin de la un loc la altul. Numărul de după ± arată cu cât.";
 "helpHowTitle" = "Cum se face măsurarea";
-"helpHow" = "Frecvența tonului crește de la 100 Hz la 16 kHz. Din înregistrare, aplicația calculează răspunsul la impuls al sălii și îl împarte în benzi de octavă. Măsoară apoi descreșterea nivelului pe un interval de 30 dB (T30) sau 20 dB (T20). T10 apare doar ca estimare grosieră.";
+"helpHow" = "Frecvența tonului crește de la 100 Hz la 16 kHz. Cu o boxă cu fir, tonul începe de la 50 Hz. Din înregistrare, aplicația calculează răspunsul la impuls al sălii și îl împarte în benzi de octavă. Măsoară apoi descreșterea nivelului pe un interval de 30 dB (T30) sau 20 dB (T20). T10 apare doar ca estimare grosieră.";
 "helpBandsTitle" = "Benzi lipsă";
 "helpBands" = "În fiecare bandă, semnalul trebuie să depășească zgomotul de fond cu 45 dB pentru T30, cu 35 dB pentru T20 și cu 25 dB pentru un T10 aproximativ. Dacă diferența e mai mică, aplicația nu afișează nicio valoare pentru a evita un rezultat eronat. Difuzorul telefonului abia se aude sub 250 Hz.";
 "helpSentenceTitle" = "Pe ce se bazează evaluarea";

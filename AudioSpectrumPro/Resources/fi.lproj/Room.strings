@@ -82,7 +82,7 @@
 "helpGoodTitle" = "Näin saat luotettavan tuloksen";
 "helpGood" = "Aseta puhelin telineelle tai pöydälle etäälle seinistä. Lisää äänenvoimakkuutta ja ole hiljaa. Mittaa eri puolilla huonetta. Tulos vaihtelee hieman paikasta toiseen. ± kertoo, kuinka paljon.";
 "helpHowTitle" = "Näin mittaus toimii";
-"helpHow" = "Äänen taajuus nousee 100 Hz:stä 16 kHz:iin. Sovellus laskee tallenteesta huoneen impulssivasteen eli sen, miten huoneessa kuuluisi lyhyt napsahdus. Se jakaa vasteen oktaavikaistoihin ja mittaa vaimenemista 30 dB:n (T30) tai 20 dB:n (T20) alueella. T10 on vain karkea arvio.";
+"helpHow" = "Äänen taajuus nousee 100 Hz:stä 16 kHz:iin. Johdollisella kaiuttimella se alkaa 50 Hz:stä. Sovellus laskee tallenteesta huoneen impulssivasteen eli sen, miten huoneessa kuuluisi lyhyt napsahdus. Se jakaa vasteen oktaavikaistoihin ja mittaa vaimenemista 30 dB:n (T30) tai 20 dB:n (T20) alueella. T10 on vain karkea arvio.";
 "helpBandsTitle" = "Puuttuvat kaistat";
 "helpBands" = "Äänen ja taustamelun tasoeron on oltava kullakin kaistalla vähintään 45 dB (T30), 35 dB (T20) tai 25 dB (suuntaa antava T10). Jos ero jää pienemmäksi, lukema jätetään pois virheiden välttämiseksi. Puhelimen kaiutin toistaa heikosti alle 250 Hz:n taajuuksia.";
 "helpSentenceTitle" = "Mihin arvio perustuu?";

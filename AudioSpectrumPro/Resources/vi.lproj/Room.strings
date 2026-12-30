@@ -82,7 +82,7 @@
 "helpGoodTitle" = "Cách đo chính xác";
 "helpGood" = "Đặt điện thoại trên giá đỡ hoặc bàn, cách xa tường. Tăng âm lượng và giữ im lặng. Hãy đo ở nhiều vị trí trong phòng vì kết quả sẽ hơi khác nhau. Số sau dấu ± cho biết mức chênh lệch.";
 "helpHowTitle" = "Cách đo thời gian vang";
-"helpHow" = "Điện thoại phát một âm có tần số tăng từ 100 Hz đến 16 kHz. Từ bản thu, ứng dụng tính đáp ứng xung của phòng, chia thành các dải quãng tám rồi đo thời gian mức âm giảm 30 dB (T30) hoặc 20 dB (T20). T10 chỉ là giá trị ước tính sơ bộ.";
+"helpHow" = "Điện thoại phát một âm có tần số tăng từ 100 Hz đến 16 kHz. Với loa có dây, âm bắt đầu từ 50 Hz. Từ bản thu, ứng dụng tính đáp ứng xung của phòng, chia thành các dải quãng tám rồi đo thời gian mức âm giảm 30 dB (T30) hoặc 20 dB (T20). T10 chỉ là giá trị ước tính sơ bộ.";
 "helpBandsTitle" = "Dải tần không có kết quả";
 "helpBands" = "Ở mỗi dải tần, mức âm phải cao hơn mức ồn nền ít nhất 45 dB để đo T30, 35 dB để đo T20 và 25 dB để ước lượng T10. Nếu chênh lệch nhỏ hơn, ứng dụng sẽ bỏ trống để tránh đưa ra kết quả sai. Loa điện thoại hầu như không phát được âm dưới 250 Hz.";
 "helpSentenceTitle" = "Cơ sở của nhận xét";

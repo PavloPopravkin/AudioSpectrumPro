@@ -2,13 +2,13 @@
 """Builds the public site from templates and texts. Standard library only.
 
     python3 AppStore/site-src/build.py                    write AppStore/site
-    python3 AppStore/site-src/build.py --check            only report missing and unknown texts, and lost languages
+    python3 AppStore/site-src/build.py --check            only report missing and unknown texts, long titles, wrong links and lost languages
     python3 AppStore/site-src/build.py --preview ar he --out /tmp/site
                                                           also build unfinished languages, with English in the gaps
 
 See README.md beside this file.
 """
-import argparse, hashlib, html, json, math, re, shutil, sys
+import argparse, hashlib, html, json, math, re, shutil, sys, unicodedata
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -101,6 +101,11 @@ def demo_levels(t, count):
 COMMA = set("ca cs da de el es fi fr hr hu id it nl no pl pt-BR pt-PT ro ru sk sl sv tr uk vi".split())
 
 
+def width(text):
+    """Places a line takes in a list of search results: an ideograph takes two, a mark above or below a letter none."""
+    return sum(0 if unicodedata.category(c) in ("Mn", "Me", "Cf") else 2 if unicodedata.east_asian_width(c) in "WF" else 1 for c in text)
+
+
 class Texts:
     def __init__(self, lang, english):
         path = HERE / "texts" / f"{lang}.json"
@@ -121,6 +126,18 @@ class Texts:
 
     def plain(self, key):
         return re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", self.raw(key))
+
+    def faults(self):
+        """What a translation must share with English: search results cut a long line, and a link leads to the same page."""
+        out = []
+        for key, english in self.english.items():
+            for end, limit in ((".meta.title", 60), (".meta.desc", 155)):
+                if key.endswith(end) and width(self.plain(key)) > limit:
+                    out.append(f"{key} takes {width(self.plain(key))} of {limit} places")
+            links = [sorted(re.findall(r"\]\(([^)]+)\)", x)) for x in (self.raw(key), english)]
+            if links[0] != links[1]:
+                out.append(f"{key} links to {links[0]}, English to {links[1]}")
+        return out
 
 
 # ---- one page ----
@@ -542,11 +559,14 @@ def main():
         ready = t.complete >= SITE["publish_from"]
         if ready:
             published.append(lang)
-        problems += len(t.missing) + len(t.unknown)
+        faults = t.faults()
+        problems += len(t.missing) + len(t.unknown) + len(faults)
         print(f"{lang:8} {t.complete:4.0%} {'published' if ready else 'preview' if lang in args.preview else 'held back, too little is translated'}")
         for label, keys in (("missing", t.missing), ("unknown", t.unknown)):
             if keys and lang not in args.preview:
                 print(f"         {label}: {', '.join(keys[:12])}{' ...' if len(keys) > 12 else ''}")
+        for fault in faults:
+            print(f"         {fault}")
     # What is online is in AppStore/site. A language must not disappear from there because its file is gone or fell behind.
     online = {f.parent.name for f in (HERE.parent / "site").glob("*/index.html")} - set(PAGES.values())
     lost = sorted(online - set(published))

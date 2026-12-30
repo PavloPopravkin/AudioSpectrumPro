@@ -4,7 +4,7 @@ The site is static. `AppStore/site/` is generated: change the files here and bui
 
 ```
 python3 build.py                          # writes AppStore/site
-python3 build.py --check                  # lists the missing texts of every language
+python3 build.py --check                  # lists missing texts, long titles and wrong links
 python3 build.py --preview ar --out DIR   # also builds an unfinished language, for a look
 ```
 
@@ -28,6 +28,7 @@ A language that is already in `AppStore/site` cannot get lost that way: `build.p
 - Plain words. `home.h1` has seven words at most.
 - Straight quotes, no long dashes, no arrows.
 - `[words](room)` is a link: translate the words, keep the part in brackets.
+- A page title (`*.meta.title`) takes at most 60 places and a description (`*.meta.desc`) 155, because search results cut the rest. A Chinese, Japanese or Korean character takes two. `--check` fails on a longer line and on a line whose links differ from English.
 - `unit.cents` holds the forms of one word: `cent|cents`, or `one|few|many` where the language has three.
 - `*.meta.title` stays under 70 characters, `*.meta.desc` under 170. Use the words people type into a search.
 - The names of tabs must match the app in the same language.

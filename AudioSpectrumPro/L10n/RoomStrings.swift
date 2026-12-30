@@ -171,7 +171,7 @@ struct RoomStrings {
     var helpGood: String { table["helpGood"] }
     /// How it is measured
     var helpHowTitle: String { table["helpHowTitle"] }
-    /// A tone rises from 100 Hz to 16 kHz. From the recording the app computes how the room answers to a click, splits it into octaves and reads the decay over 30 dB (T30) or 20 dB (T20). T10 is shown only as a rough value.
+    /// A tone rises from 100 Hz to 16 kHz. With a wired speaker it starts at 50 Hz. From the recording the app computes how the room answers to a click, splits it into octaves and reads the decay over 30 dB (T30) or 20 dB (T20). T10 is shown only as a rough value.
     var helpHow: String { table["helpHow"] }
     /// Missing bands
     var helpBandsTitle: String { table["helpBandsTitle"] }

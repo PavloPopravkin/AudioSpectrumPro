@@ -82,7 +82,7 @@
 "helpGoodTitle" = "Kako dobiti pouzdan rezultat";
 "helpGood" = "Stavite telefon na stalak ili stol podalje od zidova, pojačajte glasnoću i budite tihi. Mjerite na više mjesta u prostoru. Rezultati se malo razlikuju, a broj iza znaka ± pokazuje koliko.";
 "helpHowTitle" = "Kako se mjeri vrijeme odjeka";
-"helpHow" = "Frekvencija tona raste od 100 Hz do 16 kHz. Aplikacija iz snimke izračuna impulsni odziv prostora, podijeli ga na oktavne pojaseve i mjeri pad razine od 30 dB (T30) ili 20 dB (T20). T10 se prikazuje samo kao gruba procjena.";
+"helpHow" = "Frekvencija tona raste od 100 Hz do 16 kHz. Uz žičani zvučnik počinje od 50 Hz. Aplikacija iz snimke izračuna impulsni odziv prostora, podijeli ga na oktavne pojaseve i mjeri pad razine od 30 dB (T30) ili 20 dB (T20). T10 se prikazuje samo kao gruba procjena.";
 "helpBandsTitle" = "Pojasevi bez rezultata";
 "helpBands" = "U svakom pojasu razlika između razine zvuka i razine buke mora biti najmanje 45 dB za T30, 35 dB za T20, odnosno 25 dB za približni T10. Ako je razlika manja, rezultat se ne prikazuje jer bi bio pogrešan. Zvučnik telefona teško reproducira tonove ispod 250 Hz.";
 "helpSentenceTitle" = "Na čemu se temelji ocjena prostora";

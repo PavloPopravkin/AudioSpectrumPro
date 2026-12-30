@@ -82,7 +82,7 @@
 "helpGoodTitle" = "Cómo medir con precisión";
 "helpGood" = "Coloca el móvil en un soporte o sobre una mesa, lejos de las paredes. Sube el volumen y guarda silencio. Mide en varios puntos de la sala. El tiempo varía un poco de un punto a otro y el símbolo ± indica cuánto.";
 "helpHowTitle" = "Cómo se mide";
-"helpHow" = "El tono sube de 100 Hz a 16 kHz. A partir de la grabación, la app calcula la respuesta al impulso de la sala, la divide en bandas de octava y mide el decaimiento en un tramo de 30 dB (T30) o 20 dB (T20). El T10 solo se muestra como valor aproximado.";
+"helpHow" = "El tono sube de 100 Hz a 16 kHz. Con un altavoz con cable empieza en 50 Hz. A partir de la grabación, la app calcula la respuesta al impulso de la sala, la divide en bandas de octava y mide el decaimiento en un tramo de 30 dB (T30) o 20 dB (T20). El T10 solo se muestra como valor aproximado.";
 "helpBandsTitle" = "Bandas sin resultado";
 "helpBands" = "En cada banda, la señal debe superar el ruido en 45 dB para el T30, en 35 dB para el T20 y en 25 dB para un T10 aproximado. Si la diferencia es menor, se omite el valor para evitar errores. El altavoz de un móvil apenas reproduce frecuencias por debajo de 250 Hz.";
 "helpSentenceTitle" = "En qué se basa la valoración";

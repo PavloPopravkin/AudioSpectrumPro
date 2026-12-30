@@ -82,7 +82,7 @@
 "helpGoodTitle" = "Daha iyi sonuç almak için";
 "helpGood" = "Telefonu duvarlardan uzağa, bir standa veya masaya koyun. Sesi açın ve sessiz olun. Odanın birkaç yerinde ölçüm yapın. Sonuçlar konuma göre biraz değişir. ± işareti bu farkın büyüklüğünü gösterir.";
 "helpHowTitle" = "Ölçüm nasıl yapılır?";
-"helpHow" = "Tonun frekansı 100 Hz’den 16 kHz’e yükselir. Uygulama kayıttan odanın dürtü yanıtını hesaplar ve oktav bantlarına ayırır. Her bantta 30 dB (T30) veya 20 dB (T20) düşüşü ölçer. T10 yalnızca yaklaşık bir değer olarak gösterilir.";
+"helpHow" = "Tonun frekansı 100 Hz’den 16 kHz’e yükselir. Kablolu bir hoparlörde ton 50 Hz’den başlar. Uygulama kayıttan odanın dürtü yanıtını hesaplar ve oktav bantlarına ayırır. Her bantta 30 dB (T30) veya 20 dB (T20) düşüşü ölçer. T10 yalnızca yaklaşık bir değer olarak gösterilir.";
 "helpBandsTitle" = "Bazı bantlar neden boş?";
 "helpBands" = "Her bantta ses seviyesi gürültünün en az 45 dB (T30), 35 dB (T20) veya 25 dB (yaklaşık T10) üzerinde olmalıdır. Fark yetersizse hatalı sonuç vermemek için bant boş bırakılır. Telefonun hoparlörü 250 Hz altındaki sesleri çok zayıf verir.";
 "helpSentenceTitle" = "Oda nasıl değerlendiriliyor?";
