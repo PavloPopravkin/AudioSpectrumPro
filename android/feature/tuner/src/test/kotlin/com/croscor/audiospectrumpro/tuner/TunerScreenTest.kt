@@ -250,6 +250,10 @@ class TunerScreenTest : PictureTest() {
     @Config(qualifiers = "w360dp-h560dp-320dpi")
     @Test fun smallPhone() = picture("small-phone", guitar())
 
+    /** A phone of 16:9 without the bars of the system and the tabs of the app. */
+    @Config(qualifiers = "w411dp-h600dp-420dpi")
+    @Test fun smallPhoneKeyboard() = picture("small-phone-keyboard", environment(DemoSignal.Sound.TONE))
+
     @Config(qualifiers = HALF_A_SCREEN)
     @Test fun halfAScreen() = picture("half-a-screen", guitar())
 

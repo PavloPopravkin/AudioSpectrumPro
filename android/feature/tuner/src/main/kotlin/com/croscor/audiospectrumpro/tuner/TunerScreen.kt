@@ -75,7 +75,8 @@ fun TunerScreen(env: AppEnvironment) {
                             }
                         }
                     } else {
-                        val isShort = height < 540.dp && !isLargeText
+                        // The keyboard is taller than two rows of strings, and it has to be seen whole on a phone of 16:9.
+                        val isShort = height < (if (model.tuning == null) 620.dp else 540.dp) && !isLargeText
                         Column(
                             Modifier.widthIn(max = 720.dp).fillMaxWidth().heightIn(min = height - Space.m * 2),
                             Arrangement.SpaceBetween, Alignment.CenterHorizontally,
