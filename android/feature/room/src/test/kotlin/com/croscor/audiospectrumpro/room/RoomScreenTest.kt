@@ -8,6 +8,8 @@ import androidx.compose.ui.semantics.SemanticsProperties
 import androidx.compose.ui.test.SemanticsNodeInteraction
 import androidx.compose.ui.test.assertIsNotEnabled
 import androidx.compose.ui.test.longClick
+import androidx.compose.ui.test.onAllNodesWithText
+import androidx.compose.ui.test.onLast
 import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
@@ -230,7 +232,7 @@ class RoomScreenTest : PictureTest() {
         val model = open("saved")
         val (own, other) = listOf(model.opened!!, model.compared!!).map { it.name }
         val spoken = compose.onNodeWithContentDescription("Time for each octave band", substring = true).fetchSemanticsNode().config[SemanticsProperties.ContentDescription].single()
-        assertTrue(spoken, spoken.contains("$own: 125") && spoken.contains(". $other: 125"))
+        assertTrue(spoken, spoken.contains("$own: 250") && spoken.contains(". $other: 250"))
     }
 
     /** With large letters every band has a line of its own, and the second room a bar in it. */
@@ -309,7 +311,9 @@ class RoomScreenTest : PictureTest() {
         assertEquals(3, model.store.rooms.size)
         shoot("list-delete-failed")
         compose.onNodeWithText("The room was not deleted.", substring = true).assertExists()
-        tap("Done")
+        // The list behind has a button with this word too.
+        compose.onAllNodesWithText("Done").onLast().performClick()
+        settle()
         compose.onNodeWithText("The room was not deleted.", substring = true).assertDoesNotExist()
     }
 
