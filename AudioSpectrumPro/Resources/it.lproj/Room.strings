@@ -50,6 +50,7 @@
 "save" = "Salva";
 "saveTitle" = "Dai un nome all’ambiente";
 "saveFailed" = "Impossibile salvare l’ambiente. Lo spazio di archiviazione sul telefono potrebbe essere esaurito. Libera spazio e riprova.";
+"deleteFailed" = "Impossibile eliminare l’ambiente. Lo spazio di archiviazione sul telefono potrebbe essere esaurito. Libera spazio e riprova.";
 "roomName" = "Nome dell’ambiente";
 "suggestedName" = "Ambiente %d";
 "savedRooms" = "Ambienti salvati";
@@ -81,9 +82,9 @@
 "helpGoodTitle" = "Come ottenere una buona misura";
 "helpGood" = "Appoggia il telefono su un supporto o su un tavolo, lontano dalle pareti. Alza il volume e fai silenzio. Misura in più punti dell’ambiente. Il risultato varia leggermente da un punto all’altro e il simbolo ± indica di quanto.";
 "helpHowTitle" = "Come funziona la misura";
-"helpHow" = "La frequenza di un tono sale da 100 Hz a 16 kHz. Dalla registrazione l’app calcola la risposta all’impulso dell’ambiente, la suddivide in bande d’ottava e misura il decadimento su 30 dB (T30) o 20 dB (T20). Il T10 è solo indicativo.";
+"helpHow" = "La frequenza di un tono sale da 100 Hz a 16 kHz. Con un altoparlante con filo parte da 50 Hz. Dalla registrazione l’app calcola la risposta all’impulso dell’ambiente, la suddivide in bande d’ottava e misura il decadimento su 30 dB (T30) o 20 dB (T20). Il T10 è solo indicativo.";
 "helpBandsTitle" = "Bande senza risultato";
-"helpBands" = "In ogni banda servono 35 dB di differenza tra segnale e rumore di fondo per il T20 e 45 dB per il T30. Se la differenza è minore, l’app omette il valore per evitare errori. L’altoparlante di un telefono scende a malapena sotto i 250 Hz.";
+"helpBands" = "In ogni banda servono 45 dB di differenza tra segnale e rumore di fondo per il T30, 35 dB per il T20 e 25 dB per un T10 approssimativo. Se la differenza è minore, l’app omette il valore per evitare errori. L’altoparlante di un telefono scende a malapena sotto i 250 Hz.";
 "helpSentenceTitle" = "Su cosa si basa il giudizio";
 "helpSentence" = "I valori di riferimento abituali sono fino a 0,6 s nelle aule (ANSI S12.60), circa 1 s per le conferenze e 1,4 s per la musica in una sala di 1000 m³ (DIN 18041) e circa 2 s nelle grandi sale da concerto.";
 "helpLimitsTitle" = "Limiti";

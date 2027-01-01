@@ -50,6 +50,7 @@
 "save" = "Enregistrer";
 "saveTitle" = "Nommez cette salle";
 "saveFailed" = "La salle n’a pas pu être enregistrée. L’espace de stockage du téléphone est peut-être saturé. Libérez de l’espace et réessayez.";
+"deleteFailed" = "La salle n’a pas pu être supprimée. L’espace de stockage du téléphone est peut-être saturé. Libérez de l’espace et réessayez.";
 "roomName" = "Nom de la salle";
 "suggestedName" = "Salle %d";
 "savedRooms" = "Salles enregistrées";
@@ -81,9 +82,9 @@
 "helpGoodTitle" = "Pour une mesure fiable";
 "helpGood" = "Posez le téléphone sur un support ou une table, loin des murs. Augmentez le volume et gardez le silence. Mesurez à plusieurs endroits de la salle. Les résultats varient légèrement d’un endroit à l’autre. Le signe ± indique l’ampleur de ces variations.";
 "helpHowTitle" = "Principe de la mesure";
-"helpHow" = "La fréquence du son passe de 100 Hz à 16 kHz. À partir de l’enregistrement, l’app calcule la réponse impulsionnelle de la salle, la décompose en bandes d’octave et mesure la décroissance sur 30 dB (T30) ou 20 dB (T20). Le T10 n’est donné qu’à titre indicatif.";
+"helpHow" = "La fréquence du son passe de 100 Hz à 16 kHz. Avec une enceinte filaire, elle commence à 50 Hz. À partir de l’enregistrement, l’app calcule la réponse impulsionnelle de la salle, la décompose en bandes d’octave et mesure la décroissance sur 30 dB (T30) ou 20 dB (T20). Le T10 n’est donné qu’à titre indicatif.";
 "helpBandsTitle" = "Bandes manquantes";
-"helpBands" = "Dans chaque bande, le signal doit dépasser le bruit de fond de 35 dB pour le T20 et de 45 dB pour le T30. En dessous de ces seuils, l’app n’affiche aucune valeur pour éviter un résultat erroné. Le haut-parleur d’un téléphone descend rarement sous 250 Hz.";
+"helpBands" = "Dans chaque bande, le signal doit dépasser le bruit de fond de 45 dB pour le T30, de 35 dB pour le T20 et de 25 dB pour un T10 approximatif. En dessous de ces seuils, l’app n’affiche aucune valeur pour éviter un résultat erroné. Le haut-parleur d’un téléphone descend rarement sous 250 Hz.";
 "helpSentenceTitle" = "Sur quoi repose l’évaluation ?";
 "helpSentence" = "Les valeurs de référence usuelles sont de 0,6 s au maximum pour une salle de classe (ANSI S12.60), d’environ 1 s pour les conférences et 1,4 s pour la musique dans une salle de 1 000 m³ (DIN 18041) et d’environ 2 s dans les grandes salles de concert.";
 "helpLimitsTitle" = "Limites";

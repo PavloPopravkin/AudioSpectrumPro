@@ -1,6 +1,6 @@
 # Audio Spectrum Pro
 
-> Free spectrum analyzer, sound level meter, RT60 room measurement, tone generator and instrument tuner for iPhone and iPad. No account, no advertising, nothing is recorded.
+> Free spectrum analyzer, sound level meter, RT60 meter, tone generator and tuner for iPhone and iPad. No account, no advertising, nothing is recorded.
 
 - App Store: https://apps.apple.com/app/id6780856025
 - Free, for iPhone and iPad with iOS 16.2 or later
@@ -10,11 +10,11 @@
 
 ## Instruments
 
-- [Spectrum analyzer for iPhone](https://audiospectrum.croscor.com/spectrum-analyzer/): Real-time audio spectrum analyzer for iPhone, 20 Hz to 20 kHz: freeze, peak hold, 31 third-octave bands, oscilloscope and equalizer advice. Try it here with your microphone.
-- [Sound level meter for iPhone](https://audiospectrum.croscor.com/sound-level-meter/): Free sound level meter for iPhone and iPad: dBA, dBC, dBZ, Leq, minimum and maximum, safe listening time, calibration, and LUFS loudness for live sound and files.
-- [Measure RT60 with an iPhone](https://audiospectrum.croscor.com/rt60/): Measure the RT60 reverberation time of a room with an iPhone, by sweep or clap, in octave bands. Free. With a sound demo and an RT60 calculator on this page.
-- [Tuner for guitar, bass and strings](https://audiospectrum.croscor.com/tuner/): Free instrument tuner for iPhone and iPad: guitar, bass down to low B, violin, viola, cello, ukulele, mandolin, banjo, chromatic. Tune with your microphone on this page.
-- [Tone generator for iPhone](https://audiospectrum.croscor.com/tone-generator/): Free tone generator for iPhone and iPad and a working one on this page: any frequency from 20 Hz to 20 kHz, sweep, pink and white noise for speakers and rooms.
+- [Spectrum analyzer for iPhone](https://audiospectrum.croscor.com/spectrum-analyzer/): Real-time audio spectrum analyzer for iPhone, 20 Hz to 20 kHz: freeze, peak hold, 31 bands, oscilloscope and EQ advice. Try it here with your microphone.
+- [Sound level meter for iPhone](https://audiospectrum.croscor.com/sound-level-meter/): Free sound level meter for iPhone and iPad: dBA, dBC, Leq, minimum and maximum, safe listening time, calibration, LUFS loudness live or from a file.
+- [Measure RT60 with an iPhone](https://audiospectrum.croscor.com/rt60/): Measure the RT60 reverberation time of a room with an iPhone, by sweep or clap, in octave bands. Free, with a sound demo and an RT60 calculator here.
+- [Tuner for guitar, bass and strings](https://audiospectrum.croscor.com/tuner/): Free tuner for iPhone and iPad: guitar, bass down to low B, violin, viola, cello, ukulele, mandolin, banjo, chromatic. Try it here with your microphone.
+- [Tone generator for iPhone](https://audiospectrum.croscor.com/tone-generator/): Free tone generator for iPhone and iPad, and one that works on this page: 20 Hz to 20 kHz, sweep, pink and white noise for speakers and rooms.
 
 ## Questions
 

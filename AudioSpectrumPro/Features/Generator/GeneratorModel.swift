@@ -139,9 +139,9 @@ final class GeneratorModel: ObservableObject {
         return hz < 100 ? (hz * 10).rounded() / 10 : hz.rounded()
     }
 
-    /// "1000", "82,4" or "1.5k" as typed.
+    /// "1000", "82,4", "٨٢٫٤" or "1.5k" as typed.
     static func parse(_ text: String) -> Double? {
-        var text = text.lowercased().filter { !$0.isWhitespace }.replacingOccurrences(of: ",", with: ".")
+        var text = text.lowercased().filter { !$0.isWhitespace }.plainNumber
         let isKilo = text.hasSuffix("k")
         if isKilo { text.removeLast() }
         guard let value = Double(text), value.isFinite, value > 0 else { return nil }

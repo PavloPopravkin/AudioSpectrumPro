@@ -30,6 +30,8 @@ final class RoomModel: ObservableObject {
     @Published var opened: SavedRoom?
     /// The last result is still only on the screen.
     @Published private(set) var isSaveFailed = false
+    /// The room that was to be deleted is still there.
+    @Published var isDeleteFailed = false
 
     static let enoughVolume = 0.8
     /// Background noise in dBFS above which a phone can hardly measure.
@@ -70,6 +72,11 @@ final class RoomModel: ObservableObject {
 
     // MARK: - Measuring
 
+    /// The tone for the speaker in use. A wired one reaches an octave lower than the one in the phone.
+    var sweep: ExponentialSweep {
+        ExponentialSweep(low: hub.route.isBuiltInSpeaker ? 100 : 50, high: min(16_000, 0.45 * hub.sampleRate))
+    }
+
     func measure(_ method: RoomMeasurement.Method) {
         guard stage != .measuring, !hub.isPlaying else { return }
         Haptics.isMuted = true
@@ -82,9 +89,7 @@ final class RoomModel: ObservableObject {
         progress = Progress()
         trace.value = LevelTrace()
 
-        let rate = hub.sampleRate
-        // A wired speaker reaches an octave lower than the one in the phone.
-        let sweep = ExponentialSweep(low: hub.route.isBuiltInSpeaker ? 100 : 50, high: min(16_000, 0.45 * rate))
+        let rate = hub.sampleRate, sweep = sweep
         // VoiceOver says where the focus went after the tap; the sweep waits until it has finished.
         let silence = UIAccessibility.isVoiceOverRunning ? 4.0 : 1.0
         let take: RoomTake = method == .sweep ? SweepTake(sweep: sweep, rate: rate, silence: silence) : ClapTake(rate: rate)
@@ -202,8 +207,11 @@ final class RoomModel: ObservableObject {
     }
 
     func delete(_ room: SavedRoom) {
+        guard store.delete(room) else {
+            isDeleteFailed = true
+            return Haptics.failure()
+        }
         if opened == room { opened = nil }
-        store.delete(room)
     }
 
     // MARK: - Demo

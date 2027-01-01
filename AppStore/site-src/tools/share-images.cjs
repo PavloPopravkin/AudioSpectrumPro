@@ -14,7 +14,9 @@ const pages = {
     await page.goto(base + address, { waitUntil: 'load' });
     await page.evaluate(([name, picture]) => {
       const art = document.querySelector(picture);
-      const field = name === 'gen' ? '#cccd27' : '#111214', ink = name === 'gen' ? '#111214' : '#f3f3f1';
+      const field = '#111214', ink = '#f3f3f1';
+      // The wave takes the color of its tone from the section around it.
+      const tone = getComputedStyle(art).getPropertyValue('--c');
       document.body.replaceChildren(art);
       const title = document.createElement('p');
       title.textContent = 'Audio Spectrum Pro';
@@ -23,7 +25,7 @@ const pages = {
       document.body.style.cssText = `background:${field};width:1200px;height:630px;overflow:hidden;position:relative`;
       const low = name === 'levels' || name === 'gen';
       art.removeAttribute('hidden');
-      art.style.cssText = `position:absolute;visibility:visible;left:0;margin:0;width:1200px;inset-block:auto 0;` +
+      art.style.cssText = `--c:${tone};position:absolute;visibility:visible;left:0;margin:0;width:1200px;inset-block:auto 0;` +
         (name === 'tuner' ? 'height:auto;bottom:24px' : `height:${low ? 330 : 400}px;bottom:${name === 'gen' ? 40 : 0}px`);
     }, [name, picture]);
     await page.evaluate(() => document.fonts.ready);
@@ -31,7 +33,9 @@ const pages = {
   }
   await page.setViewportSize({ width: 180, height: 180 });
   await page.goto(base + '/404.html');
-  await page.setContent(`<body style="margin:0;background:#111214"><img src="${base}/assets/favicon.svg" width="180" height="180" style="display:block"></body>`, { waitUntil: 'networkidle' });
+  // The icon on a home screen is the icon of the app.
+  const icon = require('fs').readFileSync(path.join(__dirname, '../../../AudioSpectrumPro/Assets.xcassets/AppIcon.appiconset/AppIcon.png'), 'base64');
+  await page.setContent(`<body style="margin:0"><img src="data:image/png;base64,${icon}" width="180" height="180" style="display:block"></body>`, { waitUntil: 'networkidle' });
   await page.screenshot({ path: path.join(out, 'touch-icon.png') });
   await browser.close();
 })();

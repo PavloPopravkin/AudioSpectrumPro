@@ -2,13 +2,13 @@
 """Builds the public site from templates and texts. Standard library only.
 
     python3 AppStore/site-src/build.py                    write AppStore/site
-    python3 AppStore/site-src/build.py --check            only report missing and unknown texts
+    python3 AppStore/site-src/build.py --check            only report missing and unknown texts, long titles, wrong links and lost languages
     python3 AppStore/site-src/build.py --preview ar he --out /tmp/site
                                                           also build unfinished languages, with English in the gaps
 
 See README.md beside this file.
 """
-import argparse, hashlib, html, json, math, re, shutil, sys
+import argparse, hashlib, html, json, math, re, shutil, sys, unicodedata
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -41,11 +41,11 @@ def position(hz):
     return math.log(hz / 20) / math.log(1000)
 
 
-def hue(hz):
-    """CSS colour of a frequency, following the theme."""
+def hue(hz, ramp="r"):
+    """CSS colour of a frequency, following the theme: "r" for text and thin lines, "f" for large areas."""
     place = min(max(position(hz), 0), 1) * 9
     i = min(int(place), 8)
-    return f"color-mix(in srgb, var(--r{i + 1}) {round((place - i) * 100)}%, var(--r{i}))"
+    return f"color-mix(in srgb, var(--{ramp}{i + 1}) {round((place - i) * 100)}%, var(--{ramp}{i}))"
 
 
 def note_hz(name):
@@ -101,6 +101,11 @@ def demo_levels(t, count):
 COMMA = set("ca cs da de el es fi fr hr hu id it nl no pl pt-BR pt-PT ro ru sk sl sv tr uk vi".split())
 
 
+def width(text):
+    """Places a line takes in a list of search results: an ideograph takes two, a mark above or below a letter none."""
+    return sum(0 if unicodedata.category(c) in ("Mn", "Me", "Cf") else 2 if unicodedata.east_asian_width(c) in "WF" else 1 for c in text)
+
+
 class Texts:
     def __init__(self, lang, english):
         path = HERE / "texts" / f"{lang}.json"
@@ -121,6 +126,18 @@ class Texts:
 
     def plain(self, key):
         return re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", self.raw(key))
+
+    def faults(self):
+        """What a translation must share with English: search results cut a long line, and a link leads to the same page."""
+        out = []
+        for key, english in self.english.items():
+            for end, limit in ((".meta.title", 60), (".meta.desc", 155)):
+                if key.endswith(end) and width(self.plain(key)) > limit:
+                    out.append(f"{key} takes {width(self.plain(key))} of {limit} places")
+            links = [sorted(re.findall(r"\]\(([^)]+)\)", x)) for x in (self.raw(key), english)]
+            if links[0] != links[1]:
+                out.append(f"{key} links to {links[0]}, English to {links[1]}")
+        return out
 
 
 # ---- one page ----
@@ -203,8 +220,7 @@ class Page:
         return "".join(items)
 
     def f_guides(self):
-        hz = {"spectrum": 60, "levels": 260, "room": 1000, "tuner": 3500, "gen": 14000}
-        items = [f'<li style="--c:{hue(hz[p])}"><a href="{self.href(p)}">{self.text(p + ".h1")}{self.icon("arrow-right")}</a></li>'
+        items = [f'<li><a href="{self.href(p)}">{self.text(p + ".h1")}{self.icon("arrow-right")}</a></li>'
                  for p in GUIDES if p != self.id]
         return "".join(items)
 
@@ -248,15 +264,15 @@ class Page:
             out.append(f'<span{small} style="left:{position(hz) * 100:.2f}%">{self.hz(hz)}</span>')
         return "".join(out)
 
-    def f_ramp_stops(self):
-        return "".join(f'<stop offset="{i / 9:.4f}" stop-color="var(--r{i})"/>' for i in range(10))
+    def f_ramp_stops(self, ramp="r"):
+        return "".join(f'<stop offset="{i / 9:.4f}" stop-color="var(--{ramp}{i})"/>' for i in range(10))
 
     def f_live_picture(self):
         levels = demo_levels(2.62, 400)
         points = " ".join(f"{i * 1000 / 399:.1f},{(1 - v) * 400:.1f}" for i, v in enumerate(levels))
         return (f'<svg class="live-still" viewBox="0 0 1000 400" preserveAspectRatio="none" aria-hidden="true">'
-                f'<defs><linearGradient id="ramp">{self.f_ramp_stops()}</linearGradient></defs>'
-                f'<polygon points="0,400 {points} 1000,400" fill="url(#ramp)" opacity=".5"/>'
+                f'<defs><linearGradient id="ramp">{self.f_ramp_stops()}</linearGradient><linearGradient id="ramp-f">{self.f_ramp_stops("f")}</linearGradient></defs>'
+                f'<polygon points="0,400 {points} 1000,400" fill="url(#ramp-f)" opacity=".4"/>'
                 f'<polyline points="{points}" fill="none" stroke="url(#ramp)" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>')
 
     def f_advice(self):
@@ -297,7 +313,7 @@ class Page:
         out = []
         for i, (a, b) in enumerate(rows, 1):
             left, right = position(a) * 100, position(b) * 100
-            colours = ", ".join(hue(20 * 1000 ** ((left + (right - left) * k / 3) / 100)) for k in range(4))
+            colours = ", ".join(hue(20 * 1000 ** ((left + (right - left) * k / 3) / 100), "f") for k in range(4))
             out.append(f'<tr><th scope="row"><span class="range" dir="ltr">{self.number(a) if b < 1000 or a < 1000 and b < 1000 else self.hz(a)} - {self.hz(b)}</span>'
                        f'<span class="place" dir="ltr" aria-hidden="true"><i style="margin-left:{left:.1f}%;width:{right - left:.1f}%;background:linear-gradient(90deg,{colours})"></i></span></th>'
                        f'<td>{self.text(f"spectrum.map.{i}")}</td></tr>')
@@ -334,9 +350,11 @@ class Page:
     def f_screen(self, tab):
         """A real screenshot, only when the file is there: static/screens/<language>/<tab>.webp, English as the fallback."""
         for lang in (self.lang, "en"):
-            if (HERE / "static" / "screens" / lang / f"{tab}.webp").exists():
+            file = HERE / "static" / "screens" / lang / f"{tab}.webp"
+            if file.exists():
+                version = hashlib.sha256(file.read_bytes()).hexdigest()[:8]
                 name = html.escape(f"{self.t.plain('nav.' + tab)}, Audio Spectrum Pro")
-                return (f'<figure class="screen"><img src="/assets/screens/{lang}/{tab}.webp" width="1320" height="2868" '
+                return (f'<figure class="screen"><img src="/assets/screens/{lang}/{tab}.webp?v={version}" width="1320" height="2868" '
                         f'loading="lazy" decoding="async" alt="{name}"></figure>')
         return ""
 
@@ -380,7 +398,7 @@ class Page:
             level += sum(up * math.exp(-(math.log2(hz / f) / width) ** 2) for f, up, width in peaks)
             points.append(f"{x * 1000:.1f},{min(415, (4 - level) / 56 * 420):.1f}")
         line = " ".join(points)
-        return (f'<polygon id="advice-area" points="0,420 {line} 1000,420" fill="url(#ramp-a)" opacity=".5"/>'
+        return (f'<polygon id="advice-area" points="0,420 {line} 1000,420" fill="url(#ramp-af)" opacity=".4"/>'
                 f'<polyline id="advice-line" points="{line}" fill="none" stroke="url(#ramp-a)" stroke-width="2" vector-effect="non-scaling-stroke"/>')
 
     def f_decay_curve(self):
@@ -395,16 +413,19 @@ class Page:
 
     def f_bands(self):
         times = (2.4, 2.2, 2.0, 2.0, 1.8, 1.5, 1.1)
-        return "".join(f'<div style="--c:{hue(hz)};--v:{v / 2.4:.3f}"><b>{self.number(v, 1)}</b><i></i><span>{hz // 1000 if hz >= 1000 else hz}{"k" if hz >= 1000 else ""}</span></div>'
+        return "".join(f'<div style="--c:{hue(hz, "f")};--v:{v / 2.4:.3f}"><b>{self.number(v, 1)}</b><i></i><span>{hz // 1000 if hz >= 1000 else hz}{"k" if hz >= 1000 else ""}</span></div>'
                        for hz, v in zip((125, 250, 500, 1000, 2000, 4000, 8000), times))
 
     def f_dial(self):
-        out = []
-        for c in range(-50, 51, 5):
-            a = math.radians(c * 0.9)
-            r = 104 if c % 25 == 0 else 116
-            x1, y1, x2, y2 = (200 + r * math.sin(a), 150 - r * math.cos(a), 200 + 130 * math.sin(a), 150 - 130 * math.cos(a))
-            out.append(f'<path class="{"mid" if c == 0 else "tick"}" d="M{x1:.1f} {y1:.1f}L{x2:.1f} {y2:.1f}"/>')
+        """A band from -50 to 50 cents, its middle for "in tune", and a tick for every 10 cents."""
+        def at(cents, r):
+            a = math.radians(cents * 0.9)
+            return f"{200 + r * math.sin(a):.1f} {150 - r * math.cos(a):.1f}"
+
+        def arc(name, cents):
+            return f'<path class="{name}" d="M{at(-cents, 125)}A125 125 0 0 1 {at(cents, 125)}"/>'
+        out = [arc("band", 50), arc("mid", 3)]
+        out += [f'<path d="M{at(c, 106 if c % 50 else 100)}L{at(c, 112)}"/>' for c in range(-50, 51, 10) if c]
         return "".join(out)
 
     def f_hue(self, hz):
@@ -538,13 +559,23 @@ def main():
         ready = t.complete >= SITE["publish_from"]
         if ready:
             published.append(lang)
-        problems += len(t.missing) + len(t.unknown)
+        faults = t.faults()
+        problems += len(t.missing) + len(t.unknown) + len(faults)
         print(f"{lang:8} {t.complete:4.0%} {'published' if ready else 'preview' if lang in args.preview else 'held back, too little is translated'}")
         for label, keys in (("missing", t.missing), ("unknown", t.unknown)):
             if keys and lang not in args.preview:
                 print(f"         {label}: {', '.join(keys[:12])}{' ...' if len(keys) > 12 else ''}")
+        for fault in faults:
+            print(f"         {fault}")
+    # What is online is in AppStore/site. A language must not disappear from there because its file is gone or fell behind.
+    online = {f.parent.name for f in (HERE.parent / "site").glob("*/index.html")} - set(PAGES.values())
+    lost = sorted(online - set(published))
+    for lang in lost:
+        print(f"{lang:8} is on the site and would disappear. To take it down on purpose, delete AppStore/site/{lang} first")
     if args.check:
-        sys.exit(1 if problems else 0)
+        sys.exit(1 if problems or lost else 0)
+    if lost and not args.preview:
+        sys.exit("Nothing was built")
 
     # Assets. The folder is written anew each time: everything in it comes from here.
     if args.out.exists():

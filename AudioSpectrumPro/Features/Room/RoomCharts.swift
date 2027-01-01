@@ -10,6 +10,8 @@ struct BandBars: View {
     @Environment(\.dynamicTypeSize) private var typeSize
     let measurement: RoomMeasurement
     var other: RoomMeasurement?
+    /// For VoiceOver, which cannot tell the rooms apart by colour.
+    var names: (own: String, other: String)?
 
     private struct Row: Identifiable {
         let hz: Double
@@ -36,7 +38,12 @@ struct BandBars: View {
         .instrument()
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(l10n.room.perBand)
-        .accessibilityValue(spoken(measurement))
+        .accessibilityValue(spokenRooms)
+    }
+
+    private var spokenRooms: String {
+        guard let other, let names else { return spoken(measurement) }
+        return "\(names.own): \(spoken(measurement)). \(names.other): \(spoken(other))"
     }
 
     private func spoken(_ measurement: RoomMeasurement) -> String {
@@ -87,14 +94,19 @@ struct BandBars: View {
                         value(row.band, font: .body).foregroundStyle(palette.ink)
                         if other != nil { value(row.other, font: .body).foregroundStyle(palette.secondary) }
                     }
-                    GeometryReader { space in
-                        Rectangle().fill(row.band?.seconds == nil ? palette.raised : palette.hue(row.hz))
-                            .frame(width: max(8, space.size.width * CGFloat((row.band?.seconds ?? 0) / longest)))
-                    }
-                    .frame(height: 8)
+                    line(row.band, hz: row.hz, isOther: false)
+                    if other != nil { line(row.other, hz: row.hz, isOther: true) }
                 }
             }
         }
+    }
+
+    private func line(_ band: BandDecay?, hz: Double, isOther: Bool) -> some View {
+        GeometryReader { space in
+            Rectangle().fill(band?.seconds == nil ? palette.raised : palette.hue(hz).opacity(isOther ? 0.4 : 1))
+                .frame(width: max(8, space.size.width * CGFloat((band?.seconds ?? 0) / longest)))
+        }
+        .frame(height: 8)
     }
 
     private func value(_ band: BandDecay?, font: Font = .subheadline) -> some View {

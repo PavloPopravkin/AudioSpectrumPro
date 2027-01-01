@@ -50,6 +50,7 @@
 "save" = "Simpan";
 "saveTitle" = "Namakan bilik ini";
 "saveFailed" = "Bilik tidak dapat disimpan. Storan telefon mungkin penuh. Kosongkan sedikit ruang dan cuba lagi.";
+"deleteFailed" = "Bilik tidak dapat dipadamkan. Storan telefon mungkin penuh. Kosongkan sedikit ruang dan cuba lagi.";
 "roomName" = "Nama bilik";
 "suggestedName" = "Bilik %d";
 "savedRooms" = "Bilik yang disimpan";
@@ -81,9 +82,9 @@
 "helpGoodTitle" = "Cara mendapatkan bacaan yang baik";
 "helpGood" = "Letakkan telefon pada penyangga atau meja jauh dari dinding. Naikkan kelantangan dan pastikan suasana senyap. Ukur di beberapa tempat dalam bilik. Bacaan berbeza sedikit mengikut tempat. Simbol ± menunjukkan besarnya perbezaan itu.";
 "helpHowTitle" = "Cara pengukuran";
-"helpHow" = "Frekuensi nada meningkat daripada 100 Hz kepada 16 kHz. Daripada rakaman itu, app mengira respons impuls bilik dan membahagikannya mengikut jalur oktaf. App mengukur susutan aras sebanyak 30 dB (T30) atau 20 dB (T20). T10 hanya dipaparkan sebagai anggaran kasar.";
+"helpHow" = "Frekuensi nada meningkat daripada 100 Hz kepada 16 kHz. Dengan pembesar suara berwayar, nada bermula pada 50 Hz. Daripada rakaman itu, app mengira respons impuls bilik dan membahagikannya mengikut jalur oktaf. App mengukur susutan aras sebanyak 30 dB (T30) atau 20 dB (T20). T10 hanya dipaparkan sebagai anggaran kasar.";
 "helpBandsTitle" = "Jalur tanpa bacaan";
-"helpBands" = "Dalam setiap jalur, aras bunyi mesti melebihi aras hingar sekurang-kurangnya 35 dB untuk T20 dan 45 dB untuk T30. Jika bezanya kurang, bacaan tidak dipaparkan untuk mengelakkan ralat. Pembesar suara telefon sukar menghasilkan bunyi di bawah 250 Hz.";
+"helpBands" = "Dalam setiap jalur, aras bunyi mesti melebihi aras hingar sekurang-kurangnya 45 dB untuk T30, 35 dB untuk T20 dan 25 dB untuk anggaran T10. Jika bezanya kurang, bacaan tidak dipaparkan untuk mengelakkan ralat. Pembesar suara telefon sukar menghasilkan bunyi di bawah 250 Hz.";
 "helpSentenceTitle" = "Asas penilaian bilik";
 "helpSentence" = "Nilai rujukan lazim untuk bilik darjah ialah 0.6 s atau kurang (ANSI S12.60). Untuk dewan berisi padu 1000 m³, nilainya sekitar 1 s bagi ucapan dan 1.4 s bagi muzik (DIN 18041). Untuk dewan konsert besar, nilainya sekitar 2 s.";
 "helpLimitsTitle" = "Had pengukuran";

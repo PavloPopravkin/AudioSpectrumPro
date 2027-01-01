@@ -26,6 +26,7 @@ struct SavedRoomsList: View {
             }
             .listStyle(.plain)
             .scrollContentBackground(.hidden)
+            .alert(l10n.room.deleteFailed, isPresented: $model.isDeleteFailed) { Button(l10n.app.done) {} }
         }
     }
 

@@ -50,6 +50,7 @@
 "save" = "Lagre";
 "saveTitle" = "Gi rommet et navn";
 "saveFailed" = "Rommet ble ikke lagret. Lagringsplassen på telefonen kan være full. Frigjør plass og prøv igjen.";
+"deleteFailed" = "Rommet ble ikke slettet. Lagringsplassen på telefonen kan være full. Frigjør plass og prøv igjen.";
 "roomName" = "Romnavn";
 "suggestedName" = "Rom %d";
 "savedRooms" = "Lagrede rom";
@@ -81,9 +82,9 @@
 "helpGoodTitle" = "Slik får du et godt resultat";
 "helpGood" = "Sett telefonen på et stativ eller et bord et stykke fra veggene, skru opp volumet og vær stille. Mål flere steder i rommet. Etterklangstiden varierer litt fra sted til sted. ± viser hvor mye.";
 "helpHowTitle" = "Slik foregår målingen";
-"helpHow" = "En tone stiger fra 100 Hz til 16 kHz. Ut fra opptaket beregner appen rommets impulsrespons, deler den inn i oktavbånd og måler hvor raskt nivået faller med 30 dB (T30) eller 20 dB (T20). T10 vises bare som et grovt anslag.";
+"helpHow" = "En tone stiger fra 100 Hz til 16 kHz. Med en kablet høyttaler starter den på 50 Hz. Ut fra opptaket beregner appen rommets impulsrespons, deler den inn i oktavbånd og måler hvor raskt nivået faller med 30 dB (T30) eller 20 dB (T20). T10 vises bare som et grovt anslag.";
 "helpBandsTitle" = "Manglende oktavbånd";
-"helpBands" = "I hvert bånd må signalet ligge 35 dB over støyen for T20 og 45 dB for T30. Er forskjellen mindre, utelates verdien for å unngå feil. Høyttaleren i telefonen gjengir nesten ingen lyd under 250 Hz.";
+"helpBands" = "I hvert bånd må signalet ligge 45 dB over støyen for T30, 35 dB for T20 og 25 dB for en omtrentlig T10. Er forskjellen mindre, utelates verdien for å unngå feil. Høyttaleren i telefonen gjengir nesten ingen lyd under 250 Hz.";
 "helpSentenceTitle" = "Grunnlaget for vurderingen";
 "helpSentence" = "Typiske etterklangstider er opptil 0,6 s i klasserom (ANSI S12.60), ca. 1 s for foredrag og 1,4 s for musikk i en sal på 1000 m³ (DIN 18041) og rundt 2 s i store konsertsaler.";
 "helpLimitsTitle" = "Begrensninger";

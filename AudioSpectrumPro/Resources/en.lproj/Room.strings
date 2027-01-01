@@ -80,6 +80,7 @@
 "save" = "Save";
 "saveTitle" = "Name this room";
 "saveFailed" = "The room was not saved. The phone may be full: free some space and try again.";
+"deleteFailed" = "The room was not deleted. The phone may be full: free some space and try again.";
 "roomName" = "Room name";
 /* Suggested name of a saved room, %d is a running number. */
 "suggestedName" = "Room %d";
@@ -124,9 +125,9 @@
 "helpGoodTitle" = "Getting a good number";
 "helpGood" = "Put the phone on a stand or a table away from walls, turn the volume up and keep quiet. Measure at several places in the room: each differs a little, and ± says by how much.";
 "helpHowTitle" = "How it is measured";
-"helpHow" = "A tone rises from 100 Hz to 16 kHz. From the recording the app computes how the room answers to a click, splits it into octaves and reads the decay over 30 dB (T30) or 20 dB (T20). T10 is shown only as a rough value.";
+"helpHow" = "A tone rises from 100 Hz to 16 kHz. With a wired speaker it starts at 50 Hz. From the recording the app computes how the room answers to a click, splits it into octaves and reads the decay over 30 dB (T30) or 20 dB (T20). T10 is shown only as a rough value.";
 "helpBandsTitle" = "Missing bands";
-"helpBands" = "A band needs 35 dB between sound and noise for T20 and 45 dB for T30. With less there is no number instead of a wrong one. The speaker of a phone hardly reaches below 250 Hz.";
+"helpBands" = "A band needs 45 dB between sound and noise for T30, 35 dB for T20 and 25 dB for a rough T10. With less there is no number instead of a wrong one. The speaker of a phone hardly reaches below 250 Hz.";
 "helpSentenceTitle" = "What the sentence is based on";
 "helpSentence" = "Common reference values: up to 0.6 s for classrooms (ANSI S12.60), for a hall of 1000 m³ about 1 s for talks and 1.4 s for music (DIN 18041), around 2 s in large concert halls.";
 "helpLimitsTitle" = "Limits";

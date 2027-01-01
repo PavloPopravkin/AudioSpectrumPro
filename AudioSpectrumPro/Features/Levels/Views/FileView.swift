@@ -24,9 +24,7 @@ struct FileView: View {
                                   action: (l10n.levels.chooseAnother, choose)))
             }
         }
-        .fileImporter(isPresented: $isChoosing, allowedContentTypes: [.audio, .movie]) { result in
-            if case .success(let url) = result { session.open(url) }
-        }
+        .fileImporter(isPresented: $isChoosing, allowedContentTypes: [.audio, .movie]) { session.receive($0) }
     }
 
     private func choose() { isChoosing = true }

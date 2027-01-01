@@ -50,6 +50,7 @@
 "save" = "Mentés";
 "saveTitle" = "Nevezze el a termet";
 "saveFailed" = "A termet nem sikerült menteni. Lehet, hogy megtelt a telefon tárhelye. Szabadítson fel helyet, és próbálja újra.";
+"deleteFailed" = "A termet nem sikerült törölni. Lehet, hogy megtelt a telefon tárhelye. Szabadítson fel helyet, és próbálja újra.";
 "roomName" = "Terem neve";
 "suggestedName" = "%d. terem";
 "savedRooms" = "Mentett termek";
@@ -81,9 +82,9 @@
 "helpGoodTitle" = "A pontos méréshez";
 "helpGood" = "Tegye a telefont állványra vagy asztalra, távol a falaktól. Növelje a hangerőt, és maradjon csendben. Mérjen a terem több pontján. Az eredmények kissé eltérnek egymástól. Az eltérés mértékét a ± jel utáni szám mutatja.";
 "helpHowTitle" = "A mérés menete";
-"helpHow" = "A teszthang frekvenciája 100 Hz-ről 16 kHz-re nő. Az app a felvételből kiszámítja a terem impulzusválaszát, majd oktávsávokra bontja. A lecsengést 30 dB-es (T30) vagy 20 dB-es (T20) szakaszon méri. A T10 csak durva becslés.";
+"helpHow" = "A teszthang frekvenciája 100 Hz-ről 16 kHz-re nő. Vezetékes hangszóróval már 50 Hz-ről indul. Az app a felvételből kiszámítja a terem impulzusválaszát, majd oktávsávokra bontja. A lecsengést 30 dB-es (T30) vagy 20 dB-es (T20) szakaszon méri. A T10 csak durva becslés.";
 "helpBandsTitle" = "Hiányzó sávok";
-"helpBands" = "Egy sávban a jelnek a T20 méréséhez 35 dB-lel, a T30 méréséhez 45 dB-lel kell meghaladnia a zajszintet. Ha a különbség kisebb, az app a téves eredmény elkerülése érdekében nem jelez ki értéket. A telefon hangszórója 250 Hz alatt alig ad ki hangot.";
+"helpBands" = "Egy sávban a jelnek a T30 méréséhez 45 dB-lel, a T20 méréséhez 35 dB-lel, a közelítő T10-hez 25 dB-lel kell meghaladnia a zajszintet. Ha a különbség kisebb, az app a téves eredmény elkerülése érdekében nem jelez ki értéket. A telefon hangszórója 250 Hz alatt alig ad ki hangot.";
 "helpSentenceTitle" = "Az értékelés alapja";
 "helpSentence" = "Szokásos irányértékek: tantermekben legfeljebb 0,6 s (ANSI S12.60), 1000 m³-es teremben előadáshoz kb. 1 s, zenéhez 1,4 s (DIN 18041), nagy koncerttermekben kb. 2 s.";
 "helpLimitsTitle" = "Korlátok";

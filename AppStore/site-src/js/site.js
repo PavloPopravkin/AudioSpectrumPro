@@ -14,17 +14,17 @@
   const SPAN = Math.log(1000);
   const place = hz => Math.log(hz / 20) / SPAN;
   const hzAt = x => 20 * Math.exp(x * SPAN);
-  let ramp = [], ink = "", soft = "", paper = "";
+  let ramp = [], fill = [], ink = "", soft = "", paper = "";
   const rgb = hex => [1, 3, 5].map(i => parseInt(hex.slice(i, i + 2), 16));
-  const DARK = ["#fc6568", "#fe7551", "#fb8d41", "#f5a92d", "#cccd27", "#35dcab", "#2ad5e5", "#5cbefe", "#8ea5fe", "#bf8bf7"].map(rgb);
   function readTheme() {
     const css = getComputedStyle(document.documentElement);
-    ramp = DARK.map((_, i) => rgb(css.getPropertyValue(`--r${i}`).trim()));
+    /* ramp for text and thin lines, fill for large areas */
+    [ramp, fill] = ["r", "f"].map(set => Array.from({ length: 10 }, (_, i) => rgb(css.getPropertyValue(`--${set}${i}`).trim())));
     ink = css.getPropertyValue("--ink"); soft = css.getPropertyValue("--third"); paper = css.getPropertyValue("--paper");
   }
-  function hue(hz, colours = ramp) {
+  function hue(hz) {
     const p = clamp(place(hz), 0, 1) * 9, i = Math.min(Math.floor(p), 8), k = p - i;
-    return `rgb(${colours[i].map((c, n) => Math.round(c * (1 - k) + colours[i + 1][n] * k)).join(" ")})`;
+    return `rgb(${ramp[i].map((c, n) => Math.round(c * (1 - k) + ramp[i + 1][n] * k)).join(" ")})`;
   }
   const NAMES = ["C", "C♯", "D", "D♯", "E", "F", "F♯", "G", "G♯", "A", "A♯", "B"];
   function noteOf(hz) {
@@ -46,7 +46,7 @@
 
   /* ---- sound ---- */
   const audio = {
-    ctx: null, out: null, page: null, mic: null, stream: null, running: null, ringUntil: 0,
+    ctx: null, out: null, page: null, mic: null, stream: null, asking: null, running: null, ringUntil: 0,
     open() {
       if (!this.ctx) {
         this.ctx = new (window.AudioContext || window.webkitAudioContext)();
@@ -67,21 +67,29 @@
     /* On an iPhone sound of a web page follows the silent switch unless the page says that it plays. */
     session(type) { try { if (navigator.audioSession) navigator.audioSession.type = type; } catch { /* older Safari */ } },
     rang(seconds) { this.ringUntil = Math.max(this.ringUntil, performance.now() + seconds * 1000); },
+    /* True when the microphone is on. The person may take long to answer: a request that hush() has called off meanwhile gives false. */
     async listen() {
       if (!navigator.mediaDevices?.getUserMedia) throw new DOMException("", "NotSupportedError");
       stopTone();
       this.session("play-and-record");
-      this.stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false } });
+      const mine = this.asking = {};
+      let stream;
+      try { stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false } }); }
+      catch (e) { if (this.asking !== mine) return false; throw e; }
+      if (this.asking !== mine) { stream.getTracks().forEach(t => t.stop()); return false; }
+      this.asking = null;
+      this.stream = stream;
       const ctx = this.open();
       this.mic = this.analyser();
       this.source = ctx.createMediaStreamSource(this.stream);
       this.source.connect(this.mic);
       this.stream.getAudioTracks()[0].addEventListener("ended", () => setMic(false));
+      return true;
     },
     hush() {
       this.stream?.getTracks().forEach(t => t.stop());
       this.source?.disconnect();
-      this.stream = this.mic = this.source = null;
+      this.stream = this.mic = this.source = this.asking = null;
       this.session("playback");
     },
     get kind() { return this.mic ? "mic" : this.running || performance.now() < this.ringUntil ? "page" : "demo"; }
@@ -190,8 +198,11 @@
       this.colours();
     }
     colours() {
-      this.fill = this.g.createLinearGradient(0, 0, this.w || 1, 0);
-      ramp.forEach((c, i) => this.fill.addColorStop(i / 9, `rgb(${c.join(" ")})`));
+      [this.edge, this.fill] = [ramp, fill].map(colours => {
+        const across = this.g.createLinearGradient(0, 0, this.w || 1, 0);
+        colours.forEach((c, i) => across.addColorStop(i / 9, `rgb(${c.join(" ")})`));
+        return across;
+      });
     }
     line(values) {
       const { g, w, h } = this;
@@ -204,10 +215,10 @@
       if (!this.w) return;
       const { g, w, h } = this;
       g.clearRect(0, 0, w, h);
-      g.fillStyle = g.strokeStyle = this.fill;
+      g.fillStyle = this.fill; g.strokeStyle = this.edge;
       g.beginPath(); g.moveTo(0, h); this.lineOn(spectrum.now); g.lineTo(w, h); g.closePath();
-      g.globalAlpha = 0.5; g.fill(); g.globalAlpha = 1;
-      g.lineJoin = "round"; g.lineWidth = 2;
+      g.globalAlpha = 0.4; g.fill(); g.globalAlpha = 1;
+      g.lineJoin = "bevel"; g.lineWidth = 2;
       g.beginPath(); this.line(spectrum.now); g.stroke();
       if (this.room < 1) {
         g.globalAlpha = 0.55; g.lineWidth = 1.25; g.beginPath(); this.line(spectrum.peak); g.stroke(); g.globalAlpha = 1;
@@ -301,7 +312,7 @@
   const micText = micButton && $("span", micButton).textContent, micNoteText = micNote?.textContent;
   async function setMic(on) {
     if (on) {
-      try { await audio.listen(); micNote.textContent = micNoteText; }
+      try { if (!await audio.listen()) return; micNote.textContent = micNoteText; }
       catch (e) {
         audio.hush();
         micNote.textContent = texts[e.name === "NotAllowedError" || e.name === "SecurityError" ? "live.denied" : e.name === "NotSupportedError" || e.name === "TypeError" ? "live.unsupported" : "live.nomic"];
@@ -315,8 +326,8 @@
     if (!audio.mic && $("#tuner-mic")) showString();
     dock(); wake();
   }
-  micButton?.addEventListener("click", () => setMic(!audio.mic));
-  addEventListener("pagehide", () => { if (audio.mic) setMic(false); stopTone(); });
+  micButton?.addEventListener("click", () => { if (!audio.asking) setMic(!audio.mic); });
+  addEventListener("pagehide", () => { if (audio.mic || audio.asking) setMic(false); stopTone(); });
 
   /* ---- dock: what sounds now, with its spectrum and a stop button, while its own controls are out of sight ---- */
   const dockBox = $("#dock");
@@ -378,7 +389,6 @@
     $("#weight-a").textContent = num(80 + weighting(hz, "A"), 1);
     $("#weight-c").textContent = num(80 + weighting(hz, "C"), 1);
     $("#weight-mark").setAttribute("d", `M${x * 1000} 0V300`);
-    weight.style.setProperty("--thumb", hue(hz));
     weight.setAttribute("aria-valuetext", hzText(hz));
   }
   if (weight) { weight.addEventListener("input", showWeight); showWeight(); }
@@ -390,6 +400,7 @@
   ];
   const clap = $("#clap");
   let clapping = null;
+  const stopClap = () => { try { clapping?.stop(); } catch { /* already over */ } clapping = null; };
   const roomIndex = () => +$("[name=room]:checked").value - 1;
   function showRoom() {
     const times = ROOMS[roomIndex()], rt = (times[2] + times[3]) / 2, most = Math.max(...times);
@@ -420,10 +431,10 @@
     return buffer;
   }
   clap?.addEventListener("click", () => {
-    if (audio.mic) setMic(false);
+    if (audio.mic || audio.asking) setMic(false);
     audio.session("playback");
     const ctx = audio.open(), times = ROOMS[roomIndex()], rt = (times[2] + times[3]) / 2;
-    if (clapping) { try { clapping.stop(); } catch { /* already over */ } }
+    stopClap();
     const source = clapping = ctx.createBufferSource(), gain = ctx.createGain();
     source.buffer = clapSound(ctx, times); gain.gain.value = 0.7;
     source.connect(gain); gain.connect(audio.out); source.start();
@@ -436,7 +447,7 @@
       return k < 1;
     });
   });
-  if (clap) { $$("[name=room]").forEach(r => r.addEventListener("change", () => { clapping = null; showRoom(); })); showRoom(); }
+  if (clap) { $$("[name=room]").forEach(r => r.addEventListener("change", () => { stopClap(); showRoom(); })); showRoom(); }
 
   const calc = $("#calc");
   function showCalc() {
@@ -475,8 +486,9 @@
   }
   /* A plucked string after Karplus and Strong. The pitch is set by the playing speed, so the peg can be turned while it sounds. */
   const plucked = new Map();
+  const damp = () => { voice?.gain.gain.setTargetAtTime(0, audio.ctx.currentTime, 0.02); voice = null; };
   function pluck() {
-    if (audio.mic) setMic(false);
+    if (audio.mic || audio.asking) setMic(false);
     audio.session("playback");
     const ctx = audio.open(), hz = +string.dataset.hz, rate = ctx.sampleRate;
     if (!plucked.has(hz)) {
@@ -490,7 +502,7 @@
       plucked.set(hz, { buffer, tuned: rate / (period + 0.5) });
     }
     const { buffer, tuned } = plucked.get(hz);
-    if (voice) voice.gain.gain.setTargetAtTime(0, ctx.currentTime, 0.02);
+    damp();
     const source = ctx.createBufferSource(), gain = ctx.createGain(), me = string, start = performance.now();
     source.buffer = buffer; gain.gain.value = 0.8;
     voice = { source, gain, base: hz / tuned };
@@ -518,7 +530,7 @@
     peg.addEventListener("change", () => { if (!audio.mic && performance.now() > audio.ringUntil - 1200) pluck(); });
     $("#instrument")?.addEventListener("change", e => {
       $$(".strings").forEach(s => { s.hidden = s.dataset.strings !== e.target.value; });
-      string = strings()[0]; voice = null; showString();
+      string = strings()[0]; damp(); showString();
     });
     showString();
   }
@@ -574,7 +586,7 @@
     $("#gen-unit").textContent = noise ? texts["unit.hz"] : unit;
     const n = noteOf(tone);
     $("#gen-note").innerHTML = noise ? "" : `${noteHTML(n)} ${n.cents ? centsText(n.cents) : ""}`;
-    gen.style.setProperty("--c", hue(tone, DARK));
+    gen.style.setProperty("--c", hue(tone));
     gen.classList.toggle("is-noise", noise);
     freq.value = place(tone) * 1000;
     freq.setAttribute("aria-valuetext", `${hzText(tone)}, ${n.name}${n.octave}`);
@@ -593,9 +605,6 @@
       points.push(`${(x * 1000).toFixed(1)},${(100 - 78 * y).toFixed(1)}`);
     }
     $("#wave-line").setAttribute("points", points.join(" "));
-    /* The thumb of the slider rides on the wave. */
-    const width = freq.clientWidth, thumb = 44, x = (thumb / 2 + place(tone) * (width - thumb)) / width;
-    freq.style.setProperty("--ride", noise || turns > 25 ? 0 : (-0.39 * Math.sin(2 * Math.PI * x * turns - shift)).toFixed(3));
   }
   function noiseBuffer(ctx, pink) {
     const buffer = ctx.createBuffer(1, ctx.sampleRate * 4, ctx.sampleRate), out = buffer.getChannelData(0);
@@ -608,7 +617,7 @@
     return buffer;
   }
   function startTone() {
-    if (audio.mic) setMic(false);
+    if (audio.mic || audio.asking) setMic(false);
     audio.session("playback");
     const ctx = audio.open(), gain = ctx.createGain(), kind = kindNow(), now = ctx.currentTime;
     gain.gain.value = 0; gain.gain.setTargetAtTime(loudness(), now, 0.03); gain.connect(audio.out);
@@ -642,24 +651,33 @@
   }
   if (gen) {
     play.addEventListener("click", () => player ? stopTone() : startTone());
-    freq.addEventListener("input", () => {
-      if (kindNow() !== "tone") { $("[name=kind][value=tone]").checked = true; if (player) { stopTone(); startTone(); } }
-      showTone(hzAt(freq.value / 1000));
-    });
-    exact.addEventListener("input", () => { if (+exact.value >= 20 && +exact.value <= 20000) showTone(+exact.value, true); });
+    /* Whoever picks a frequency wants to hear it: noise and sweep give way to the tone. */
+    const toTone = () => {
+      if (kindNow() === "tone") return;
+      $("[name=kind][value=tone]").checked = true;
+      if (player) { stopTone(); startTone(); }
+    };
+    freq.addEventListener("input", () => { toTone(); showTone(hzAt(freq.value / 1000)); });
+    exact.addEventListener("input", () => { toTone(); if (+exact.value >= 20 && +exact.value <= 20000) showTone(+exact.value, true); });
     exact.addEventListener("change", () => showTone(+exact.value || 440));
     volume.addEventListener("input", () => player?.gain.gain.setTargetAtTime(loudness(), audio.ctx.currentTime, 0.02));
     $$("[name=kind]").forEach(k => k.addEventListener("change", () => { const on = !!player; stopTone(); showTone(tone); if (on) startTone(); }));
     $$(".set").forEach(b => b.addEventListener("click", () => {
-      $("[name=kind][value=tone]").checked = true;
+      toTone();
       showTone(+b.dataset.hz);
       gen.scrollIntoView({ behavior: calm.matches ? "auto" : "smooth" });
     }));
     showTone(440);
   }
 
+  /* ---- the filled part of the faders ---- */
+  $$(".volume input, .calc input").forEach(fader => {
+    const show = () => fader.style.setProperty("--at", (fader.value - fader.min) / (fader.max - fader.min));
+    fader.addEventListener("input", show); show();
+  });
+
   /* ---- theme changes, menu ---- */
-  light.addEventListener("change", () => { readTheme(); charts.forEach(c => c.colours()); wake(); });
+  light.addEventListener("change", () => { readTheme(); charts.forEach(c => c.colours()); readAt = 0; if (gen) showTone(tone); if (string && !audio.mic) showString(); wake(); });
   document.addEventListener("click", e => { const menu = $(".menu[open]"); if (menu && (!menu.contains(e.target) || e.target.closest("a"))) menu.open = false; });
   document.addEventListener("keydown", e => { const menu = $(".menu[open]"); if (e.key === "Escape" && menu) { menu.open = false; $("summary", menu).focus(); } });
 })();

@@ -50,6 +50,7 @@
 "save" = "Uložiť";
 "saveTitle" = "Pomenujte miestnosť";
 "saveFailed" = "Miestnosť sa nepodarilo uložiť. Úložisko telefónu je možno plné. Uvoľnite miesto a skúste to znova.";
+"deleteFailed" = "Miestnosť sa nepodarilo vymazať. Úložisko telefónu je možno plné. Uvoľnite miesto a skúste to znova.";
 "roomName" = "Názov miestnosti";
 "suggestedName" = "Miestnosť %d";
 "savedRooms" = "Uložené miestnosti";
@@ -81,9 +82,9 @@
 "helpGoodTitle" = "Ako získať presný výsledok";
 "helpGood" = "Dajte telefón na stojan alebo na stôl ďalej od stien, zvýšte hlasitosť a buďte ticho. Merajte na viacerých miestach v miestnosti. Výsledky sa mierne líšia a údaj za znamienkom ± ukazuje, o koľko.";
 "helpHowTitle" = "Ako prebieha meranie";
-"helpHow" = "Frekvencia tónu stúpa zo 100 Hz na 16 kHz. Apka z nahrávky vypočíta impulzovú odozvu miestnosti, rozdelí ju do oktávových pásiem a v každom zmeria pokles hladiny o 30 dB (T30) alebo 20 dB (T20). T10 slúži len ako hrubý odhad.";
+"helpHow" = "Frekvencia tónu stúpa zo 100 Hz na 16 kHz. S reproduktorom pripojeným káblom začína už na 50 Hz. Apka z nahrávky vypočíta impulzovú odozvu miestnosti, rozdelí ju do oktávových pásiem a v každom zmeria pokles hladiny o 30 dB (T30) alebo 20 dB (T20). T10 slúži len ako hrubý odhad.";
 "helpBandsTitle" = "Chýbajúce pásma";
-"helpBands" = "V danom pásme musí byť signál aspoň o 35 dB nad hlukom pozadia pre T20 a o 45 dB pre T30. Pri menšom odstupe by bol výsledok chybný, preto sa nezobrazí. Reproduktor telefónu pod 250 Hz takmer nehrá.";
+"helpBands" = "V danom pásme musí byť signál aspoň o 45 dB nad hlukom pozadia pre T30, o 35 dB pre T20 a o 25 dB pre približné T10. Pri menšom odstupe by bol výsledok chybný, preto sa nezobrazí. Reproduktor telefónu pod 250 Hz takmer nehrá.";
 "helpSentenceTitle" = "Z čoho vychádza hodnotenie";
 "helpSentence" = "Bežné orientačné hodnoty: v triedach do 0,6 s (ANSI S12.60), v sále s objemom 1000 m³ asi 1 s pre prednášky a 1,4 s pre hudbu (DIN 18041), vo veľkých koncertných sálach okolo 2 s.";
 "helpLimitsTitle" = "Obmedzenia";

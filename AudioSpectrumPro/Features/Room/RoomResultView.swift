@@ -56,7 +56,8 @@ struct RoomResultView: View {
             VStack(alignment: .leading, spacing: Space.m) {
                 Text(l10n.room.perBand).font(.headline).foregroundStyle(palette.ink)
                 if let compared { ComparisonLegend(name: room?.name ?? l10n.room.thisRoom, other: compared.name) }
-                BandBars(measurement: measurement, other: compared?.measurement)
+                BandBars(measurement: measurement, other: compared?.measurement,
+                         names: compared.map { (own: room?.name ?? l10n.room.thisRoom, other: $0.name) })
             }
             BandNotes(measurement: measurement)
             choices
@@ -78,7 +79,8 @@ struct RoomResultView: View {
             Menu {
                 Picker(l10n.room.compare, selection: $compared) {
                     Text(l10n.room.compareNone).tag(SavedRoom?.none)
-                    ForEach(others) { Text($0.name).tag(SavedRoom?.some($0)) }
+                    // Names can be equal, dates tell them apart.
+                    ForEach(others) { Text(verbatim: "\($0.name) · \(l10n.fmt.date($0.measurement.date))").tag(SavedRoom?.some($0)) }
                 }
             } label: {
                 Label(l10n.room.compare, systemImage: "chart.bar.xaxis")
@@ -115,7 +117,7 @@ struct RoomResultView: View {
 
     // MARK: - Buttons
 
-    private var suggestedName: String { l10n.room.suggestedName(store.rooms.count + 1) }
+    private var suggestedName: String { store.freeName { l10n.room.suggestedName($0) } }
 
     @ViewBuilder private var mainButton: some View {
         if room == nil {
@@ -275,7 +277,7 @@ extension L10n {
     func reason(_ band: BandDecay) -> String {
         let name = self.band(band.hz)
         guard band.flaw == .tooQuiet else { return room.bandNotStraight(name) }
-        return room.bandTooQuiet(name, fmt.db(band.range, digits: 0), fmt.db(DecayAnalysis.rangeT20, digits: 0))
+        return room.bandTooQuiet(name, fmt.db(band.range, digits: 0), fmt.db(DecayAnalysis.rangeT10, digits: 0))
     }
 }
 

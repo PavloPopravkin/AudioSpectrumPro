@@ -205,7 +205,7 @@ final class TunerAnalyzer: @unchecked Sendable {
             loop.perform { [self] in
                 deafUntil = isDeaf ? .infinity : Double(ring.end) / rate + 0.35
                 tracker = PitchTracker(gate: tracker.gate)
-                last = nil
+                // `last` stays: the next beat has to report that there is no note any more.
             }
         }
     }
