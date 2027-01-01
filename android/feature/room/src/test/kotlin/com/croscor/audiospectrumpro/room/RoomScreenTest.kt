@@ -4,6 +4,7 @@ import android.app.Application
 import android.graphics.Insets
 import android.view.WindowInsets
 import androidx.compose.ui.semantics.SemanticsActions
+import androidx.compose.ui.semantics.SemanticsProperties
 import androidx.compose.ui.test.SemanticsNodeInteraction
 import androidx.compose.ui.test.assertIsNotEnabled
 import androidx.compose.ui.test.longClick
@@ -25,6 +26,7 @@ import com.croscor.audiospectrumpro.testing.PHONE_ON_ITS_SIDE
 import com.croscor.audiospectrumpro.testing.PictureTest
 import com.croscor.audiospectrumpro.testing.TABLET
 import com.croscor.audiospectrumpro.ui.AppEnvironment
+import com.croscor.audiospectrumpro.ui.Fmt
 import com.croscor.audiospectrumpro.ui.SharePicture
 import com.croscor.audiospectrumpro.ui.Sharing
 import com.croscor.audiospectrumpro.ui.Theme
@@ -214,11 +216,34 @@ class RoomScreenTest : PictureTest() {
         scrollTo("Another room")
         tap("Another room")
         shoot("saved-choice")
+        // Two rooms can have one name, the date tells them apart.
+        val church = model.store.rooms.first { it.name == "St. Mary's" }
+        compose.onNodeWithText("St. Mary's · ${Fmt(context.resources).date(church.measurement.date)}").assertExists()
         tap("None")
         assertNull(model.compared)
         tap("Close")
         assertNull(model.opened)
         assertEquals(Stage.Ready, model.stage)
+    }
+
+    @Test fun bothRoomsAreRead() {
+        val model = open("saved")
+        val (own, other) = listOf(model.opened!!, model.compared!!).map { it.name }
+        val spoken = compose.onNodeWithContentDescription("Time for each octave band", substring = true).fetchSemanticsNode().config[SemanticsProperties.ContentDescription].single()
+        assertTrue(spoken, spoken.contains("$own: 125") && spoken.contains(". $other: 125"))
+    }
+
+    /** With large letters every band has a line of its own, and the second room a bar in it. */
+    @Test @Config(fontScale = 1.5f) fun twoRoomsInLargeText() {
+        open("saved")
+        scrollTo("Another room")
+        shoot("saved-large")
+    }
+
+    /** Below 25 dB there is no number at all: this is the level that has to be reached. */
+    @Test fun theNeededLevelIsTheOneOfARoughNumber() {
+        open("failed")
+        compose.onNodeWithText("25\u00A0dB needed", substring = true).assertExists()
     }
 
     @Test @Config(qualifiers = "ar-$PHONE", fontScale = 1.5f) fun savedRoomInArabic() {
@@ -272,6 +297,20 @@ class RoomScreenTest : PictureTest() {
         assertEquals(listOf("Main hall", "Control room"), model.store.rooms.map { it.name })
         tap("Control room")
         assertEquals("Control room", model.opened?.name)
+    }
+
+    @Test fun aRoomThatCouldNotBeDeletedSaysSo() {
+        val model = open("history")
+        // A folder in the place of the new file stands in for a full phone.
+        File(folder.root, "rooms.json.new/inside").mkdirs()
+        compose.onNodeWithText("St. Mary's").performTouchInput { longClick() }
+        settle()
+        tap("Delete")
+        assertEquals(3, model.store.rooms.size)
+        shoot("list-delete-failed")
+        compose.onNodeWithText("The room was not deleted.", substring = true).assertExists()
+        tap("Done")
+        compose.onNodeWithText("The room was not deleted.", substring = true).assertDoesNotExist()
     }
 
     @Test @Config(qualifiers = "ar-$PHONE", fontScale = 1.5f) fun savedRoomsInArabic() { open("history"); shoot("list-ar-large") }

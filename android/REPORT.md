@@ -72,4 +72,4 @@ The English texts name none, some translations do. They need new words for Andro
 1. May the app use the review library of the store, although it is not AndroidX?
 2. Which site of the statistics gets the Android app?
 3. Who words the texts of the table above?
-4. The version is 2.0 (code 1), as on the iPhone. Is that the number for the first release in the store?
+4. The version is 2.0.1, as on the iPhone. Is that the number for the first release in the store?

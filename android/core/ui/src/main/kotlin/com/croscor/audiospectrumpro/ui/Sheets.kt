@@ -191,7 +191,10 @@ fun <T> ChoiceMenu(selection: T?, choices: List<T>, name: @Composable (T) -> Str
     }
 }
 
-/** A question in the middle of the screen. [confirm] is the main answer; [isHarmful] writes it in the colour of trouble. */
+/**
+ * A question in the middle of the screen. [confirm] is the main answer; [isHarmful] writes it in the colour of trouble.
+ * Without [hasChoice] it only tells something, and [confirm] is the one button.
+ */
 @Composable
 fun AppDialog(
     title: String,
@@ -201,6 +204,7 @@ fun AppDialog(
     text: String? = null,
     isHarmful: Boolean = false,
     isEnabled: Boolean = true,
+    hasChoice: Boolean = true,
     content: (@Composable ColumnScope.() -> Unit)? = null,
 ) = Dialog(onCancel, DialogProperties(usePlatformDefaultWidth = false)) {
     val palette = LocalPalette.current
@@ -212,7 +216,7 @@ fun AppDialog(
         if (text != null) AppText(text, style = Type.subheadline, color = palette.secondary)
         content?.invoke(this)
         Row(Modifier.fillMaxWidth(), Arrangement.spacedBy(Space.s)) {
-            QuietButton(textOf(R.string.app_cancel), onCancel, Modifier.weight(1f))
+            if (hasChoice) QuietButton(textOf(R.string.app_cancel), onCancel, Modifier.weight(1f))
             if (isHarmful) {
                 Box(
                     Modifier.weight(1f).background(palette.bad, Space.block).clickable(role = Role.Button, onClick = onConfirm)

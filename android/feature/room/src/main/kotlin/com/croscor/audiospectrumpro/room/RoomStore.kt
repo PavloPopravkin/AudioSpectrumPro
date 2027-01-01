@@ -18,15 +18,27 @@ internal data class SavedRoom(val name: String, val measurement: RoomMeasurement
 internal class RoomStore(private val file: File) {
     var rooms by mutableStateOf(emptyList<SavedRoom>())
         private set
+    /** False while the file holds something that could be neither read nor put aside: saving would destroy it. */
+    private var canWrite = true
 
     init {
-        if (file.isFile) try {
+        if (file.exists()) try {
             rooms = RoomJson.read(file.readText())
         } catch (_: JSONException) {
             // Keep what cannot be read instead of writing over it.
-            file.renameTo(File(file.path + ".unreadable"))
+            canWrite = file.renameTo(placeAside())
         } catch (_: IOException) {
+            canWrite = false
         }
+    }
+
+    /** The first free name: an older file that was put aside stays too. */
+    private fun placeAside() = generateSequence(1) { it + 1 }.map { File(file.path + ".unreadable" + if (it == 1) "" else "$it") }.first { !it.exists() }
+
+    /** The first numbered name that no room has. After a deletion the count alone would repeat one. */
+    fun freeName(name: (Int) -> String): String {
+        val taken = rooms.mapTo(HashSet()) { it.name }
+        return generateSequence(rooms.size + 1) { it + 1 }.map(name).first { it !in taken }
     }
 
     fun add(room: SavedRoom) = keep(listOf(room) + rooms)
@@ -34,6 +46,7 @@ internal class RoomStore(private val file: File) {
 
     /** The list shows only what is really on the disk. False when the phone is full. */
     private fun keep(new: List<SavedRoom>): Boolean {
+        if (!canWrite) return false
         val draft = File(file.path + ".new")
         try {
             file.parentFile?.mkdirs()

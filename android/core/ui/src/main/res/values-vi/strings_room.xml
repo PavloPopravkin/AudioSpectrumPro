@@ -53,6 +53,7 @@
     <string name="room_save">Lưu</string>
     <string name="room_save_title">Đặt tên cho phòng này</string>
     <string name="room_save_failed">Không thể lưu phòng. Bộ nhớ điện thoại có thể đã đầy. Hãy giải phóng dung lượng rồi thử lại.</string>
+    <string name="room_delete_failed">Không thể xóa phòng. Bộ nhớ điện thoại có thể đã đầy. Hãy giải phóng dung lượng rồi thử lại.</string>
     <string name="room_room_name">Tên phòng</string>
     <string name="room_suggested_name">Phòng %d</string>
     <string name="room_saved_rooms">Phòng đã lưu</string>
@@ -84,9 +85,9 @@
     <string name="room_help_good_title">Cách đo chính xác</string>
     <string name="room_help_good">Đặt điện thoại trên giá đỡ hoặc bàn, cách xa tường. Tăng âm lượng và giữ im lặng. Hãy đo ở nhiều vị trí trong phòng vì kết quả sẽ hơi khác nhau. Số sau dấu ± cho biết mức chênh lệch.</string>
     <string name="room_help_how_title">Cách đo thời gian vang</string>
-    <string name="room_help_how">Điện thoại phát một âm có tần số tăng từ 100 Hz đến 16 kHz. Từ bản thu, ứng dụng tính đáp ứng xung của phòng, chia thành các dải quãng tám rồi đo thời gian mức âm giảm 30 dB (T30) hoặc 20 dB (T20). T10 chỉ là giá trị ước tính sơ bộ.</string>
+    <string name="room_help_how">Điện thoại phát một âm có tần số tăng từ 100 Hz đến 16 kHz. Với loa có dây, âm bắt đầu từ 50 Hz. Từ bản thu, ứng dụng tính đáp ứng xung của phòng, chia thành các dải quãng tám rồi đo thời gian mức âm giảm 30 dB (T30) hoặc 20 dB (T20). T10 chỉ là giá trị ước tính sơ bộ.</string>
     <string name="room_help_bands_title">Dải tần không có kết quả</string>
-    <string name="room_help_bands">Ở mỗi dải tần, mức âm phải cao hơn mức ồn nền ít nhất 35 dB để đo T20 và 45 dB để đo T30. Nếu chênh lệch nhỏ hơn, ứng dụng sẽ bỏ trống để tránh đưa ra kết quả sai. Loa điện thoại hầu như không phát được âm dưới 250 Hz.</string>
+    <string name="room_help_bands">Ở mỗi dải tần, mức âm phải cao hơn mức ồn nền ít nhất 45 dB để đo T30, 35 dB để đo T20 và 25 dB để ước lượng T10. Nếu chênh lệch nhỏ hơn, ứng dụng sẽ bỏ trống để tránh đưa ra kết quả sai. Loa điện thoại hầu như không phát được âm dưới 250 Hz.</string>
     <string name="room_help_sentence_title">Cơ sở của nhận xét</string>
     <string name="room_help_sentence">Các mốc tham khảo phổ biến là tối đa 0,6 s cho phòng học (ANSI S12.60), khoảng 1 s cho thuyết trình và 1,4 s cho âm nhạc trong hội trường 1000 m³ (DIN 18041) và khoảng 2 s trong phòng hòa nhạc lớn.</string>
     <string name="room_help_limits_title">Giới hạn</string>

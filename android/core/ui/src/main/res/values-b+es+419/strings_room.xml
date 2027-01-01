@@ -53,6 +53,7 @@
     <string name="room_save">Guardar</string>
     <string name="room_save_title">Ponle nombre a la sala</string>
     <string name="room_save_failed">No se pudo guardar la sala. Es posible que el almacenamiento del teléfono esté lleno. Libera espacio y vuelve a intentarlo.</string>
+    <string name="room_delete_failed">No se pudo eliminar la sala. Es posible que el almacenamiento del teléfono esté lleno. Libera espacio y vuelve a intentarlo.</string>
     <string name="room_room_name">Nombre de la sala</string>
     <string name="room_suggested_name">Sala %d</string>
     <string name="room_saved_rooms">Salas guardadas</string>
@@ -84,9 +85,9 @@
     <string name="room_help_good_title">Cómo medir con precisión</string>
     <string name="room_help_good">Coloca el celular en un soporte o sobre una mesa, lejos de las paredes. Sube el volumen y guarda silencio. Mide en varios puntos de la sala. El tiempo varía un poco de un punto a otro y el símbolo ± indica cuánto.</string>
     <string name="room_help_how_title">Cómo se mide</string>
-    <string name="room_help_how">El tono sube de 100 Hz a 16 kHz. A partir de la grabación, la app calcula la respuesta al impulso de la sala, la divide en bandas de octava y mide el decaimiento en un tramo de 30 dB (T30) o 20 dB (T20). El T10 solo se muestra como valor aproximado.</string>
+    <string name="room_help_how">El tono sube de 100 Hz a 16 kHz. Con una bocina con cable empieza en 50 Hz. A partir de la grabación, la app calcula la respuesta al impulso de la sala, la divide en bandas de octava y mide el decaimiento en un tramo de 30 dB (T30) o 20 dB (T20). El T10 solo se muestra como valor aproximado.</string>
     <string name="room_help_bands_title">Bandas sin resultado</string>
-    <string name="room_help_bands">En cada banda, la señal debe superar el ruido en 35 dB para el T20 y en 45 dB para el T30. Si la diferencia es menor, se omite el valor para evitar errores. El parlante de un celular apenas reproduce frecuencias por debajo de 250 Hz.</string>
+    <string name="room_help_bands">En cada banda, la señal debe superar el ruido en 45 dB para el T30, en 35 dB para el T20 y en 25 dB para un T10 aproximado. Si la diferencia es menor, se omite el valor para evitar errores. El parlante de un celular apenas reproduce frecuencias por debajo de 250 Hz.</string>
     <string name="room_help_sentence_title">En qué se basa la valoración</string>
     <string name="room_help_sentence">Valores de referencia habituales: hasta 0,6 s en aulas (ANSI S12.60). En una sala de 1000 m³, alrededor de 1 s para charlas y 1,4 s para música (DIN 18041). En grandes salas de conciertos, unos 2 s.</string>
     <string name="room_help_limits_title">Limitaciones</string>

@@ -53,6 +53,7 @@
     <string name="room_save">保存</string>
     <string name="room_save_title">部屋に名前を付ける</string>
     <string name="room_save_failed">部屋を保存できませんでした。スマートフォンのストレージに空きがない可能性があります。空き容量を増やしてから、もう一度お試しください。</string>
+    <string name="room_delete_failed">部屋を削除できませんでした。スマートフォンのストレージに空きがない可能性があります。空き容量を増やしてから、もう一度お試しください。</string>
     <string name="room_room_name">部屋の名前</string>
     <string name="room_suggested_name">部屋%d</string>
     <string name="room_saved_rooms">保存した部屋</string>
@@ -84,9 +85,9 @@
     <string name="room_help_good_title">正確に測定するには</string>
     <string name="room_help_good">壁から離れたスタンドやテーブルに端末を置き、音量を上げて静かにしてください。部屋の中で場所を変えて何度か測定してください。測定値は場所によって少しずつ異なります。±はそのばらつきを示します。</string>
     <string name="room_help_how_title">測定の仕組み</string>
-    <string name="room_help_how">100 Hzから16 kHzまで徐々に高くなる音を出します。マイクで拾った音から部屋のインパルス応答を求め、オクターブバンドごとに30 dB（T30）または20 dB（T20）の減衰を解析します。T10は概算値としてのみ表示します。</string>
+    <string name="room_help_how">100 Hzから16 kHzまで徐々に高くなる音を出します。有線スピーカーでは50 Hzから始まります。マイクで拾った音から部屋のインパルス応答を求め、オクターブバンドごとに30 dB（T30）または20 dB（T20）の減衰を解析します。T10は概算値としてのみ表示します。</string>
     <string name="room_help_bands_title">測定値がない帯域</string>
-    <string name="room_help_bands">帯域ごとに、測定音と暗騒音のレベル差がT20では35 dB、T30では45 dB必要です。差が足りない場合は誤った値を示さないよう、測定値を表示しません。端末の内蔵スピーカーでは250 Hz未満の音はほとんど出ません。</string>
+    <string name="room_help_bands">帯域ごとに、測定音と暗騒音のレベル差がT30では45 dB、T20では35 dB、目安としてのT10では25 dB必要です。差が足りない場合は誤った値を示さないよう、測定値を表示しません。端末の内蔵スピーカーでは250 Hz未満の音はほとんど出ません。</string>
     <string name="room_help_sentence_title">用途を判断する基準</string>
     <string name="room_help_sentence">一般的な目安は、教室で0.6 s以下（ANSI S12.60）、容積1000 m³のホールでは講演で約1 s、音楽で約1.4 s（DIN 18041）、大規模なコンサートホールで約2 sです。</string>
     <string name="room_help_limits_title">測定の限界</string>

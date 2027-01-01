@@ -114,7 +114,7 @@ private fun KindPicker(model: GeneratorModel) =
 @Composable
 private fun Signal(env: AppEnvironment, model: GeneratorModel, isTight: Boolean) = when (model.kind) {
     SignalKind.TONE -> ToneControls(model, env.settings.a4.value, isTight)
-    SignalKind.SWEEP -> SweepControls(model, isTight)
+    SignalKind.SWEEP -> SweepControls(model, env.settings.a4.value, isTight)
     SignalKind.PINK -> Noise(model, textOf(R.string.generator_pink_title), textOf(R.string.generator_pink_text))
     SignalKind.WHITE -> Noise(model, textOf(R.string.generator_white_title), textOf(R.string.generator_white_text))
 }

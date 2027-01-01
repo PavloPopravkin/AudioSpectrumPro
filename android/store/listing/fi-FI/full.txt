@@ -12,7 +12,7 @@ HUONEEN JÄLKIKAIUNTA (RT60)
 Laske puhelin alustalle ja napauta Mittaa. Puhelin toistaa taajuuspyyhkäisyn ja kuuntelee, miten ääni vaimenee huoneessa. Näet koko huoneen jälkikaiunta-ajan ja kunkin oktaavikaistan jälkikaiunta-ajan erikseen. Sovellus kertoo selkeästi, mitä tulos merkitsee puheen ja musiikin kannalta. Voit mitata myös taputtamalla käsiä tai puhkaisemalla ilmapallon. Tallenna huoneet ja vertaa tuloksia ennen muutoksia ja niiden jälkeen.
 
 VIRITIN
-Viritä kitara, basso, ukulele, viulu, alttoviulu, sello, mandoliini tai banjo. Käytössäsi on myös kromaattinen viritin. Viritin tunnistaa sävelet matalaan H:hon asti. Näytön lukemat erottuvat nuottitelineeltä asti. Napauta kieltä kuullaksesi sen sävelen. Voit käyttää vaihtoehtoisia virityksiä ja capoa sekä valita oman viritystaajuuden.
+Viritä kitara, basso, ukulele, viulu, alttoviulu, sello, mandoliini tai banjo. Käytössäsi on myös kromaattinen viritin. Viritin tunnistaa sävelet matalaan H:hon (B) asti. Näytön lukemat erottuvat nuottitelineeltä asti. Napauta kieltä kuullaksesi sen sävelen. Voit käyttää vaihtoehtoisia virityksiä ja capoa sekä valita oman viritystaajuuden.
 
 GENERAATTORI
 Toista puhdas sävel 20 hertsistä 20 kilohertsiin, taajuuspyyhkäisy tai pinkkiä tai valkoista kohinaa. Ääni jatkuu, kun tarkastelet spektriä, joten voit testata kaiuttimen paikan päällä.

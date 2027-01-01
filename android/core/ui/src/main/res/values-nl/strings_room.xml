@@ -53,6 +53,7 @@
     <string name="room_save">Bewaar</string>
     <string name="room_save_title">Geef de ruimte een naam</string>
     <string name="room_save_failed">De ruimte is niet bewaard. Mogelijk is de opslagruimte op je telefoon vol. Maak ruimte vrij en probeer het opnieuw.</string>
+    <string name="room_delete_failed">De ruimte is niet verwijderd. Mogelijk is de opslagruimte op je telefoon vol. Maak ruimte vrij en probeer het opnieuw.</string>
     <string name="room_room_name">Naam van de ruimte</string>
     <string name="room_suggested_name">Ruimte %d</string>
     <string name="room_saved_rooms">Bewaarde ruimtes</string>
@@ -84,9 +85,9 @@
     <string name="room_help_good_title">Zo meet je nauwkeurig</string>
     <string name="room_help_good">Zet je telefoon op een statief of tafel, uit de buurt van muren. Zet het volume hoger en wees stil. Meet op meerdere plekken in de ruimte. De waarden verschillen per plek. Het getal na ± geeft aan hoeveel.</string>
     <string name="room_help_how_title">Zo werkt de meting</string>
-    <string name="room_help_how">De toon stijgt van 100 Hz naar 16 kHz. Uit de opname berekent de app de impulsrespons van de ruimte. De app splitst die op in octaafbanden en meet per band hoe snel het niveau 30 dB (T30) of 20 dB (T20) daalt. T10 is alleen een ruwe schatting.</string>
+    <string name="room_help_how">De toon stijgt van 100 Hz naar 16 kHz. Via een luidspreker met snoer begint hij al bij 50 Hz. Uit de opname berekent de app de impulsrespons van de ruimte. De app splitst die op in octaafbanden en meet per band hoe snel het niveau 30 dB (T30) of 20 dB (T20) daalt. T10 is alleen een ruwe schatting.</string>
     <string name="room_help_bands_title">Ontbrekende banden</string>
-    <string name="room_help_bands">Per band moet het signaal minstens 35 dB boven het achtergrondgeluid uitkomen voor T20 en 45 dB voor T30. Bij een kleiner verschil laat de app de waarde weg omdat die onbetrouwbaar zou zijn. De luidspreker van een telefoon geeft tonen onder 250 Hz nauwelijks weer.</string>
+    <string name="room_help_bands">Per band moet het signaal minstens 45 dB boven het achtergrondgeluid uitkomen voor T30, 35 dB voor T20 en 25 dB voor een globale T10. Bij een kleiner verschil laat de app de waarde weg omdat die onbetrouwbaar zou zijn. De luidspreker van een telefoon geeft tonen onder 250 Hz nauwelijks weer.</string>
     <string name="room_help_sentence_title">Waarop is het oordeel gebaseerd?</string>
     <string name="room_help_sentence">Gangbare richtwaarden zijn maximaal 0,6 s voor klaslokalen (ANSI S12.60) en ongeveer 2 s voor grote concertzalen. Voor een zaal van 1000 m³ geldt ongeveer 1 s voor lezingen en 1,4 s voor muziek (DIN 18041).</string>
     <string name="room_help_limits_title">Beperkingen</string>

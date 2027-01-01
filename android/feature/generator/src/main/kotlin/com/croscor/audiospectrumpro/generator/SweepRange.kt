@@ -45,7 +45,7 @@ private val LABELLED = listOf(20.0, 100.0, 1_000.0, 10_000.0)
  * A finger takes the nearer handle and moves it along, so two handles that stand together can always be told apart.
  */
 @Composable
-internal fun SweepRange(model: GeneratorModel, modifier: Modifier = Modifier) = Instrument {
+internal fun SweepRange(model: GeneratorModel, a4: Double, modifier: Modifier = Modifier) = Instrument {
     val palette = LocalPalette.current
     val fmt = LocalFmt.current
     val density = LocalDensity.current
@@ -102,9 +102,9 @@ internal fun SweepRange(model: GeneratorModel, modifier: Modifier = Modifier) = 
         ) {
             // For TalkBack only: the finger is taken care of above.
             Box(Modifier.offset { IntOffset((x(model.sweepLow) - edge).toInt(), 0) }.size(Space.touch, HEIGHT)
-                .adjustsFrequency(textOf(R.string.generator_sweep_from), { fmt.spokenHz(it, unit) }, { model.sweepLow }) { model.changeSweepLow(it); model.sweepChanged() })
+                .adjustsFrequency(textOf(R.string.generator_sweep_from), { fmt.spokenHz(it, unit, a4) }, { model.sweepLow }) { model.changeSweepLow(it); model.sweepChanged() })
             Box(Modifier.offset { IntOffset((x(model.sweepHigh) - edge).toInt(), 0) }.size(Space.touch, HEIGHT)
-                .adjustsFrequency(textOf(R.string.generator_sweep_to), { fmt.spokenHz(it, unit) }, { model.sweepHigh }) { model.changeSweepHigh(it); model.sweepChanged() })
+                .adjustsFrequency(textOf(R.string.generator_sweep_to), { fmt.spokenHz(it, unit, a4) }, { model.sweepHigh }) { model.changeSweepHigh(it); model.sweepChanged() })
         }
     }
 }

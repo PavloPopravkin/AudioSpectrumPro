@@ -53,6 +53,7 @@
     <string name="room_save">Zachowaj</string>
     <string name="room_save_title">Nazwij salę</string>
     <string name="room_save_failed">Nie udało się zachować sali. Pamięć telefonu może być pełna. Zwolnij trochę miejsca i spróbuj ponownie.</string>
+    <string name="room_delete_failed">Nie udało się usunąć sali. Pamięć telefonu może być pełna. Zwolnij trochę miejsca i spróbuj ponownie.</string>
     <string name="room_room_name">Nazwa sali</string>
     <string name="room_suggested_name">Sala %d</string>
     <string name="room_saved_rooms">Zachowane sale</string>
@@ -84,9 +85,9 @@
     <string name="room_help_good_title">Jak uzyskać dokładny wynik</string>
     <string name="room_help_good">Umieść telefon na statywie lub stole z dala od ścian. Zwiększ głośność i zachowaj ciszę. Wykonaj pomiary w kilku miejscach. Wyniki będą się nieco różnić. Wartość po znaku ± pokazuje, o ile.</string>
     <string name="room_help_how_title">Jak przebiega pomiar</string>
-    <string name="room_help_how">Częstotliwość tonu rośnie od 100 Hz do 16 kHz. Na podstawie nagrania aplikacja oblicza odpowiedź impulsową pomieszczenia, dzieli ją na pasma oktawowe i mierzy czas spadku poziomu o 30 dB (T30) lub 20 dB (T20). Wartość T10 jest tylko orientacyjna.</string>
+    <string name="room_help_how">Częstotliwość tonu rośnie od 100 Hz do 16 kHz. Przez głośnik na kablu ton zaczyna się od 50 Hz. Na podstawie nagrania aplikacja oblicza odpowiedź impulsową pomieszczenia, dzieli ją na pasma oktawowe i mierzy czas spadku poziomu o 30 dB (T30) lub 20 dB (T20). Wartość T10 jest tylko orientacyjna.</string>
     <string name="room_help_bands_title">Brakujące pasma</string>
-    <string name="room_help_bands">W danym paśmie poziom sygnału musi przekraczać poziom tła o 35 dB dla T20 i o 45 dB dla T30. Przy mniejszej różnicy aplikacja pomija wynik, bo byłby niewiarygodny. Głośnik telefonu słabo odtwarza częstotliwości poniżej 250 Hz.</string>
+    <string name="room_help_bands">W danym paśmie poziom sygnału musi przekraczać poziom tła o 45 dB dla T30, o 35 dB dla T20 i o 25 dB dla przybliżonego T10. Przy mniejszej różnicy aplikacja pomija wynik, bo byłby niewiarygodny. Głośnik telefonu słabo odtwarza częstotliwości poniżej 250 Hz.</string>
     <string name="room_help_sentence_title">Na czym opiera się ocena</string>
     <string name="room_help_sentence">Typowe wartości odniesienia: do 0,6 s w klasach (ANSI S12.60), około 1 s dla wystąpień i 1,4 s dla muzyki w sali o objętości 1000 m³ (DIN 18041) oraz około 2 s w dużych salach koncertowych.</string>
     <string name="room_help_limits_title">Ograniczenia</string>

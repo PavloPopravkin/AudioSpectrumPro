@@ -47,9 +47,34 @@ class RoomStoreTest {
             val store = RoomStore(file)
             assertTrue(store.rooms.isEmpty())
             store.add(SavedRoom("New", measurement))
-            assertEquals(text, File(file.path + ".unreadable").readText())
             assertEquals(1, RoomStore(file).rooms.size)
         }
+        // The second one does not take the place of the first.
+        assertEquals("not json", File(file.path + ".unreadable").readText())
+        assertEquals("""[{"id":"1","name":"x"}]""", File(file.path + ".unreadable2").readText())
+    }
+
+    /** A folder in the place of the file stands in for a file that the phone does not give out. */
+    @Test fun whatCouldNotBeReadIsNotWrittenOver() {
+        val kept = File(file, "kept").apply { parentFile!!.mkdirs(); writeText("rooms") }
+        val store = RoomStore(file)
+        assertFalse(store.add(SavedRoom("New", measurement)))
+        assertTrue(store.rooms.isEmpty())
+        assertEquals("rooms", kept.readText())
+        assertFalse(File(file.path + ".new").exists())
+    }
+
+    @Test fun aSuggestedNameIsFree() {
+        val store = RoomStore(file)
+        fun suggested() = store.freeName { "Room $it" }
+        assertEquals("Room 1", suggested())
+        repeat(3) { store.add(SavedRoom(suggested(), measurement)) }
+        assertEquals("Room 4", suggested())
+        // Two are left, and one of them is called "Room 3".
+        store.delete(store.rooms.first { it.name == "Room 1" })
+        assertEquals("Room 4", suggested())
+        store.delete(store.rooms.first { it.name == "Room 3" })
+        assertEquals("Room 3", suggested())
     }
 
     /** A folder that cannot be written to stands in for a full phone. */

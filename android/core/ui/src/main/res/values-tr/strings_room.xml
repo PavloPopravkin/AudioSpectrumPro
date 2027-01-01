@@ -53,6 +53,7 @@
     <string name="room_save">Kaydet</string>
     <string name="room_save_title">Odaya ad verin</string>
     <string name="room_save_failed">Oda kaydedilemedi. Telefonun saklama alanı dolu olabilir. Biraz yer açıp tekrar deneyin.</string>
+    <string name="room_delete_failed">Oda silinemedi. Telefonun saklama alanı dolu olabilir. Biraz yer açıp tekrar deneyin.</string>
     <string name="room_room_name">Oda adı</string>
     <string name="room_suggested_name">Oda %d</string>
     <string name="room_saved_rooms">Kayıtlı odalar</string>
@@ -84,9 +85,9 @@
     <string name="room_help_good_title">Daha iyi sonuç almak için</string>
     <string name="room_help_good">Telefonu duvarlardan uzağa, bir standa veya masaya koyun. Sesi açın ve sessiz olun. Odanın birkaç yerinde ölçüm yapın. Sonuçlar konuma göre biraz değişir. ± işareti bu farkın büyüklüğünü gösterir.</string>
     <string name="room_help_how_title">Ölçüm nasıl yapılır?</string>
-    <string name="room_help_how">Tonun frekansı 100 Hz’den 16 kHz’e yükselir. Uygulama kayıttan odanın dürtü yanıtını hesaplar ve oktav bantlarına ayırır. Her bantta 30 dB (T30) veya 20 dB (T20) düşüşü ölçer. T10 yalnızca yaklaşık bir değer olarak gösterilir.</string>
+    <string name="room_help_how">Tonun frekansı 100 Hz’den 16 kHz’e yükselir. Kablolu bir hoparlörde ton 50 Hz’den başlar. Uygulama kayıttan odanın dürtü yanıtını hesaplar ve oktav bantlarına ayırır. Her bantta 30 dB (T30) veya 20 dB (T20) düşüşü ölçer. T10 yalnızca yaklaşık bir değer olarak gösterilir.</string>
     <string name="room_help_bands_title">Bazı bantlar neden boş?</string>
-    <string name="room_help_bands">Her bantta ses seviyesi gürültünün en az 35 dB (T20) veya 45 dB (T30) üzerinde olmalıdır. Fark yetersizse hatalı sonuç vermemek için bant boş bırakılır. Telefonun hoparlörü 250 Hz altındaki sesleri çok zayıf verir.</string>
+    <string name="room_help_bands">Her bantta ses seviyesi gürültünün en az 45 dB (T30), 35 dB (T20) veya 25 dB (yaklaşık T10) üzerinde olmalıdır. Fark yetersizse hatalı sonuç vermemek için bant boş bırakılır. Telefonun hoparlörü 250 Hz altındaki sesleri çok zayıf verir.</string>
     <string name="room_help_sentence_title">Oda nasıl değerlendiriliyor?</string>
     <string name="room_help_sentence">Yaygın referans değerleri dersliklerde en fazla 0,6 s (ANSI S12.60), 1000 m³ hacimli bir salonda konuşma için yaklaşık 1 s, müzik için 1,4 s (DIN 18041) ve büyük konser salonlarında yaklaşık 2 s’dir.</string>
     <string name="room_help_limits_title">Sınırlar</string>

@@ -1,5 +1,7 @@
 # Audio Spectrum Pro for Android: specification taken from the iPhone app 2.0
 
+The line numbers are those of 2.0. The fixes of 2.0.1 are in the Android code, this text was not rewritten for them.
+
 Source: the iPhone code of this repository at commit `75f3e2d`. The numbers come from the code, not from a measurement. When this file and the code disagree, the code wins.
 
 **Paths.** `X.swift:12` is relative to `AudioSpectrumPro/` in the iOS repo. `Tests/` means `AudioSpectrumProTests/`.

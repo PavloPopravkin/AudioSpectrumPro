@@ -53,6 +53,7 @@
     <string name="room_save">Uložit</string>
     <string name="room_save_title">Pojmenujte místnost</string>
     <string name="room_save_failed">Místnost se nepodařilo uložit. Úložiště telefonu je možná plné. Uvolněte místo a zkuste to znovu.</string>
+    <string name="room_delete_failed">Místnost se nepodařilo smazat. Úložiště telefonu je možná plné. Uvolněte místo a zkuste to znovu.</string>
     <string name="room_room_name">Název místnosti</string>
     <string name="room_suggested_name">Místnost %d</string>
     <string name="room_saved_rooms">Uložené místnosti</string>
@@ -84,9 +85,9 @@
     <string name="room_help_good_title">Jak získat přesný výsledek</string>
     <string name="room_help_good">Dejte telefon na stojan nebo na stůl dál od stěn, zvyšte hlasitost a buďte potichu. Měřte na několika místech v místnosti. Výsledky se mírně liší a údaj za znaménkem ± ukazuje, o kolik.</string>
     <string name="room_help_how_title">Jak měření probíhá</string>
-    <string name="room_help_how">Frekvence tónu stoupá ze 100 Hz na 16 kHz. Aplikace z nahrávky vypočítá impulzní odezvu místnosti, rozdělí ji do oktávových pásem a v každém změří pokles hladiny o 30 dB (T30) nebo 20 dB (T20). T10 slouží jen jako hrubý odhad.</string>
+    <string name="room_help_how">Frekvence tónu stoupá ze 100 Hz na 16 kHz. S reproduktorem připojeným kabelem začíná už na 50 Hz. Aplikace z nahrávky vypočítá impulzní odezvu místnosti, rozdělí ji do oktávových pásem a v každém změří pokles hladiny o 30 dB (T30) nebo 20 dB (T20). T10 slouží jen jako hrubý odhad.</string>
     <string name="room_help_bands_title">Chybějící pásma</string>
-    <string name="room_help_bands">V daném pásmu musí být signál alespoň o 35 dB nad hlukem pozadí pro T20 a o 45 dB pro T30. Při menším odstupu by byl výsledek chybný, proto se nezobrazí. Reproduktor telefonu pod 250 Hz téměř nehraje.</string>
+    <string name="room_help_bands">V daném pásmu musí být signál alespoň o 45 dB nad hlukem pozadí pro T30, o 35 dB pro T20 a o 25 dB pro přibližné T10. Při menším odstupu by byl výsledek chybný, proto se nezobrazí. Reproduktor telefonu pod 250 Hz téměř nehraje.</string>
     <string name="room_help_sentence_title">Z čeho vychází hodnocení</string>
     <string name="room_help_sentence">Běžné orientační hodnoty: ve třídách do 0,6 s (ANSI S12.60), v sále o objemu 1000 m³ asi 1 s pro přednášky a 1,4 s pro hudbu (DIN 18041), ve velkých koncertních sálech kolem 2 s.</string>
     <string name="room_help_limits_title">Omezení</string>

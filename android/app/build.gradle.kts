@@ -12,7 +12,7 @@ android {
         targetSdk = 37
         // A build for people brings its own number: -PversionCode=<year, day of the year, hour, minute>.
         versionCode = providers.gradleProperty("versionCode").getOrElse("1").toInt()
-        versionName = "2.0"
+        versionName = "2.0.1"
         // Not in the source: this repository is public. See gradle.properties.
         for ((field, property) in listOf("STATISTICS_ENDPOINT" to "analytics.endpoint", "STATISTICS_WEBSITE" to "analytics.website")) {
             buildConfigField("String", field, "\"${providers.gradleProperty(property).getOrElse("")}\"")

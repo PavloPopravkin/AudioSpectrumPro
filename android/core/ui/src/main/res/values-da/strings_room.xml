@@ -53,6 +53,7 @@
     <string name="room_save">Gem</string>
     <string name="room_save_title">Giv rummet et navn</string>
     <string name="room_save_failed">Rummet blev ikke gemt. Telefonens lagringsplads er muligvis brugt op. Frigør plads, og prøv igen.</string>
+    <string name="room_delete_failed">Rummet blev ikke slettet. Telefonens lagringsplads er muligvis brugt op. Frigør plads, og prøv igen.</string>
     <string name="room_room_name">Rummets navn</string>
     <string name="room_suggested_name">Rum %d</string>
     <string name="room_saved_rooms">Gemte rum</string>
@@ -84,9 +85,9 @@
     <string name="room_help_good_title">Sådan får du et godt resultat</string>
     <string name="room_help_good">Sæt telefonen på et stativ eller et bord et stykke fra væggene, skru op, og vær stille. Mål flere steder i rummet. Efterklangstiden varierer lidt fra sted til sted. ± viser hvor meget.</string>
     <string name="room_help_how_title">Sådan foregår målingen</string>
-    <string name="room_help_how">En tone stiger fra 100 Hz til 16 kHz. Ud fra optagelsen beregner appen rummets impulsrespons, opdeler den i oktavbånd og måler, hvor hurtigt niveauet falder 30 dB (T30) eller 20 dB (T20). T10 vises kun som et groft skøn.</string>
+    <string name="room_help_how">En tone stiger fra 100 Hz til 16 kHz. Med en kablet højttaler begynder den ved 50 Hz. Ud fra optagelsen beregner appen rummets impulsrespons, opdeler den i oktavbånd og måler, hvor hurtigt niveauet falder 30 dB (T30) eller 20 dB (T20). T10 vises kun som et groft skøn.</string>
     <string name="room_help_bands_title">Manglende oktavbånd</string>
-    <string name="room_help_bands">I hvert bånd skal signalet ligge 35 dB over støjen for T20 og 45 dB for T30. Er forskellen mindre, udelades værdien for at undgå fejl. Telefonens højttaler gengiver næsten ingen lyd under 250 Hz.</string>
+    <string name="room_help_bands">I hvert bånd skal signalet ligge 45 dB over støjen for T30, 35 dB for T20 og 25 dB for en omtrentlig T10. Er forskellen mindre, udelades værdien for at undgå fejl. Telefonens højttaler gengiver næsten ingen lyd under 250 Hz.</string>
     <string name="room_help_sentence_title">Grundlaget for vurderingen</string>
     <string name="room_help_sentence">Typiske efterklangstider er op til 0,6 s i klasselokaler (ANSI S12.60), ca. 1 s til foredrag og 1,4 s til musik i en sal på 1000 m³ (DIN 18041) og ca. 2 s i store koncertsale.</string>
     <string name="room_help_limits_title">Begrænsninger</string>

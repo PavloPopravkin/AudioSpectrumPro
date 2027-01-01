@@ -53,6 +53,7 @@
     <string name="room_save">Enregistrer</string>
     <string name="room_save_title">Nommez cette salle</string>
     <string name="room_save_failed">La salle n’a pas pu être enregistrée. L’espace de stockage du téléphone est peut-être saturé. Libérez de l’espace et réessayez.</string>
+    <string name="room_delete_failed">La salle n’a pas pu être supprimée. L’espace de stockage du téléphone est peut-être saturé. Libérez de l’espace et réessayez.</string>
     <string name="room_room_name">Nom de la salle</string>
     <string name="room_suggested_name">Salle %d</string>
     <string name="room_saved_rooms">Salles enregistrées</string>
@@ -84,9 +85,9 @@
     <string name="room_help_good_title">Pour une mesure fiable</string>
     <string name="room_help_good">Posez le téléphone sur un support ou une table, loin des murs. Augmentez le volume et gardez le silence. Mesurez à plusieurs endroits de la salle. Les résultats varient légèrement d’un endroit à l’autre. Le signe ± indique l’ampleur de ces variations.</string>
     <string name="room_help_how_title">Principe de la mesure</string>
-    <string name="room_help_how">La fréquence du son passe de 100 Hz à 16 kHz. À partir de l’enregistrement, l’app calcule la réponse impulsionnelle de la salle, la décompose en bandes d’octave et mesure la décroissance sur 30 dB (T30) ou 20 dB (T20). Le T10 n’est donné qu’à titre indicatif.</string>
+    <string name="room_help_how">La fréquence du son passe de 100 Hz à 16 kHz. Avec une enceinte filaire, elle commence à 50 Hz. À partir de l’enregistrement, l’app calcule la réponse impulsionnelle de la salle, la décompose en bandes d’octave et mesure la décroissance sur 30 dB (T30) ou 20 dB (T20). Le T10 n’est donné qu’à titre indicatif.</string>
     <string name="room_help_bands_title">Bandes manquantes</string>
-    <string name="room_help_bands">Dans chaque bande, le signal doit dépasser le bruit de fond de 35 dB pour le T20 et de 45 dB pour le T30. En dessous de ces seuils, l’app n’affiche aucune valeur pour éviter un résultat erroné. Le haut-parleur d’un téléphone descend rarement sous 250 Hz.</string>
+    <string name="room_help_bands">Dans chaque bande, le signal doit dépasser le bruit de fond de 45 dB pour le T30, de 35 dB pour le T20 et de 25 dB pour un T10 approximatif. En dessous de ces seuils, l’app n’affiche aucune valeur pour éviter un résultat erroné. Le haut-parleur d’un téléphone descend rarement sous 250 Hz.</string>
     <string name="room_help_sentence_title">Sur quoi repose l’évaluation ?</string>
     <string name="room_help_sentence">Les valeurs de référence usuelles sont de 0,6 s au maximum pour une salle de classe (ANSI S12.60), d’environ 1 s pour les conférences et 1,4 s pour la musique dans une salle de 1 000 m³ (DIN 18041) et d’environ 2 s dans les grandes salles de concert.</string>
     <string name="room_help_limits_title">Limites</string>

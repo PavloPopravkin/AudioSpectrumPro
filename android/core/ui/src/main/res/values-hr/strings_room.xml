@@ -53,6 +53,7 @@
     <string name="room_save">Spremi</string>
     <string name="room_save_title">Dodijelite naziv prostoru</string>
     <string name="room_save_failed">Prostor nije spremljen. Memorija telefona možda je puna. Oslobodite malo prostora i pokušajte ponovno.</string>
+    <string name="room_delete_failed">Prostor nije izbrisan. Memorija telefona možda je puna. Oslobodite malo prostora i pokušajte ponovno.</string>
     <string name="room_room_name">Naziv prostora</string>
     <string name="room_suggested_name">Prostor %d</string>
     <string name="room_saved_rooms">Spremljeni prostori</string>
@@ -84,9 +85,9 @@
     <string name="room_help_good_title">Kako dobiti pouzdan rezultat</string>
     <string name="room_help_good">Stavite telefon na stalak ili stol podalje od zidova, pojačajte glasnoću i budite tihi. Mjerite na više mjesta u prostoru. Rezultati se malo razlikuju, a broj iza znaka ± pokazuje koliko.</string>
     <string name="room_help_how_title">Kako se mjeri vrijeme odjeka</string>
-    <string name="room_help_how">Frekvencija tona raste od 100 Hz do 16 kHz. Aplikacija iz snimke izračuna impulsni odziv prostora, podijeli ga na oktavne pojaseve i mjeri pad razine od 30 dB (T30) ili 20 dB (T20). T10 se prikazuje samo kao gruba procjena.</string>
+    <string name="room_help_how">Frekvencija tona raste od 100 Hz do 16 kHz. Uz žičani zvučnik počinje od 50 Hz. Aplikacija iz snimke izračuna impulsni odziv prostora, podijeli ga na oktavne pojaseve i mjeri pad razine od 30 dB (T30) ili 20 dB (T20). T10 se prikazuje samo kao gruba procjena.</string>
     <string name="room_help_bands_title">Pojasevi bez rezultata</string>
-    <string name="room_help_bands">U svakom pojasu razlika između razine zvuka i razine buke mora biti najmanje 35 dB za T20, odnosno 45 dB za T30. Ako je razlika manja, rezultat se ne prikazuje jer bi bio pogrešan. Zvučnik telefona teško reproducira tonove ispod 250 Hz.</string>
+    <string name="room_help_bands">U svakom pojasu razlika između razine zvuka i razine buke mora biti najmanje 45 dB za T30, 35 dB za T20, odnosno 25 dB za približni T10. Ako je razlika manja, rezultat se ne prikazuje jer bi bio pogrešan. Zvučnik telefona teško reproducira tonove ispod 250 Hz.</string>
     <string name="room_help_sentence_title">Na čemu se temelji ocjena prostora</string>
     <string name="room_help_sentence">Uobičajene referentne vrijednosti za učionice iznose do 0,6 s (ANSI S12.60), za dvoranu obujma 1000 m³ oko 1 s za govor i 1,4 s za glazbu (DIN 18041), a za velike koncertne dvorane oko 2 s.</string>
     <string name="room_help_limits_title">Ograničenja</string>

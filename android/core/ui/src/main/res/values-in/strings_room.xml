@@ -53,6 +53,7 @@
     <string name="room_save">Simpan</string>
     <string name="room_save_title">Beri nama ruangan ini</string>
     <string name="room_save_failed">Ruangan tidak dapat disimpan. Penyimpanan ponsel mungkin penuh. Kosongkan sebagian ruang penyimpanan dan coba lagi.</string>
+    <string name="room_delete_failed">Ruangan tidak dapat dihapus. Penyimpanan ponsel mungkin penuh. Kosongkan sebagian ruang penyimpanan dan coba lagi.</string>
     <string name="room_room_name">Nama ruangan</string>
     <string name="room_suggested_name">Ruangan %d</string>
     <string name="room_saved_rooms">Ruangan tersimpan</string>
@@ -84,9 +85,9 @@
     <string name="room_help_good_title">Agar hasilnya akurat</string>
     <string name="room_help_good">Letakkan ponsel di dudukan atau meja, jauh dari dinding. Naikkan volume dan jangan bersuara. Ukur di beberapa titik di ruangan. Hasilnya sedikit berbeda di tiap titik. Angka setelah ± menunjukkan besarnya perbedaan.</string>
     <string name="room_help_how_title">Cara pengukuran</string>
-    <string name="room_help_how">Frekuensi nada naik dari 100 Hz hingga 16 kHz. Dari rekaman, app menghitung respons ruangan terhadap bunyi klik, membaginya ke dalam pita oktaf, lalu mengukur peluruhan sebesar 30 dB (T30) atau 20 dB (T20). T10 hanya ditampilkan sebagai perkiraan kasar.</string>
+    <string name="room_help_how">Frekuensi nada naik dari 100 Hz hingga 16 kHz. Dengan speaker berkabel, nada dimulai dari 50 Hz. Dari rekaman, app menghitung respons ruangan terhadap bunyi klik, membaginya ke dalam pita oktaf, lalu mengukur peluruhan sebesar 30 dB (T30) atau 20 dB (T20). T10 hanya ditampilkan sebagai perkiraan kasar.</string>
     <string name="room_help_bands_title">Pita tanpa hasil</string>
-    <string name="room_help_bands">Di tiap pita, level suara harus melebihi derau sebesar 35 dB untuk T20 dan 45 dB untuk T30. Jika selisihnya kurang, nilai tidak ditampilkan agar tidak menyesatkan. Speaker ponsel hampir tidak menghasilkan suara di bawah 250 Hz.</string>
+    <string name="room_help_bands">Di tiap pita, level suara harus melebihi derau sebesar 45 dB untuk T30, 35 dB untuk T20, dan 25 dB untuk perkiraan T10. Jika selisihnya kurang, nilai tidak ditampilkan agar tidak menyesatkan. Speaker ponsel hampir tidak menghasilkan suara di bawah 250 Hz.</string>
     <string name="room_help_sentence_title">Dasar penilaian ruangan</string>
     <string name="room_help_sentence">Acuan umum untuk ruang kelas adalah hingga 0.6 s (ANSI S12.60). Untuk aula berukuran 1000 m³, acuannya sekitar 1 s untuk pidato dan 1.4 s untuk musik (DIN 18041). Untuk gedung konser besar, sekitar 2 s.</string>
     <string name="room_help_limits_title">Batasan</string>

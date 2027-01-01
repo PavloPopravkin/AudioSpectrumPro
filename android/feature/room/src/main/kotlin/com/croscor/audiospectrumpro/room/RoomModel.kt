@@ -68,6 +68,8 @@ internal class RoomModel(
     /** The last result is still only on the screen. */
     var isSaveFailed by mutableStateOf(false)
         private set
+    /** The room that was to be deleted is still there. */
+    var isDeleteFailed by mutableStateOf(false)
     private var openedID by mutableStateOf<String?>(null)
     private var comparedID by mutableStateOf<String?>(null)
 
@@ -270,7 +272,10 @@ internal class RoomModel(
         env.analytics.event("rt60_save")
     }
 
-    fun delete(room: SavedRoom) { if (!store.delete(room)) env.haptics.failure() }
+    fun delete(room: SavedRoom) {
+        isDeleteFailed = !store.delete(room)
+        if (isDeleteFailed) env.haptics.failure()
+    }
 
     // Demo
 

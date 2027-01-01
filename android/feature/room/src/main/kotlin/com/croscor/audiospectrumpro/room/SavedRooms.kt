@@ -62,6 +62,10 @@ internal fun SavedRooms(model: RoomModel, edge: Dp, isEnabled: Boolean = true, o
     leaving?.let { room ->
         AppDialog(room.name, textOf(R.string.app_delete), { model.delete(room); leaving = null }, { leaving = null }, LocalFmt.current.date(room.measurement.date), isHarmful = true)
     }
+    if (model.isDeleteFailed) {
+        val close = { model.isDeleteFailed = false }
+        AppDialog(textOf(R.string.room_delete_failed), textOf(R.string.app_done), close, close, hasChoice = false)
+    }
 }
 
 @Composable

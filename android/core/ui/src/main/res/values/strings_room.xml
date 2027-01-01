@@ -75,6 +75,7 @@
     <string name="room_save">Save</string>
     <string name="room_save_title">Name this room</string>
     <string name="room_save_failed">The room was not saved. The phone may be full: free some space and try again.</string>
+    <string name="room_delete_failed">The room was not deleted. The phone may be full: free some space and try again.</string>
     <string name="room_room_name">Room name</string>
     <!-- Suggested name of a saved room, %d is a running number. -->
     <string name="room_suggested_name">Room %d</string>
@@ -117,9 +118,9 @@
     <string name="room_help_good_title">Getting a good number</string>
     <string name="room_help_good">Put the phone on a stand or a table away from walls, turn the volume up and keep quiet. Measure at several places in the room: each differs a little, and ± says by how much.</string>
     <string name="room_help_how_title">How it is measured</string>
-    <string name="room_help_how">A tone rises from 100 Hz to 16 kHz. From the recording the app computes how the room answers to a click, splits it into octaves and reads the decay over 30 dB (T30) or 20 dB (T20). T10 is shown only as a rough value.</string>
+    <string name="room_help_how">A tone rises from 100 Hz to 16 kHz. With a wired speaker it starts at 50 Hz. From the recording the app computes how the room answers to a click, splits it into octaves and reads the decay over 30 dB (T30) or 20 dB (T20). T10 is shown only as a rough value.</string>
     <string name="room_help_bands_title">Missing bands</string>
-    <string name="room_help_bands">A band needs 35 dB between sound and noise for T20 and 45 dB for T30. With less there is no number instead of a wrong one. The speaker of a phone hardly reaches below 250 Hz.</string>
+    <string name="room_help_bands">A band needs 45 dB between sound and noise for T30, 35 dB for T20 and 25 dB for a rough T10. With less there is no number instead of a wrong one. The speaker of a phone hardly reaches below 250 Hz.</string>
     <string name="room_help_sentence_title">What the sentence is based on</string>
     <string name="room_help_sentence">Common reference values: up to 0.6 s for classrooms (ANSI S12.60), for a hall of 1000 m³ about 1 s for talks and 1.4 s for music (DIN 18041), around 2 s in large concert halls.</string>
     <string name="room_help_limits_title">Limits</string>

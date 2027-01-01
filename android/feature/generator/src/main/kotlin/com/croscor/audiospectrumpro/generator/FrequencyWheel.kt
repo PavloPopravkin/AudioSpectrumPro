@@ -56,7 +56,7 @@ private val LENGTH = 1_150.dp
  * and ticks at every mark it passes. [frequency] is read while drawing, so a turn does not run this composable again.
  */
 @Composable
-internal fun FrequencyWheel(frequency: () -> Double, modifier: Modifier = Modifier, onChange: (Double) -> Unit) = Instrument {
+internal fun FrequencyWheel(frequency: () -> Double, a4: Double, modifier: Modifier = Modifier, onChange: (Double) -> Unit) = Instrument {
     val fmt = LocalFmt.current
     val unit = textOf(R.string.app_unit_hz)
     val isCalm = LocalReducedMotion.current
@@ -79,7 +79,7 @@ internal fun FrequencyWheel(frequency: () -> Double, modifier: Modifier = Modifi
                 onDragStarted = { wheel.hold() },
                 onDragStopped = { velocity -> wheel.letGo(velocity / length, isCalm) },
             )
-            .adjustsFrequency(textOf(R.string.generator_frequency), { fmt.spokenHz(it, unit) }, frequency, onChange),
+            .adjustsFrequency(textOf(R.string.generator_frequency), { fmt.spokenHz(it, unit, a4) }, frequency, onChange),
     )
 }
 

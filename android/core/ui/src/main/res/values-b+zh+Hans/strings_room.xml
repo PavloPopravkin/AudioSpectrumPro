@@ -53,6 +53,7 @@
     <string name="room_save">保存</string>
     <string name="room_save_title">为房间命名</string>
     <string name="room_save_failed">未能保存房间。手机储存空间可能已满。请腾出一些空间后重试。</string>
+    <string name="room_delete_failed">未能删除房间。手机储存空间可能已满。请腾出一些空间后重试。</string>
     <string name="room_room_name">房间名称</string>
     <string name="room_suggested_name">房间 %d</string>
     <string name="room_saved_rooms">已保存的房间</string>
@@ -84,9 +85,9 @@
     <string name="room_help_good_title">如何提高测量精度</string>
     <string name="room_help_good">将手机放在远离墙壁的支架或桌子上，调高音量并保持安静。请在房间内多选几个位置测量。各处的结果略有差异，± 表示差异的大小。</string>
     <string name="room_help_how_title">测量原理</string>
-    <string name="room_help_how">扫频音的频率从 100 Hz 升至 16 kHz。App 根据采集到的声音计算房间的脉冲响应，按倍频程分频，再测量声级下降 30 dB（T30）或 20 dB（T20）所需的时间。T10 仅作粗略估计。</string>
+    <string name="room_help_how">扫频音的频率从 100 Hz 升至 16 kHz。使用有线扬声器时从 50 Hz 开始。App 根据采集到的声音计算房间的脉冲响应，按倍频程分频，再测量声级下降 30 dB（T30）或 20 dB（T20）所需的时间。T10 仅作粗略估计。</string>
     <string name="room_help_bands_title">为什么有些频段没有结果？</string>
-    <string name="room_help_bands">测量 T20 时，该频段的信噪比至少要达到 35 dB，测量 T30 则需要 45 dB。信噪比不足时，为避免误导，不显示数值。手机扬声器很难发出低于 250 Hz 的声音。</string>
+    <string name="room_help_bands">测量 T30 时，该频段的信噪比至少要达到 45 dB，测量 T20 需要 35 dB，粗略估算 T10 需要 25 dB。信噪比不足时，为避免误导，不显示数值。手机扬声器很难发出低于 250 Hz 的声音。</string>
     <string name="room_help_sentence_title">如何判断房间适合什么用途？</string>
     <string name="room_help_sentence">常用的混响时间参考值：教室不超过 0.6 s（ANSI S12.60）。容积为 1000 m³ 的厅堂，演讲约为 1 s，音乐演出约为 1.4 s（DIN 18041）。大型音乐厅约为 2 s。</string>
     <string name="room_help_limits_title">测量限制</string>

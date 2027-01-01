@@ -12,7 +12,7 @@ ODMEV V PROSTORU (RT60)
 Odložite telefon in tapnite »Izmeri«. Telefon predvaja vse višji ton in posluša odziv prostora. Dobite odmevni čas za celoten prostor in za vsak oktavni pas ter kratko razlago, kaj to pomeni za govor in glasbo. Lahko tudi plosknete ali počite balon. Shranite prostore in primerjajte meritve pred spremembami in po njih.
 
 UGLAŠEVALNIK
-Uglasite kitaro, bas kitaro, ukulele, violino, violo, violončelo, mandolino ali bendžo. Na voljo je tudi kromatični uglaševalnik. Uglaševalnik zazna tone vse do nizkega H. Prikaz je dovolj velik, da ga lahko berete z notnega stojala. Tapnite struno, da zaslišite njen ton. Izberite drugo uglasitev, nastavite kapodaster ali določite svoj referenčni ton.
+Uglasite kitaro, bas kitaro, ukulele, violino, violo, violončelo, mandolino ali bendžo. Na voljo je tudi kromatični uglaševalnik. Uglaševalnik zazna tone vse do nizkega H (B). Prikaz je dovolj velik, da ga lahko berete z notnega stojala. Tapnite struno, da zaslišite njen ton. Izberite drugo uglasitev, nastavite kapodaster ali določite svoj referenčni ton.
 
 GENERATOR TONA
 Predvajajte čist ton od 20 Hz do 20 kHz, vse višji ton (Sweep), rožnati ali beli šum. Generator deluje tudi med ogledom spektra, zato lahko zvočnik preizkusite kar na mestu.

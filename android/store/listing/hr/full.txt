@@ -12,7 +12,7 @@ ODJEK U PROSTORU (RT60)
 Položite telefon i dodirnite „Izmjeri”. Telefon reproducira sve viši ton i sluša odziv prostora. Dobit ćete vrijeme odjeka za cijeli prostor i za svaki oktavni pojas uz kratko objašnjenje što to znači za govor i glazbu. Možete i pljesnuti ili probušiti balon. Spremite prostore i usporedite rezultate prije i poslije promjena.
 
 UGAĐAČ
-Ugodite gitaru, bas-gitaru, ukulele, violinu, violu, violončelo, mandolinu ili bendžo. Dostupan je i kromatski ugađač. Ugađač prepoznaje tonove sve do niskog H. Prikaz je dovoljno velik da ga možete čitati sa stalka za note. Dodirnite žicu da biste čuli njezin ton. Odaberite drugi način ugađanja, postavite kapodaster ili odredite vlastiti referentni ton.
+Ugodite gitaru, bas-gitaru, ukulele, violinu, violu, violončelo, mandolinu ili bendžo. Dostupan je i kromatski ugađač. Ugađač prepoznaje tonove sve do niskog H (B). Prikaz je dovoljno velik da ga možete čitati sa stalka za note. Dodirnite žicu da biste čuli njezin ton. Odaberite drugi način ugađanja, postavite kapodaster ili odredite vlastiti referentni ton.
 
 GENERATOR TONA
 Reproducirajte čisti ton od 20 Hz do 20 kHz, sve viši ton (Sweep), ružičasti ili bijeli šum. Generator nastavlja raditi dok gledate spektar pa odmah možete provjeriti zvučnik.

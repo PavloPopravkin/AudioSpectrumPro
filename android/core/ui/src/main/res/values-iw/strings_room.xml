@@ -53,6 +53,7 @@
     <string name="room_save">שמירה</string>
     <string name="room_save_title">בחירת שם לחדר</string>
     <string name="room_save_failed">החדר לא נשמר. ייתכן ששטח האחסון בטלפון מלא. יש לפנות מעט מקום ולנסות שוב.</string>
+    <string name="room_delete_failed">החדר לא נמחק. ייתכן ששטח האחסון בטלפון מלא. יש לפנות מעט מקום ולנסות שוב.</string>
     <string name="room_room_name">שם החדר</string>
     <string name="room_suggested_name">חדר %d</string>
     <string name="room_saved_rooms">חדרים שמורים</string>
@@ -84,9 +85,9 @@
     <string name="room_help_good_title">איך לקבל תוצאה מדויקת</string>
     <string name="room_help_good">יש להניח את הטלפון על מעמד או על שולחן הרחק מהקירות, להגביר את עוצמת הקול ולשמור על שקט. כדאי למדוד בכמה מקומות בחדר. התוצאות משתנות מעט ממקום למקום, והמספר שליד הסימן ± מציין בכמה.</string>
     <string name="room_help_how_title">איך מתבצעת המדידה</string>
-    <string name="room_help_how">תדר הצליל עולה מ־‎100 Hz עד ‎16 kHz. היישום מחשב מההקלטה את תגובת החדר לצליל נקישה, מחלק אותה לתחומי אוקטבה ומודד בכל תחום דעיכה של ‎30 dB ‏(T30) או ‎20 dB ‏(T20). הערך T10 מוצג כהערכה גסה בלבד.</string>
+    <string name="room_help_how">תדר הצליל עולה מ־‎100 Hz עד ‎16 kHz. ברמקול חוטי הצליל מתחיל ב־‎50 Hz. היישום מחשב מההקלטה את תגובת החדר לצליל נקישה, מחלק אותה לתחומי אוקטבה ומודד בכל תחום דעיכה של ‎30 dB ‏(T30) או ‎20 dB ‏(T20). הערך T10 מוצג כהערכה גסה בלבד.</string>
     <string name="room_help_bands_title">תדרים ללא תוצאה</string>
-    <string name="room_help_bands">בכל תחום תדרים נדרש פער של ‎35 dB בין הצליל לרעש הרקע עבור T20 ושל ‎45 dB עבור T30. כשהפער קטן יותר, התוצאה לא מוצגת כדי למנוע הטעיה. הרמקול של הטלפון כמעט לא מפיק צלילים מתחת ל־‎250 Hz.</string>
+    <string name="room_help_bands">בכל תחום תדרים נדרש פער של ‎45 dB בין הצליל לרעש הרקע עבור T30, של ‎35 dB עבור T20 ושל ‎25 dB עבור T10 משוער. כשהפער קטן יותר, התוצאה לא מוצגת כדי למנוע הטעיה. הרמקול של הטלפון כמעט לא מפיק צלילים מתחת ל־‎250 Hz.</string>
     <string name="room_help_sentence_title">על מה מבוססת הערכת החדר?</string>
     <string name="room_help_sentence">בכיתות מקובל זמן הדהוד של עד ‎0.6 s ‏(ANSI S12.60). באולם בנפח ‎1000 m³ מקובל זמן של כ־‎1 s להרצאות וכ־‎1.4 s למוזיקה (DIN 18041), ובאולמות קונצרטים גדולים כ־‎2 s.</string>
     <string name="room_help_limits_title">מגבלות</string>

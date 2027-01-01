@@ -53,6 +53,7 @@
     <string name="room_save">Shrani</string>
     <string name="room_save_title">Poimenujte prostor</string>
     <string name="room_save_failed">Prostor ni bil shranjen. Pomnilnik telefona je morda poln. Sprostite nekaj prostora in poskusite znova.</string>
+    <string name="room_delete_failed">Prostor ni bil izbrisan. Pomnilnik telefona je morda poln. Sprostite nekaj prostora in poskusite znova.</string>
     <string name="room_room_name">Ime prostora</string>
     <string name="room_suggested_name">Prostor %d</string>
     <string name="room_saved_rooms">Shranjeni prostori</string>
@@ -84,9 +85,9 @@
     <string name="room_help_good_title">Kako do zanesljivega rezultata</string>
     <string name="room_help_good">Telefon postavite na stojalo ali mizo stran od sten, zvišajte glasnost in bodite tiho. Merite na več mestih v prostoru. Rezultati se nekoliko razlikujejo, številka za znakom ± pa pove, za koliko.</string>
     <string name="room_help_how_title">Kako poteka meritev</string>
-    <string name="room_help_how">Frekvenca tona narašča od 100 Hz do 16 kHz. Aplikacija iz posnetka izračuna impulzni odziv prostora, ga razdeli na oktavne pasove in izmeri upad ravni za 30 dB (T30) ali 20 dB (T20). T10 je prikazan le kot groba ocena.</string>
+    <string name="room_help_how">Frekvenca tona narašča od 100 Hz do 16 kHz. Z žičnim zvočnikom se začne pri 50 Hz. Aplikacija iz posnetka izračuna impulzni odziv prostora, ga razdeli na oktavne pasove in izmeri upad ravni za 30 dB (T30) ali 20 dB (T20). T10 je prikazan le kot groba ocena.</string>
     <string name="room_help_bands_title">Pasovi brez rezultata</string>
-    <string name="room_help_bands">V vsakem pasu mora raven zvoka presegati raven hrupa za 35 dB pri T20 in za 45 dB pri T30. Če je razlika manjša, se rezultat ne prikaže, ker bi bil napačen. Zvočnik telefona težko predvaja tone pod 250 Hz.</string>
+    <string name="room_help_bands">V vsakem pasu mora raven zvoka presegati raven hrupa za 45 dB pri T30, za 35 dB pri T20 in za 25 dB pri približnem T10. Če je razlika manjša, se rezultat ne prikaže, ker bi bil napačen. Zvočnik telefona težko predvaja tone pod 250 Hz.</string>
     <string name="room_help_sentence_title">Na čem temelji ocena prostora</string>
     <string name="room_help_sentence">Običajne referenčne vrednosti so do 0,6 s za učilnice (ANSI S12.60), v dvorani s prostornino 1000 m³ okoli 1 s za govor in 1,4 s za glasbo (DIN 18041), v velikih koncertnih dvoranah pa okoli 2 s.</string>
     <string name="room_help_limits_title">Omejitve</string>

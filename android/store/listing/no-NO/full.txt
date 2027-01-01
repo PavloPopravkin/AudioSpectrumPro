@@ -12,7 +12,7 @@ ETTERKLANG I ROMMET (RT60)
 Legg fra deg telefonen og trykk på Mål. Telefonen spiller av et sveip og lytter til hvordan rommet svarer. Du får etterklangstiden for hele rommet og for hvert oktavbånd, med en kort forklaring på hva det betyr for tale og musikk. Du kan også klappe i hendene eller sprekke en ballong. Lagre rom og sammenlign målingene før og etter.
 
 TUNER
-Stem gitar, bass, ukulele, fiolin, bratsj, cello, mandolin og banjo, eller bruk den kromatiske tuneren. Den går helt ned til et dypt H. Tallene er store nok til at du kan lese dem fra notestativet. Trykk på en streng for å høre tonen. Velg en alternativ stemming, bruk capo og still inn din egen kammertone.
+Stem gitar, bass, ukulele, fiolin, bratsj, cello, mandolin og banjo, eller bruk den kromatiske tuneren. Den går helt ned til et dypt H (B). Tallene er store nok til at du kan lese dem fra notestativet. Trykk på en streng for å høre tonen. Velg en alternativ stemming, bruk capo og still inn din egen kammertone.
 
 TONEGENERATOR
 Spill av en ren tone fra 20 Hz til 20 kHz, et sveip, rosa støy eller hvit støy. Generatoren fortsetter å spille mens du ser på spekteret, så du kan teste en høyttaler på stedet.

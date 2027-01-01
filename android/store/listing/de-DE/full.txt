@@ -12,7 +12,7 @@ RAUM (RT60)
 Leg dein Smartphone ab und tippe auf „Messen“. Die App spielt einen Sweep ab und misst, wie der Raum darauf reagiert. Du siehst die Nachhallzeit für den ganzen Raum und für jedes Oktavband. Ein kurzer Satz erklärt, was das für Sprache und Musik bedeutet. Du kannst auch in die Hände klatschen oder einen Luftballon platzen lassen. Speichere Räume und vergleiche die Messwerte vor und nach einer Änderung.
 
 STIMMGERÄT
-Stimme Gitarre, Bass, Ukulele, Geige, Bratsche, Cello, Mandoline oder Banjo. Du kannst auch chromatisch stimmen. Das Stimmgerät reicht bis zum tiefen H. Die Anzeige lässt sich auch auf dem Notenständer gut ablesen. Tippe auf eine Saite, um ihren Ton zu hören. Du kannst alternative Stimmungen wählen, einen Kapodaster verwenden und den Kammerton selbst festlegen.
+Stimme Gitarre, Bass, Ukulele, Geige, Bratsche, Cello, Mandoline oder Banjo. Du kannst auch chromatisch stimmen. Das Stimmgerät reicht bis zum tiefen H (B). Die Anzeige lässt sich auch auf dem Notenständer gut ablesen. Tippe auf eine Saite, um ihren Ton zu hören. Du kannst alternative Stimmungen wählen, einen Kapodaster verwenden und den Kammerton selbst festlegen.
 
 GENERATOR
 Zur Wahl stehen ein reiner Ton von 20 Hz bis 20 kHz, ein Sweep sowie rosa und weißes Rauschen. Der Generator läuft weiter, während du das Spektrum ansiehst. So kannst du direkt vor Ort einen Lautsprecher testen.

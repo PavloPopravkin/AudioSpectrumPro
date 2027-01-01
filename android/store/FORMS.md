@@ -1,6 +1,6 @@
 # Answers for the forms of the Play Console
 
-For version 2.0 (code 1), checked against the rules of Google on 30 December 2026. Rule numbers are pages of
+For version 2.0.1, checked against the rules of Google on 30 December 2026. Rule numbers are pages of
 `https://support.google.com/googleplay/android-developer/answer/<number>`. Paths are below `android/`; `kt/` stands for
 `src/main/kotlin/com/croscor/audiospectrumpro/`. The wording of a question in the Console can differ a little: answer by the subject.
 

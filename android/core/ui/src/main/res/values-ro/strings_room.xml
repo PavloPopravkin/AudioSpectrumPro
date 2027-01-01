@@ -53,6 +53,7 @@
     <string name="room_save">Salvați</string>
     <string name="room_save_title">Dați un nume sălii</string>
     <string name="room_save_failed">Sala nu a fost salvată. Este posibil ca spațiul de stocare al telefonului să fie plin. Eliberați spațiu și încercați din nou.</string>
+    <string name="room_delete_failed">Sala nu a fost ștearsă. Este posibil ca spațiul de stocare al telefonului să fie plin. Eliberați spațiu și încercați din nou.</string>
     <string name="room_room_name">Numele sălii</string>
     <string name="room_suggested_name">Sala %d</string>
     <string name="room_saved_rooms">Săli salvate</string>
@@ -84,9 +85,9 @@
     <string name="room_help_good_title">Cum obțineți un rezultat precis</string>
     <string name="room_help_good">Așezați telefonul pe un suport sau pe o masă, departe de pereți. Măriți volumul și păstrați liniștea. Măsurați în mai multe locuri din sală. Rezultatele diferă puțin de la un loc la altul. Numărul de după ± arată cu cât.</string>
     <string name="room_help_how_title">Cum se face măsurarea</string>
-    <string name="room_help_how">Frecvența tonului crește de la 100 Hz la 16 kHz. Din înregistrare, aplicația calculează răspunsul la impuls al sălii și îl împarte în benzi de octavă. Măsoară apoi descreșterea nivelului pe un interval de 30 dB (T30) sau 20 dB (T20). T10 apare doar ca estimare grosieră.</string>
+    <string name="room_help_how">Frecvența tonului crește de la 100 Hz la 16 kHz. Cu o boxă cu fir, tonul începe de la 50 Hz. Din înregistrare, aplicația calculează răspunsul la impuls al sălii și îl împarte în benzi de octavă. Măsoară apoi descreșterea nivelului pe un interval de 30 dB (T30) sau 20 dB (T20). T10 apare doar ca estimare grosieră.</string>
     <string name="room_help_bands_title">Benzi lipsă</string>
-    <string name="room_help_bands">În fiecare bandă, semnalul trebuie să depășească zgomotul de fond cu 35 dB pentru T20 și cu 45 dB pentru T30. Dacă diferența e mai mică, aplicația nu afișează nicio valoare pentru a evita un rezultat eronat. Difuzorul telefonului abia se aude sub 250 Hz.</string>
+    <string name="room_help_bands">În fiecare bandă, semnalul trebuie să depășească zgomotul de fond cu 45 dB pentru T30, cu 35 dB pentru T20 și cu 25 dB pentru un T10 aproximativ. Dacă diferența e mai mică, aplicația nu afișează nicio valoare pentru a evita un rezultat eronat. Difuzorul telefonului abia se aude sub 250 Hz.</string>
     <string name="room_help_sentence_title">Pe ce se bazează evaluarea</string>
     <string name="room_help_sentence">Valori de referință uzuale: cel mult 0,6 s în sălile de clasă (ANSI S12.60), circa 1 s pentru discursuri și 1,4 s pentru muzică într-o sală de 1000 m³ (DIN 18041), în jur de 2 s în sălile mari de concerte.</string>
     <string name="room_help_limits_title">Limite</string>

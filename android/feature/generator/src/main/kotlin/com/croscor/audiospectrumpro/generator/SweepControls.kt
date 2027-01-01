@@ -34,10 +34,10 @@ import kotlin.math.round
 import kotlinx.coroutines.delay
 
 @Composable
-internal fun SweepControls(model: GeneratorModel, isTight: Boolean) {
+internal fun SweepControls(model: GeneratorModel, a4: Double, isTight: Boolean) {
     Column(verticalArrangement = Arrangement.spacedBy(if (isTight) Space.m else Space.l), horizontalAlignment = Alignment.CenterHorizontally) {
         Now(model, isTight)
-        SweepRange(model)
+        SweepRange(model, a4)
         Instrument {
             Row(Modifier.fillMaxWidth()) {
                 End(textOf(R.string.generator_sweep_from), model.sweepLow, Alignment.Start, Modifier.weight(1f)) { model.changeSweepLow(it); model.sweepChanged() }

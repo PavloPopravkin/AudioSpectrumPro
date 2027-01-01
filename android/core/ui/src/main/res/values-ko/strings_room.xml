@@ -53,6 +53,7 @@
     <string name="room_save">저장</string>
     <string name="room_save_title">공간 이름 지정</string>
     <string name="room_save_failed">공간을 저장하지 못했습니다. 휴대전화의 저장 공간이 부족할 수 있습니다. 저장 공간을 확보한 후 다시 시도하십시오.</string>
+    <string name="room_delete_failed">공간을 삭제하지 못했습니다. 휴대전화의 저장 공간이 부족할 수 있습니다. 저장 공간을 확보한 후 다시 시도하십시오.</string>
     <string name="room_room_name">공간 이름</string>
     <string name="room_suggested_name">공간 %d</string>
     <string name="room_saved_rooms">저장한 공간</string>
@@ -84,9 +85,9 @@
     <string name="room_help_good_title">정확하게 측정하는 방법</string>
     <string name="room_help_good">벽에서 떨어진 스탠드나 탁자 위에 기기를 놓고 음량을 높인 뒤 조용히 해 주세요. 실내 여러 곳에서 측정해 보세요. 위치에 따라 측정값이 조금씩 달라지며, ±는 그 차이를 나타냅니다.</string>
     <string name="room_help_how_title">측정 원리</string>
-    <string name="room_help_how">100 Hz에서 16 kHz까지 점점 높아지는 소리를 재생합니다. 마이크로 받은 소리에서 공간의 임펄스 응답을 구한 뒤 옥타브 밴드별로 30 dB(T30) 또는 20 dB(T20) 구간의 감쇠를 분석합니다. T10은 대략적인 값으로만 표시합니다.</string>
+    <string name="room_help_how">100 Hz에서 16 kHz까지 점점 높아지는 소리를 재생합니다. 유선 스피커에서는 50 Hz부터 시작합니다. 마이크로 받은 소리에서 공간의 임펄스 응답을 구한 뒤 옥타브 밴드별로 30 dB(T30) 또는 20 dB(T20) 구간의 감쇠를 분석합니다. T10은 대략적인 값으로만 표시합니다.</string>
     <string name="room_help_bands_title">측정값이 없는 대역</string>
-    <string name="room_help_bands">각 대역에서 측정음과 배경 소음의 레벨 차이가 T20은 35 dB, T30은 45 dB 이상이어야 합니다. 차이가 이보다 작으면 잘못된 결과를 피하기 위해 측정값을 표시하지 않습니다. 기기 내장 스피커는 250 Hz 미만의 소리를 거의 내지 못합니다.</string>
+    <string name="room_help_bands">각 대역에서 측정음과 배경 소음의 레벨 차이가 T30은 45 dB, T20은 35 dB, 대략적인 T10은 25 dB 이상이어야 합니다. 차이가 이보다 작으면 잘못된 결과를 피하기 위해 측정값을 표시하지 않습니다. 기기 내장 스피커는 250 Hz 미만의 소리를 거의 내지 못합니다.</string>
     <string name="room_help_sentence_title">용도별 평가 기준</string>
     <string name="room_help_sentence">일반적인 기준은 교실에서 0.6 s 이하(ANSI S12.60), 부피가 1000 m³인 홀에서 강연은 약 1 s, 음악은 약 1.4 s(DIN 18041), 대형 콘서트홀에서 약 2 s입니다.</string>
     <string name="room_help_limits_title">측정의 한계</string>

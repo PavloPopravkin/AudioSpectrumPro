@@ -16,8 +16,9 @@ import kotlin.math.pow
 /** The generator shows every hertz it can be set to: "82.4", "1250", "12500". */
 internal fun Fmt.exactHz(hz: Double) = number(hz, if (hz < 100) 1 else 0)
 
-internal fun Fmt.spokenHz(hz: Double, unit: String) =
-    join(exactHz(hz), unit) + (Pitch.of(hz)?.let { ", ${it.label}" } ?: "")
+/** With the note, by the concert pitch of the person. */
+internal fun Fmt.spokenHz(hz: Double, unit: String, a4: Double) =
+    join(exactHz(hz), unit) + (Pitch.of(hz, a4)?.let { ", ${it.label}" } ?: "")
 
 /** A frequency for TalkBack, which moves it by a third of an octave: the range is counted in those. */
 internal fun Modifier.adjustsFrequency(name: String, spoken: (Double) -> String, hz: () -> Double, onChange: (Double) -> Unit) = semantics {

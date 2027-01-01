@@ -48,6 +48,7 @@ import androidx.compose.ui.draw.rotate
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.semantics.Role
@@ -108,8 +109,14 @@ internal fun RoomResult(env: AppEnvironment, model: RoomModel, measurement: Room
         }
         Buttons(model) { isNaming = true }
     }
-    if (isNaming) NameDialog(textOf(R.string.room_suggested_name, model.store.rooms.size + 1), { isNaming = false }) { isNaming = false; model.save(measurement, it) }
+    if (isNaming) NameDialog(suggestedName(model.store), { isNaming = false }) { isNaming = false; model.save(measurement, it) }
     if (isTargetOpen) TargetSheet(env.settings, measurement.seconds) { isTargetOpen = false }
+}
+
+@Composable
+private fun suggestedName(store: RoomStore): String {
+    val context = LocalContext.current
+    return store.freeName { context.textOf(R.string.room_suggested_name, it) }
 }
 
 @Composable
@@ -119,13 +126,17 @@ private fun Details(env: AppEnvironment, model: RoomModel, measurement: RoomMeas
         Column(verticalArrangement = Arrangement.spacedBy(Space.m)) {
             Heading(textOf(R.string.room_per_band))
             if (compared != null) ComparisonLegend(model.opened?.name, compared.name)
-            BandBars(measurement, compared?.measurement)
+            BandBars(measurement, model.opened?.name, compared)
         }
         BandNotes(measurement)
         FlowRow(horizontalArrangement = Arrangement.spacedBy(Space.s), verticalArrangement = Arrangement.spacedBy(Space.s)) {
             val others = model.store.rooms.filter { it.id != model.opened?.id }
             if (others.isNotEmpty()) {
-                ChoiceMenu(compared, listOf(null) + others, { it?.name ?: textOf(R.string.room_compare_none) }, model::compare) { open ->
+                // Names can be equal, dates tell them apart.
+                val title: @Composable (SavedRoom?) -> String = { room ->
+                    if (room == null) textOf(R.string.room_compare_none) else "${room.name} · ${LocalFmt.current.date(room.measurement.date)}"
+                }
+                ChoiceMenu(compared, listOf(null) + others, title, model::compare) { open ->
                     QuietButton(textOf(R.string.room_compare), open, isOn = compared != null, icon = R.drawable.ic_chart_bar)
                 }
             }
@@ -309,7 +320,7 @@ internal fun reasonOf(band: BandDecay): String {
     val name = bandName(band.hz)
     if (band.flaw != BandDecay.Flaw.TOO_QUIET) return textOf(R.string.room_band_not_straight, name)
     val fmt = LocalFmt.current
-    return textOf(R.string.room_band_too_quiet, name, fmt.db(band.range, 0), fmt.db(DecayAnalysis.RANGE_T20, 0))
+    return textOf(R.string.room_band_too_quiet, name, fmt.db(band.range, 0), fmt.db(DecayAnalysis.RANGE_T10, 0))
 }
 
 @Composable
@@ -321,6 +332,6 @@ internal fun adviceFor(method: RoomMeasurement.Method) =
 internal fun RoomPicture(measurement: RoomMeasurement, room: SavedRoom?, compared: SavedRoom?) = Column(verticalArrangement = Arrangement.spacedBy(Space.l)) {
     RoomSummary(measurement, room)
     if (compared != null) ComparisonLegend(room?.name, compared.name)
-    BandBars(measurement, compared?.measurement)
+    BandBars(measurement, room?.name, compared)
     BandNotes(measurement)
 }

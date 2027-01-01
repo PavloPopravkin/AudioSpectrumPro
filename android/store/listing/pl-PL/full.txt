@@ -12,7 +12,7 @@ POGŁOS (RT60)
 Odłóż telefon i stuknij „Zmierz”. Telefon odtworzy ton o rosnącej częstotliwości i zmierzy odpowiedź pomieszczenia. Zobaczysz czas pogłosu dla całego pomieszczenia i dla każdego pasma oktawowego. Krótkie wyjaśnienie pomoże Ci zrozumieć, co wynik oznacza dla mowy i muzyki. Możesz też klasnąć lub przebić balon. Zapisuj pomiary pomieszczeń i porównuj wyniki przed zmianami i po nich.
 
 TUNER
-Nastroisz gitarę, bas, ukulele, skrzypce, altówkę, wiolonczelę, mandolinę i banjo. Masz też do dyspozycji tryb chromatyczny. Tuner rozpoznaje dźwięki aż do niskiego H. Wskazania są czytelne nawet wtedy, gdy telefon stoi na pulpicie do nut. Stuknij strunę, by usłyszeć jej dźwięk. Możesz wybrać inny strój, uwzględnić kapodaster i ustawić własną częstotliwość odniesienia.
+Nastroisz gitarę, bas, ukulele, skrzypce, altówkę, wiolonczelę, mandolinę i banjo. Masz też do dyspozycji tryb chromatyczny. Tuner rozpoznaje dźwięki aż do niskiego H (B). Wskazania są czytelne nawet wtedy, gdy telefon stoi na pulpicie do nut. Stuknij strunę, by usłyszeć jej dźwięk. Możesz wybrać inny strój, uwzględnić kapodaster i ustawić własną częstotliwość odniesienia.
 
 GENERATOR
 Do wyboru masz czysty ton od 20 Hz do 20 kHz, sweep oraz szum różowy i biały. Generator działa także podczas oglądania widma, więc od razu możesz sprawdzić głośnik.

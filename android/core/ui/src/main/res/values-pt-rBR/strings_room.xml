@@ -53,6 +53,7 @@
     <string name="room_save">Salvar</string>
     <string name="room_save_title">Dê um nome à sala</string>
     <string name="room_save_failed">Não foi possível salvar a sala. O armazenamento do telefone pode estar cheio. Libere espaço e tente novamente.</string>
+    <string name="room_delete_failed">Não foi possível apagar a sala. O armazenamento do telefone pode estar cheio. Libere espaço e tente novamente.</string>
     <string name="room_room_name">Nome da sala</string>
     <string name="room_suggested_name">Sala %d</string>
     <string name="room_saved_rooms">Salas salvas</string>
@@ -84,9 +85,9 @@
     <string name="room_help_good_title">Como melhorar a medição</string>
     <string name="room_help_good">Coloque o celular em um suporte ou sobre uma mesa, longe das paredes. Aumente o volume e faça silêncio. Meça em vários pontos da sala. O resultado varia um pouco de um ponto para outro. O símbolo ± indica essa variação.</string>
     <string name="room_help_how_title">Como funciona a medição</string>
-    <string name="room_help_how">A frequência do tom sobe de 100 Hz a 16 kHz. Com base na gravação, o app calcula a resposta da sala ao impulso, separa essa resposta em bandas de oitava e mede o decaimento de 30 dB (T30) ou 20 dB (T20). O T10 é apenas uma estimativa.</string>
+    <string name="room_help_how">A frequência do tom sobe de 100 Hz a 16 kHz. Com uma caixa de som com fio, ele começa em 50 Hz. Com base na gravação, o app calcula a resposta da sala ao impulso, separa essa resposta em bandas de oitava e mede o decaimento de 30 dB (T30) ou 20 dB (T20). O T10 é apenas uma estimativa.</string>
     <string name="room_help_bands_title">Bandas sem resultado</string>
-    <string name="room_help_bands">Em cada banda, o sinal precisa ficar 35 dB acima do ruído para o T20 e 45 dB para o T30. Se a diferença for menor, o app omite o resultado para evitar erros. O alto-falante do celular quase não emite som abaixo de 250 Hz.</string>
+    <string name="room_help_bands">Em cada banda, o sinal precisa ficar 45 dB acima do ruído para o T30, 35 dB para o T20 e 25 dB para um T10 aproximado. Se a diferença for menor, o app omite o resultado para evitar erros. O alto-falante do celular quase não emite som abaixo de 250 Hz.</string>
     <string name="room_help_sentence_title">Critérios da avaliação</string>
     <string name="room_help_sentence">Valores de referência usuais: até 0,6 s em salas de aula (ANSI S12.60), cerca de 1 s para palestras e 1,4 s para música em uma sala de 1000 m³ (DIN 18041) e cerca de 2 s em grandes salas de concertos.</string>
     <string name="room_help_limits_title">Limitações</string>

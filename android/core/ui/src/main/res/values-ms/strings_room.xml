@@ -53,6 +53,7 @@
     <string name="room_save">Simpan</string>
     <string name="room_save_title">Namakan bilik ini</string>
     <string name="room_save_failed">Bilik tidak dapat disimpan. Storan telefon mungkin penuh. Kosongkan sedikit ruang dan cuba lagi.</string>
+    <string name="room_delete_failed">Bilik tidak dapat dipadamkan. Storan telefon mungkin penuh. Kosongkan sedikit ruang dan cuba lagi.</string>
     <string name="room_room_name">Nama bilik</string>
     <string name="room_suggested_name">Bilik %d</string>
     <string name="room_saved_rooms">Bilik yang disimpan</string>
@@ -84,9 +85,9 @@
     <string name="room_help_good_title">Cara mendapatkan bacaan yang baik</string>
     <string name="room_help_good">Letakkan telefon pada penyangga atau meja jauh dari dinding. Naikkan kelantangan dan pastikan suasana senyap. Ukur di beberapa tempat dalam bilik. Bacaan berbeza sedikit mengikut tempat. Simbol ± menunjukkan besarnya perbezaan itu.</string>
     <string name="room_help_how_title">Cara pengukuran</string>
-    <string name="room_help_how">Frekuensi nada meningkat daripada 100 Hz kepada 16 kHz. Daripada rakaman itu, app mengira respons impuls bilik dan membahagikannya mengikut jalur oktaf. App mengukur susutan aras sebanyak 30 dB (T30) atau 20 dB (T20). T10 hanya dipaparkan sebagai anggaran kasar.</string>
+    <string name="room_help_how">Frekuensi nada meningkat daripada 100 Hz kepada 16 kHz. Dengan pembesar suara berwayar, nada bermula pada 50 Hz. Daripada rakaman itu, app mengira respons impuls bilik dan membahagikannya mengikut jalur oktaf. App mengukur susutan aras sebanyak 30 dB (T30) atau 20 dB (T20). T10 hanya dipaparkan sebagai anggaran kasar.</string>
     <string name="room_help_bands_title">Jalur tanpa bacaan</string>
-    <string name="room_help_bands">Dalam setiap jalur, aras bunyi mesti melebihi aras hingar sekurang-kurangnya 35 dB untuk T20 dan 45 dB untuk T30. Jika bezanya kurang, bacaan tidak dipaparkan untuk mengelakkan ralat. Pembesar suara telefon sukar menghasilkan bunyi di bawah 250 Hz.</string>
+    <string name="room_help_bands">Dalam setiap jalur, aras bunyi mesti melebihi aras hingar sekurang-kurangnya 45 dB untuk T30, 35 dB untuk T20 dan 25 dB untuk anggaran T10. Jika bezanya kurang, bacaan tidak dipaparkan untuk mengelakkan ralat. Pembesar suara telefon sukar menghasilkan bunyi di bawah 250 Hz.</string>
     <string name="room_help_sentence_title">Asas penilaian bilik</string>
     <string name="room_help_sentence">Nilai rujukan lazim untuk bilik darjah ialah 0.6 s atau kurang (ANSI S12.60). Untuk dewan berisi padu 1000 m³, nilainya sekitar 1 s bagi ucapan dan 1.4 s bagi muzik (DIN 18041). Untuk dewan konsert besar, nilainya sekitar 2 s.</string>
     <string name="room_help_limits_title">Had pengukuran</string>

@@ -12,7 +12,7 @@ A TEREM UTÓZENGÉSE (RT60)
 Tegye le a telefont, és koppintson a Mérés gombra. A telefon frekvenciasöprést játszik le, és figyeli, hogyan cseng le a hang a teremben. Az app megadja az utózengési időt a teljes teremre és oktávsávonként is. Egy mondatban elmagyarázza, mit jelent ez a beszéd és a zene szempontjából. Tapssal vagy egy lufi kipukkasztásával is mérhet. Mentse el a termeket, és hasonlítsa össze a változtatások előtti és utáni eredményeket.
 
 HANGOLÓ
-Gitár, basszusgitár, ukulele, hegedű, brácsa, cselló, mandolin és bendzsó hangolásához, kromatikus móddal is. A hangoló egészen a mély H-ig érzékeli a hangokat. A kijelző a kottatartóról is jól leolvasható. Koppintson egy húrra, és hallgassa meg a hangját. Választhat más hangolást, beállíthatja a kapodaszter helyét és saját referenciahangot adhat meg.
+Gitár, basszusgitár, ukulele, hegedű, brácsa, cselló, mandolin és bendzsó hangolásához, kromatikus móddal is. A hangoló egészen a mély H (B) hangig érzékeli a hangokat. A kijelző a kottatartóról is jól leolvasható. Koppintson egy húrra, és hallgassa meg a hangját. Választhat más hangolást, beállíthatja a kapodaszter helyét és saját referenciahangot adhat meg.
 
 JELGENERÁTOR
 Tiszta hang 20 Hz-től 20 kHz-ig, frekvenciasöprés, rózsaszín és fehér zaj. A lejátszás a spektrum megtekintése közben is folytatódik, így a helyszínen ellenőrizheti a hangszórót.

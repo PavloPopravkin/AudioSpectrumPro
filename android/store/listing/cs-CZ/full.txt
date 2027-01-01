@@ -12,7 +12,7 @@ DOZVUK V MÍSTNOSTI (RT60)
 Položte telefon a klepněte na Změřit. Telefon přehraje stoupající tón a zachytí odezvu místnosti. Zjistíte dobu dozvuku v celé místnosti i v jednotlivých oktávových pásmech. Aplikace vám jednou větou vysvětlí, co výsledek znamená pro řeč a hudbu. Můžete také tlesknout nebo prasknout balónek. Uložte si místnosti a porovnejte výsledky před úpravami a po nich.
 
 LADIČKA
-Nalaďte kytaru, baskytaru, ukulele, housle, violu, violoncello, mandolínu i banjo. Ladička nabízí i chromatický režim a rozpozná i hluboké H. Údaje snadno přečtete i z notového stojanu. Klepnutím na strunu si poslechnete její tón. Můžete zvolit alternativní ladění, nastavit kapodastr i vlastní referenční tón.
+Nalaďte kytaru, baskytaru, ukulele, housle, violu, violoncello, mandolínu i banjo. Ladička nabízí i chromatický režim a rozpozná i hluboké H (B). Údaje snadno přečtete i z notového stojanu. Klepnutím na strunu si poslechnete její tón. Můžete zvolit alternativní ladění, nastavit kapodastr i vlastní referenční tón.
 
 GENERÁTOR TÓNŮ
 Čistý tón od 20 Hz do 20 kHz, stoupající tón (sweep), růžový a bílý šum. Generátor hraje dál, i když sledujete spektrum, takže můžete hned na místě vyzkoušet reproduktor.

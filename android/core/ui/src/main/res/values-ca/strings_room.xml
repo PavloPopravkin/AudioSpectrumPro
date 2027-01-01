@@ -53,6 +53,7 @@
     <string name="room_save">Desa</string>
     <string name="room_save_title">Posa un nom a la sala</string>
     <string name="room_save_failed">No s’ha pogut desar la sala. Pot ser que el telèfon estigui ple. Allibera espai i torna-ho a provar.</string>
+    <string name="room_delete_failed">No s’ha pogut eliminar la sala. Pot ser que el telèfon estigui ple. Allibera espai i torna-ho a provar.</string>
     <string name="room_room_name">Nom de la sala</string>
     <string name="room_suggested_name">Sala %d</string>
     <string name="room_saved_rooms">Sales desades</string>
@@ -84,9 +85,9 @@
     <string name="room_help_good_title">Com obtenir una bona mesura</string>
     <string name="room_help_good">Posa el telèfon en un suport o damunt d’una taula, lluny de les parets. Apuja el volum i fes silenci. Mesura en diversos punts de la sala. El resultat varia una mica d’un punt a l’altre i el signe ± indica quant varia.</string>
     <string name="room_help_how_title">Com es mesura</string>
-    <string name="room_help_how">La freqüència d’un to puja de 100 Hz a 16 kHz. A partir de l’enregistrament, l’app calcula la resposta de la sala a un impuls, la divideix en bandes d’octava i mesura un decaïment de 30 dB (T30) o 20 dB (T20). El T10 només es mostra com a valor aproximat.</string>
+    <string name="room_help_how">La freqüència d’un to puja de 100 Hz a 16 kHz. Amb un altaveu amb cable comença a 50 Hz. A partir de l’enregistrament, l’app calcula la resposta de la sala a un impuls, la divideix en bandes d’octava i mesura un decaïment de 30 dB (T30) o 20 dB (T20). El T10 només es mostra com a valor aproximat.</string>
     <string name="room_help_bands_title">Bandes sense resultat</string>
-    <string name="room_help_bands">A cada banda cal una diferència de 35 dB entre el senyal i el soroll de fons per al T20 i de 45 dB per al T30. Si és inferior, no es mostra cap valor per evitar errors. L’altaveu d’un telèfon gairebé no emet so per sota de 250 Hz.</string>
+    <string name="room_help_bands">A cada banda cal una diferència de 45 dB entre el senyal i el soroll de fons per al T30, de 35 dB per al T20 i de 25 dB per a un T10 aproximat. Si és inferior, no es mostra cap valor per evitar errors. L’altaveu d’un telèfon gairebé no emet so per sota de 250 Hz.</string>
     <string name="room_help_sentence_title">En què es basa la valoració</string>
     <string name="room_help_sentence">Els valors de referència habituals són de fins a 0,6 s a les aules (ANSI S12.60), d’1 s per a conferències i d’1,4 s per a música en una sala de 1000 m³ (DIN 18041) i d’uns 2 s a les grans sales de concerts.</string>
     <string name="room_help_limits_title">Limitacions</string>

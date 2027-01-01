@@ -61,7 +61,7 @@ private val THIRD = 2.0.pow(1.0 / 3)
 internal fun ToneControls(model: GeneratorModel, a4: Double, isTight: Boolean) {
     Column(verticalArrangement = Arrangement.spacedBy(if (isTight) Space.m else Space.l)) {
         Frequency(model, a4, isTight)
-        FrequencyWheel({ model.frequency }, onChange = model::changeFrequency)
+        FrequencyWheel({ model.frequency }, a4, onChange = model::changeFrequency)
         Steps(model)
         QuickValues(model)
     }

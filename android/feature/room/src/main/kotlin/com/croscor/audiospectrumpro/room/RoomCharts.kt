@@ -52,18 +52,20 @@ internal fun bandName(hz: Double): String {
 
 private class BandRow(val hz: Double, val band: BandDecay?, val other: BandDecay?)
 
-/** Reverberation time of every octave band, in the colours of the frequencies. A second room stands paler beside it. */
+/**
+ * Reverberation time of every octave band, in the colours of the frequencies. A second room stands paler beside it.
+ * [name] is null for a room without one.
+ */
 @Composable
-internal fun BandBars(measurement: RoomMeasurement, other: RoomMeasurement?) {
+internal fun BandBars(measurement: RoomMeasurement, name: String?, compared: SavedRoom?) {
+    val other = compared?.measurement
     val rows = (measurement.bands + other?.bands.orEmpty()).map { it.hz }.distinct().sorted().map { hz ->
         BandRow(hz, measurement.bands.firstOrNull { it.hz == hz }, other?.bands?.firstOrNull { it.hz == hz })
     }
     val longest = max(0.3, (measurement.bands + other?.bands.orEmpty()).mapNotNull { it.seconds }.maxOrNull() ?: 1.0)
-    val fmt = LocalFmt.current
-    val spoken = measurement.bands.map { band ->
-        val name = bandName(band.hz)
-        if (band.seconds == null) textOf(R.string.room_band_none, name) else textOf(R.string.room_band_value, name, fmt.seconds(band.seconds))
-    }.joinToString(", ")
+    // TalkBack cannot tell the rooms apart by colour.
+    val spoken = if (compared == null) spoken(measurement)
+        else "${name ?: textOf(R.string.room_this_room)}: ${spoken(measurement)}. ${compared.name}: ${spoken(compared.measurement)}"
     val title = textOf(R.string.room_per_band)
     Instrument {
         Box(Modifier.clearAndSetSemantics { contentDescription = "$title. $spoken" }) {
@@ -71,6 +73,15 @@ internal fun BandBars(measurement: RoomMeasurement, other: RoomMeasurement?) {
             if (LocalDensity.current.fontScale >= 1.4f) Lines(rows, longest, other != null) else Columns(rows, longest, other != null)
         }
     }
+}
+
+@Composable
+private fun spoken(measurement: RoomMeasurement): String {
+    val fmt = LocalFmt.current
+    return measurement.bands.map { band ->
+        val name = bandName(band.hz)
+        if (band.seconds == null) textOf(R.string.room_band_none, name) else textOf(R.string.room_band_value, name, fmt.seconds(band.seconds))
+    }.joinToString(", ")
 }
 
 @Composable
@@ -95,10 +106,7 @@ private fun Columns(rows: List<BandRow>, longest: Double, hasOther: Boolean) {
 
 @Composable
 private fun Bar(band: BandDecay?, longest: Double, isOther: Boolean, modifier: Modifier) {
-    val palette = LocalPalette.current
-    val seconds = band?.seconds
-    val color = if (seconds == null) palette.raised else palette.hue(band.hz).copy(alpha = if (isOther) 0.4f else 1f)
-    Box(modifier.heightIn(min = 4.dp).fillMaxHeight(((seconds ?: 0.0) / longest).toFloat()).background(color))
+    Box(modifier.heightIn(min = 4.dp).fillMaxHeight(((band?.seconds ?: 0.0) / longest).toFloat()).background(colourOf(band, isOther)))
 }
 
 @Composable
@@ -112,12 +120,22 @@ private fun Lines(rows: List<BandRow>, longest: Double, hasOther: Boolean) {
                     Value(row.band, palette.ink, Type.body)
                     if (hasOther) Value(row.other, palette.secondary, Type.body)
                 }
-                val seconds = row.band?.seconds
-                Box(Modifier.widthIn(min = 8.dp).fillMaxWidth(((seconds ?: 0.0) / longest).toFloat()).height(8.dp)
-                    .background(if (seconds == null) palette.raised else palette.hue(row.hz)))
+                Line(row.band, longest, false)
+                if (hasOther) Line(row.other, longest, true)
             }
         }
     }
+}
+
+@Composable
+private fun Line(band: BandDecay?, longest: Double, isOther: Boolean) =
+    Box(Modifier.widthIn(min = 8.dp).fillMaxWidth(((band?.seconds ?: 0.0) / longest).toFloat()).height(8.dp).background(colourOf(band, isOther)))
+
+/** The second room is paler; a band without a time is grey. */
+@Composable
+private fun colourOf(band: BandDecay?, isOther: Boolean): Color {
+    val palette = LocalPalette.current
+    return if (band?.seconds == null) palette.raised else palette.hue(band.hz).copy(alpha = if (isOther) 0.4f else 1f)
 }
 
 @Composable

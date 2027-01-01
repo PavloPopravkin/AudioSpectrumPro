@@ -172,6 +172,18 @@ class GeneratorScreenTest : PictureTest() {
         compose.onNode(SemanticsMatcher.expectValue(SemanticsProperties.StateDescription, "1260\u00A0Hz, D♯6")).assertExists()
     }
 
+    @Test fun theSpokenNoteFollowsTheConcertPitch() {
+        open { settings.a4.value = 415.0; settings.generatorFrequency.value = 415.0 }
+        compose.onNode(SemanticsMatcher.expectValue(SemanticsProperties.StateDescription, "415\u00A0Hz, A4")).assertExists()
+    }
+
+    @Test fun theEndsOfTheSweepFollowTheConcertPitchToo() {
+        open { kind("sweep"); settings.a4.value = 415.0; settings.sweepLow.value = 415.0; settings.sweepHigh.value = 830.0 }
+        for (spoken in listOf("415\u00A0Hz, A4", "830\u00A0Hz, A5")) {
+            compose.onNode(SemanticsMatcher.expectValue(SemanticsProperties.StateDescription, spoken)).assertExists()
+        }
+    }
+
     @Test fun aStepButtonStepsOnceAndRepeatsWhileHeld() {
         val env = open()
         val key = compose.onNodeWithText("+1\u00A0Hz")
