@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from ko.lproj/Generator.strings. Do not edit. -->
+<resources>
+    <string name="generator_title">신호 발생기</string>
+    <string name="generator_kind_tone">톤</string>
+    <string name="generator_kind_sweep">스위프</string>
+    <string name="generator_kind_pink">핑크</string>
+    <string name="generator_kind_white">화이트</string>
+    <string name="generator_play">재생</string>
+    <string name="generator_stop">정지</string>
+    <string name="generator_frequency">주파수</string>
+    <string name="generator_enter_frequency">주파수 입력</string>
+    <string name="generator_enter_frequency_note">20~20000 Hz</string>
+    <string name="generator_set">설정</string>
+    <string name="generator_edit_hint">탭하여 숫자를 입력하세요</string>
+    <string name="generator_third_down">−⅓옥타브</string>
+    <string name="generator_third_up">+⅓옥타브</string>
+    <string name="generator_third_down_spoken">3분의 1옥타브 내리기</string>
+    <string name="generator_third_up_spoken">3분의 1옥타브 올리기</string>
+    <string name="generator_shape">파형</string>
+    <string name="generator_shape_sine">사인파</string>
+    <string name="generator_shape_square">구형파</string>
+    <string name="generator_shape_triangle">삼각파</string>
+    <string name="generator_shape_saw">톱니파</string>
+    <string name="generator_level">레벨</string>
+    <string name="generator_output">스피커</string>
+    <string name="generator_output_both">양쪽</string>
+    <string name="generator_output_left">왼쪽</string>
+    <string name="generator_output_right">오른쪽</string>
+    <string name="generator_output_opposite">오른쪽 극성 반전</string>
+    <string name="generator_sweep_from">시작</string>
+    <string name="generator_sweep_to">종료</string>
+    <string name="generator_sweep_time">시간</string>
+    <string name="generator_sweep_repeat">반복</string>
+    <string name="generator_pink_title">핑크 노이즈</string>
+    <string name="generator_pink_text">옥타브마다 에너지가 같아 음악과 특성이 비슷합니다. 스피커를 조정하거나 공간의 음향 특성을 확인할 때 사용합니다.</string>
+    <string name="generator_white_title">화이트 노이즈</string>
+    <string name="generator_white_text">모든 주파수에서 에너지가 같아 밝은 소리가 납니다. 신호 경로를 점검할 때 사용합니다.</string>
+    <string name="generator_phone_speaker_note">이렇게 낮은 음은 내장 스피커로 거의 들리지 않습니다. 헤드폰이나 외부 스피커를 연결하세요.</string>
+    <string name="generator_help_level_title">레벨</string>
+    <string name="generator_help_level_text">0 dB는 기기에서 왜곡 없이 출력할 수 있는 사인파의 최대 레벨입니다. 신호 발생기는 항상 −20 dB에서 시작합니다. 테스트 신호는 청력이나 트위터를 손상시킬 수 있으니 앰프 음량을 천천히 올리세요.</string>
+    <string name="generator_help_sweep_title">스위프</string>
+    <string name="generator_help_sweep_text">매초 같은 옥타브 간격으로 음이 높아집니다. 떨리는 잡음이나 공진이 생기는 구간, 소리가 약해지는 구간을 차례로 들으며 확인할 수 있습니다.</string>
+    <string name="generator_help_noise_title">핑크 노이즈와 화이트 노이즈</string>
+    <string name="generator_help_noise_text">핑크 노이즈를 재생하고 ‘스펙트럼’을 여세요. 시스템의 주파수 응답이 평탄하면 ‘막대’ 보기에서 막대 높이가 거의 일정합니다.</string>
+    <string name="generator_help_output_title">스피커</string>
+    <string name="generator_help_output_text">‘왼쪽’과 ‘오른쪽’을 번갈아 선택해 좌우 케이블이 바뀌었는지 확인하세요. ‘오른쪽 극성 반전’을 선택하면 두 스피커의 정중앙에서 소리가 얇고 속이 빈 듯 들려야 합니다. 오히려 소리가 더 풍성해지면 한쪽 스피커의 극성이 반대로 연결된 것입니다.</string>
+    <string name="generator_help_tabs_title">측정 중에도 재생</string>
+    <string name="generator_help_tabs_text">다른 탭을 열어도 신호가 계속 재생됩니다. 화면 상단의 스피커 버튼을 탭하면 재생이 멈춥니다.</string>
+</resources>

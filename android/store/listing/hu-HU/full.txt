@@ -1,0 +1,29 @@
+Az Audio Spectrum Pro egy sor hangmérő eszközt ad a kezébe telefonon és táblagépen: decibelmérőt, spektrumanalizátort, oszcilloszkópot, hangolót és jelgenerátort. Az app már a megnyitáskor figyeli a hangokat. 1 másodpercen belül megjelenik a legerősebb frekvencia, a hozzá tartozó zenei hang és a hangszint.
+
+Az app azoknak készült, akik élőben kevernek hangot, templomi vagy színpadi hangosításért felelnek, hangszeren játszanak, otthon készítenek felvételeket, vagy egyszerűen csak kíváncsiak, mekkora körülöttük a zaj.
+
+SPEKTRUM
+A színes görbe folyamatosan, akadozás nélkül mutatja az összes frekvenciát 20 Hz-től 20 kHz-ig. Ugyanazt a hangot az appban mindenütt ugyanaz a szín jelöli. Érintse meg a görbe bármely pontját az értékek leolvasásához. Kimerevítheti a görbét, a képernyőn tarthatja a csúcsokat, vagy megőrizhet egy görbét, hogy összevesse a következővel. Átválthat 31 tercsávra vagy a Hullámforma nézetre is, amely oszcilloszkópként működik. Ha egy frekvencia kiugrik, az app jelzi, melyik az, mennyivel emelkedik ki, és milyen beállítást érdemes kipróbálnia a hangszínszabályzón. A kezdődő gerjedésre is figyelmeztet.
+
+HANGSZINT ÉS HANGOSSÁG
+A hangszint nagy számjegyekkel jelenik meg dBA, dBC vagy dBZ egységben. Láthatja a legkisebb, az átlagos és a legnagyobb értéket, a mérési előzményeket és azt is, hogy az adott hangszint meddig biztonságos a hallására nézve. A műszert másik mérőhöz kalibrálhatja. Felvételek és élő közvetítések hangosságát az EBU R 128 ajánlás szerint mérheti. Élőben vagy kész hang- és videófájlokon is mérheti a hangosságot LUFS-ban, a hangosság tartományát és a valódi csúcsot.
+
+A TEREM UTÓZENGÉSE (RT60)
+Tegye le a telefont, és koppintson a Mérés gombra. A telefon frekvenciasöprést játszik le, és figyeli, hogyan cseng le a hang a teremben. Az app megadja az utózengési időt a teljes teremre és oktávsávonként is. Egy mondatban elmagyarázza, mit jelent ez a beszéd és a zene szempontjából. Tapssal vagy egy lufi kipukkasztásával is mérhet. Mentse el a termeket, és hasonlítsa össze a változtatások előtti és utáni eredményeket.
+
+HANGOLÓ
+Gitár, basszusgitár, ukulele, hegedű, brácsa, cselló, mandolin és bendzsó hangolásához, kromatikus móddal is. A hangoló egészen a mély H (B) hangig érzékeli a hangokat. A kijelző a kottatartóról is jól leolvasható. Koppintson egy húrra, és hallgassa meg a hangját. Választhat más hangolást, beállíthatja a kapodaszter helyét és saját referenciahangot adhat meg.
+
+JELGENERÁTOR
+Tiszta hang 20 Hz-től 20 kHz-ig, frekvenciasöprés, rózsaszín és fehér zaj. A lejátszás a spektrum megtekintése közben is folytatódik, így a helyszínen ellenőrizheti a hangszórót.
+
+MUNKÁRA TERVEZVE
+- Sötét és világos téma, valamint mélyvörös Színpad téma, amely sötét teremben sem világítja meg az arcát
+- Telefonon álló és fekvő nézet, táblagépen külön elrendezés
+- 46 nyelv
+- Internet nélkül is működik. Az app a készüléken elemzi a hangot, soha nem rögzíti és nem küldi el sehova
+- Ingyenes, reklámok és regisztráció nélkül
+
+A telefon mikrofonja nem hitelesített mérőműszer. Az app egyértelműen jelzi, ha egy érték becslés, és azt is, hogyan teheti pontosabbá.
+
+Az app nem orvostechnikai eszköz, nem diagnosztizál, nem kezel, nem gyógyít és nem előz meg semmilyen betegséget. Ha aggódik a hallása miatt, forduljon orvoshoz.

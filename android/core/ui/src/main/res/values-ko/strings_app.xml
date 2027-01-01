@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from ko.lproj/App.strings. Do not edit. -->
+<resources>
+    <string name="app_tab_spectrum">스펙트럼</string>
+    <string name="app_tab_levels">레벨</string>
+    <string name="app_tab_room">실내 음향</string>
+    <string name="app_tab_tuner">튜너</string>
+    <string name="app_tab_generator">신호 발생기</string>
+    <string name="app_settings">설정</string>
+    <string name="app_help">도움말</string>
+    <string name="app_done">완료</string>
+    <string name="app_cancel">취소</string>
+    <string name="app_share">공유</string>
+    <string name="app_delete">삭제</string>
+    <string name="app_try_again">다시 시도</string>
+    <string name="app_continue_button">계속</string>
+    <string name="app_mic_ask_title">주변 소리를 눈으로 확인하세요</string>
+    <string name="app_mic_ask_text">마이크로 들어오는 소리를 측정합니다. 소리는 이 기기에서만 처리되며 녹음되거나 외부로 전송되지 않습니다.</string>
+    <string name="app_mic_denied_title">마이크가 꺼져 있습니다</string>
+    <string name="app_mic_denied_text">기기 설정에서 Audio Spectrum Pro의 마이크 접근을 허용하세요. 신호 발생기는 마이크 없이도 사용할 수 있습니다.</string>
+    <string name="app_mic_failed_title">마이크에 소리가 입력되지 않습니다</string>
+    <string name="app_mic_failed_text">다른 앱에서 마이크를 사용 중일 수 있습니다. 통화를 종료하고 녹음 앱을 닫은 후 다시 시도하세요.</string>
+    <string name="app_open_settings">설정 열기</string>
+    <string name="app_unit_hz">Hz</string>
+    <string name="app_unit_k_hz">kHz</string>
+    <string name="app_unit_d_b">dB</string>
+    <string name="app_unit_seconds">s</string>
+    <string name="app_language">언어</string>
+    <string name="app_language_system">기기 설정 따르기</string>
+    <string name="app_theme">테마</string>
+    <string name="app_theme_system">기기 설정 따르기</string>
+    <string name="app_theme_light">라이트 모드</string>
+    <string name="app_theme_dark">다크 모드</string>
+    <string name="app_theme_stage">무대</string>
+    <string name="app_theme_stage_note">무대 테마는 어두운 공연장에 적합합니다. 화면이 은은한 붉은색으로 바뀌어 얼굴이 환해지지 않고 눈도 덜 피로합니다.</string>
+    <string name="app_statistics">익명 통계 보내기</string>
+    <string name="app_statistics_note">사용하는 화면과 기능, 언어 및 기기 유형에 관한 정보만 전송합니다. 소리, 이름, 위치 정보는 수집하지 않습니다. 광고는 표시되지 않습니다.</string>
+    <string name="app_rate">앱 평가하기</string>
+    <string name="app_recommend">친구에게 추천하기</string>
+    <string name="app_support">도움말 및 문의</string>
+    <string name="app_privacy_policy">개인정보 처리방침</string>
+    <string name="app_stop_generator">신호 발생기 정지</string>
+    <string name="app_microphone_usage">소리의 스펙트럼과 레벨, 실내 잔향 시간, 음높이를 측정하기 위해 마이크를 사용합니다. 소리는 이 기기에서 처리되며 녹음되거나 공유되지 않습니다.</string>
+</resources>

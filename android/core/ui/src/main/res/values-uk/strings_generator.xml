@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from uk.lproj/Generator.strings. Do not edit. -->
+<resources>
+    <string name="generator_title">Генератор</string>
+    <string name="generator_kind_tone">Тон</string>
+    <string name="generator_kind_sweep">Свіп</string>
+    <string name="generator_kind_pink">Рожевий</string>
+    <string name="generator_kind_white">Білий</string>
+    <string name="generator_play">Пуск</string>
+    <string name="generator_stop">Стоп</string>
+    <string name="generator_frequency">Частота</string>
+    <string name="generator_enter_frequency">Введіть частоту</string>
+    <string name="generator_enter_frequency_note">Від 20 до 20000 Гц</string>
+    <string name="generator_set">Задати</string>
+    <string name="generator_edit_hint">Торкніться, щоб ввести число</string>
+    <string name="generator_third_down">−⅓ окт.</string>
+    <string name="generator_third_up">+⅓ окт.</string>
+    <string name="generator_third_down_spoken">На третину октави нижче</string>
+    <string name="generator_third_up_spoken">На третину октави вище</string>
+    <string name="generator_shape">Форма сигналу</string>
+    <string name="generator_shape_sine">Синус</string>
+    <string name="generator_shape_square">Меандр</string>
+    <string name="generator_shape_triangle">Трикутник</string>
+    <string name="generator_shape_saw">Пилка</string>
+    <string name="generator_level">Рівень</string>
+    <string name="generator_output">Колонки</string>
+    <string name="generator_output_both">Обидві</string>
+    <string name="generator_output_left">Ліва</string>
+    <string name="generator_output_right">Права</string>
+    <string name="generator_output_opposite">Права в протифазі</string>
+    <string name="generator_sweep_from">Від</string>
+    <string name="generator_sweep_to">До</string>
+    <string name="generator_sweep_time">Час</string>
+    <string name="generator_sweep_repeat">Повтор</string>
+    <string name="generator_pink_title">Рожевий шум</string>
+    <string name="generator_pink_text">У кожній октаві порівну енергії. За спектром цей шум близький до музики. Допомагає налаштувати колонки й оцінити акустику кімнати.</string>
+    <string name="generator_white_title">Білий шум</string>
+    <string name="generator_white_text">Енергія розподілена рівномірно за всіма частотами, тому шум звучить яскраво. Підходить для перевірки сигнального тракту.</string>
+    <string name="generator_phone_speaker_note">На такій низькій частоті динамік телефона майже не чути. Під’єднайте навушники або колонку.</string>
+    <string name="generator_help_level_title">Рівень</string>
+    <string name="generator_help_level_text">0 дБ відповідає найгучнішому синусоїдальному сигналу, який телефон відтворює без спотворень. Генератор завжди починає з −20 дБ. Поступово збільшуйте гучність підсилювача. Тестові сигнали можуть пошкодити слух і високочастотні динаміки.</string>
+    <string name="generator_help_sweep_title">Свіп</string>
+    <string name="generator_help_sweep_text">Щосекунди тон підвищується на однакову кількість октав. Зі зростанням частоти чути, де щось деренчить, де виникає резонанс, а де звук стихає.</string>
+    <string name="generator_help_noise_title">Рожевий і білий шум</string>
+    <string name="generator_help_noise_text">Увімкніть рожевий шум і відкрийте вкладку \"Спектр\". У режимі \"Смуги\" в добре налаштованій системі всі смуги приблизно однакової висоти.</string>
+    <string name="generator_help_output_title">Колонки</string>
+    <string name="generator_help_output_text">По черзі виберіть \"Ліва\" і \"Права\", щоб перевірити, чи не переплутані кабелі. У режимі \"Права в протифазі\" звук посередині між колонками має стати тонким і порожнім. Якщо звук стає повнішим, одну з колонок під’єднано зі зворотною полярністю.</string>
+    <string name="generator_help_tabs_title">Під час вимірювань</string>
+    <string name="generator_help_tabs_text">Коли ви відкриваєте іншу вкладку, сигнал і далі звучить. Щоб зупинити його, натисніть кнопку з динаміком угорі екрана.</string>
+</resources>

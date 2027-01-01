@@ -1,0 +1,29 @@
+Audio Spectrum Pro premení telefón alebo tablet na súpravu nástrojov na meranie zvuku: hlukomer v decibeloch, spektrálny analyzátor, osciloskop, ladičku a generátor tónov. Apka začne počúvať hneď po otvorení. Do sekundy uvidíte na obrazovke najsilnejšiu frekvenciu, príslušnú notu a úroveň tónu.
+
+Apku využijete, ak mixujete zvuk naživo, staráte sa o ozvučenie kostola či pódia, hráte na hudobnom nástroji, nahrávate doma alebo vás len zaujíma, aký je okolo vás hluk.
+
+SPEKTRUM
+Plynulá farebná krivka zachytáva všetky frekvencie od 20 Hz do 20 kHz. Rovnaký tón má v celej apke vždy rovnakú farbu. Dotykom zistíte hodnotu v ľubovoľnom bode krivky. Krivku môžete zmraziť, podržať špičky alebo si jednu krivku ponechať na porovnanie s ďalšou. Prepnúť môžete aj na 31 tretinooktávových pásiem alebo na osciloskop. Keď niektorá frekvencia vyčnieva, apka ukáže, o ktorú ide a o koľko vyčnieva. Poradí vám, čo skúsiť upraviť na ekvalizéri. Upozorní vás aj na tón, pri ktorom vzniká spätná väzba.
+
+HLADINA ZVUKU A HLASITOSŤ
+Jedno veľké číslo v dBA, dBC alebo dBZ. Vidíte aj minimum, priemer, maximum, priebeh v čase a ako dlho je daná hladina zvuku bezpečná pre váš sluch. Hlukomer môžete kalibrovať podľa iného meradla. Pri nahrávkach a prenosoch zmeriate hlasitosť podľa EBU R 128. Hodnotu v LUFS, rozsah hlasitosti aj true peak zistíte naživo aj z hotového zvukového súboru alebo videa.
+
+DOZVUK V MIESTNOSTI (RT60)
+Položte telefón a klepnite na Zmerať. Telefón prehrá stúpajúci tón a zachytí odozvu miestnosti. Zistíte čas dozvuku v celej miestnosti aj v jednotlivých oktávových pásmach. Apka vám jednou vetou vysvetlí, čo výsledok znamená pre reč a hudbu. Môžete aj tlesknúť alebo prasknúť balón. Uložte si miestnosti a porovnajte výsledky pred úpravami a po nich.
+
+LADIČKA
+Nalaďte gitaru, basgitaru, ukulele, husle, violu, violončelo, mandolínu aj banjo. Ladička ponúka aj chromatický režim a rozpozná aj hlboké H (B). Údaje ľahko prečítate aj zo stojana na noty. Klepnutím na strunu si vypočujete jej tón. Môžete si vybrať alternatívne ladenie, nastaviť kapodaster aj vlastný referenčný tón.
+
+GENERÁTOR TÓNOV
+Čistý tón od 20 Hz do 20 kHz, stúpajúci tón (sweep), ružový a biely šum. Generátor hrá ďalej, aj keď sledujete spektrum, takže môžete priamo na mieste vyskúšať reproduktor.
+
+NA KAŽDODENNÚ PRÁCU
+- Tmavý a svetlý vzhľad a sýtočervený vzhľad Pódium, ktorý vám v tmavej sále neosvetlí tvár
+- Na telefóne na výšku aj na šírku, na tablete vlastné rozloženie
+- 46 jazykov
+- Funguje bez internetu. Apka analyzuje zvuk priamo v zariadení, nikdy ho nenahráva ani nikam neposiela
+- Zadarmo, bez reklám a bez účtu
+
+Mikrofón telefónu nie je certifikované meradlo. Apka jasne uvádza, kedy ide o odhad a ako meranie spresniť.
+
+Apka nie je zdravotnícka pomôcka. Neslúži na diagnostiku, liečbu, vyliečenie ani prevenciu žiadneho ochorenia. Ak máte obavy o svoj sluch, poraďte sa s lekárom.

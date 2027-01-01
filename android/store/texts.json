@@ -1,0 +1,398 @@
+{
+ "ar-SA": {
+  "short": "محلل طيف ومقياس ديسيبل وموالف آلات موسيقية ومولّد نغمات وقياس صدى الغرفة",
+  "swap": [
+   ["يحوّل Audio Spectrum Pro جهاز iPhone أو iPad إلى مجموعة أدوات لقياس الصوت.", "يحوّل Audio Spectrum Pro هاتفك أو جهازك اللوحي إلى مجموعة أدوات لقياس الصوت: مقياس ديسيبل ومحلل طيف وراسم ذبذبات وموالف ومولّد نغمات."],
+   ["- وضعان رأسي وأفقي على iPhone، وتخطيط خاص بجهاز iPad", "- وضعان رأسي وأفقي على الهاتف، وتخطيط خاص بالأجهزة اللوحية"]
+  ],
+  "note": "التطبيق ليس جهازًا طبيًا، ولا يشخّص أي حالة مرضية ولا يعالجها ولا يشفيها ولا يقي منها. إذا كان لديك أي قلق بشأن سمعك، فاستشر طبيبًا."
+ },
+ "bn-BD": {
+  "short": "স্পেকট্রাম অ্যানালাইজার, ডেসিবেল মিটার, টিউনার, RT60 ও টোন জেনারেটর",
+  "swap": [
+   ["Audio Spectrum Pro আপনার iPhone বা iPad-কে শব্দ মাপার যন্ত্রে পরিণত করে।", "Audio Spectrum Pro আপনার ফোন বা ট্যাবলেটকে শব্দ মাপার যন্ত্রে পরিণত করে। এতে আছে ডেসিবেল মিটার, স্পেকট্রাম অ্যানালাইজার, অসিলোস্কোপ, টিউনার ও টোন জেনারেটর।"],
+   ["- iPhone সোজা বা আড়াআড়ি ধরে ব্যবহার করুন। iPad-এর জন্য আছে আলাদা লেআউট", "- ফোন সোজা বা আড়াআড়ি ধরে ব্যবহার করুন। ট্যাবলেটের জন্য আছে আলাদা লেআউট"]
+  ],
+  "note": "অ্যাপটি কোনো চিকিৎসা যন্ত্র নয়। এটি কোনো রোগ নির্ণয়, চিকিৎসা, নিরাময় বা প্রতিরোধ করে না। শ্রবণশক্তি নিয়ে চিন্তা থাকলে ডাক্তারের পরামর্শ নিন।"
+ },
+ "ca": {
+  "short": "Analitzador d’espectre, sonòmetre, afinador, RT60 i generador de tons",
+  "swap": [
+   ["Audio Spectrum Pro converteix l’iPhone o l’iPad en un equip de mesura del so.", "Audio Spectrum Pro converteix el telèfon o la tauleta en un equip de mesura del so: sonòmetre en decibels, analitzador d’espectre, oscil·loscopi, afinador i generador de tons."],
+   ["- iPhone en vertical i en horitzontal i disseny propi per a l’iPad", "- Telèfon en vertical i en horitzontal i disseny propi per a tauletes"]
+  ],
+  "note": "L’app no és un producte sanitari i no diagnostica, tracta, cura ni prevé cap malaltia. Si et preocupa la teva oïda, consulta un metge."
+ },
+ "cs": {
+  "short": "Spektrální analyzátor, hlukoměr v decibelech, ladička, dozvuk a generátor tónů",
+  "swap": [
+   ["Audio Spectrum Pro promění iPhone nebo iPad v sadu nástrojů pro měření zvuku.", "Audio Spectrum Pro promění telefon nebo tablet v sadu nástrojů pro měření zvuku: hlukoměr v decibelech, spektrální analyzátor, osciloskop, ladičku a generátor tónů."],
+   ["- Na iPhonu na výšku i na šířku, na iPadu vlastní rozvržení", "- Na telefonu na výšku i na šířku, na tabletu vlastní rozvržení"]
+  ],
+  "note": "Aplikace není zdravotnický prostředek. Neslouží k diagnostice, léčbě, vyléčení ani prevenci žádného onemocnění. Pokud máte obavy o svůj sluch, poraďte se s lékařem."
+ },
+ "da": {
+  "short": "Spektrumanalysator, decibelmåler, tuner, efterklang RT60 og tonegenerator",
+  "swap": [
+   ["Med Audio Spectrum Pro bliver din iPhone eller iPad til et sæt måleinstrumenter til lyd.", "Med Audio Spectrum Pro bliver din telefon eller tablet til et sæt måleinstrumenter til lyd: decibelmåler, spektrumanalysator, oscilloskop, tuner og tonegenerator."],
+   ["- Stående og liggende format på iPhone og et særligt layout til iPad", "- Stående og liggende format på telefonen og et særligt layout til tablets"]
+  ],
+  "note": "Appen er ikke medicinsk udstyr og hverken diagnosticerer, behandler, helbreder eller forebygger sygdomme. Kontakt en læge, hvis du er bekymret for din hørelse."
+ },
+ "de-DE": {
+  "short": "Spektrumanalysator, Dezibelmesser, Stimmgerät, Nachhall RT60 und Tongenerator",
+  "swap": [
+   ["Mit Audio Spectrum Pro wird dein iPhone oder iPad zum Messgerät für Ton und Raumakustik.", "Mit Audio Spectrum Pro wird dein Smartphone oder Tablet zum Messgerät für Ton und Raumakustik: Dezibelmesser, Spektrumanalysator, Oszilloskop, Stimmgerät und Tongenerator."],
+   ["Leg dein iPhone ab", "Leg dein Smartphone ab"],
+   ["- Hoch- und Querformat auf dem iPhone und ein eigenes Layout für das iPad", "- Hoch- und Querformat auf dem Smartphone und ein eigenes Layout für Tablets"]
+  ],
+  "note": "Die App ist kein Medizinprodukt. Sie dient nicht dazu, Krankheiten zu diagnostizieren, zu behandeln, zu heilen oder zu verhindern. Wenn du dir Sorgen um dein Gehör machst, sprich mit einer Ärztin oder einem Arzt."
+ },
+ "el": {
+  "short": "Αναλυτής φάσματος, μετρητής ντεσιμπέλ, κουρδιστήρι, RT60, γεννήτρια τόνων",
+  "swap": [
+   ["Το Audio Spectrum Pro μετατρέπει το iPhone ή το iPad σας σε σετ οργάνων μέτρησης ήχου.", "Το Audio Spectrum Pro μετατρέπει το τηλέφωνο ή το tablet σας σε σετ οργάνων μέτρησης ήχου: μετρητή ντεσιμπέλ, αναλυτή φάσματος, παλμογράφο, κουρδιστήρι και γεννήτρια τόνων."],
+   ["- Κατακόρυφη και οριζόντια προβολή στο iPhone και ειδική διάταξη για το iPad", "- Κατακόρυφη και οριζόντια προβολή στο τηλέφωνο και ειδική διάταξη για tablet"]
+  ],
+  "note": "Η εφαρμογή δεν είναι ιατροτεχνολογικό προϊόν και δεν διαγιγνώσκει, δεν αντιμετωπίζει, δεν θεραπεύει και δεν προλαμβάνει καμία πάθηση. Αν ανησυχείτε για την ακοή σας, συμβουλευτείτε γιατρό."
+ },
+ "en-AU": {
+  "short": "Spectrum analyser, decibel meter, instrument tuner, room echo and tone generator",
+  "swap": [
+   ["Audio Spectrum Pro turns an iPhone or iPad into a measuring kit for sound.", "Audio Spectrum Pro turns a phone or tablet into a measuring kit for sound: a decibel meter, a spectrum analyser, an oscilloscope, an instrument tuner and a tone generator."],
+   ["- iPhone upright and sideways, and a layout of its own on iPad", "- Phone upright and sideways, and a layout of its own on tablets"]
+  ],
+  "note": "The app is not a medical device and does not diagnose, treat, cure or prevent any medical condition. If you are worried about your hearing, talk to a doctor."
+ },
+ "en-CA": {
+  "short": "Spectrum analyzer, decibel meter, instrument tuner, room echo and tone generator",
+  "swap": [
+   ["Audio Spectrum Pro turns an iPhone or iPad into a measuring kit for sound.", "Audio Spectrum Pro turns a phone or tablet into a measuring kit for sound: a decibel meter, a spectrum analyzer, an oscilloscope, an instrument tuner and a tone generator."],
+   ["- iPhone upright and sideways, and a layout of its own on iPad", "- Phone upright and sideways, and a layout of its own on tablets"]
+  ],
+  "note": "The app is not a medical device and does not diagnose, treat, cure, or prevent any medical condition. If you are worried about your hearing, talk to a doctor."
+ },
+ "en-GB": {
+  "short": "Spectrum analyser, decibel meter, instrument tuner, room echo and tone generator",
+  "swap": [
+   ["Audio Spectrum Pro turns an iPhone or iPad into a measuring kit for sound.", "Audio Spectrum Pro turns a phone or tablet into a measuring kit for sound: a decibel meter, a spectrum analyser, an oscilloscope, an instrument tuner and a tone generator."],
+   ["- iPhone upright and sideways, and a layout of its own on iPad", "- Phone upright and sideways, and a layout of its own on tablets"]
+  ],
+  "note": "The app is not a medical device and does not diagnose, treat, cure or prevent any medical condition. If you are worried about your hearing, talk to a doctor."
+ },
+ "en-US": {
+  "short": "Spectrum analyzer, decibel meter, instrument tuner, room echo and tone generator",
+  "swap": [
+   ["Audio Spectrum Pro turns an iPhone or iPad into a measuring kit for sound.", "Audio Spectrum Pro turns a phone or tablet into a measuring kit for sound: a decibel meter, a spectrum analyzer, an oscilloscope, an instrument tuner and a tone generator."],
+   ["- iPhone upright and sideways, and a layout of its own on iPad", "- Phone upright and sideways, and a layout of its own on tablets"]
+  ],
+  "note": "The app is not a medical device and does not diagnose, treat, cure, or prevent any medical condition. If you are worried about your hearing, talk to a doctor."
+ },
+ "es-ES": {
+  "short": "Analizador de espectro, sonómetro, afinador, eco RT60 y generador de tonos",
+  "swap": [
+   ["Audio Spectrum Pro convierte tu iPhone o iPad en un equipo de medición de sonido.", "Audio Spectrum Pro convierte tu móvil o tablet en un equipo de medición de sonido: sonómetro en decibelios, analizador de espectro, osciloscopio, afinador y generador de tonos."],
+   ["- iPhone en vertical y horizontal y diseño propio para el iPad", "- Móvil en vertical y horizontal y diseño propio para tablets"]
+  ],
+  "note": "La app no es un producto sanitario y no diagnostica, trata, cura ni previene ninguna enfermedad. Si te preocupa tu audición, consulta a un médico."
+ },
+ "es-MX": {
+  "short": "Analizador de espectro, sonómetro en decibeles, afinador y generador de tonos",
+  "swap": [
+   ["Audio Spectrum Pro convierte tu iPhone o iPad en un equipo de medición de sonido.", "Audio Spectrum Pro convierte tu celular o tableta en un equipo de medición de sonido: sonómetro en decibeles, analizador de espectro, osciloscopio, afinador y generador de tonos."],
+   ["- iPhone en vertical y horizontal y diseño propio para el iPad", "- Celular en vertical y horizontal y diseño propio para tabletas"]
+  ],
+  "note": "La app no es un dispositivo médico y no diagnostica, trata, cura ni previene ninguna enfermedad. Si te preocupa tu audición, consulta a un médico."
+ },
+ "fi": {
+  "short": "Spektrianalysaattori, desibelimittari, viritin, jälkikaiunta ja äänigeneraattori",
+  "swap": [
+   ["Audio Spectrum Pro tekee iPhonesta tai iPadista monipuolisen äänenmittauslaitteen.", "Audio Spectrum Pro tekee puhelimesta tai tabletista monipuolisen äänenmittauslaitteen: siinä on desibelimittari, spektrianalysaattori, oskilloskooppi, viritin ja äänigeneraattori."],
+   ["- iPhonessa pysty- ja vaakasuunta, iPadissa oma asettelu", "- Puhelimessa pysty- ja vaakasuunta, tabletissa oma asettelu"]
+  ],
+  "note": "Sovellus ei ole lääkinnällinen laite, eikä se diagnosoi, hoida, paranna tai ehkäise mitään sairautta. Jos kuulosi huolestuttaa sinua, käänny lääkärin puoleen."
+ },
+ "fr-CA": {
+  "short": "Analyseur de spectre, sonomètre, accordeur, écho RT60 et générateur de sons",
+  "swap": [
+   ["Audio Spectrum Pro transforme votre iPhone ou iPad en trousse d’outils de mesure acoustique.", "Audio Spectrum Pro transforme votre téléphone ou tablette en trousse d’outils de mesure acoustique : sonomètre en décibels, analyseur de spectre, oscilloscope, accordeur et générateur de sons."],
+   ["- Modes portrait et paysage sur iPhone et interface conçue pour l’iPad", "- Modes portrait et paysage sur téléphone et interface conçue pour les tablettes"]
+  ],
+  "note": "L’app n’est pas un instrument médical : elle ne diagnostique, ne traite, ne guérit et ne prévient aucune maladie. Si votre audition vous inquiète, consultez un médecin."
+ },
+ "fr-FR": {
+  "short": "Analyseur de spectre, sonomètre, accordeur, écho RT60 et générateur de sons",
+  "swap": [
+   ["Audio Spectrum Pro transforme votre iPhone ou iPad en trousse d’outils de mesure acoustique.", "Audio Spectrum Pro transforme votre téléphone ou tablette en trousse d’outils de mesure acoustique : sonomètre en décibels, analyseur de spectre, oscilloscope, accordeur et générateur de sons."],
+   ["- Modes portrait et paysage sur iPhone et interface conçue pour l’iPad", "- Modes portrait et paysage sur téléphone et interface conçue pour les tablettes"]
+  ],
+  "note": "L’app n’est pas un dispositif médical : elle ne diagnostique, ne traite, ne guérit et ne prévient aucune maladie. Si votre audition vous inquiète, consultez un médecin."
+ },
+ "gu-IN": {
+  "short": "સ્પેક્ટ્રમ એનાલાઇઝર, ડેસિબલ મીટર, ટ્યુનર, RT60 અને ટોન જનરેટર",
+  "swap": [
+   ["Audio Spectrum Pro વડે તમારા iPhone કે iPad પર અવાજ માપવાનાં બધાં સાધનો મળી રહે છે.", "Audio Spectrum Pro વડે તમારા ફોન કે ટૅબ્લેટ પર અવાજ માપવાનાં બધાં સાધનો મળી રહે છે: ડેસિબલ મીટર, સ્પેક્ટ્રમ એનાલાઇઝર, ઑસિલોસ્કોપ, ટ્યુનર અને ટોન જનરેટર."],
+   ["- iPhone ઊભો કે આડો રાખીને વાપરો અને iPad પર તેના માટે ખાસ બનાવેલું લેઆઉટ મેળવો", "- ફોન ઊભો કે આડો રાખીને વાપરો અને ટૅબ્લેટ પર તેના માટે ખાસ બનાવેલું લેઆઉટ મેળવો"]
+  ],
+  "note": "આ ઍપ તબીબી ઉપકરણ નથી. તે કોઈ રોગનું નિદાન, સારવાર, ઇલાજ કે નિવારણ કરતી નથી. તમારી સાંભળવાની ક્ષમતા વિશે ચિંતા હોય તો ડૉક્ટરની સલાહ લો."
+ },
+ "he": {
+  "short": "מנתח ספקטרום, מד דציבלים, טיונר לכלי נגינה, הדהוד בחדר ומחולל צלילים",
+  "swap": [
+   ["Audio Spectrum Pro הופך את ה־iPhone או ה־iPad שלך לערכת כלים למדידת קול.", "Audio Spectrum Pro הופך את הטלפון או הטאבלט שלך לערכת כלים למדידת קול: מד דציבלים, מנתח ספקטרום, אוסצילוסקופ, טיונר ומחולל צלילים."],
+   ["- תצוגה לאורך ולרוחב ב־iPhone ופריסה ייעודית ל־iPad", "- תצוגה לאורך ולרוחב בטלפון ופריסה ייעודית לטאבלטים"]
+  ],
+  "note": "היישום אינו מכשיר רפואי ואינו מיועד לאבחון, לטיפול, לריפוי או למניעה של מצב רפואי כלשהו. אם יש לך חשש לגבי השמיעה שלך, כדאי לפנות לרופא."
+ },
+ "hi": {
+  "short": "स्पेक्ट्रम एनालाइज़र, डेसिबल मीटर, ट्यूनर, कमरे की गूँज और टोन जनरेटर",
+  "swap": [
+   ["Audio Spectrum Pro से आप अपने iPhone या iPad पर आवाज़ माप सकते हैं।", "Audio Spectrum Pro से आप अपने फ़ोन या टैबलेट पर आवाज़ माप सकते हैं। इसमें डेसिबल मीटर, स्पेक्ट्रम एनालाइज़र, ऑसिलोस्कोप, ट्यूनर और टोन जनरेटर हैं।"],
+   ["- iPhone को सीधा या आड़ा रखकर इस्तेमाल करें। iPad के लिए अलग लेआउट है", "- फ़ोन को सीधा या आड़ा रखकर इस्तेमाल करें। टैबलेट के लिए अलग लेआउट है"]
+  ],
+  "note": "यह ऐप कोई चिकित्सा उपकरण नहीं है। यह किसी बीमारी की पहचान, इलाज या रोकथाम नहीं करता और न ही उसे ठीक करता है। अगर आपको अपनी सुनने की क्षमता को लेकर चिंता है, तो डॉक्टर से सलाह लें।"
+ },
+ "hr": {
+  "short": "Analizator spektra, mjerač decibela, ugađač, odjek RT60 i generator tona",
+  "swap": [
+   ["Audio Spectrum Pro pretvara iPhone ili iPad u komplet instrumenata za mjerenje zvuka.", "Audio Spectrum Pro pretvara telefon ili tablet u komplet instrumenata za mjerenje zvuka: mjerač decibela, analizator spektra, osciloskop, ugađač i generator tona."],
+   ["- Okomit i vodoravan prikaz na iPhoneu te poseban raspored na iPadu", "- Okomit i vodoravan prikaz na telefonu te poseban raspored na tabletu"]
+  ],
+  "note": "Aplikacija nije medicinski proizvod i ne dijagnosticira, ne liječi, ne izlječuje i ne sprječava nijednu bolest. Ako ste zabrinuti za svoj sluh, obratite se liječniku."
+ },
+ "hu": {
+  "short": "Spektrumanalizátor, decibelmérő, hangoló, RT60 utózengés és jelgenerátor",
+  "swap": [
+   ["Az Audio Spectrum Pro egy sor hangmérő eszközt ad a kezébe iPhone-on és iPaden.", "Az Audio Spectrum Pro egy sor hangmérő eszközt ad a kezébe telefonon és táblagépen: decibelmérőt, spektrumanalizátort, oszcilloszkópot, hangolót és jelgenerátort."],
+   ["- iPhone-on álló és fekvő nézet, iPaden külön elrendezés", "- Telefonon álló és fekvő nézet, táblagépen külön elrendezés"]
+  ],
+  "note": "Az app nem orvostechnikai eszköz, nem diagnosztizál, nem kezel, nem gyógyít és nem előz meg semmilyen betegséget. Ha aggódik a hallása miatt, forduljon orvoshoz."
+ },
+ "id": {
+  "short": "Penganalisis spektrum, pengukur desibel, tuner, dengung RT60, generator nada",
+  "swap": [
+   ["Audio Spectrum Pro mengubah iPhone atau iPad Anda menjadi seperangkat alat ukur suara.", "Audio Spectrum Pro mengubah ponsel atau tablet Anda menjadi seperangkat alat ukur suara: pengukur desibel, penganalisis spektrum, osiloskop, tuner, dan generator nada."],
+   ["- Tampilan potret dan lanskap di iPhone serta tata letak khusus untuk iPad", "- Tampilan potret dan lanskap di ponsel serta tata letak khusus untuk tablet"]
+  ],
+  "note": "App ini bukan alat medis dan tidak mendiagnosis, mengobati, menyembuhkan, atau mencegah kondisi medis apa pun. Jika Anda khawatir dengan pendengaran Anda, berkonsultasilah dengan dokter."
+ },
+ "it": {
+  "short": "Analizzatore di spettro, fonometro, accordatore, riverbero e generatore di toni",
+  "swap": [
+   ["Audio Spectrum Pro trasforma il tuo iPhone o iPad in un kit di strumenti per misurare il suono.", "Audio Spectrum Pro trasforma il tuo telefono o tablet in un kit di strumenti per misurare il suono: fonometro in decibel, analizzatore di spettro, oscilloscopio, accordatore e generatore di toni."],
+   ["- Su iPhone in verticale e in orizzontale, su iPad con un’interfaccia dedicata", "- Su telefono in verticale e in orizzontale, su tablet con un’interfaccia dedicata"]
+  ],
+  "note": "L’app non è un dispositivo medico e non diagnostica, tratta, cura o previene alcuna patologia. Se hai dubbi sul tuo udito, consulta un medico."
+ },
+ "ja": {
+  "short": "スペクトラムアナライザー、騒音計、オシロスコープ、チューナー、残響時間、信号発生器",
+  "swap": [
+   ["Audio Spectrum Proがあれば、iPhoneやiPadが音の測定器になります。アプリを開くとすぐに測定が始まり、1秒以内に最も強く出ている音の周波数、音名、レベルが表示されます。", "Audio Spectrum Proがあれば、スマートフォンやタブレットが音の測定器になります。騒音計（デシベル測定）、スペクトラムアナライザー、オシロスコープ、チューナー、信号発生器をひとつにまとめました。アプリを開くとすぐに測定が始まり、1秒以内に最も強く出ている音の周波数、音名、レベルが表示されます。"],
+   ["iPhoneを置いて", "スマートフォンを置いて"],
+   ["- iPhoneでは縦向きと横向きに対応し、iPadには専用レイアウトを用意", "- スマートフォンでは縦向きと横向きに対応し、タブレットには専用レイアウトを用意"]
+  ],
+  "note": "本アプリは医療機器ではなく、病気の診断、治療、治癒、予防を目的としたものではありません。聴力について気になることがある場合は、医師に相談してください。"
+ },
+ "kn-IN": {
+  "short": "ಸ್ಪೆಕ್ಟ್ರಮ್ ಅನಲೈಸರ್, ಡೆಸಿಬಲ್ ಮೀಟರ್, ಟ್ಯೂನರ್, RT60 ಮತ್ತು ಸ್ವರ ಜನರೇಟರ್",
+  "swap": [
+   ["Audio Spectrum Pro ನಿಮ್ಮ iPhone ಅಥವಾ iPad ಅನ್ನು ಧ್ವನಿ ಅಳೆಯುವ ಸಾಧನಗಳ ಕಿಟ್ ಆಗಿ ಪರಿವರ್ತಿಸುತ್ತದೆ.", "Audio Spectrum Pro ನಿಮ್ಮ ಫೋನ್ ಅಥವಾ ಟ್ಯಾಬ್ಲೆಟ್ ಅನ್ನು ಧ್ವನಿ ಅಳೆಯುವ ಸಾಧನಗಳ ಕಿಟ್ ಆಗಿ ಪರಿವರ್ತಿಸುತ್ತದೆ. ಇದರಲ್ಲಿ ಡೆಸಿಬಲ್ ಮೀಟರ್, ಸ್ಪೆಕ್ಟ್ರಮ್ ಅನಲೈಸರ್, ಆಸಿಲೋಸ್ಕೋಪ್, ಟ್ಯೂನರ್ ಮತ್ತು ಸ್ವರ ಜನರೇಟರ್ ಇವೆ."],
+   ["- iPhone ಅನ್ನು ನೇರವಾಗಿ ಅಥವಾ ಅಡ್ಡವಾಗಿ ಹಿಡಿದು ಬಳಸಬಹುದು. iPad ಗೆ ಪ್ರತ್ಯೇಕ ವಿನ್ಯಾಸ", "- ಫೋನ್ ಅನ್ನು ನೇರವಾಗಿ ಅಥವಾ ಅಡ್ಡವಾಗಿ ಹಿಡಿದು ಬಳಸಬಹುದು. ಟ್ಯಾಬ್ಲೆಟ್‌ಗೆ ಪ್ರತ್ಯೇಕ ವಿನ್ಯಾಸ"]
+  ],
+  "note": "ಈ ಆ್ಯಪ್ ವೈದ್ಯಕೀಯ ಸಾಧನವಲ್ಲ. ಇದು ಯಾವುದೇ ಕಾಯಿಲೆಯನ್ನು ಪತ್ತೆ ಮಾಡುವುದಿಲ್ಲ, ಗುಣಪಡಿಸುವುದಿಲ್ಲ ಅಥವಾ ತಡೆಗಟ್ಟುವುದಿಲ್ಲ, ಚಿಕಿತ್ಸೆಯನ್ನೂ ನೀಡುವುದಿಲ್ಲ. ನಿಮ್ಮ ಶ್ರವಣದ ಬಗ್ಗೆ ಚಿಂತೆ ಇದ್ದರೆ ವೈದ್ಯರನ್ನು ಸಂಪರ್ಕಿಸಿ."
+ },
+ "ko": {
+  "short": "스펙트럼 분석기, 데시벨 측정기, 오실로스코프, 악기 튜너, 잔향 시간, 신호 발생기",
+  "swap": [
+   ["Audio Spectrum Pro는 iPhone이나 iPad를 소리 측정 도구로 바꿔 줍니다.", "Audio Spectrum Pro는 스마트폰이나 태블릿을 소리 측정 도구로 바꿔 줍니다. 데시벨 측정기, 스펙트럼 분석기, 오실로스코프, 튜너, 신호 발생기를 하나에 담았습니다."],
+   ["iPhone을 내려놓고", "스마트폰을 내려놓고"],
+   ["- iPhone 가로 및 세로 화면과 iPad 전용 레이아웃 지원", "- 스마트폰 가로 및 세로 화면과 태블릿 전용 레이아웃 지원"]
+  ],
+  "note": "이 앱은 의료 기기가 아니며 어떤 질환도 진단, 치료, 완치 또는 예방하지 않습니다. 청력이 걱정된다면 의사와 상담하세요."
+ },
+ "ml-IN": {
+  "short": "സ്പെക്ട്രം അനലൈസർ, ഡെസിബെൽ മീറ്റർ, ട്യൂണർ, RT60, സ്വര ജനറേറ്റർ",
+  "swap": [
+   ["Audio Spectrum Pro ഉപയോഗിച്ച് നിങ്ങളുടെ iPhone അല്ലെങ്കിൽ iPad ശബ്ദം അളക്കാനുള്ള ഒരു കിറ്റാക്കി മാറ്റാം.", "Audio Spectrum Pro ഉപയോഗിച്ച് നിങ്ങളുടെ ഫോൺ അല്ലെങ്കിൽ ടാബ്‌ലെറ്റ് ശബ്ദം അളക്കാനുള്ള ഒരു കിറ്റാക്കി മാറ്റാം. ഡെസിബെൽ മീറ്റർ, സ്പെക്ട്രം അനലൈസർ, ഓസിലോസ്കോപ്പ്, ട്യൂണർ, സ്വര ജനറേറ്റർ എന്നിവ ഇതിലുണ്ട്."],
+   ["- iPhone നേരെയും തിരശ്ചീനമായും ഉപയോഗിക്കാം. iPad-ന് പ്രത്യേക ലേഔട്ട്", "- ഫോൺ നേരെയും തിരശ്ചീനമായും ഉപയോഗിക്കാം. ടാബ്‌ലെറ്റിന് പ്രത്യേക ലേഔട്ട്"]
+  ],
+  "note": "ഈ ആപ്പ് ഒരു മെഡിക്കൽ ഉപകരണമല്ല. ഇത് ഒരു രോഗവും നിർണയിക്കുകയോ ചികിത്സിക്കുകയോ ഭേദമാക്കുകയോ തടയുകയോ ചെയ്യുന്നില്ല. കേൾവിയെക്കുറിച്ച് ആശങ്കയുണ്ടെങ്കിൽ ഡോക്ടറെ കാണുക."
+ },
+ "mr-IN": {
+  "short": "स्पेक्ट्रम ॲनालायझर, डेसिबल मीटर, ट्यूनर, RT60 आणि टोन जनरेटर",
+  "swap": [
+   ["Audio Spectrum Pro मुळे तुमच्या iPhone किंवा iPad वर आवाज मोजण्याची साधने मिळतात.", "Audio Spectrum Pro मुळे तुमच्या फोन किंवा टॅबलेटवर आवाज मोजण्याची साधने मिळतात: डेसिबल मीटर, स्पेक्ट्रम ॲनालायझर, ऑसिलोस्कोप, ट्यूनर आणि टोन जनरेटर."],
+   ["- iPhone उभा किंवा आडवा वापरा. iPad साठी स्वतंत्र मांडणी आहे", "- फोन उभा किंवा आडवा वापरा. टॅबलेटसाठी स्वतंत्र मांडणी आहे"]
+  ],
+  "note": "हे ॲप वैद्यकीय उपकरण नाही. ते कोणत्याही आजाराचे निदान, उपचार किंवा प्रतिबंध करत नाही आणि तो बराही करत नाही. तुमच्या ऐकण्याच्या क्षमतेबद्दल काळजी वाटत असल्यास डॉक्टरांचा सल्ला घ्या."
+ },
+ "ms": {
+  "short": "Penganalisis spektrum, meter desibel, penala, dengung RT60 dan penjana nada",
+  "swap": [
+   ["Audio Spectrum Pro menjadikan iPhone atau iPad anda satu set alat pengukur bunyi.", "Audio Spectrum Pro menjadikan telefon atau tablet anda satu set alat pengukur bunyi: meter desibel, penganalisis spektrum, osiloskop, penala dan penjana nada."],
+   ["- Paparan potret dan landskap pada iPhone serta susun atur khas untuk iPad", "- Paparan potret dan landskap pada telefon serta susun atur khas untuk tablet"]
+  ],
+  "note": "App ini bukan peranti perubatan dan tidak mendiagnosis, merawat, menyembuhkan atau mencegah sebarang keadaan perubatan. Jika anda bimbang tentang pendengaran anda, dapatkan nasihat doktor."
+ },
+ "nl-NL": {
+  "short": "Spectrumanalyzer, decibelmeter, tuner, nagalm RT60 en toongenerator",
+  "swap": [
+   ["Met Audio Spectrum Pro heb je op je iPhone of iPad een complete set meetinstrumenten voor geluid.", "Met Audio Spectrum Pro heb je op je telefoon of tablet een complete set meetinstrumenten voor geluid: decibelmeter, spectrumanalyzer, oscilloscoop, tuner en toongenerator."],
+   ["Leg je iPhone neer", "Leg je telefoon neer"],
+   ["- Staand en liggend op de iPhone en een eigen indeling voor de iPad", "- Staand en liggend op de telefoon en een eigen indeling voor tablets"]
+  ],
+  "note": "De app is geen medisch hulpmiddel en is niet bedoeld om aandoeningen vast te stellen, te behandelen, te genezen of te voorkomen. Maak je je zorgen over je gehoor, ga dan naar een arts."
+ },
+ "no": {
+  "short": "Spektrumanalysator, desibelmåler, tuner, etterklang RT60 og tonegenerator",
+  "swap": [
+   ["Med Audio Spectrum Pro får du et sett med måleinstrumenter for lyd på iPhone eller iPad.", "Med Audio Spectrum Pro får du et sett med måleinstrumenter for lyd på telefon eller nettbrett: desibelmåler, spektrumanalysator, oscilloskop, tuner og tonegenerator."],
+   ["- Stående og liggende format på iPhone og eget oppsett på iPad", "- Stående og liggende format på telefon og eget oppsett på nettbrett"]
+  ],
+  "note": "Appen er ikke medisinsk utstyr og verken diagnostiserer, behandler, helbreder eller forebygger sykdom. Snakk med lege hvis du er bekymret for hørselen din."
+ },
+ "pa-IN": {
+  "short": "ਸਪੈਕਟ੍ਰਮ ਐਨਾਲਾਈਜ਼ਰ, ਡੈਸੀਬਲ ਮੀਟਰ, ਟਿਊਨਰ, ਕਮਰੇ ਦੀ ਗੂੰਜ ਤੇ ਟੋਨ ਜਨਰੇਟਰ",
+  "swap": [
+   ["Audio Spectrum Pro ਨਾਲ ਤੁਹਾਡਾ iPhone ਜਾਂ iPad ਆਵਾਜ਼ ਮਾਪਣ ਵਾਲੇ ਕਈ ਯੰਤਰਾਂ ਦਾ ਕੰਮ ਕਰਦਾ ਹੈ।", "Audio Spectrum Pro ਨਾਲ ਤੁਹਾਡਾ ਫ਼ੋਨ ਜਾਂ ਟੈਬਲੈੱਟ ਆਵਾਜ਼ ਮਾਪਣ ਵਾਲੇ ਕਈ ਯੰਤਰਾਂ ਦਾ ਕੰਮ ਕਰਦਾ ਹੈ: ਡੈਸੀਬਲ ਮੀਟਰ, ਸਪੈਕਟ੍ਰਮ ਐਨਾਲਾਈਜ਼ਰ, ਔਸੀਲੋਸਕੋਪ, ਟਿਊਨਰ ਤੇ ਟੋਨ ਜਨਰੇਟਰ।"],
+   ["- iPhone ਸਿੱਧਾ ਜਾਂ ਪਾਸੇ ਵੱਲ ਮੋੜ ਕੇ ਵਰਤੋ। iPad ਲਈ ਵੱਖਰਾ ਖਾਕਾ ਹੈ", "- ਫ਼ੋਨ ਸਿੱਧਾ ਜਾਂ ਪਾਸੇ ਵੱਲ ਮੋੜ ਕੇ ਵਰਤੋ। ਟੈਬਲੈੱਟ ਲਈ ਵੱਖਰਾ ਖਾਕਾ ਹੈ"]
+  ],
+  "note": "ਇਹ ਐਪ ਕੋਈ ਡਾਕਟਰੀ ਯੰਤਰ ਨਹੀਂ ਹੈ। ਇਹ ਕਿਸੇ ਬਿਮਾਰੀ ਦੀ ਪਛਾਣ, ਇਲਾਜ ਜਾਂ ਰੋਕਥਾਮ ਨਹੀਂ ਕਰਦੀ ਤੇ ਨਾ ਹੀ ਉਸ ਨੂੰ ਠੀਕ ਕਰਦੀ ਹੈ। ਜੇ ਤੁਹਾਨੂੰ ਆਪਣੀ ਸੁਣਨ ਸ਼ਕਤੀ ਬਾਰੇ ਚਿੰਤਾ ਹੈ ਤਾਂ ਡਾਕਟਰ ਦੀ ਸਲਾਹ ਲਓ।"
+ },
+ "pl": {
+  "short": "Analizator widma, miernik decybeli, tuner, pogłos RT60 i generator tonów",
+  "swap": [
+   ["Audio Spectrum Pro zmienia iPhone’a lub iPada w zestaw narzędzi do pomiaru dźwięku.", "Audio Spectrum Pro zmienia telefon lub tablet w zestaw narzędzi do pomiaru dźwięku: miernik decybeli, analizator widma, oscyloskop, tuner i generator tonów."],
+   ["- Na iPhonie widok pionowy i poziomy, na iPadzie osobny układ", "- Na telefonie widok pionowy i poziomy, na tablecie osobny układ"]
+  ],
+  "note": "Aplikacja nie jest wyrobem medycznym i nie służy do diagnozowania, leczenia i wyleczenia chorób ani do zapobiegania im. Jeśli niepokoi Cię stan słuchu, skonsultuj się z lekarzem."
+ },
+ "pt-BR": {
+  "short": "Analisador de espectro, decibelímetro, afinador, eco RT60 e gerador de tons",
+  "swap": [
+   ["O Audio Spectrum Pro transforma seu iPhone ou iPad em um conjunto de instrumentos para medir o som.", "O Audio Spectrum Pro transforma seu celular ou tablet em um conjunto de instrumentos para medir o som: decibelímetro, analisador de espectro, osciloscópio, afinador e gerador de tons."],
+   ["- iPhone na vertical ou na horizontal e uma interface própria para iPad", "- Celular na vertical ou na horizontal e uma interface própria para tablets"]
+  ],
+  "note": "O app não é um dispositivo médico e não diagnostica, trata, cura nem previne nenhuma doença. Se você está preocupado com a sua audição, consulte um médico."
+ },
+ "pt-PT": {
+  "short": "Analisador de espectro, sonómetro, afinador, eco RT60 e gerador de tons",
+  "swap": [
+   ["O Audio Spectrum Pro transforma o seu iPhone ou iPad num conjunto de instrumentos de medição de som.", "O Audio Spectrum Pro transforma o seu telemóvel ou tablet num conjunto de instrumentos de medição de som: sonómetro em decibéis, analisador de espectro, osciloscópio, afinador e gerador de tons."],
+   ["- iPhone na vertical e na horizontal e uma disposição própria para iPad", "- Telemóvel na vertical e na horizontal e uma disposição própria para tablets"]
+  ],
+  "note": "A aplicação não é um dispositivo médico e não diagnostica, trata, cura nem previne qualquer doença. Se a sua audição o preocupa, consulte um médico."
+ },
+ "ro": {
+  "short": "Analizor de spectru, sonometru, acordor, reverberație și generator de tonuri",
+  "swap": [
+   ["Audio Spectrum Pro vă transformă dispozitivul iPhone sau iPad într-o trusă de instrumente pentru măsurarea sunetului.", "Audio Spectrum Pro vă transformă telefonul sau tableta într-o trusă de instrumente pentru măsurarea sunetului: sonometru în decibeli, analizor de spectru, osciloscop, acordor și generator de tonuri."],
+   ["- Pe iPhone, în orientare portret sau peisaj, iar pe iPad, cu o interfață proprie", "- Pe telefon, în orientare portret sau peisaj, iar pe tabletă, cu o interfață proprie"]
+  ],
+  "note": "Aplicația nu este un dispozitiv medical și nu diagnostichează, nu tratează, nu vindecă și nu previne nicio afecțiune. Dacă vă îngrijorează auzul, adresați-vă unui medic."
+ },
+ "ru": {
+  "short": "Анализатор спектра, шумомер в децибелах, тюнер, осциллоскоп и генератор тонов",
+  "swap": [
+   ["Audio Spectrum Pro превращает iPhone или iPad в набор приборов для измерения звука.", "Audio Spectrum Pro превращает телефон или планшет в набор приборов для измерения звука. В нём есть шумомер в децибелах, анализатор спектра, осциллоскоп, тюнер и генератор тонов."],
+   ["- Книжная и альбомная ориентация на iPhone, отдельный интерфейс для iPad", "- Книжная и альбомная ориентация на телефоне, отдельный интерфейс для планшета"]
+  ],
+  "note": "Приложение не является медицинским изделием. Оно не диагностирует, не лечит, не излечивает и не предотвращает никакие заболевания. Если вас беспокоит слух, обратитесь к врачу."
+ },
+ "sk": {
+  "short": "Spektrálny analyzátor, hlukomer v decibeloch, ladička, dozvuk, generátor tónov",
+  "swap": [
+   ["Audio Spectrum Pro premení iPhone alebo iPad na súpravu nástrojov na meranie zvuku.", "Audio Spectrum Pro premení telefón alebo tablet na súpravu nástrojov na meranie zvuku: hlukomer v decibeloch, spektrálny analyzátor, osciloskop, ladičku a generátor tónov."],
+   ["- Na iPhone na výšku aj na šírku, na iPade vlastné rozloženie", "- Na telefóne na výšku aj na šírku, na tablete vlastné rozloženie"]
+  ],
+  "note": "Apka nie je zdravotnícka pomôcka. Neslúži na diagnostiku, liečbu, vyliečenie ani prevenciu žiadneho ochorenia. Ak máte obavy o svoj sluch, poraďte sa s lekárom."
+ },
+ "sl-SI": {
+  "short": "Analizator spektra, merilnik decibelov, uglaševalnik, odmev in generator tona",
+  "swap": [
+   ["Audio Spectrum Pro spremeni iPhone ali iPad v komplet merilnikov zvoka.", "Audio Spectrum Pro spremeni telefon ali tablico v komplet merilnikov zvoka: merilnik decibelov, analizator spektra, osciloskop, uglaševalnik in generator tona."],
+   ["- Pokončni in ležeči prikaz na iPhonu ter posebna postavitev za iPad", "- Pokončni in ležeči prikaz na telefonu ter posebna postavitev za tablice"]
+  ],
+  "note": "Aplikacija ni medicinski pripomoček in ne diagnosticira, ne zdravi, ne ozdravi in ne preprečuje nobene bolezni. Če vas skrbi za sluh, se posvetujte z zdravnikom."
+ },
+ "sv": {
+  "short": "Spektrumanalysator, decibelmätare, stämapparat, efterklang och tongenerator",
+  "swap": [
+   ["Med Audio Spectrum Pro får du en hel uppsättning verktyg för att mäta ljud på din iPhone eller iPad.", "Med Audio Spectrum Pro får du en hel uppsättning verktyg för att mäta ljud på din telefon eller surfplatta: decibelmätare, spektrumanalysator, oscilloskop, stämapparat och tongenerator."],
+   ["- Stående och liggande läge på iPhone och en egen layout på iPad", "- Stående och liggande läge på telefonen och en egen layout på surfplattor"]
+  ],
+  "note": "Appen är inte en medicinteknisk produkt och varken diagnostiserar, behandlar, botar eller förebygger sjukdomar. Kontakta en läkare om du är orolig för din hörsel."
+ },
+ "ta-IN": {
+  "short": "ஸ்பெக்ட்ரம் அனலைசர், டெசிபல் மீட்டர், ட்யூனர், RT60, டோன் ஜெனரேட்டர்",
+  "swap": [
+   ["Audio Spectrum Pro உங்கள் iPhone அல்லது iPad-ஐ ஒலியை அளவிடும் கருவிகளின் தொகுப்பாக மாற்றுகிறது.", "Audio Spectrum Pro உங்கள் ஃபோன் அல்லது டேப்லெட்டை ஒலியை அளவிடும் கருவிகளின் தொகுப்பாக மாற்றுகிறது. டெசிபல் மீட்டர், ஸ்பெக்ட்ரம் அனலைசர், ஆசிலோஸ்கோப், ட்யூனர், டோன் ஜெனரேட்டர் ஆகியவை இதில் உள்ளன."],
+   ["- iPhone-இல் செங்குத்தாகவும் கிடைமட்டமாகவும் பயன்படுத்தலாம். iPad-க்குத் தனித் திரையமைப்பு", "- ஃபோனைச் செங்குத்தாகவும் கிடைமட்டமாகவும் பயன்படுத்தலாம். டேப்லெட்டுக்குத் தனித் திரையமைப்பு"]
+  ],
+  "note": "இந்தச் செயலி மருத்துவக் கருவி அல்ல. இது எந்த நோயையும் கண்டறியவோ, குணப்படுத்தவோ, தடுக்கவோ செய்யாது, சிகிச்சையும் அளிக்காது. உங்கள் செவித்திறன் குறித்துக் கவலை இருந்தால் மருத்துவரை அணுகுங்கள்."
+ },
+ "te-IN": {
+  "short": "స్పెక్ట్రమ్ అనలైజర్, డెసిబెల్ మీటర్, ట్యూనర్, RT60, టోన్ జనరేటర్",
+  "swap": [
+   ["Audio Spectrum Proతో మీ iPhone లేదా iPad శబ్దాన్ని కొలిచే పరికరాల సమాహారంగా మారుతుంది.", "Audio Spectrum Proతో మీ ఫోన్ లేదా టాబ్లెట్ శబ్దాన్ని కొలిచే పరికరాల సమాహారంగా మారుతుంది. ఇందులో డెసిబెల్ మీటర్, స్పెక్ట్రమ్ అనలైజర్, ఆసిలోస్కోప్, ట్యూనర్, టోన్ జనరేటర్ ఉన్నాయి."],
+   ["- iPhone నిలువుగా, అడ్డంగా వాడవచ్చు. iPad కోసం ప్రత్యేక లేఅవుట్", "- ఫోన్‌ను నిలువుగా, అడ్డంగా వాడవచ్చు. టాబ్లెట్ కోసం ప్రత్యేక లేఅవుట్"]
+  ],
+  "note": "ఈ యాప్ వైద్య పరికరం కాదు. ఇది ఏ వ్యాధినీ నిర్ధారించదు, నయం చేయదు, నివారించదు, చికిత్స అందించదు. మీ వినికిడి గురించి ఆందోళన ఉంటే డాక్టర్‌ను సంప్రదించండి."
+ },
+ "th": {
+  "short": "วิเคราะห์สเปกตรัม วัดเดซิเบล ตั้งสายเครื่องดนตรี วัดเสียงก้อง และสร้างโทนเสียง",
+  "swap": [
+   ["Audio Spectrum Pro เปลี่ยน iPhone หรือ iPad ของคุณให้เป็นชุดเครื่องมือวัดเสียง", "Audio Spectrum Pro เปลี่ยนโทรศัพท์หรือแท็บเล็ตของคุณให้เป็นชุดเครื่องมือวัดเสียง มีทั้งเครื่องวัดเดซิเบล เครื่องวิเคราะห์สเปกตรัม ออสซิลโลสโคป จูนเนอร์ และเครื่องสร้างสัญญาณเสียง"],
+   ["- ใช้ iPhone ได้ทั้งแนวตั้งและแนวนอน พร้อมหน้าจอที่ออกแบบมาเฉพาะสำหรับ iPad", "- ใช้โทรศัพท์ได้ทั้งแนวตั้งและแนวนอน พร้อมหน้าจอที่ออกแบบมาเฉพาะสำหรับแท็บเล็ต"]
+  ],
+  "note": "แอปนี้ไม่ใช่เครื่องมือแพทย์ และไม่ได้วินิจฉัย รักษา บำบัด หรือป้องกันโรคใด ๆ หากคุณกังวลเรื่องการได้ยิน โปรดปรึกษาแพทย์"
+ },
+ "tr": {
+  "short": "Spektrum analizörü, desibel ölçer, akort aleti, çınlama süresi ve ton üreteci",
+  "swap": [
+   ["Audio Spectrum Pro, iPhone veya iPad’inizi bir ses ölçüm setine dönüştürür.", "Audio Spectrum Pro, telefonunuzu veya tabletinizi bir ses ölçüm setine dönüştürür: desibel ölçer, spektrum analizörü, osiloskop, akort aleti ve ton üreteci."],
+   ["- iPhone’da dikey ve yatay kullanım, iPad’e özel yerleşim", "- Telefonda dikey ve yatay kullanım, tabletlere özel yerleşim"]
+  ],
+  "note": "Uygulama tıbbi bir cihaz değildir; hiçbir hastalığı teşhis etmez, tedavi etmez, iyileştirmez veya önlemez. İşitmenizle ilgili bir endişeniz varsa doktora danışın."
+ },
+ "uk": {
+  "short": "Аналізатор спектра, шумомір у децибелах, тюнер, осцилоскоп і генератор тонів",
+  "swap": [
+   ["Audio Spectrum Pro перетворює iPhone або iPad на набір приладів для вимірювання звуку.", "Audio Spectrum Pro перетворює телефон або планшет на набір приладів для вимірювання звуку. У ньому є шумомір у децибелах, аналізатор спектра, осцилоскоп, тюнер і генератор тонів."],
+   ["- Книжкова й альбомна орієнтація на iPhone, окремий інтерфейс для iPad", "- Книжкова й альбомна орієнтація на телефоні, окремий інтерфейс для планшета"]
+  ],
+  "note": "Програма не є медичним виробом. Вона не діагностує, не лікує й не виліковує жодних захворювань і не запобігає їм. Якщо вас турбує слух, зверніться до лікаря."
+ },
+ "ur-PK": {
+  "short": "اسپیکٹرم اینالائزر، ڈیسیبل میٹر، ٹیونر، کمرے کی گونج اور ٹون جنریٹر",
+  "swap": [
+   ["Audio Spectrum Pro آپ کے iPhone یا iPad کو آواز ماپنے کے آلات کا ایک سیٹ بنا دیتا ہے۔", "Audio Spectrum Pro آپ کے فون یا ٹیبلیٹ کو آواز ماپنے کے آلات کا ایک سیٹ بنا دیتی ہے۔ اس میں ڈیسیبل میٹر، اسپیکٹرم اینالائزر، آسیلوسکوپ، ٹیونر اور ٹون جنریٹر شامل ہیں۔"],
+   ["- iPhone کو سیدھا یا آڑا رکھ کر استعمال کریں، iPad کے لیے الگ لے آؤٹ ہے", "- فون کو سیدھا یا آڑا رکھ کر استعمال کریں، ٹیبلیٹ کے لیے الگ لے آؤٹ ہے"]
+  ],
+  "note": "یہ ایپ طبی آلہ نہیں ہے۔ یہ کسی بیماری کی تشخیص، علاج یا روک تھام نہیں کرتی اور نہ ہی اسے ٹھیک کرتی ہے۔ اگر آپ کو اپنی سماعت کے بارے میں تشویش ہو تو ڈاکٹر سے مشورہ کریں۔"
+ },
+ "vi": {
+  "short": "Máy phân tích phổ tần, đo decibel, lên dây đàn, đo độ vang và máy phát âm",
+  "swap": [
+   ["Audio Spectrum Pro biến iPhone hoặc iPad thành bộ dụng cụ đo âm thanh.", "Audio Spectrum Pro biến điện thoại hoặc máy tính bảng thành bộ dụng cụ đo âm thanh: máy đo decibel, máy phân tích phổ tần, máy hiện sóng, bộ lên dây và máy phát âm."],
+   ["- Dùng iPhone theo chiều dọc hoặc ngang, bố cục riêng cho iPad", "- Dùng điện thoại theo chiều dọc hoặc ngang, bố cục riêng cho máy tính bảng"]
+  ],
+  "note": "Ứng dụng không phải là thiết bị y tế và không chẩn đoán, điều trị, chữa khỏi hay phòng ngừa bất kỳ bệnh nào. Nếu bạn lo lắng về thính lực của mình, hãy hỏi ý kiến bác sĩ."
+ },
+ "zh-Hans": {
+  "short": "频谱分析仪、分贝仪、示波器、乐器调音器、房间混响时间测量和信号发生器",
+  "swap": [
+   ["有了 Audio Spectrum Pro，你的 iPhone 或 iPad 就是一套声音测量工具。", "有了 Audio Spectrum Pro，你的手机或平板电脑就是一套声音测量工具，包含分贝仪、频谱分析仪、示波器、调音器和信号发生器。"],
+   ["- iPhone 支持竖屏和横屏，iPad 有专属布局", "- 手机支持竖屏和横屏，平板电脑有专属布局"]
+  ],
+  "note": "本 App 不是医疗器械，不用于诊断、治疗、治愈或预防任何疾病。如果你担心自己的听力，请咨询医生。"
+ },
+ "zh-Hant": {
+  "short": "頻譜分析儀、分貝計、示波器、樂器調音器、房間殘響時間測量與訊號產生器",
+  "swap": [
+   ["有了 Audio Spectrum Pro，你的 iPhone 或 iPad 就是一套聲音測量工具。", "有了 Audio Spectrum Pro，你的手機或平板電腦就是一套聲音測量工具，包含分貝計、頻譜分析儀、示波器、調音器和訊號產生器。"],
+   ["- iPhone 支援直向和橫向顯示，iPad 有專屬版面配置", "- 手機支援直向和橫向顯示，平板電腦有專屬版面配置"]
+  ],
+  "note": "本 App 不是醫療器材，不用於診斷、治療、治癒或預防任何疾病。如果你擔心自己的聽力，請諮詢醫師。"
+ }
+}

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from hi.lproj/Generator.strings. Do not edit. -->
+<resources>
+    <string name="generator_title">जनरेटर</string>
+    <string name="generator_kind_tone">टोन</string>
+    <string name="generator_kind_sweep">स्वीप</string>
+    <string name="generator_kind_pink">पिंक</string>
+    <string name="generator_kind_white">व्हाइट</string>
+    <string name="generator_play">बजाएँ</string>
+    <string name="generator_stop">रोकें</string>
+    <string name="generator_frequency">फ़्रीक्वेंसी</string>
+    <string name="generator_enter_frequency">फ़्रीक्वेंसी दर्ज करें</string>
+    <string name="generator_enter_frequency_note">20 से 20000 Hz तक</string>
+    <string name="generator_set">सेट करें</string>
+    <string name="generator_edit_hint">संख्या दर्ज करने के लिए टैप करें</string>
+    <string name="generator_third_down">−⅓ ऑक्टेव</string>
+    <string name="generator_third_up">+⅓ ऑक्टेव</string>
+    <string name="generator_third_down_spoken">एक तिहाई ऑक्टेव नीचे</string>
+    <string name="generator_third_up_spoken">एक तिहाई ऑक्टेव ऊपर</string>
+    <string name="generator_shape">वेवफ़ॉर्म</string>
+    <string name="generator_shape_sine">साइन</string>
+    <string name="generator_shape_square">स्क्वेयर</string>
+    <string name="generator_shape_triangle">ट्रायंगल</string>
+    <string name="generator_shape_saw">सॉटूथ</string>
+    <string name="generator_level">लेवल</string>
+    <string name="generator_output">स्पीकर</string>
+    <string name="generator_output_both">दोनों</string>
+    <string name="generator_output_left">बायाँ</string>
+    <string name="generator_output_right">दायाँ</string>
+    <string name="generator_output_opposite">दायाँ उलटा</string>
+    <string name="generator_sweep_from">शुरू</string>
+    <string name="generator_sweep_to">अंत</string>
+    <string name="generator_sweep_time">समय</string>
+    <string name="generator_sweep_repeat">दोहराएँ</string>
+    <string name="generator_pink_title">पिंक नॉइज़</string>
+    <string name="generator_pink_text">हर ऑक्टेव में बराबर ऊर्जा होती है, काफ़ी हद तक संगीत की तरह। इससे स्पीकर सेट करें और जाँचें कि कमरे में आवाज़ कैसी सुनाई देती है।</string>
+    <string name="generator_white_title">व्हाइट नॉइज़</string>
+    <string name="generator_white_text">हर फ़्रीक्वेंसी पर बराबर ऊर्जा होती है, इसलिए आवाज़ तीखी लगती है। इससे पूरी सिग्नल चेन जाँचें।</string>
+    <string name="generator_phone_speaker_note">इतनी कम फ़्रीक्वेंसी पर फ़ोन के स्पीकर से आवाज़ मुश्किल से सुनाई देती है। हेडफ़ोन या बाहरी स्पीकर जोड़ें।</string>
+    <string name="generator_help_level_title">लेवल</string>
+    <string name="generator_help_level_text">0 dB वह अधिकतम लेवल है जिस पर फ़ोन बिना डिस्टॉर्शन के साइन वेव बजा सकता है। जनरेटर हमेशा −20 dB से शुरू होता है। ऐम्प्लिफ़ायर का वॉल्यूम धीरे-धीरे बढ़ाएँ। टेस्ट सिग्नल से सुनने की क्षमता और ट्वीटर को नुकसान पहुँच सकता है।</string>
+    <string name="generator_help_sweep_title">स्वीप</string>
+    <string name="generator_help_sweep_text">टोन हर सेकंड बराबर ऑक्टेव ऊपर जाती है। इससे बारी-बारी से सुनाई देता है कि कहाँ खड़खड़ाहट या रेज़ोनेंस है और कहाँ आवाज़ दब जाती है।</string>
+    <string name="generator_help_noise_title">पिंक और व्हाइट नॉइज़</string>
+    <string name="generator_help_noise_text">पिंक नॉइज़ बजाएँ और स्पेक्ट्रम खोलें। बार व्यू में अच्छे सिस्टम के सभी बार लगभग एक ही ऊँचाई के दिखते हैं।</string>
+    <string name="generator_help_output_title">स्पीकर</string>
+    <string name="generator_help_output_text">“बायाँ” और “दायाँ” बारी-बारी से चुनकर देखें कि दोनों केबल सही जगह लगे हैं या नहीं। “दायाँ उलटा” चुनने पर दोनों स्पीकर के बीच आवाज़ पतली और खोखली लगनी चाहिए। अगर आवाज़ ज़्यादा भरपूर लगे, तो किसी एक स्पीकर के तार उलटे जुड़े हैं।</string>
+    <string name="generator_help_tabs_title">मीटर के साथ भी चलता है</string>
+    <string name="generator_help_tabs_text">दूसरा टैब खोलने पर भी सिग्नल बजता रहता है। इसे रोकने के लिए ऊपर स्पीकर बटन पर टैप करें।</string>
+</resources>

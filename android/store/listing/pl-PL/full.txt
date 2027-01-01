@@ -1,0 +1,29 @@
+Audio Spectrum Pro zmienia telefon lub tablet w zestaw narzędzi do pomiaru dźwięku: miernik decybeli, analizator widma, oscyloskop, tuner i generator tonów. Aplikacja zaczyna nasłuchiwać od razu po otwarciu. W ciągu sekundy zobaczysz dominującą częstotliwość, odpowiadającą jej nutę i poziom sygnału.
+
+Przyda Ci się, jeśli miksujesz dźwięk na żywo, dbasz o nagłośnienie w kościele lub na scenie, grasz na instrumencie, nagrywasz w domu albo po prostu chcesz wiedzieć, jak głośno jest w danym miejscu.
+
+WIDMO
+Na płynnym, kolorowym wykresie widać wszystkie częstotliwości od 20 Hz do 20 kHz. Ten sam ton ma zawsze ten sam kolor w całej aplikacji. Dotknij krzywej, by odczytać wartość w dowolnym punkcie. Możesz zamrozić wykres, włączyć pamięć szczytów lub zachować jedną krzywą i porównać ją z kolejną. Możesz też przełączyć widok na 31 pasm tercjowych lub oscyloskop. Aplikacja pokazuje, która częstotliwość się wybija i o ile. Podpowiada też, co zmienić w korektorze. Ostrzega, gdy zaczyna się sprzężenie.
+
+POZIOM DŹWIĘKU I GŁOŚNOŚĆ
+Duże cyfry pokazują poziom dźwięku w dBA, dBC lub dBZ. Obok znajdziesz minimum, średnią, maksimum, historię pomiarów i informację, jak długo możesz bezpiecznie słuchać przy tym poziomie. Do kalibracji użyj drugiego miernika. W nagraniach i transmisjach zmierzysz głośność zgodnie z normą EBU R 128. Odczytasz głośność w LUFS, zakres głośności i true peak na żywo lub z gotowego pliku audio albo wideo.
+
+POGŁOS (RT60)
+Odłóż telefon i stuknij „Zmierz”. Telefon odtworzy ton o rosnącej częstotliwości i zmierzy odpowiedź pomieszczenia. Zobaczysz czas pogłosu dla całego pomieszczenia i dla każdego pasma oktawowego. Krótkie wyjaśnienie pomoże Ci zrozumieć, co wynik oznacza dla mowy i muzyki. Możesz też klasnąć lub przebić balon. Zapisuj pomiary pomieszczeń i porównuj wyniki przed zmianami i po nich.
+
+TUNER
+Nastroisz gitarę, bas, ukulele, skrzypce, altówkę, wiolonczelę, mandolinę i banjo. Masz też do dyspozycji tryb chromatyczny. Tuner rozpoznaje dźwięki aż do niskiego H (B). Wskazania są czytelne nawet wtedy, gdy telefon stoi na pulpicie do nut. Stuknij strunę, by usłyszeć jej dźwięk. Możesz wybrać inny strój, uwzględnić kapodaster i ustawić własną częstotliwość odniesienia.
+
+GENERATOR
+Do wyboru masz czysty ton od 20 Hz do 20 kHz, sweep oraz szum różowy i biały. Generator działa także podczas oglądania widma, więc od razu możesz sprawdzić głośnik.
+
+DO CODZIENNEJ PRACY
+- Motyw ciemny, jasny i „Scena” w odcieniach przygaszonej czerwieni, dzięki któremu ekran nie oświetla twarzy w ciemnej sali
+- Na telefonie widok pionowy i poziomy, na tablecie osobny układ
+- 46 języków
+- Działa bez internetu. Aplikacja analizuje dźwięk na urządzeniu, nigdy go nie nagrywa ani nie wysyła
+- Bezpłatnie, bez reklam i bez konta
+
+Mikrofon telefonu nie jest certyfikowanym przyrządem pomiarowym. Aplikacja wyraźnie wskazuje, kiedy wynik jest przybliżony i jak zwiększyć dokładność pomiaru.
+
+Aplikacja nie jest wyrobem medycznym i nie służy do diagnozowania, leczenia i wyleczenia chorób ani do zapobiegania im. Jeśli niepokoi Cię stan słuchu, skonsultuj się z lekarzem.

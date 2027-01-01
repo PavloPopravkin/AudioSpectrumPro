@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from es.lproj/Generator.strings. Do not edit. -->
+<resources>
+    <string name="generator_title">Generador</string>
+    <string name="generator_kind_tone">Tono</string>
+    <string name="generator_kind_sweep">Barrido</string>
+    <string name="generator_kind_pink">Rosa</string>
+    <string name="generator_kind_white">Blanco</string>
+    <string name="generator_play">Reproducir</string>
+    <string name="generator_stop">Detener</string>
+    <string name="generator_frequency">Frecuencia</string>
+    <string name="generator_enter_frequency">Introduce una frecuencia</string>
+    <string name="generator_enter_frequency_note">De 20 a 20000 Hz</string>
+    <string name="generator_set">Fijar</string>
+    <string name="generator_edit_hint">Toca para introducir un número</string>
+    <string name="generator_third_down">−⅓ oct</string>
+    <string name="generator_third_up">+⅓ oct</string>
+    <string name="generator_third_down_spoken">Bajar un tercio de octava</string>
+    <string name="generator_third_up_spoken">Subir un tercio de octava</string>
+    <string name="generator_shape">Forma de onda</string>
+    <string name="generator_shape_sine">Senoidal</string>
+    <string name="generator_shape_square">Cuadrada</string>
+    <string name="generator_shape_triangle">Triangular</string>
+    <string name="generator_shape_saw">Diente de sierra</string>
+    <string name="generator_level">Nivel</string>
+    <string name="generator_output">Altavoces</string>
+    <string name="generator_output_both">Ambos</string>
+    <string name="generator_output_left">Izquierdo</string>
+    <string name="generator_output_right">Derecho</string>
+    <string name="generator_output_opposite">Derecho invertido</string>
+    <string name="generator_sweep_from">Desde</string>
+    <string name="generator_sweep_to">Hasta</string>
+    <string name="generator_sweep_time">Duración</string>
+    <string name="generator_sweep_repeat">Repetir</string>
+    <string name="generator_pink_title">Ruido rosa</string>
+    <string name="generator_pink_text">Tiene la misma energía en cada octava y su espectro se parece al de la música. Sirve para ajustar los altavoces y analizar la acústica de una sala.</string>
+    <string name="generator_white_title">Ruido blanco</string>
+    <string name="generator_white_text">Tiene la misma energía en todas las frecuencias, por eso suena brillante. Sirve para comprobar la cadena de señal.</string>
+    <string name="generator_phone_speaker_note">A esta frecuencia tan baja, el altavoz del móvil apenas se oye. Conecta unos auriculares o un altavoz externo.</string>
+    <string name="generator_help_level_title">Nivel</string>
+    <string name="generator_help_level_text">0 dB es el nivel máximo al que el móvil puede emitir una onda senoidal sin distorsión. El generador siempre empieza a −20 dB. Sube poco a poco el volumen del amplificador. Las señales de prueba pueden dañar el oído y los tweeters.</string>
+    <string name="generator_help_sweep_title">Barrido</string>
+    <string name="generator_help_sweep_text">El tono sube el mismo número de octavas cada segundo. Así puedes detectar traqueteos, resonancias y caídas de nivel a distintas frecuencias.</string>
+    <string name="generator_help_noise_title">Ruido rosa y ruido blanco</string>
+    <string name="generator_help_noise_text">Reproduce ruido rosa y abre «Espectro». Si el sistema está bien ajustado, en la vista «Barras» verás un perfil casi plano.</string>
+    <string name="generator_help_output_title">Altavoces</string>
+    <string name="generator_help_output_text">Alterna entre «Izquierdo» y «Derecho» para saber si los cables están cruzados. Con «Derecho invertido», el sonido en el centro debe ser débil y hueco. Si gana cuerpo, uno de los altavoces está conectado con la polaridad invertida.</string>
+    <string name="generator_help_tabs_title">Uso con los medidores</string>
+    <string name="generator_help_tabs_text">La señal sigue sonando al cambiar de pestaña. Para detenerla, toca el botón del altavoz en la parte superior.</string>
+</resources>

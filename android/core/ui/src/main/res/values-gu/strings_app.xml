@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from gu.lproj/App.strings. Do not edit. -->
+<resources>
+    <string name="app_tab_spectrum">સ્પેક્ટ્રમ</string>
+    <string name="app_tab_levels">લેવલ</string>
+    <string name="app_tab_room">રૂમ</string>
+    <string name="app_tab_tuner">ટ્યુનર</string>
+    <string name="app_tab_generator">જનરેટર</string>
+    <string name="app_settings">સેટિંગ્સ</string>
+    <string name="app_help">મદદ</string>
+    <string name="app_done">થઈ ગયું</string>
+    <string name="app_cancel">રદ કરો</string>
+    <string name="app_share">શેર કરો</string>
+    <string name="app_delete">ડિલીટ કરો</string>
+    <string name="app_try_again">ફરી પ્રયાસ કરો</string>
+    <string name="app_continue_button">આગળ વધો</string>
+    <string name="app_mic_ask_title">તમારી આસપાસનો અવાજ જુઓ</string>
+    <string name="app_mic_ask_text">ઍપ માઇક્રોફોનમાં આવતો અવાજ માપે છે. અવાજ આ ફોન પર જ રહે છે. તેને રેકોર્ડ કરવામાં કે ક્યાંય મોકલવામાં આવતો નથી.</string>
+    <string name="app_mic_denied_title">માઇક્રોફોન બંધ છે</string>
+    <string name="app_mic_denied_text">ફોનના સેટિંગ્સમાં Audio Spectrum Pro ને માઇક્રોફોન વાપરવાની મંજૂરી આપો. જનરેટર માઇક્રોફોન વગર પણ ચાલે છે.</string>
+    <string name="app_mic_failed_title">માઇક્રોફોનમાંથી અવાજ આવતો નથી</string>
+    <string name="app_mic_failed_text">કદાચ બીજી કોઈ ઍપ માઇક્રોફોન વાપરી રહી છે. કૉલ પૂરો કરો અને રેકોર્ડર બંધ કરો. પછી ફરી પ્રયાસ કરો.</string>
+    <string name="app_open_settings">ફોનના સેટિંગ્સ ખોલો</string>
+    <string name="app_unit_hz">Hz</string>
+    <string name="app_unit_k_hz">kHz</string>
+    <string name="app_unit_d_b">dB</string>
+    <string name="app_unit_seconds">s</string>
+    <string name="app_language">ભાષા</string>
+    <string name="app_language_system">ફોન મુજબ</string>
+    <string name="app_theme">થીમ</string>
+    <string name="app_theme_system">ફોન મુજબ</string>
+    <string name="app_theme_light">લાઇટ</string>
+    <string name="app_theme_dark">ડાર્ક</string>
+    <string name="app_theme_stage">સ્ટેજ</string>
+    <string name="app_theme_stage_note">સ્ટેજ થીમ અંધારી જગ્યાઓ માટે છે. તેના ઝાંખા લાલ પ્રકાશથી ચહેરા પર અજવાળું પડતું નથી અને આંખો થાકતી નથી.</string>
+    <string name="app_statistics">ઓળખ આપ્યા વિના આંકડા મોકલો</string>
+    <string name="app_statistics_note">માત્ર કઈ સ્ક્રીન અને સુવિધાઓ વપરાય છે, કઈ ભાષા વપરાય છે અને ડિવાઇસ કયા પ્રકારનું છે તેની માહિતી મોકલાય છે. અવાજ, નામ કે સ્થાન મોકલાતાં નથી. કોઈ જાહેરાત નથી.</string>
+    <string name="app_rate">ઍપને રેટ કરો</string>
+    <string name="app_recommend">મિત્રને ઍપની ભલામણ કરો</string>
+    <string name="app_support">મદદ અને સંપર્ક</string>
+    <string name="app_privacy_policy">ગોપનીયતા નીતિ</string>
+    <string name="app_stop_generator">જનરેટર બંધ કરો</string>
+    <string name="app_microphone_usage">અવાજનું સ્પેક્ટ્રમ, લેવલ, પિચ અને રૂમમાં પડતો પડઘો માપવા માટે માઇક્રોફોનની જરૂર છે. અવાજ પર આ ડિવાઇસમાં જ પ્રક્રિયા થાય છે. તેને રેકોર્ડ કે શેર કરવામાં આવતો નથી.</string>
+</resources>

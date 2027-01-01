@@ -1,0 +1,29 @@
+Audio Spectrum Pro promění telefon nebo tablet v sadu nástrojů pro měření zvuku: hlukoměr v decibelech, spektrální analyzátor, osciloskop, ladičku a generátor tónů. Aplikace začne poslouchat hned po otevření. Do sekundy uvidíte nejsilnější frekvenci, odpovídající notu a úroveň tónu.
+
+Hodí se vám, pokud mixujete zvuk naživo, staráte se o ozvučení kostela nebo pódia, hrajete na nástroj, nahráváte doma nebo vás jen zajímá, jaký je kolem vás hluk.
+
+SPEKTRUM
+Plynulá barevná křivka zachycuje všechny frekvence od 20 Hz do 20 kHz. Stejný tón má v celé aplikaci vždy stejnou barvu. Dotykem zjistíte hodnotu v libovolném bodě křivky. Můžete ji zmrazit, podržet špičky nebo si jednu křivku uložit pro porovnání s další. Přepnout můžete i na 31 třetinooktávových pásem nebo na osciloskop. Když některá frekvence vyčnívá, aplikace ukáže, o kterou jde a o kolik vyčnívá. Poradí vám, co zkusit upravit na ekvalizéru. Upozorní vás i na tón, u kterého vzniká zpětná vazba.
+
+HLADINA ZVUKU A HLASITOST
+Jedno velké číslo v dBA, dBC nebo dBZ. Vidíte také minimum, průměr, maximum, průběh v čase a dobu, po kterou je daná hladina zvuku pro sluch bezpečná. Hlukoměr můžete kalibrovat podle jiného měřidla. U nahrávek a přenosů změříte hlasitost podle EBU R 128 včetně hodnoty v LUFS, rozsahu hlasitosti a hodnoty true peak. Měřit můžete živě i z hotového zvukového souboru nebo videa.
+
+DOZVUK V MÍSTNOSTI (RT60)
+Položte telefon a klepněte na Změřit. Telefon přehraje stoupající tón a zachytí odezvu místnosti. Zjistíte dobu dozvuku v celé místnosti i v jednotlivých oktávových pásmech. Aplikace vám jednou větou vysvětlí, co výsledek znamená pro řeč a hudbu. Můžete také tlesknout nebo prasknout balónek. Uložte si místnosti a porovnejte výsledky před úpravami a po nich.
+
+LADIČKA
+Nalaďte kytaru, baskytaru, ukulele, housle, violu, violoncello, mandolínu i banjo. Ladička nabízí i chromatický režim a rozpozná i hluboké H (B). Údaje snadno přečtete i z notového stojanu. Klepnutím na strunu si poslechnete její tón. Můžete zvolit alternativní ladění, nastavit kapodastr i vlastní referenční tón.
+
+GENERÁTOR TÓNŮ
+Čistý tón od 20 Hz do 20 kHz, stoupající tón (sweep), růžový a bílý šum. Generátor hraje dál, i když sledujete spektrum, takže můžete hned na místě vyzkoušet reproduktor.
+
+PRO KAŽDODENNÍ PRÁCI
+- Tmavý a světlý vzhled a sytě červený vzhled Pódium, který vám v tmavém sále neosvítí obličej
+- Na telefonu na výšku i na šířku, na tabletu vlastní rozvržení
+- 46 jazyků
+- Funguje bez internetu. Aplikace analyzuje zvuk přímo v zařízení, nikdy ho nenahrává ani nikam neposílá
+- Zdarma, bez reklam a bez účtu
+
+Mikrofon telefonu není certifikované měřidlo. Aplikace jasně uvádí, kdy jde o odhad a jak měření zpřesnit.
+
+Aplikace není zdravotnický prostředek. Neslouží k diagnostice, léčbě, vyléčení ani prevenci žádného onemocnění. Pokud máte obavy o svůj sluch, poraďte se s lékařem.

@@ -1,0 +1,29 @@
+O Audio Spectrum Pro transforma o seu telemóvel ou tablet num conjunto de instrumentos de medição de som: sonómetro em decibéis, analisador de espectro, osciloscópio, afinador e gerador de tons. Assim que abre a aplicação, esta começa a captar o som. No espaço de 1 segundo, vê no ecrã a frequência mais forte, a nota correspondente e o nível do som.
+
+Destina-se a quem faz misturas ao vivo, trata do som de uma igreja ou de um palco, toca um instrumento, grava em casa ou simplesmente quer saber quanto ruído há num local.
+
+ESPECTRO
+Veja todas as frequências de 20 Hz a 20 kHz numa curva suave e colorida. Cada tom tem sempre a mesma cor em toda a aplicação. Toque em qualquer ponto da curva para consultar o valor. Pode congelar a curva, reter os picos ou guardar uma curva para a comparar com a seguinte. Mude para a vista de 31 bandas de um terço de oitava ou para o osciloscópio. A aplicação identifica a frequência que se destaca, mostra a diferença de nível e sugere um ajuste no equalizador. Avisa também quando um tom começa a provocar feedback.
+
+NÍVEL DO SOM E LOUDNESS
+O nível em dBA, dBC ou dBZ aparece em algarismos grandes, com os valores mínimo, médio e máximo, o histórico e o tempo de exposição seguro para a audição. Calibre a aplicação com outro sonómetro. Para gravações e transmissões, a aplicação mede o loudness segundo a norma EBU R 128. Consulte o valor em LUFS, a gama de loudness e o pico real em direto ou num ficheiro de áudio ou vídeo já finalizado.
+
+ECO DA SALA (RT60)
+Pouse o telemóvel e toque em Medir. O telemóvel emite um tom de varrimento e capta a resposta da sala. Veja o tempo de reverberação da sala e de cada banda de oitava. Uma frase simples explica o que o resultado significa para a fala e para a música. Também pode bater palmas ou rebentar um balão. Guarde as salas e compare o antes e o depois.
+
+AFINADOR
+Afine guitarra, baixo, ukulele, violino, viola, violoncelo, bandolim e banjo ou use o modo cromático. O afinador deteta notas até ao si grave. Os algarismos são suficientemente grandes para ler com o telemóvel na estante de partituras. Toque numa corda para ouvir a respetiva nota. Use afinações alternativas, ajuste o capotasto e escolha a frequência de referência.
+
+GERADOR DE TONS
+Gere um tom puro de 20 Hz a 20 kHz, um varrimento ou ruído rosa ou branco. O som continua enquanto consulta o espectro, para poder testar uma coluna no local.
+
+A PENSAR EM QUEM TRABALHA COM SOM
+- Temas claro e escuro e o tema Palco em vermelho intenso, que não lhe ilumina o rosto numa sala escura
+- Telemóvel na vertical e na horizontal e uma disposição própria para tablets
+- 46 idiomas
+- Funciona sem internet. A aplicação analisa o som no dispositivo e nunca grava nem envia o áudio
+- Gratuita, sem anúncios e sem necessidade de criar conta
+
+O microfone de um telemóvel não é um instrumento certificado. A aplicação indica claramente quando um valor é uma estimativa e explica como obter uma medição mais precisa.
+
+A aplicação não é um dispositivo médico e não diagnostica, trata, cura nem previne qualquer doença. Se a sua audição o preocupa, consulte um médico.

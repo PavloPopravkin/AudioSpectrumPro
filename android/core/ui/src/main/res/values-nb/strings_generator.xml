@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from nb.lproj/Generator.strings. Do not edit. -->
+<resources>
+    <string name="generator_title">Generator</string>
+    <string name="generator_kind_tone">Tone</string>
+    <string name="generator_kind_sweep">Sveip</string>
+    <string name="generator_kind_pink">Rosa</string>
+    <string name="generator_kind_white">Hvit</string>
+    <string name="generator_play">Spill av</string>
+    <string name="generator_stop">Stopp</string>
+    <string name="generator_frequency">Frekvens</string>
+    <string name="generator_enter_frequency">Skriv inn en frekvens</string>
+    <string name="generator_enter_frequency_note">Fra 20 til 20 000 Hz</string>
+    <string name="generator_set">Angi</string>
+    <string name="generator_edit_hint">Trykk for å skrive inn et tall</string>
+    <string name="generator_third_down">−⅓ okt.</string>
+    <string name="generator_third_up">+⅓ okt.</string>
+    <string name="generator_third_down_spoken">Ned en tredjedels oktav</string>
+    <string name="generator_third_up_spoken">Opp en tredjedels oktav</string>
+    <string name="generator_shape">Bølgeform</string>
+    <string name="generator_shape_sine">Sinus</string>
+    <string name="generator_shape_square">Firkant</string>
+    <string name="generator_shape_triangle">Trekant</string>
+    <string name="generator_shape_saw">Sagtann</string>
+    <string name="generator_level">Nivå</string>
+    <string name="generator_output">Høyttalere</string>
+    <string name="generator_output_both">Begge</string>
+    <string name="generator_output_left">Venstre</string>
+    <string name="generator_output_right">Høyre</string>
+    <string name="generator_output_opposite">Høyre invertert</string>
+    <string name="generator_sweep_from">Fra</string>
+    <string name="generator_sweep_to">Til</string>
+    <string name="generator_sweep_time">Tid</string>
+    <string name="generator_sweep_repeat">Gjenta</string>
+    <string name="generator_pink_title">Rosa støy</string>
+    <string name="generator_pink_text">Rosa støy har like mye energi i hver oktav, omtrent som musikk. Bruk den til å justere høyttalere og måle akustikken i rommet.</string>
+    <string name="generator_white_title">Hvit støy</string>
+    <string name="generator_white_text">Hvit støy har like mye energi ved alle frekvenser og låter derfor lyst. Bruk den til å sjekke signalveien.</string>
+    <string name="generator_phone_speaker_note">Ved så lav frekvens høres tonen knapt fra høyttaleren på telefonen. Koble til hodetelefoner eller en høyttaler.</string>
+    <string name="generator_help_level_title">Nivå</string>
+    <string name="generator_help_level_text">0 dB er det høyeste nivået telefonen kan spille av en sinustone på uten forvrengning. Generatoren starter alltid på −20 dB. Skru langsomt opp volumet på forsterkeren. Testsignaler kan skade hørselen og diskantelementene.</string>
+    <string name="generator_help_sweep_title">Sveip</string>
+    <string name="generator_help_sweep_text">Tonen stiger like mange oktaver hvert sekund. Du hører når det skrangler, når det oppstår resonans, og når tonen nesten forsvinner.</string>
+    <string name="generator_help_noise_title">Rosa og hvit støy</string>
+    <string name="generator_help_noise_text">Spill av rosa støy og åpne Spekter. Velg Stolper. På et godt anlegg er stolpene omtrent like høye.</string>
+    <string name="generator_help_output_title">Høyttalere</string>
+    <string name="generator_help_output_text">Velg Venstre og deretter Høyre for å sjekke om kablene er byttet om. Med «Høyre invertert» skal lyden midt mellom høyttalerne være tynn og hul. Blir lyden fyldigere, er pluss og minus byttet om på den ene høyttaleren.</string>
+    <string name="generator_help_tabs_title">Mål mens du spiller av</string>
+    <string name="generator_help_tabs_text">Signalet fortsetter når du bytter fane. Trykk på høyttalerknappen øverst for å stoppe det.</string>
+</resources>

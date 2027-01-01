@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from hr.lproj/App.strings. Do not edit. -->
+<resources>
+    <string name="app_tab_spectrum">Spektar</string>
+    <string name="app_tab_levels">Razine</string>
+    <string name="app_tab_room">Prostor</string>
+    <string name="app_tab_tuner">Ugađač</string>
+    <string name="app_tab_generator">Generator</string>
+    <string name="app_settings">Postavke</string>
+    <string name="app_help">Pomoć</string>
+    <string name="app_done">Gotovo</string>
+    <string name="app_cancel">Odustani</string>
+    <string name="app_share">Podijeli</string>
+    <string name="app_delete">Obriši</string>
+    <string name="app_try_again">Pokušaj ponovno</string>
+    <string name="app_continue_button">Nastavi</string>
+    <string name="app_mic_ask_title">Pogledajte zvuk oko sebe</string>
+    <string name="app_mic_ask_text">Aplikacija mjeri zvuk koji prima mikrofon. Zvuk ostaje na ovom telefonu. Aplikacija ga ne snima i nikamo ga ne šalje.</string>
+    <string name="app_mic_denied_title">Mikrofon je isključen</string>
+    <string name="app_mic_denied_text">U postavkama telefona dopustite aplikaciji Audio Spectrum Pro pristup mikrofonu. Generator radi i bez mikrofona.</string>
+    <string name="app_mic_failed_title">Nema zvuka iz mikrofona</string>
+    <string name="app_mic_failed_text">Možda druga aplikacija koristi mikrofon. Završite pozive i zatvorite aplikacije za snimanje pa pokušajte ponovno.</string>
+    <string name="app_open_settings">Otvori postavke telefona</string>
+    <string name="app_unit_hz">Hz</string>
+    <string name="app_unit_k_hz">kHz</string>
+    <string name="app_unit_d_b">dB</string>
+    <string name="app_unit_seconds">s</string>
+    <string name="app_language">Jezik</string>
+    <string name="app_language_system">Kao na telefonu</string>
+    <string name="app_theme">Tema</string>
+    <string name="app_theme_system">Kao na telefonu</string>
+    <string name="app_theme_light">Svijetla</string>
+    <string name="app_theme_dark">Tamna</string>
+    <string name="app_theme_stage">Pozornica</string>
+    <string name="app_theme_stage_note">Pozornica je tema prigušene crvene boje za tamne prostore. Zaslon vam ne osvjetljava lice i ne zamara oči.</string>
+    <string name="app_statistics">Šalji anonimne statistike</string>
+    <string name="app_statistics_note">Šalju se samo podaci o tome koje zaslone i funkcije koristite te o jeziku i vrsti uređaja. Bez zvuka, imena, lokacije i oglasa.</string>
+    <string name="app_rate">Ocijeni aplikaciju</string>
+    <string name="app_recommend">Preporuči prijatelju</string>
+    <string name="app_support">Pomoć i kontakt</string>
+    <string name="app_privacy_policy">Pravila privatnosti</string>
+    <string name="app_stop_generator">Zaustavi generator</string>
+    <string name="app_microphone_usage">Aplikacija koristi mikrofon za mjerenje spektra i razine zvuka, odjeka u prostoru i visine tona. Zvuk obrađuje samo na ovom uređaju. Ne snima ga i ne dijeli ga s drugima.</string>
+</resources>

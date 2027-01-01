@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from fr.lproj/App.strings. Do not edit. -->
+<resources>
+    <string name="app_tab_spectrum">Spectre</string>
+    <string name="app_tab_levels">Niveaux</string>
+    <string name="app_tab_room">Salle</string>
+    <string name="app_tab_tuner">Accordeur</string>
+    <string name="app_tab_generator">Générateur</string>
+    <string name="app_settings">Réglages</string>
+    <string name="app_help">Aide</string>
+    <string name="app_done">OK</string>
+    <string name="app_cancel">Annuler</string>
+    <string name="app_share">Partager</string>
+    <string name="app_delete">Supprimer</string>
+    <string name="app_try_again">Réessayer</string>
+    <string name="app_continue_button">Continuer</string>
+    <string name="app_mic_ask_title">Visualisez les sons qui vous entourent</string>
+    <string name="app_mic_ask_text">L’app mesure les sons captés par le micro. Ils restent sur ce téléphone et ne sont ni enregistrés ni transmis.</string>
+    <string name="app_mic_denied_title">Micro désactivé</string>
+    <string name="app_mic_denied_text">Dans Réglages, autorisez Audio Spectrum Pro à accéder au micro. Le générateur fonctionne sans micro.</string>
+    <string name="app_mic_failed_title">Le micro ne capte aucun son</string>
+    <string name="app_mic_failed_text">Une autre app utilise peut-être le micro. Mettez fin aux appels et arrêtez les enregistrements, puis réessayez.</string>
+    <string name="app_open_settings">Ouvrir Réglages</string>
+    <string name="app_unit_hz">Hz</string>
+    <string name="app_unit_k_hz">kHz</string>
+    <string name="app_unit_d_b">dB</string>
+    <string name="app_unit_seconds">s</string>
+    <string name="app_language">Langue</string>
+    <string name="app_language_system">Celle du téléphone</string>
+    <string name="app_theme">Thème</string>
+    <string name="app_theme_system">Celui du téléphone</string>
+    <string name="app_theme_light">Clair</string>
+    <string name="app_theme_dark">Sombre</string>
+    <string name="app_theme_stage">Scène</string>
+    <string name="app_theme_stage_note">Le thème Scène utilise des tons de rouge peu lumineux, adaptés aux salles sombres. L’écran n’éclaire pas votre visage et ne fatigue pas vos yeux.</string>
+    <string name="app_statistics">Envoyer des statistiques anonymes</string>
+    <string name="app_statistics_note">Seuls les écrans consultés, les fonctions utilisées, la langue et le type d’appareil sont indiqués. Ni le son, ni votre nom, ni votre position ne sont transmis. Aucune publicité.</string>
+    <string name="app_rate">Noter l’app</string>
+    <string name="app_recommend">Recommander à un ami</string>
+    <string name="app_support">Aide et contact</string>
+    <string name="app_privacy_policy">Politique de confidentialité</string>
+    <string name="app_stop_generator">Arrêter le générateur</string>
+    <string name="app_microphone_usage">Le micro permet de mesurer le spectre, le niveau et la hauteur des sons ainsi que la réverbération de la salle. Le son est traité sur cet appareil, sans être enregistré ni partagé.</string>
+</resources>

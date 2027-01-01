@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from or.lproj/Generator.strings. Do not edit. -->
+<resources>
+    <string name="generator_title">ଜେନେରେଟର୍</string>
+    <string name="generator_kind_tone">ଟୋନ୍</string>
+    <string name="generator_kind_sweep">ସ୍ୱିପ୍</string>
+    <string name="generator_kind_pink">ପିଙ୍କ୍</string>
+    <string name="generator_kind_white">ହ୍ୱାଇଟ୍</string>
+    <string name="generator_play">ବଜାନ୍ତୁ</string>
+    <string name="generator_stop">ବନ୍ଦ କରନ୍ତୁ</string>
+    <string name="generator_frequency">ଫ୍ରିକ୍ୱେନ୍ସି</string>
+    <string name="generator_enter_frequency">ଫ୍ରିକ୍ୱେନ୍ସି ଲେଖନ୍ତୁ</string>
+    <string name="generator_enter_frequency_note">20 ରୁ 20000 Hz ପର୍ଯ୍ୟନ୍ତ</string>
+    <string name="generator_set">ସେଟ୍ କରନ୍ତୁ</string>
+    <string name="generator_edit_hint">ସଂଖ୍ୟା ଲେଖିବାକୁ ଟ୍ୟାପ୍ କରନ୍ତୁ</string>
+    <string name="generator_third_down">−⅓ ଅକ୍ଟେଭ୍</string>
+    <string name="generator_third_up">+⅓ ଅକ୍ଟେଭ୍</string>
+    <string name="generator_third_down_spoken">ଏକ ଅକ୍ଟେଭ୍‌ର ଏକ ତୃତୀୟାଂଶ ତଳକୁ</string>
+    <string name="generator_third_up_spoken">ଏକ ଅକ୍ଟେଭ୍‌ର ଏକ ତୃତୀୟାଂଶ ଉପରକୁ</string>
+    <string name="generator_shape">ତରଙ୍ଗର ଆକାର</string>
+    <string name="generator_shape_sine">ସାଇନ୍</string>
+    <string name="generator_shape_square">ସ୍କ୍ୱେୟାର୍</string>
+    <string name="generator_shape_triangle">ଟ୍ରାଏଙ୍ଗଲ୍</string>
+    <string name="generator_shape_saw">ସ’ଟୁଥ୍</string>
+    <string name="generator_level">ଲେଭେଲ୍</string>
+    <string name="generator_output">ସ୍ପିକର୍</string>
+    <string name="generator_output_both">ଉଭୟ</string>
+    <string name="generator_output_left">ବାମ</string>
+    <string name="generator_output_right">ଡାହାଣ</string>
+    <string name="generator_output_opposite">ଡାହାଣ ଓଲଟା</string>
+    <string name="generator_sweep_from">ଆରମ୍ଭ</string>
+    <string name="generator_sweep_to">ଶେଷ</string>
+    <string name="generator_sweep_time">ସମୟ</string>
+    <string name="generator_sweep_repeat">ପୁଣି ବଜାନ୍ତୁ</string>
+    <string name="generator_pink_title">ପିଙ୍କ୍ ନଏଜ୍</string>
+    <string name="generator_pink_text">ପ୍ରତି ଅକ୍ଟେଭ୍‌ରେ ସମାନ ଶକ୍ତି ଥାଏ। ସଙ୍ଗୀତରେ ମଧ୍ୟ ପ୍ରାୟ ଏଭଳି ହୁଏ। ସ୍ପିକର୍ ସେଟ୍ କରିବାକୁ ଓ କୋଠରିରେ ଶବ୍ଦ କିପରି ଶୁଭୁଛି ଜାଣିବାକୁ ଏହା ବ୍ୟବହାର କରନ୍ତୁ।</string>
+    <string name="generator_white_title">ହ୍ୱାଇଟ୍ ନଏଜ୍</string>
+    <string name="generator_white_text">ପ୍ରତି ଫ୍ରିକ୍ୱେନ୍ସିରେ ସମାନ ଶକ୍ତି ଥିବାରୁ ଶବ୍ଦ ଉଜ୍ଜ୍ୱଳ ଶୁଭେ। ସିଗ୍‌ନାଲ୍ ପଥ ଯାଞ୍ଚ କରିବାକୁ ଏହା ବ୍ୟବହାର କରନ୍ତୁ।</string>
+    <string name="generator_phone_speaker_note">ଏତେ କମ୍ ଫ୍ରିକ୍ୱେନ୍ସିରେ ଫୋନ୍‌ର ସ୍ପିକର୍‌ରୁ ପ୍ରାୟ କିଛି ଶୁଭେ ନାହିଁ। ହେଡ୍‌ଫୋନ୍ କିମ୍ବା ସ୍ପିକର୍ ଲଗାନ୍ତୁ।</string>
+    <string name="generator_help_level_title">ଲେଭେଲ୍</string>
+    <string name="generator_help_level_text">ଫୋନ୍ ଯେଉଁ ସର୍ବାଧିକ ଲେଭେଲ୍‌ରେ ବିନା ବିକୃତିରେ ସାଇନ୍ ତରଙ୍ଗ ବଜାଇପାରେ ତାହା ହେଉଛି 0 dB। ଜେନେରେଟର୍ ସବୁବେଳେ −20 dB ରୁ ଆରମ୍ଭ ହୁଏ। ଆମ୍ପ୍ଲିଫାୟର୍‌ର ଭଲ୍ୟୁମ୍ ଧୀରେ ଧୀରେ ବଢ଼ାନ୍ତୁ। ଟେଷ୍ଟ୍ ସିଗ୍‌ନାଲ୍ ଶ୍ରବଣଶକ୍ତି ଓ ଟ୍ୱିଟର୍‌ର କ୍ଷତି କରିପାରେ।</string>
+    <string name="generator_help_sweep_title">ସ୍ୱିପ୍</string>
+    <string name="generator_help_sweep_text">ପ୍ରତି ସେକେଣ୍ଡରେ ଟୋନ୍‌ର ପିଚ୍ ସମାନ ସଂଖ୍ୟକ ଅକ୍ଟେଭ୍ ବଢ଼େ। କେଉଁଠି ଝଣଝଣ ଶବ୍ଦ ହୁଏ, କେଉଁଠି ଅନୁନାଦ ହୁଏ ଓ କେଉଁଠି ଶବ୍ଦ ପ୍ରାୟ ଶୁଭେ ନାହିଁ, ଗୋଟିଏ ପରେ ଗୋଟିଏ ଜାଣିପାରିବେ।</string>
+    <string name="generator_help_noise_title">ପିଙ୍କ୍ ଓ ହ୍ୱାଇଟ୍ ନଏଜ୍</string>
+    <string name="generator_help_noise_text">ପିଙ୍କ୍ ନଏଜ୍ ବଜାଇ ସ୍ପେକ୍ଟ୍ରମ୍ ଖୋଲନ୍ତୁ। ଭଲ ସିଷ୍ଟମ୍‌ରେ ‘ବାର୍’ ଭ୍ୟୁରେ ସବୁ ବାର୍‌ର ଉଚ୍ଚତା ପ୍ରାୟ ସମାନ ଦିଶେ।</string>
+    <string name="generator_help_output_title">ସ୍ପିକର୍</string>
+    <string name="generator_help_output_text">‘ବାମ’ ଓ ‘ଡାହାଣ’ ଅଲଗା ଅଲଗା ବଜାଇଲେ ତାର ଅଦଳବଦଳ ହୋଇଛି କି ନାହିଁ ଜାଣିପାରିବେ। ‘ଡାହାଣ ଓଲଟା’ ବାଛିଲେ ଦୁଇ ସ୍ପିକର୍ ମଝିରେ ଶବ୍ଦ ପତଳା ଓ ଫମ୍ପା ଶୁଭିବା କଥା। ଯଦି ଏଭଳି ଶବ୍ଦ ଅଧିକ ଭରା ଶୁଭେ, ତେବେ ଗୋଟିଏ ସ୍ପିକର୍‌ର ତାର ଓଲଟା ଲାଗିଛି।</string>
+    <string name="generator_help_tabs_title">ମିଟର୍ ସହ ମଧ୍ୟ ଚାଲେ</string>
+    <string name="generator_help_tabs_text">ଅନ୍ୟ ଟ୍ୟାବ୍ ଖୋଲିଲେ ବି ସିଗ୍‌ନାଲ୍ ବାଜିଚାଲେ। ବନ୍ଦ କରିବାକୁ ଉପରେ ଥିବା ସ୍ପିକର୍ ବଟନ୍‌ରେ ଟ୍ୟାପ୍ କରନ୍ତୁ।</string>
+</resources>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from de.lproj/Generator.strings. Do not edit. -->
+<resources>
+    <string name="generator_title">Generator</string>
+    <string name="generator_kind_tone">Ton</string>
+    <string name="generator_kind_sweep">Sweep</string>
+    <string name="generator_kind_pink">Rosa</string>
+    <string name="generator_kind_white">Weiß</string>
+    <string name="generator_play">Abspielen</string>
+    <string name="generator_stop">Stopp</string>
+    <string name="generator_frequency">Frequenz</string>
+    <string name="generator_enter_frequency">Frequenz eingeben</string>
+    <string name="generator_enter_frequency_note">20 bis 20000 Hz</string>
+    <string name="generator_set">Übernehmen</string>
+    <string name="generator_edit_hint">Tippe, um eine Zahl einzugeben</string>
+    <string name="generator_third_down">−⅓ Okt.</string>
+    <string name="generator_third_up">+⅓ Okt.</string>
+    <string name="generator_third_down_spoken">Eine Dritteloktave tiefer</string>
+    <string name="generator_third_up_spoken">Eine Dritteloktave höher</string>
+    <string name="generator_shape">Wellenform</string>
+    <string name="generator_shape_sine">Sinus</string>
+    <string name="generator_shape_square">Rechteck</string>
+    <string name="generator_shape_triangle">Dreieck</string>
+    <string name="generator_shape_saw">Sägezahn</string>
+    <string name="generator_level">Pegel</string>
+    <string name="generator_output">Lautsprecher</string>
+    <string name="generator_output_both">Beide</string>
+    <string name="generator_output_left">Links</string>
+    <string name="generator_output_right">Rechts</string>
+    <string name="generator_output_opposite">Rechts invertiert</string>
+    <string name="generator_sweep_from">Von</string>
+    <string name="generator_sweep_to">Bis</string>
+    <string name="generator_sweep_time">Dauer</string>
+    <string name="generator_sweep_repeat">Wiederholen</string>
+    <string name="generator_pink_title">Rosa Rauschen</string>
+    <string name="generator_pink_text">Jede Oktave enthält gleich viel Energie, ähnlich wie bei Musik. Damit kannst du Lautsprecher einmessen und die Raumakustik prüfen.</string>
+    <string name="generator_white_title">Weißes Rauschen</string>
+    <string name="generator_white_text">Alle Frequenzen haben gleich viel Energie. Deshalb klingt weißes Rauschen hell. Damit kannst du den Signalweg prüfen.</string>
+    <string name="generator_phone_speaker_note">Bei so tiefen Frequenzen ist der Lautsprecher deines Smartphones kaum zu hören. Schließe Kopfhörer oder einen externen Lautsprecher an.</string>
+    <string name="generator_help_level_title">Pegel</string>
+    <string name="generator_help_level_text">0 dB ist der höchste Pegel, bei dem dein Smartphone einen unverzerrten Sinuston ausgeben kann. Der Generator startet immer bei −20 dB. Dreh die Lautstärke am Verstärker langsam auf. Testsignale können dein Gehör und die Hochtöner schädigen.</string>
+    <string name="generator_help_sweep_title">Sweep</string>
+    <string name="generator_help_sweep_text">Der Ton steigt jede Sekunde um gleich viele Oktaven. So hörst du nacheinander, wo etwas klappert, Resonanzen auftreten oder der Ton leiser wird.</string>
+    <string name="generator_help_noise_title">Rosa und weißes Rauschen</string>
+    <string name="generator_help_noise_text">Spiele rosa Rauschen ab und öffne „Spektrum“. Bei einer guten Anlage sind in der Ansicht „Balken“ alle Balken etwa gleich hoch.</string>
+    <string name="generator_help_output_title">Lautsprecher</string>
+    <string name="generator_help_output_text">Mit „Links“ und „Rechts“ prüfst du, ob die Kabel vertauscht sind. Bei „Rechts invertiert“ sollte der Klang in der Mitte zwischen den Lautsprechern dünn und hohl sein. Klingt er so voller, ist ein Lautsprecher verpolt.</string>
+    <string name="generator_help_tabs_title">Während der Messung</string>
+    <string name="generator_help_tabs_text">Das Signal läuft weiter, wenn du zu einem anderen Tab wechselst. Tippe oben auf die Lautsprechertaste, um es zu stoppen.</string>
+</resources>

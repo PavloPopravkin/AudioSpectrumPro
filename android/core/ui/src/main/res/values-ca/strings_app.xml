@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from ca.lproj/App.strings. Do not edit. -->
+<resources>
+    <string name="app_tab_spectrum">Espectre</string>
+    <string name="app_tab_levels">Nivells</string>
+    <string name="app_tab_room">Sala</string>
+    <string name="app_tab_tuner">Afinador</string>
+    <string name="app_tab_generator">Generador</string>
+    <string name="app_settings">Configuració</string>
+    <string name="app_help">Ajuda</string>
+    <string name="app_done">Fet</string>
+    <string name="app_cancel">Cancel·la</string>
+    <string name="app_share">Comparteix</string>
+    <string name="app_delete">Elimina</string>
+    <string name="app_try_again">Torna-ho a provar</string>
+    <string name="app_continue_button">Continua</string>
+    <string name="app_mic_ask_title">Visualitza el so que t’envolta</string>
+    <string name="app_mic_ask_text">L’app mesura el so que capta el micròfon. El so es processa al telèfon i no es grava ni s’envia enlloc.</string>
+    <string name="app_mic_denied_title">El micròfon està desactivat</string>
+    <string name="app_mic_denied_text">A l’app Configuració, permet que Audio Spectrum Pro accedeixi al micròfon. El generador funciona sense micròfon.</string>
+    <string name="app_mic_failed_title">No arriba cap so del micròfon</string>
+    <string name="app_mic_failed_text">Pot ser que una altra app faci servir el micròfon. Acaba les trucades, tanca les apps de gravació i torna-ho a provar.</string>
+    <string name="app_open_settings">Obre l’app Configuració</string>
+    <string name="app_unit_hz">Hz</string>
+    <string name="app_unit_k_hz">kHz</string>
+    <string name="app_unit_d_b">dB</string>
+    <string name="app_unit_seconds">s</string>
+    <string name="app_language">Idioma</string>
+    <string name="app_language_system">El del telèfon</string>
+    <string name="app_theme">Tema</string>
+    <string name="app_theme_system">El del telèfon</string>
+    <string name="app_theme_light">Clar</string>
+    <string name="app_theme_dark">Fosc</string>
+    <string name="app_theme_stage">Escenari</string>
+    <string name="app_theme_stage_note">El tema Escenari fa servir un vermell tènue per a sales fosques. Així la pantalla no t’il·lumina la cara ni et cansa la vista.</string>
+    <string name="app_statistics">Envia estadístiques anònimes</string>
+    <string name="app_statistics_note">Només s’envien dades sobre quines pantalles i funcions s’utilitzen, l’idioma i el tipus de dispositiu. No s’envien sons, noms ni dades d’ubicació. No hi ha publicitat.</string>
+    <string name="app_rate">Valora l’app</string>
+    <string name="app_recommend">Recomana l’app a un amic</string>
+    <string name="app_support">Ajuda i contacte</string>
+    <string name="app_privacy_policy">Política de privacitat</string>
+    <string name="app_stop_generator">Atura el generador</string>
+    <string name="app_microphone_usage">L’app utilitza el micròfon per mesurar l’espectre, el nivell sonor, la reverberació de la sala i l’altura del so. El so es processa en aquest dispositiu i no es grava ni es comparteix.</string>
+</resources>

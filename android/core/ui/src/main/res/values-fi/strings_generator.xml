@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from fi.lproj/Generator.strings. Do not edit. -->
+<resources>
+    <string name="generator_title">Generaattori</string>
+    <string name="generator_kind_tone">Sävel</string>
+    <string name="generator_kind_sweep">Pyyhkäisy</string>
+    <string name="generator_kind_pink">Pinkki</string>
+    <string name="generator_kind_white">Valkoinen</string>
+    <string name="generator_play">Toista</string>
+    <string name="generator_stop">Pysäytä</string>
+    <string name="generator_frequency">Taajuus</string>
+    <string name="generator_enter_frequency">Syötä taajuus</string>
+    <string name="generator_enter_frequency_note">20–20000 Hz</string>
+    <string name="generator_set">Aseta</string>
+    <string name="generator_edit_hint">Syötä luku napauttamalla</string>
+    <string name="generator_third_down">−⅓ okt.</string>
+    <string name="generator_third_up">+⅓ okt.</string>
+    <string name="generator_third_down_spoken">Kolmasosaoktaavi alas</string>
+    <string name="generator_third_up_spoken">Kolmasosaoktaavi ylös</string>
+    <string name="generator_shape">Aaltomuoto</string>
+    <string name="generator_shape_sine">Sini</string>
+    <string name="generator_shape_square">Kantti</string>
+    <string name="generator_shape_triangle">Kolmio</string>
+    <string name="generator_shape_saw">Saha</string>
+    <string name="generator_level">Taso</string>
+    <string name="generator_output">Kaiuttimet</string>
+    <string name="generator_output_both">Molemmat</string>
+    <string name="generator_output_left">Vasen</string>
+    <string name="generator_output_right">Oikea</string>
+    <string name="generator_output_opposite">Oikea käännetty</string>
+    <string name="generator_sweep_from">Alku</string>
+    <string name="generator_sweep_to">Loppu</string>
+    <string name="generator_sweep_time">Kesto</string>
+    <string name="generator_sweep_repeat">Jatkuva toisto</string>
+    <string name="generator_pink_title">Vaaleanpunainen kohina</string>
+    <string name="generator_pink_text">Energia jakautuu tasan oktaavien kesken. Jakauma muistuttaa musiikin spektriä. Sopii kaiuttimien säätöön ja huoneakustiikan tutkimiseen.</string>
+    <string name="generator_white_title">Valkoinen kohina</string>
+    <string name="generator_white_text">Kaikilla taajuuksilla on yhtä paljon energiaa, joten kohina kuulostaa kirkkaalta. Sopii signaalitien tarkistamiseen.</string>
+    <string name="generator_phone_speaker_note">Näin matala ääni kuuluu puhelimen kaiuttimesta vain vaimeasti. Liitä kuulokkeet tai ulkoinen kaiutin.</string>
+    <string name="generator_help_level_title">Taso</string>
+    <string name="generator_help_level_text">0 dB on suurin taso, jolla puhelin voi toistaa siniaaltoa säröttä. Generaattorin alkutaso on aina −20 dB. Lisää vahvistimen äänenvoimakkuutta hitaasti. Testisignaalit voivat vahingoittaa kuuloa ja diskanttikaiuttimia.</string>
+    <string name="generator_help_sweep_title">Pyyhkäisy</string>
+    <string name="generator_help_sweep_text">Sävel nousee joka sekunti yhtä monta oktaavia. Kuulet peräkkäin räminät, resonanssit ja kohdat, joissa ääni vaimenee.</string>
+    <string name="generator_help_noise_title">Vaaleanpunainen ja valkoinen kohina</string>
+    <string name="generator_help_noise_text">Toista vaaleanpunaista kohinaa ja avaa Spektri-välilehti. Jos järjestelmän taajuusvaste on tasainen, Pylväät-näkymässä kaikki pylväät ovat suunnilleen yhtä korkeita.</string>
+    <string name="generator_help_output_title">Kaiuttimet</string>
+    <string name="generator_help_output_text">Valitse ensin Vasen ja sitten Oikea, niin kuulet, ovatko kaapelit vaihtaneet paikkaa. Kun valitset ”Oikea käännetty”, äänen pitäisi kuulostaa ohuelta ja ontolta kaiuttimien välissä. Jos ääni kuulostaa täyteläisemmältä, toisen kaiuttimen johdot on kytketty väärin päin.</string>
+    <string name="generator_help_tabs_title">Toimii mittarien rinnalla</string>
+    <string name="generator_help_tabs_text">Ääni jatkuu, kun vaihdat välilehteä. Voit pysäyttää sen näytön yläreunan kaiutinpainikkeella.</string>
+</resources>

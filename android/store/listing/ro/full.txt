@@ -1,0 +1,29 @@
+Audio Spectrum Pro vă transformă telefonul sau tableta într-o trusă de instrumente pentru măsurarea sunetului: sonometru în decibeli, analizor de spectru, osciloscop, acordor și generator de tonuri. Aplicația începe să asculte imediat ce o deschideți. Într-o secundă, pe ecran apar frecvența dominantă, nota corespunzătoare și nivelul sonor.
+
+Aplicația vă este utilă dacă mixați sunetul în direct, vă ocupați de sonorizarea unei biserici sau a unei scene, cântați la un instrument, înregistrați acasă sau pur și simplu vreți să aflați cât zgomot este într-un loc.
+
+SPECTRU
+Vedeți toate frecvențele de la 20 Hz la 20 kHz pe un grafic colorat care se actualizează fluid. Fiecare ton are mereu aceeași culoare în toată aplicația. Apăsați pe orice punct al curbei pentru a vedea valorile. Puteți îngheța curba, menține vârfurile sau păstra o curbă pentru a o compara cu următoarea. Treceți la cele 31 de benzi de o treime de octavă sau la osciloscop. Când o frecvență iese în evidență, aplicația vă arată care este, cu cât este mai puternică decât celelalte și ce reglaje să încercați pe egalizator. Vă avertizează și la primele semne de microfonie.
+
+NIVEL SONOR ȘI SONORITATE
+Nivelul este afișat cu cifre mari în dBA, dBC sau dBZ. Vedeți și valorile minimă, medie și maximă, istoricul și cât timp puteți asculta la acel nivel fără riscuri pentru auz. Puteți calibra sonometrul folosind un alt sonometru. Pentru înregistrări și transmisiuni în direct, aplicația măsoară sonoritatea conform recomandării EBU R 128. Vedeți sonoritatea în LUFS, plaja și vârful real, în timp real sau pentru un fișier audio sau video finalizat.
+
+REVERBERAȚIA SĂLII (RT60)
+Așezați telefonul pe o suprafață și apăsați pe „Măsurați”. Telefonul redă un baleiaj de frecvențe și ascultă răspunsul sălii. Vedeți timpul de reverberație pentru întreaga sală și pentru fiecare bandă de octavă. O frază simplă vă explică ce înseamnă rezultatul pentru vorbire și muzică. Puteți și să bateți o dată din palme sau să spargeți un balon. Salvați sălile și comparați măsurătorile de dinainte și de după.
+
+ACORDOR
+Chitară, bas, ukulele, vioară, violă, violoncel, mandolină, banjo și mod cromatic, până la nota si gravă. Indicațiile sunt suficient de mari ca să le puteți citi și de pe pupitrul de partituri. Apăsați pe o coardă pentru a-i auzi nota. Aveți la dispoziție acordaje alternative, un capodastru și posibilitatea de a alege nota de referință.
+
+GENERATOR DE TONURI
+Un ton pur de la 20 Hz la 20 kHz, baleiaj, zgomot roz și zgomot alb. Generatorul continuă să emită sunet în timp ce urmăriți spectrul, așa că puteți testa un difuzor pe loc.
+
+PENTRU LUCRUL DE ZI CU ZI
+- Temele Luminoasă și Întunecată și tema Scenă, în nuanțe de roșu închis, care nu vă luminează fața într-o sală întunecată
+- Pe telefon, în orientare portret sau peisaj, iar pe tabletă, cu o interfață proprie
+- 46 de limbi
+- Funcționează fără internet. Sunetul este analizat pe dispozitiv și nu este niciodată înregistrat sau trimis
+- Gratuită, fără reclame și fără cont
+
+Microfonul telefonului nu este un instrument certificat. Aplicația vă spune clar când o valoare este estimativă și cum puteți obține o măsurătoare mai precisă.
+
+Aplicația nu este un dispozitiv medical și nu diagnostichează, nu tratează, nu vindecă și nu previne nicio afecțiune. Dacă vă îngrijorează auzul, adresați-vă unui medic.

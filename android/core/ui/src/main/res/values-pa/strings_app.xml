@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from pa.lproj/App.strings. Do not edit. -->
+<resources>
+    <string name="app_tab_spectrum">ਸਪੈਕਟ੍ਰਮ</string>
+    <string name="app_tab_levels">ਪੱਧਰ</string>
+    <string name="app_tab_room">ਕਮਰਾ</string>
+    <string name="app_tab_tuner">ਟਿਊਨਰ</string>
+    <string name="app_tab_generator">ਜਨਰੇਟਰ</string>
+    <string name="app_settings">ਸੈਟਿੰਗਾਂ</string>
+    <string name="app_help">ਮਦਦ</string>
+    <string name="app_done">ਹੋ ਗਿਆ</string>
+    <string name="app_cancel">ਰੱਦ ਕਰੋ</string>
+    <string name="app_share">ਸਾਂਝਾ ਕਰੋ</string>
+    <string name="app_delete">ਮਿਟਾਓ</string>
+    <string name="app_try_again">ਫਿਰ ਕੋਸ਼ਿਸ਼ ਕਰੋ</string>
+    <string name="app_continue_button">ਜਾਰੀ ਰੱਖੋ</string>
+    <string name="app_mic_ask_title">ਆਪਣੇ ਆਲੇ-ਦੁਆਲੇ ਦੀ ਆਵਾਜ਼ ਵੇਖੋ</string>
+    <string name="app_mic_ask_text">ਐਪ ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਰਾਹੀਂ ਆਵਾਜ਼ ਮਾਪਦੀ ਹੈ। ਆਵਾਜ਼ ਇਸੇ ਫ਼ੋਨ ’ਤੇ ਰਹਿੰਦੀ ਹੈ। ਇਸ ਨੂੰ ਨਾ ਰਿਕਾਰਡ ਕੀਤਾ ਜਾਂਦਾ ਹੈ, ਨਾ ਕਿਤੇ ਭੇਜਿਆ ਜਾਂਦਾ ਹੈ।</string>
+    <string name="app_mic_denied_title">ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਬੰਦ ਹੈ</string>
+    <string name="app_mic_denied_text">ਫ਼ੋਨ ਦੀਆਂ ਸੈਟਿੰਗਾਂ ਵਿੱਚ Audio Spectrum Pro ਨੂੰ ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਵਰਤਣ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ। ਜਨਰੇਟਰ ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਤੋਂ ਬਿਨਾਂ ਵੀ ਚੱਲਦਾ ਹੈ।</string>
+    <string name="app_mic_failed_title">ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਤੋਂ ਆਵਾਜ਼ ਨਹੀਂ ਆ ਰਹੀ</string>
+    <string name="app_mic_failed_text">ਸ਼ਾਇਦ ਕੋਈ ਹੋਰ ਐਪ ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਵਰਤ ਰਹੀ ਹੈ। ਚੱਲ ਰਹੀ ਕਾਲ ਜਾਂ ਰਿਕਾਰਡਿੰਗ ਬੰਦ ਕਰੋ ਤੇ ਫਿਰ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</string>
+    <string name="app_open_settings">ਫ਼ੋਨ ਦੀਆਂ ਸੈਟਿੰਗਾਂ ਖੋਲ੍ਹੋ</string>
+    <string name="app_unit_hz">Hz</string>
+    <string name="app_unit_k_hz">kHz</string>
+    <string name="app_unit_d_b">dB</string>
+    <string name="app_unit_seconds">s</string>
+    <string name="app_language">ਭਾਸ਼ਾ</string>
+    <string name="app_language_system">ਫ਼ੋਨ ਵਰਗੀ</string>
+    <string name="app_theme">ਥੀਮ</string>
+    <string name="app_theme_system">ਫ਼ੋਨ ਵਰਗਾ</string>
+    <string name="app_theme_light">ਲਾਈਟ</string>
+    <string name="app_theme_dark">ਡਾਰਕ</string>
+    <string name="app_theme_stage">ਸਟੇਜ</string>
+    <string name="app_theme_stage_note">ਸਟੇਜ ਥੀਮ ਹਨੇਰੀਆਂ ਥਾਵਾਂ ਲਈ ਹੈ। ਇਸ ਦੀ ਮੱਧਮ ਲਾਲ ਰੌਸ਼ਨੀ ਨਾਲ ਚਿਹਰੇ ’ਤੇ ਚਾਨਣ ਨਹੀਂ ਪੈਂਦਾ ਤੇ ਅੱਖਾਂ ਨਹੀਂ ਥੱਕਦੀਆਂ।</string>
+    <string name="app_statistics">ਪਛਾਣ ਦੱਸੇ ਬਿਨਾਂ ਅੰਕੜੇ ਭੇਜੋ</string>
+    <string name="app_statistics_note">ਸਿਰਫ਼ ਇਹ ਜਾਣਕਾਰੀ ਭੇਜੀ ਜਾਂਦੀ ਹੈ ਕਿ ਕਿਹੜੀਆਂ ਸਕ੍ਰੀਨਾਂ ਤੇ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਵਰਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ, ਭਾਸ਼ਾ ਕਿਹੜੀ ਹੈ ਤੇ ਡਿਵਾਈਸ ਕਿਸ ਕਿਸਮ ਦਾ ਹੈ। ਆਵਾਜ਼, ਨਾਮ ਜਾਂ ਟਿਕਾਣਾ ਨਹੀਂ ਭੇਜਿਆ ਜਾਂਦਾ। ਕੋਈ ਇਸ਼ਤਿਹਾਰ ਨਹੀਂ।</string>
+    <string name="app_rate">ਐਪ ਨੂੰ ਰੇਟ ਕਰੋ</string>
+    <string name="app_recommend">ਦੋਸਤ ਨੂੰ ਸੁਝਾਓ</string>
+    <string name="app_support">ਮਦਦ ਤੇ ਸੰਪਰਕ</string>
+    <string name="app_privacy_policy">ਪਰਦੇਦਾਰੀ ਨੀਤੀ</string>
+    <string name="app_stop_generator">ਜਨਰੇਟਰ ਬੰਦ ਕਰੋ</string>
+    <string name="app_microphone_usage">ਐਪ ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਰਾਹੀਂ ਆਵਾਜ਼ ਦਾ ਸਪੈਕਟ੍ਰਮ ਤੇ ਪੱਧਰ, ਕਮਰੇ ਦੀ ਗੂੰਜ ਅਤੇ ਸੁਰ ਦੀ ਉਚਾਈ ਮਾਪਦੀ ਹੈ। ਆਵਾਜ਼ ਇਸੇ ਡਿਵਾਈਸ ’ਤੇ ਪ੍ਰੋਸੈੱਸ ਹੁੰਦੀ ਹੈ। ਇਸ ਨੂੰ ਨਾ ਰਿਕਾਰਡ ਕੀਤਾ ਜਾਂਦਾ ਹੈ, ਨਾ ਸਾਂਝਾ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।</string>
+</resources>

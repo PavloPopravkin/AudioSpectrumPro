@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from sk.lproj/App.strings. Do not edit. -->
+<resources>
+    <string name="app_tab_spectrum">Spektrum</string>
+    <string name="app_tab_levels">Úrovne</string>
+    <string name="app_tab_room">Miestnosť</string>
+    <string name="app_tab_tuner">Ladička</string>
+    <string name="app_tab_generator">Generátor</string>
+    <string name="app_settings">Nastavenia</string>
+    <string name="app_help">Pomocník</string>
+    <string name="app_done">Hotovo</string>
+    <string name="app_cancel">Zrušiť</string>
+    <string name="app_share">Zdieľať</string>
+    <string name="app_delete">Vymazať</string>
+    <string name="app_try_again">Skúsiť znova</string>
+    <string name="app_continue_button">Pokračovať</string>
+    <string name="app_mic_ask_title">Pozrite sa, ako znie svet okolo vás</string>
+    <string name="app_mic_ask_text">Apka meria zvuk zachytený mikrofónom. Zvuk zostáva v telefóne. Apka ho nenahráva ani nikam neposiela.</string>
+    <string name="app_mic_denied_title">Mikrofón je vypnutý</string>
+    <string name="app_mic_denied_text">V Nastaveniach povoľte apke Audio Spectrum Pro prístup k mikrofónu. Generátor funguje aj bez neho.</string>
+    <string name="app_mic_failed_title">Z mikrofónu nejde zvuk</string>
+    <string name="app_mic_failed_text">Mikrofón možno používa iná apka. Ukončite hovory a zatvorte apky na nahrávanie. Potom to skúste znova.</string>
+    <string name="app_open_settings">Otvoriť Nastavenia</string>
+    <string name="app_unit_hz">Hz</string>
+    <string name="app_unit_k_hz">kHz</string>
+    <string name="app_unit_d_b">dB</string>
+    <string name="app_unit_seconds">s</string>
+    <string name="app_language">Jazyk</string>
+    <string name="app_language_system">Podľa telefónu</string>
+    <string name="app_theme">Vzhľad</string>
+    <string name="app_theme_system">Podľa telefónu</string>
+    <string name="app_theme_light">Svetlý</string>
+    <string name="app_theme_dark">Tmavý</string>
+    <string name="app_theme_stage">Pódium</string>
+    <string name="app_theme_stage_note">Vzhľad Pódium využíva tlmenú červenú farbu. V tme vám tak displej neosvetľuje tvár ani neunavuje oči.</string>
+    <string name="app_statistics">Odosielať anonymné štatistiky</string>
+    <string name="app_statistics_note">Odosielajú sa len údaje o tom, ktoré obrazovky a funkcie používate, o jazyku a type zariadenia. Bez zvuku, mien, polohy a reklám.</string>
+    <string name="app_rate">Ohodnotiť apku</string>
+    <string name="app_recommend">Odporučiť priateľom</string>
+    <string name="app_support">Pomocník a kontakt</string>
+    <string name="app_privacy_policy">Zásady ochrany súkromia</string>
+    <string name="app_stop_generator">Zastaviť generátor</string>
+    <string name="app_microphone_usage">Pomocou mikrofónu apka meria spektrum a hladinu zvuku, čas dozvuku v miestnosti a výšku tónu. Zvuk spracúva len v tomto zariadení. Nenahráva ho ani nezdieľa.</string>
+</resources>

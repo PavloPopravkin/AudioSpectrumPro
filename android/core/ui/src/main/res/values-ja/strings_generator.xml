@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from ja.lproj/Generator.strings. Do not edit. -->
+<resources>
+    <string name="generator_title">信号発生器</string>
+    <string name="generator_kind_tone">固定音</string>
+    <string name="generator_kind_sweep">スイープ</string>
+    <string name="generator_kind_pink">ピンク</string>
+    <string name="generator_kind_white">ホワイト</string>
+    <string name="generator_play">再生</string>
+    <string name="generator_stop">停止</string>
+    <string name="generator_frequency">周波数</string>
+    <string name="generator_enter_frequency">周波数を入力</string>
+    <string name="generator_enter_frequency_note">20〜20000 Hz</string>
+    <string name="generator_set">設定</string>
+    <string name="generator_edit_hint">タップして数値を入力します</string>
+    <string name="generator_third_down">−⅓ oct</string>
+    <string name="generator_third_up">+⅓ oct</string>
+    <string name="generator_third_down_spoken">3分の1オクターブ下げる</string>
+    <string name="generator_third_up_spoken">3分の1オクターブ上げる</string>
+    <string name="generator_shape">波形</string>
+    <string name="generator_shape_sine">正弦波</string>
+    <string name="generator_shape_square">矩形波</string>
+    <string name="generator_shape_triangle">三角波</string>
+    <string name="generator_shape_saw">のこぎり波</string>
+    <string name="generator_level">レベル</string>
+    <string name="generator_output">スピーカー</string>
+    <string name="generator_output_both">両方</string>
+    <string name="generator_output_left">左</string>
+    <string name="generator_output_right">右</string>
+    <string name="generator_output_opposite">右の極性反転</string>
+    <string name="generator_sweep_from">開始</string>
+    <string name="generator_sweep_to">終了</string>
+    <string name="generator_sweep_time">時間</string>
+    <string name="generator_sweep_repeat">繰り返し</string>
+    <string name="generator_pink_title">ピンクノイズ</string>
+    <string name="generator_pink_text">音楽に近い特性で、どのオクターブでもエネルギーが同じです。スピーカーの調整や部屋の音響特性の確認に使います。</string>
+    <string name="generator_white_title">ホワイトノイズ</string>
+    <string name="generator_white_text">どの周波数でもエネルギーが同じなので、明るい音に聞こえます。信号経路の確認に使います。</string>
+    <string name="generator_phone_speaker_note">これほど低い音は本体のスピーカーではほとんど聞こえません。ヘッドフォンか外部スピーカーを接続してください。</string>
+    <string name="generator_help_level_title">レベル</string>
+    <string name="generator_help_level_text">0 dBは、本体が歪みなく出力できる正弦波の最大レベルです。信号発生器は毎回−20 dBで起動します。テスト信号で耳を傷めたり、ツイーターが破損したりするおそれがあります。アンプの音量はゆっくり上げてください。</string>
+    <string name="generator_help_sweep_title">スイープ</string>
+    <string name="generator_help_sweep_text">音の高さが毎秒一定のオクターブ幅で上がります。ビビり音や共振、音が弱くなる箇所を順に聞き取れます。</string>
+    <string name="generator_help_noise_title">ピンクノイズとホワイトノイズ</string>
+    <string name="generator_help_noise_text">ピンクノイズを再生して「スペクトラム」を開いてください。システムの周波数特性がフラットなら、「バー」で各バーの高さがほぼそろいます。</string>
+    <string name="generator_help_output_title">スピーカー</string>
+    <string name="generator_help_output_text">「左」と「右」を切り替えて、左右のケーブルが入れ替わっていないか確認します。「右の極性反転」を選ぶと、通常は2台のスピーカーの中間で、音が薄く、空っぽに聞こえます。逆に音に厚みが出る場合は、片方のスピーカーのプラスとマイナスが逆に接続されています。</string>
+    <string name="generator_help_tabs_title">測定しながら再生</string>
+    <string name="generator_help_tabs_text">ほかのタブを開いても信号の再生は続きます。画面上部のスピーカーボタンで停止できます。</string>
+</resources>

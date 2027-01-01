@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from fi.lproj/App.strings. Do not edit. -->
+<resources>
+    <string name="app_tab_spectrum">Spektri</string>
+    <string name="app_tab_levels">Tasot</string>
+    <string name="app_tab_room">Huone</string>
+    <string name="app_tab_tuner">Viritin</string>
+    <string name="app_tab_generator">Generaattori</string>
+    <string name="app_settings">Asetukset</string>
+    <string name="app_help">Ohje</string>
+    <string name="app_done">Valmis</string>
+    <string name="app_cancel">Peruuta</string>
+    <string name="app_share">Jaa</string>
+    <string name="app_delete">Poista</string>
+    <string name="app_try_again">Yritä uudelleen</string>
+    <string name="app_continue_button">Jatka</string>
+    <string name="app_mic_ask_title">Näe ympäristösi äänet</string>
+    <string name="app_mic_ask_text">Sovellus mittaa mikrofonin poimimaa ääntä. Ääni käsitellään vain tässä puhelimessa. Sitä ei tallenneta eikä lähetetä minnekään.</string>
+    <string name="app_mic_denied_title">Mikrofoni on pois päältä</string>
+    <string name="app_mic_denied_text">Salli mikrofonin käyttö puhelimen asetuksissa Audio Spectrum Pro ‑sovellukselle. Generaattori toimii ilman mikrofonia.</string>
+    <string name="app_mic_failed_title">Mikrofonista ei kuulu ääntä</string>
+    <string name="app_mic_failed_text">Toinen sovellus saattaa käyttää mikrofonia. Lopeta puhelut ja äänitykset ja yritä uudelleen.</string>
+    <string name="app_open_settings">Avaa Asetukset</string>
+    <string name="app_unit_hz">Hz</string>
+    <string name="app_unit_k_hz">kHz</string>
+    <string name="app_unit_d_b">dB</string>
+    <string name="app_unit_seconds">s</string>
+    <string name="app_language">Kieli</string>
+    <string name="app_language_system">Kuten puhelimessa</string>
+    <string name="app_theme">Teema</string>
+    <string name="app_theme_system">Kuten puhelimessa</string>
+    <string name="app_theme_light">Vaalea</string>
+    <string name="app_theme_dark">Tumma</string>
+    <string name="app_theme_stage">Lava</string>
+    <string name="app_theme_stage_note">Lava on himmeänpunainen teema pimeisiin tiloihin. Se ei valaise kasvojasi eikä rasita silmiäsi.</string>
+    <string name="app_statistics">Lähetä anonyymejä käyttötilastoja</string>
+    <string name="app_statistics_note">Tilastoista näkyy vain, mitä näkymiä ja toimintoja käytetään sekä mikä kieli ja laitetyyppi on käytössä. Ei ääntä, nimiä, sijaintitietoja eikä mainoksia.</string>
+    <string name="app_rate">Arvioi sovellus</string>
+    <string name="app_recommend">Suosittele kaverille</string>
+    <string name="app_support">Ohje ja yhteystiedot</string>
+    <string name="app_privacy_policy">Tietosuojakäytäntö</string>
+    <string name="app_stop_generator">Pysäytä generaattori</string>
+    <string name="app_microphone_usage">Sovellus mittaa mikrofonin avulla äänen spektriä, äänitasoa, huoneen jälkikaiuntaa ja sävelkorkeutta. Ääni käsitellään tällä laitteella. Sitä ei tallenneta eikä jaeta.</string>
+</resources>

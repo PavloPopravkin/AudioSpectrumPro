@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from vi.lproj/Generator.strings. Do not edit. -->
+<resources>
+    <string name="generator_title">Máy phát</string>
+    <string name="generator_kind_tone">Âm</string>
+    <string name="generator_kind_sweep">Quét</string>
+    <string name="generator_kind_pink">Hồng</string>
+    <string name="generator_kind_white">Trắng</string>
+    <string name="generator_play">Phát</string>
+    <string name="generator_stop">Dừng</string>
+    <string name="generator_frequency">Tần số</string>
+    <string name="generator_enter_frequency">Nhập tần số</string>
+    <string name="generator_enter_frequency_note">Từ 20 đến 20000 Hz</string>
+    <string name="generator_set">Đặt</string>
+    <string name="generator_edit_hint">Chạm để nhập số</string>
+    <string name="generator_third_down">−⅓ oct</string>
+    <string name="generator_third_up">+⅓ oct</string>
+    <string name="generator_third_down_spoken">Hạ một phần ba quãng tám</string>
+    <string name="generator_third_up_spoken">Tăng một phần ba quãng tám</string>
+    <string name="generator_shape">Dạng sóng</string>
+    <string name="generator_shape_sine">Sin</string>
+    <string name="generator_shape_square">Vuông</string>
+    <string name="generator_shape_triangle">Tam giác</string>
+    <string name="generator_shape_saw">Răng cưa</string>
+    <string name="generator_level">Mức âm</string>
+    <string name="generator_output">Loa</string>
+    <string name="generator_output_both">Cả hai</string>
+    <string name="generator_output_left">Trái</string>
+    <string name="generator_output_right">Phải</string>
+    <string name="generator_output_opposite">Đảo cực loa phải</string>
+    <string name="generator_sweep_from">Từ</string>
+    <string name="generator_sweep_to">Đến</string>
+    <string name="generator_sweep_time">Thời gian</string>
+    <string name="generator_sweep_repeat">Lặp lại</string>
+    <string name="generator_pink_title">Nhiễu hồng</string>
+    <string name="generator_pink_text">Năng lượng phân bố đều theo quãng tám, gần giống với nhạc. Dùng để căn chỉnh loa và kiểm tra âm học phòng.</string>
+    <string name="generator_white_title">Nhiễu trắng</string>
+    <string name="generator_white_text">Năng lượng bằng nhau ở mọi tần số nên âm nghe sáng. Dùng để kiểm tra đường tín hiệu.</string>
+    <string name="generator_phone_speaker_note">Ở tần số thấp như vậy, loa điện thoại gần như không phát ra tiếng. Hãy kết nối tai nghe hoặc loa rời.</string>
+    <string name="generator_help_level_title">Mức âm</string>
+    <string name="generator_help_level_text">0 dB là mức lớn nhất mà điện thoại có thể phát sóng sin không méo. Máy phát luôn bắt đầu ở −20 dB. Hãy tăng âm lượng của ampli từ từ vì tín hiệu thử có thể gây hại cho thính giác và làm hỏng loa treble.</string>
+    <string name="generator_help_sweep_title">Quét</string>
+    <string name="generator_help_sweep_text">Cao độ tăng đều theo số quãng tám mỗi giây. Bạn sẽ lần lượt nghe thấy tiếng rè, tiếng cộng hưởng và những chỗ âm bị hụt.</string>
+    <string name="generator_help_noise_title">Nhiễu hồng và nhiễu trắng</string>
+    <string name="generator_help_noise_text">Phát nhiễu hồng rồi mở tab Phổ tần. Ở chế độ Cột, nếu hệ thống hoạt động tốt, các cột sẽ cao gần bằng nhau.</string>
+    <string name="generator_help_output_title">Loa</string>
+    <string name="generator_help_output_text">Chọn lần lượt Trái và Phải để kiểm tra xem có cắm nhầm dây giữa hai kênh không. Khi chọn “Đảo cực loa phải”, âm ở giữa hai loa phải nghe mỏng và rỗng. Nếu âm lại đầy đặn hơn thì một loa đã bị đấu ngược cực.</string>
+    <string name="generator_help_tabs_title">Dùng cùng các máy đo</string>
+    <string name="generator_help_tabs_text">Tín hiệu vẫn tiếp tục khi bạn chuyển sang tab khác. Chạm vào nút loa ở trên cùng để dừng.</string>
+</resources>

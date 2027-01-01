@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from it.lproj/Generator.strings. Do not edit. -->
+<resources>
+    <string name="generator_title">Generatore</string>
+    <string name="generator_kind_tone">Tono</string>
+    <string name="generator_kind_sweep">Sweep</string>
+    <string name="generator_kind_pink">Rosa</string>
+    <string name="generator_kind_white">Bianco</string>
+    <string name="generator_play">Riproduci</string>
+    <string name="generator_stop">Ferma</string>
+    <string name="generator_frequency">Frequenza</string>
+    <string name="generator_enter_frequency">Inserisci una frequenza</string>
+    <string name="generator_enter_frequency_note">Da 20 a 20.000 Hz</string>
+    <string name="generator_set">Imposta</string>
+    <string name="generator_edit_hint">Tocca per inserire un numero</string>
+    <string name="generator_third_down">−⅓ ott</string>
+    <string name="generator_third_up">+⅓ ott</string>
+    <string name="generator_third_down_spoken">Un terzo d’ottava sotto</string>
+    <string name="generator_third_up_spoken">Un terzo d’ottava sopra</string>
+    <string name="generator_shape">Forma d’onda</string>
+    <string name="generator_shape_sine">Sinusoidale</string>
+    <string name="generator_shape_square">Quadra</string>
+    <string name="generator_shape_triangle">Triangolare</string>
+    <string name="generator_shape_saw">Dente di sega</string>
+    <string name="generator_level">Livello</string>
+    <string name="generator_output">Diffusori</string>
+    <string name="generator_output_both">Entrambi</string>
+    <string name="generator_output_left">Sinistro</string>
+    <string name="generator_output_right">Destro</string>
+    <string name="generator_output_opposite">Destro invertito</string>
+    <string name="generator_sweep_from">Da</string>
+    <string name="generator_sweep_to">A</string>
+    <string name="generator_sweep_time">Durata</string>
+    <string name="generator_sweep_repeat">Ripeti</string>
+    <string name="generator_pink_title">Rumore rosa</string>
+    <string name="generator_pink_text">Ha la stessa energia in ogni ottava, con una distribuzione simile a quella della musica. Serve a regolare i diffusori e ad analizzare l’acustica di un ambiente.</string>
+    <string name="generator_white_title">Rumore bianco</string>
+    <string name="generator_white_text">L’energia è la stessa a tutte le frequenze. Per questo il suono è brillante. Serve a verificare il percorso del segnale.</string>
+    <string name="generator_phone_speaker_note">A una frequenza così bassa l’altoparlante del telefono si sente a malapena. Collega le cuffie o un diffusore.</string>
+    <string name="generator_help_level_title">Livello</string>
+    <string name="generator_help_level_text">0 dB è il livello massimo a cui il telefono può riprodurre un’onda sinusoidale senza distorsioni. Il generatore parte sempre da −20 dB. Alza lentamente il volume dell’amplificatore. I segnali di prova possono danneggiare l’udito e i tweeter.</string>
+    <string name="generator_help_sweep_title">Sweep</string>
+    <string name="generator_help_sweep_text">Il tono sale dello stesso numero di ottave ogni secondo. Puoi sentire in successione vibrazioni indesiderate, risonanze e cali di livello.</string>
+    <string name="generator_help_noise_title">Rumore rosa e bianco</string>
+    <string name="generator_help_noise_text">Riproduci il rumore rosa e apri la scheda Spettro. Se l’impianto è ben regolato, nella vista Barre il profilo è quasi piatto.</string>
+    <string name="generator_help_output_title">Diffusori</string>
+    <string name="generator_help_output_text">Seleziona prima “Sinistro” e poi “Destro” per capire se i cavi sono scambiati. Con “Destro invertito” il suono al centro dovrebbe essere sottile e vuoto. Se invece è più pieno, uno dei diffusori è collegato con la polarità invertita.</string>
+    <string name="generator_help_tabs_title">Durante le misure</string>
+    <string name="generator_help_tabs_text">Il generatore continua a emettere il segnale anche se cambi scheda. Per fermarlo, tocca il pulsante con l’altoparlante in alto.</string>
+</resources>

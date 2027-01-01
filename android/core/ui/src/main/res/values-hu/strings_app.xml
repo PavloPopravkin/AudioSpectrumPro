@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from hu.lproj/App.strings. Do not edit. -->
+<resources>
+    <string name="app_tab_spectrum">Spektrum</string>
+    <string name="app_tab_levels">Szintek</string>
+    <string name="app_tab_room">Terem</string>
+    <string name="app_tab_tuner">Hangoló</string>
+    <string name="app_tab_generator">Jelgenerátor</string>
+    <string name="app_settings">Beállítások</string>
+    <string name="app_help">Súgó</string>
+    <string name="app_done">Kész</string>
+    <string name="app_cancel">Mégse</string>
+    <string name="app_share">Megosztás</string>
+    <string name="app_delete">Törlés</string>
+    <string name="app_try_again">Újra</string>
+    <string name="app_continue_button">Folytatás</string>
+    <string name="app_mic_ask_title">Nézze meg, mit hall maga körül</string>
+    <string name="app_mic_ask_text">Az app a mikrofon által érzékelt hangot méri. A hang a telefonon marad. Az app nem rögzíti és nem küldi el sehova.</string>
+    <string name="app_mic_denied_title">A mikrofon ki van kapcsolva</string>
+    <string name="app_mic_denied_text">A Beállításokban engedélyezze az Audio Spectrum Pro számára a mikrofon használatát. A jelgenerátor mikrofon nélkül is működik.</string>
+    <string name="app_mic_failed_title">Nem érkezik hang a mikrofonból</string>
+    <string name="app_mic_failed_text">Lehet, hogy egy másik app használja a mikrofont. Fejezze be a hívásokat, zárja be a hangrögzítő appokat, majd próbálja újra.</string>
+    <string name="app_open_settings">Beállítások megnyitása</string>
+    <string name="app_unit_hz">Hz</string>
+    <string name="app_unit_k_hz">kHz</string>
+    <string name="app_unit_d_b">dB</string>
+    <string name="app_unit_seconds">s</string>
+    <string name="app_language">Nyelv</string>
+    <string name="app_language_system">A telefon nyelve</string>
+    <string name="app_theme">Téma</string>
+    <string name="app_theme_system">A telefon témája</string>
+    <string name="app_theme_light">Világos</string>
+    <string name="app_theme_dark">Sötét</string>
+    <string name="app_theme_stage">Színpad</string>
+    <string name="app_theme_stage_note">A Színpad téma tompa vörös fénye sötétben sem világítja meg az arcát, és nem fárasztja a szemét.</string>
+    <string name="app_statistics">Névtelen statisztikák küldése</string>
+    <string name="app_statistics_note">Csak arról gyűjtünk adatokat, hogy mely képernyőket és funkciókat használja, milyen nyelven és milyen típusú eszközön. Hangot, nevet és helyadatokat nem gyűjtünk. Nincsenek hirdetések.</string>
+    <string name="app_rate">App értékelése</string>
+    <string name="app_recommend">Ajánlás ismerősnek</string>
+    <string name="app_support">Súgó és kapcsolat</string>
+    <string name="app_privacy_policy">Adatvédelmi szabályzat</string>
+    <string name="app_stop_generator">Jelgenerátor leállítása</string>
+    <string name="app_microphone_usage">Az app a mikrofonnal méri a hang spektrumát, a hangszintet, a terem utózengési idejét és a hangmagasságot. A hangot ezen az eszközön dolgozza fel, nem rögzíti és nem osztja meg.</string>
+</resources>

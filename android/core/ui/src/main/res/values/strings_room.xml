@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from en.lproj/Room.strings. Do not edit. -->
+<resources>
+    <string name="room_title">Room</string>
+    <!-- Heading before a measurement. "Ring" = the sound goes on after its source has stopped. -->
+    <string name="room_ready_title">How long does this room ring?</string>
+    <string name="room_ready_text">The phone plays a rising tone for 7 seconds and listens to it dying away. Stay where you are and keep quiet.</string>
+    <!-- The same, for a wired speaker. %@ is the name of the output, for example "Headphones". -->
+    <string name="room_ready_text_output">A rising tone goes to %s for 7 seconds, and the phone listens to it dying away. This works with a loudspeaker in the room, not with headphones on your ears.</string>
+    <!-- Main button: starts the measurement of the reverberation. -->
+    <string name="room_measure">Measure</string>
+    <string name="room_measure_again">Measure again</string>
+    <!-- Quiet button: the person claps, the phone does not play anything. -->
+    <string name="room_use_clap">Use a clap instead</string>
+    <!-- Things that are not ready yet. %@ is a percentage. -->
+    <string name="room_volume_low">The volume is at %s. Turn it up with the buttons on the side of the phone.</string>
+    <!-- %@ is the name of the wireless speaker. -->
+    <string name="room_wireless">The sound goes to %s. A wireless speaker delays and changes it, so a measurement would be wrong. Disconnect it or use a clap.</string>
+    <string name="room_generator_on">The generator is playing. It has to stop first.</string>
+    <!-- Short button beside the line above. -->
+    <string name="room_stop">Stop</string>
+    <string name="room_loud_here">It is loud here right now. The result will be better when it is quiet.</string>
+    <string name="room_stopped_left_tab">The measurement stopped because you left this screen.</string>
+    <string name="room_stopped_sound">The measurement stopped because another app or a call took over the sound.</string>
+    <string name="room_stopped_route">The measurement stopped because the speaker or the microphone changed.</string>
+    <!-- What happens during a measurement. One short line each. -->
+    <string name="room_step_silence">Listening to the silence</string>
+    <string name="room_step_sweep">Playing the tone. Keep quiet</string>
+    <string name="room_step_armed">Clap once or burst a balloon</string>
+    <string name="room_step_fade">Listening to the room fade</string>
+    <string name="room_step_computing">Working out the result</string>
+    <!-- Under the line "Clap once or burst a balloon". -->
+    <string name="room_armed_note">Two or three meters from the phone is best. A loud noise that you switch off works too.</string>
+    <!-- Label of a line in the chart: a clap has to reach it. Short. -->
+    <string name="room_loud_enough">Loud enough</string>
+    <!-- VoiceOver. %d seconds. -->
+    <string name="room_seconds_left">%d seconds left</string>
+    <!-- Quality of a result. The place after "Reliable" is a tolerance, for example "± 0.04 s". -->
+    <string name="room_reliable">Reliable, ± %s</string>
+    <string name="room_rough">Rough estimate, ± %s</string>
+    <!-- What a room with this reverberation time is good for. -->
+    <string name="room_good_studio">Very dry. Good for recording and mixing, lifeless for music on stage.</string>
+    <string name="room_good_speech">Clear speech. Good for lessons, meetings and podcasts.</string>
+    <string name="room_good_stage">Good for speech and for a band through loudspeakers.</string>
+    <string name="room_good_music">Good for choirs and chamber music. Speech starts to blur.</string>
+    <string name="room_good_concert">The sound of a concert hall, good for orchestra, choir and organ. Speech is hard to follow.</string>
+    <string name="room_good_boomy">Too boomy for speech and for a band. Slow singing and organ music can live with it.</string>
+    <!-- %@ is a number such as 1.6. -->
+    <string name="room_bass_heavy">Low notes ring %s times as long as the middle. Expect boomy bass.</string>
+    <!-- Reasons why a band has no number. %1$@ is a frequency, %2$@ and %3$@ are values in dB. -->
+    <string name="room_band_too_quiet">Too quiet at %1$s: %2$s above noise, %3$s needed.</string>
+    <string name="room_band_not_straight">No even decay at %s, so no number there.</string>
+    <string name="room_advice_sweep">Turn the volume up, wait for quiet or use an external speaker.</string>
+    <string name="room_advice_clap">Clap louder, wait for quiet or burst a balloon.</string>
+    <!-- The sign ≈ stands before a number. -->
+    <string name="room_rough_bands">≈ marks a rough value: the sound did not stand far enough above the noise, or its decay is not even.</string>
+    <string name="room_overloaded">The microphone was overloaded. Turn the volume down a little and measure again.</string>
+    <string name="room_failed_title">No result this time</string>
+    <string name="room_failed_not_heard">The phone did not hear its own tone. Turn the volume up and keep the speaker and the microphone uncovered.</string>
+    <string name="room_failed_not_straight">The sound did not die away evenly. Someone may have talked or moved. Try again in silence.</string>
+    <!-- Heading of the chart with one bar per octave band. -->
+    <string name="room_per_band">Time for each octave band</string>
+    <!-- VoiceOver: one band. %1$@ frequency, %2$@ time. -->
+    <string name="room_band_value">%1$s: %2$s</string>
+    <!-- VoiceOver: one band without a number. %@ frequency. -->
+    <string name="room_band_none">%s: no result</string>
+    <!-- Heading that opens the chart of the falling level. -->
+    <string name="room_decay">Decay curve</string>
+    <!-- Names of three small values under the decay curve. -->
+    <string name="room_decay_from">Measured from</string>
+    <string name="room_decay_range">Above noise</string>
+    <string name="room_decay_bend">Bend</string>
+    <!-- VoiceOver for the decay curve. %1$@ frequency, %2$@ time. -->
+    <string name="room_decay_value">Level at %1$s, falling by 60 dB in %2$s</string>
+    <string name="room_save">Save</string>
+    <string name="room_save_title">Name this room</string>
+    <string name="room_save_failed">The room was not saved. The phone may be full: free some space and try again.</string>
+    <string name="room_delete_failed">The room was not deleted. The phone may be full: free some space and try again.</string>
+    <string name="room_room_name">Room name</string>
+    <!-- Suggested name of a saved room, %d is a running number. -->
+    <string name="room_suggested_name">Room %d</string>
+    <!-- List of saved measurements. -->
+    <string name="room_saved_rooms">Saved rooms</string>
+    <string name="room_saved_empty">Rooms you save appear here with their date, so that you can compare them.</string>
+    <!-- Closes a saved room and returns to the measurement. -->
+    <string name="room_close">Close</string>
+    <!-- Button: choose a second saved room to show in the same chart. -->
+    <string name="room_compare">Another room</string>
+    <string name="room_compare_none">None</string>
+    <!-- Legend of the comparison. -->
+    <string name="room_this_room">This room</string>
+    <!-- Button and sheet: which reverberation time a room of this size should have. -->
+    <string name="room_target">Target time</string>
+    <string name="room_target_use">Used for</string>
+    <string name="room_use_speech">Talks</string>
+    <string name="room_use_lessons">Lessons</string>
+    <string name="room_use_music">Music</string>
+    <!-- A room for critical listening or mixing. -->
+    <string name="room_use_listening">Mixing</string>
+    <string name="room_length">Length</string>
+    <string name="room_width">Width</string>
+    <string name="room_height">Height</string>
+    <!-- Units, usual symbols. -->
+    <string name="room_unit_metre">m</string>
+    <string name="room_unit_foot">ft</string>
+    <string name="room_target_time">Recommended</string>
+    <!-- %1$@ and %2$@ are times. -->
+    <string name="room_target_range">%1$s to %2$s is fine</string>
+    <string name="room_target_hit">This room fits: %s.</string>
+    <!-- %1$@ the measured time, %2$@ the area with its unit. -->
+    <string name="room_target_long">This room rings too long: %1$s. About %2$s of thick curtain, foam or upholstery would bring it there.</string>
+    <string name="room_target_short">This room is drier than recommended: %s.</string>
+    <!-- %1$@ and %2$@ are volumes with units. -->
+    <string name="room_target_outside">The rule is made for rooms from %1$s to %2$s. This room is outside.</string>
+    <string name="room_target_source">DIN 18041 for talks, lessons and music, ITU-R BS.1116 for mixing.</string>
+    <string name="room_help_rt60_title">RT60</string>
+    <string name="room_help_rt60">The time in which a sound becomes 60 dB quieter after its source has stopped. The large number is the average of 500 Hz and 1 kHz, as usual in room acoustics.</string>
+    <string name="room_help_good_title">Getting a good number</string>
+    <string name="room_help_good">Put the phone on a stand or a table away from walls, turn the volume up and keep quiet. Measure at several places in the room: each differs a little, and ± says by how much.</string>
+    <string name="room_help_how_title">How it is measured</string>
+    <string name="room_help_how">A tone rises from 100 Hz to 16 kHz. With a wired speaker it starts at 50 Hz. From the recording the app computes how the room answers to a click, splits it into octaves and reads the decay over 30 dB (T30) or 20 dB (T20). T10 is shown only as a rough value.</string>
+    <string name="room_help_bands_title">Missing bands</string>
+    <string name="room_help_bands">A band needs 45 dB between sound and noise for T30, 35 dB for T20 and 25 dB for a rough T10. With less there is no number instead of a wrong one. The speaker of a phone hardly reaches below 250 Hz.</string>
+    <string name="room_help_sentence_title">What the sentence is based on</string>
+    <string name="room_help_sentence">Common reference values: up to 0.6 s for classrooms (ANSI S12.60), for a hall of 1000 m³ about 1 s for talks and 1.4 s for music (DIN 18041), around 2 s in large concert halls.</string>
+    <string name="room_help_limits_title">Limits</string>
+    <string name="room_help_limits">Speaker and microphone sit in the same phone, so this is a careful estimate and not a measurement by ISO 3382. Values such as clarity or early decay need a speaker further away and are left out.</string>
+</resources>

@@ -1,0 +1,47 @@
+name: Android
+on:
+  push:
+    branches: ["android/**"]
+    paths: ["android/**", "AudioSpectrumPro/Resources/**", "tools/**", ".github/workflows/android.yml"]
+  workflow_dispatch:
+    inputs:
+      emulator: { description: "Walk the app in an emulator", type: boolean, default: false }
+concurrency:
+  group: android-${{ github.ref }}
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { part: apk, goals: assembleDebug assembleRelease bundleRelease }
+          - { part: test, goals: test }
+          - { part: lint, goals: lint }
+    defaults:
+      run:
+        working-directory: android
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with: { distribution: temurin, java-version: 21 }
+      - uses: gradle/actions/setup-gradle@d9d69bd53b82c40a04b07db222e699e178d0a04e # v6.5.0
+      - name: Android SDK
+        run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-37.2" "build-tools;37.0.0" > /dev/null
+      - run: ./gradlew --continue --console=plain -PversionCode=$(date -u +%y%j%H%M) ${{ matrix.goals }}
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: ${{ matrix.part }}
+          retention-days: 14
+          if-no-files-found: ignore
+          path: |
+            android/app/build/outputs/apk/**/*.apk
+            android/app/build/outputs/bundle/**/*.aab
+            android/**/build/reports/**
+            android/**/build/test-results/**/*.xml
+            android/shots/**

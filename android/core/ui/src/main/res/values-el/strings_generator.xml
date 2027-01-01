@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from el.lproj/Generator.strings. Do not edit. -->
+<resources>
+    <string name="generator_title">Γεννήτρια</string>
+    <string name="generator_kind_tone">Τόνος</string>
+    <string name="generator_kind_sweep">Σάρωση</string>
+    <string name="generator_kind_pink">Ροζ</string>
+    <string name="generator_kind_white">Λευκός</string>
+    <string name="generator_play">Αναπαραγωγή</string>
+    <string name="generator_stop">Διακοπή</string>
+    <string name="generator_frequency">Συχνότητα</string>
+    <string name="generator_enter_frequency">Εισαγάγετε συχνότητα</string>
+    <string name="generator_enter_frequency_note">Από 20 έως 20000 Hz</string>
+    <string name="generator_set">Ορισμός</string>
+    <string name="generator_edit_hint">Αγγίξτε για να πληκτρολογήσετε έναν αριθμό</string>
+    <string name="generator_third_down">−⅓ οκτ.</string>
+    <string name="generator_third_up">+⅓ οκτ.</string>
+    <string name="generator_third_down_spoken">Ένα τρίτο της οκτάβας κάτω</string>
+    <string name="generator_third_up_spoken">Ένα τρίτο της οκτάβας πάνω</string>
+    <string name="generator_shape">Κυματομορφή</string>
+    <string name="generator_shape_sine">Ημίτονο</string>
+    <string name="generator_shape_square">Τετράγωνο</string>
+    <string name="generator_shape_triangle">Τρίγωνο</string>
+    <string name="generator_shape_saw">Πριόνι</string>
+    <string name="generator_level">Στάθμη</string>
+    <string name="generator_output">Ηχεία</string>
+    <string name="generator_output_both">Και τα δύο</string>
+    <string name="generator_output_left">Αριστερό</string>
+    <string name="generator_output_right">Δεξί</string>
+    <string name="generator_output_opposite">Αντιστροφή δεξιού</string>
+    <string name="generator_sweep_from">Από</string>
+    <string name="generator_sweep_to">Έως</string>
+    <string name="generator_sweep_time">Διάρκεια</string>
+    <string name="generator_sweep_repeat">Επανάληψη</string>
+    <string name="generator_pink_title">Ροζ θόρυβος</string>
+    <string name="generator_pink_text">Ίση ενέργεια σε κάθε οκτάβα, όπως περίπου στη μουσική. Για ρύθμιση ηχείων και έλεγχο της ακουστικής του χώρου.</string>
+    <string name="generator_white_title">Λευκός θόρυβος</string>
+    <string name="generator_white_text">Έχει την ίδια ενέργεια σε κάθε συχνότητα, γι’ αυτό ακούγεται λαμπερός. Για έλεγχο της διαδρομής του σήματος.</string>
+    <string name="generator_phone_speaker_note">Σε τόσο χαμηλή συχνότητα, το ηχείο του τηλεφώνου μόλις που ακούγεται. Συνδέστε ακουστικά ή εξωτερικό ηχείο.</string>
+    <string name="generator_help_level_title">Στάθμη</string>
+    <string name="generator_help_level_text">Τα 0 dB είναι η μέγιστη στάθμη στην οποία το τηλέφωνο μπορεί να αναπαράγει ημιτονικό σήμα χωρίς παραμόρφωση. Η γεννήτρια ξεκινά πάντα στα −20 dB. Ανεβάστε αργά την ένταση του ενισχυτή. Τα σήματα δοκιμής μπορούν να προκαλέσουν βλάβη στην ακοή σας και στα τουίτερ.</string>
+    <string name="generator_help_sweep_title">Σάρωση</string>
+    <string name="generator_help_sweep_text">Ο τόνος ανεβαίνει κατά τον ίδιο αριθμό οκτάβων κάθε δευτερόλεπτο. Ακούτε διαδοχικά τριγμούς, συντονισμούς και σημεία όπου ο ήχος εξασθενεί.</string>
+    <string name="generator_help_noise_title">Ροζ και λευκός θόρυβος</string>
+    <string name="generator_help_noise_text">Παίξτε ροζ θόρυβο και ανοίξτε την καρτέλα «Φάσμα». Αν το σύστημα έχει ομαλή απόκριση, στην προβολή «Μπάρες» όλες οι μπάρες φτάνουν περίπου στο ίδιο ύψος.</string>
+    <string name="generator_help_output_title">Ηχεία</string>
+    <string name="generator_help_output_text">Επιλέξτε «Αριστερό» και μετά «Δεξί» για να δείτε αν έχουν μπερδευτεί τα καλώδια. Με την επιλογή «Αντιστροφή δεξιού», ο ήχος στο κέντρο ανάμεσα στα ηχεία πρέπει να ακούγεται λεπτός και κούφιος. Αν ακούγεται πιο γεμάτος, ένα ηχείο έχει συνδεθεί με αντίστροφη πολικότητα.</string>
+    <string name="generator_help_tabs_title">Λειτουργεί μαζί με τους μετρητές</string>
+    <string name="generator_help_tabs_text">Το σήμα συνεχίζει να ακούγεται όταν ανοίγετε άλλη καρτέλα. Για να το σταματήσετε, αγγίξτε το κουμπί με το ηχείο στο πάνω μέρος της οθόνης.</string>
+</resources>

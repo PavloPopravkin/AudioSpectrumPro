@@ -1,0 +1,29 @@
+Med Audio Spectrum Pro bliver din telefon eller tablet til et sæt måleinstrumenter til lyd: decibelmåler, spektrumanalysator, oscilloskop, tuner og tonegenerator. Appen lytter, så snart du åbner den. Inden for et sekund ser du den kraftigste frekvens, tonens navn og dens niveau.
+
+Appen er til dig, der mikser livelyd, står for lyden i en kirke eller på en scene, spiller et instrument, optager derhjemme eller bare vil vide, hvor højt lydniveauet er et sted.
+
+SPEKTRUM
+Se alle frekvenser fra 20 Hz til 20 kHz på en jævn kurve i farver. En tone har altid samme farve i hele appen. Tryk et vilkårligt sted på kurven for at aflæse værdien. Frys kurven, fasthold toppene, eller gem en kurve, og sammenlign den med den næste. Skift til 31 tredjedelsoktavbånd eller til oscilloskopet. Hvis en frekvens skiller sig ud, viser appen hvilken, hvor meget og hvad du kan prøve at justere på equalizeren. Den advarer også, når en tone er ved at give feedback.
+
+LYDNIVEAU OG LOUDNESS
+Aflæs lydniveauet i dBA, dBC eller dBZ med store tal. Se minimum, gennemsnit, maksimum og historik, og se, hvor længe du kan lytte ved det niveau uden at skade hørelsen. Kalibrer med en anden lydmåler. Til optagelser og streaming kan du måle loudness efter EBU R 128. Se LUFS, spændvidde og true peak i realtid eller for en færdig lyd- eller videofil.
+
+EFTERKLANG I RUMMET (RT60)
+Læg telefonen fra dig, og tryk på Mål. Telefonen afspiller et sweep og lytter til rummets respons. Du får efterklangstiden for hele rummet og for hvert oktavbånd samt en kort forklaring på, hvad det betyder for tale og musik. Du kan også klappe i hænderne eller sprænge en ballon. Gem rum, og sammenlign målingerne før og efter.
+
+TUNER
+Stem guitar, bas, ukulele, violin, bratsch, cello, mandolin og banjo, eller brug den kromatiske tuner. Den går helt ned til et dybt H (B). Tallene er store nok til, at du kan læse dem fra nodestativet. Tryk på en streng for at høre tonen. Vælg en alternativ stemning, brug kapodaster, og indstil selv kammertonen.
+
+TONEGENERATOR
+Afspil en ren tone fra 20 Hz til 20 kHz, et sweep, lyserød støj eller hvid støj. Generatoren spiller videre, mens du ser på spektret, så du kan teste en højttaler på stedet.
+
+TIL ARBEJDSBRUG
+- Mørkt og lyst tema samt et dybrødt scenetema, der ikke lyser dit ansigt op i en mørk sal
+- Stående og liggende format på telefonen og et særligt layout til tablets
+- 46 sprog
+- Virker uden internet. Lyden analyseres på enheden og bliver aldrig optaget eller sendt videre
+- Gratis, uden reklamer og uden konto
+
+Telefonens mikrofon er ikke et certificeret måleinstrument. Appen fortæller dig tydeligt, når en værdi er et skøn, og hvordan du kan få en mere præcis måling.
+
+Appen er ikke medicinsk udstyr og hverken diagnosticerer, behandler, helbreder eller forebygger sygdomme. Kontakt en læge, hvis du er bekymret for din hørelse.

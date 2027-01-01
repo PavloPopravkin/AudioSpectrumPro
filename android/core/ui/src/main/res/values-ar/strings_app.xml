@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from ar.lproj/App.strings. Do not edit. -->
+<resources>
+    <string name="app_tab_spectrum">الطيف</string>
+    <string name="app_tab_levels">المستويات</string>
+    <string name="app_tab_room">الغرفة</string>
+    <string name="app_tab_tuner">المُوالِف</string>
+    <string name="app_tab_generator">المولّد</string>
+    <string name="app_settings">الإعدادات</string>
+    <string name="app_help">مساعدة</string>
+    <string name="app_done">تم</string>
+    <string name="app_cancel">إلغاء</string>
+    <string name="app_share">مشاركة</string>
+    <string name="app_delete">حذف</string>
+    <string name="app_try_again">إعادة المحاولة</string>
+    <string name="app_continue_button">متابعة</string>
+    <string name="app_mic_ask_title">شاهد الأصوات من حولك</string>
+    <string name="app_mic_ask_text">يقيس التطبيق الصوت الذي يلتقطه الميكروفون. يبقى الصوت على هاتفك ولا يُسجَّل أو يُرسَل إلى أي جهة.</string>
+    <string name="app_mic_denied_title">الميكروفون متوقف</string>
+    <string name="app_mic_denied_text">اسمح لتطبيق Audio Spectrum Pro بالوصول إلى الميكروفون في إعدادات الهاتف. يعمل المولّد أيضًا من دون ميكروفون.</string>
+    <string name="app_mic_failed_title">لا صوت من الميكروفون</string>
+    <string name="app_mic_failed_text">قد يكون الميكروفون قيد الاستخدام في تطبيق آخر. أنهِ أي مكالمة أو تسجيل جارٍ، ثم أعد المحاولة.</string>
+    <string name="app_open_settings">فتح الإعدادات</string>
+    <string name="app_unit_hz">Hz</string>
+    <string name="app_unit_k_hz">kHz</string>
+    <string name="app_unit_d_b">dB</string>
+    <string name="app_unit_seconds">s</string>
+    <string name="app_language">اللغة</string>
+    <string name="app_language_system">حسب النظام</string>
+    <string name="app_theme">المظهر</string>
+    <string name="app_theme_system">حسب النظام</string>
+    <string name="app_theme_light">فاتح</string>
+    <string name="app_theme_dark">داكن</string>
+    <string name="app_theme_stage">المسرح</string>
+    <string name="app_theme_stage_note">في وضع «المسرح»، تضيء الشاشة بلون أحمر خافت لا ينير وجهك ولا يرهق عينيك في الظلام.</string>
+    <string name="app_statistics">إرسال إحصاءات مجهولة الهوية</string>
+    <string name="app_statistics_note">تشمل الإحصاءات فقط الشاشات والميزات التي تستخدمها واللغة ونوع الجهاز. لا تشمل الصوت أو الأسماء أو الموقع. لا توجد إعلانات.</string>
+    <string name="app_rate">تقييم التطبيق</string>
+    <string name="app_recommend">التوصية بالتطبيق لصديق</string>
+    <string name="app_support">المساعدة والتواصل</string>
+    <string name="app_privacy_policy">سياسة الخصوصية</string>
+    <string name="app_stop_generator">إيقاف المولّد</string>
+    <string name="app_microphone_usage">يستخدم التطبيق الميكروفون لقياس طيف الصوت ومستواه وزمن الارتداد في الغرفة وطبقة الصوت. يُعالَج الصوت على هذا الجهاز من دون تسجيله أو مشاركته.</string>
+</resources>

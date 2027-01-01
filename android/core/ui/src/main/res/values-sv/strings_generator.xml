@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from sv.lproj/Generator.strings. Do not edit. -->
+<resources>
+    <string name="generator_title">Generator</string>
+    <string name="generator_kind_tone">Ton</string>
+    <string name="generator_kind_sweep">Svep</string>
+    <string name="generator_kind_pink">Rosa</string>
+    <string name="generator_kind_white">Vitt</string>
+    <string name="generator_play">Spela upp</string>
+    <string name="generator_stop">Stoppa</string>
+    <string name="generator_frequency">Frekvens</string>
+    <string name="generator_enter_frequency">Ange en frekvens</string>
+    <string name="generator_enter_frequency_note">Från 20 till 20 000 Hz</string>
+    <string name="generator_set">Ställ in</string>
+    <string name="generator_edit_hint">Tryck för att skriva in ett tal</string>
+    <string name="generator_third_down">−⅓ okt.</string>
+    <string name="generator_third_up">+⅓ okt.</string>
+    <string name="generator_third_down_spoken">En tredjedels oktav ned</string>
+    <string name="generator_third_up_spoken">En tredjedels oktav upp</string>
+    <string name="generator_shape">Vågform</string>
+    <string name="generator_shape_sine">Sinus</string>
+    <string name="generator_shape_square">Fyrkant</string>
+    <string name="generator_shape_triangle">Triangel</string>
+    <string name="generator_shape_saw">Sågtand</string>
+    <string name="generator_level">Nivå</string>
+    <string name="generator_output">Högtalare</string>
+    <string name="generator_output_both">Båda</string>
+    <string name="generator_output_left">Vänster</string>
+    <string name="generator_output_right">Höger</string>
+    <string name="generator_output_opposite">Höger inverterad</string>
+    <string name="generator_sweep_from">Från</string>
+    <string name="generator_sweep_to">Till</string>
+    <string name="generator_sweep_time">Tid</string>
+    <string name="generator_sweep_repeat">Upprepa</string>
+    <string name="generator_pink_title">Rosa brus</string>
+    <string name="generator_pink_text">Rosa brus har lika mycket energi i varje oktav, ungefär som musik. Använd det för att ställa in högtalare och mäta rumsakustiken.</string>
+    <string name="generator_white_title">Vitt brus</string>
+    <string name="generator_white_text">Vitt brus har lika mycket energi vid alla frekvenser och låter därför ljust. Använd det för att kontrollera signalvägen.</string>
+    <string name="generator_phone_speaker_note">Vid så låg frekvens hörs tonen knappt i telefonens högtalare. Anslut hörlurar eller en högtalare.</string>
+    <string name="generator_help_level_title">Nivå</string>
+    <string name="generator_help_level_text">0 dB är den högsta nivå som telefonen kan spela upp en sinuston på utan distorsion. Generatorn startar alltid på −20 dB. Höj volymen på förstärkaren långsamt. Testsignaler kan skada hörseln och diskantelementen.</string>
+    <string name="generator_help_sweep_title">Svep</string>
+    <string name="generator_help_sweep_text">Tonen stiger lika många oktaver varje sekund. Du hör när det skramlar, när det uppstår resonans och när tonen nästan försvinner.</string>
+    <string name="generator_help_noise_title">Rosa och vitt brus</string>
+    <string name="generator_help_noise_text">Spela upp rosa brus och öppna Spektrum. Välj Staplar. Med ett bra ljudsystem är staplarna ungefär lika höga.</string>
+    <string name="generator_help_output_title">Högtalare</string>
+    <string name="generator_help_output_text">Välj Vänster och sedan Höger för att kontrollera om kablarna har förväxlats. Med ”Höger inverterad” ska ljudet mitt mellan högtalarna vara tunt och ihåligt. Om ljudet blir fylligare är plus och minus omkastade på den ena högtalaren.</string>
+    <string name="generator_help_tabs_title">Mät under uppspelning</string>
+    <string name="generator_help_tabs_text">Signalen fortsätter när du byter flik. Tryck på högtalarknappen högst upp för att stoppa den.</string>
+</resources>

@@ -1,0 +1,1 @@
+Analizor de spectru, sonometru, acordor, reverberație și generator de tonuri

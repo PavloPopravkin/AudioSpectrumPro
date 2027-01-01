@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from pl.lproj/Generator.strings. Do not edit. -->
+<resources>
+    <string name="generator_title">Generator</string>
+    <string name="generator_kind_tone">Ton</string>
+    <string name="generator_kind_sweep">Sweep</string>
+    <string name="generator_kind_pink">Różowy</string>
+    <string name="generator_kind_white">Biały</string>
+    <string name="generator_play">Odtwórz</string>
+    <string name="generator_stop">Zatrzymaj</string>
+    <string name="generator_frequency">Częstotliwość</string>
+    <string name="generator_enter_frequency">Podaj częstotliwość</string>
+    <string name="generator_enter_frequency_note">Od 20 do 20000 Hz</string>
+    <string name="generator_set">Ustaw</string>
+    <string name="generator_edit_hint">Stuknij, aby wpisać liczbę</string>
+    <string name="generator_third_down">−⅓ okt.</string>
+    <string name="generator_third_up">+⅓ okt.</string>
+    <string name="generator_third_down_spoken">O jedną trzecią oktawy niżej</string>
+    <string name="generator_third_up_spoken">O jedną trzecią oktawy wyżej</string>
+    <string name="generator_shape">Kształt fali</string>
+    <string name="generator_shape_sine">Sinusoida</string>
+    <string name="generator_shape_square">Prostokąt</string>
+    <string name="generator_shape_triangle">Trójkąt</string>
+    <string name="generator_shape_saw">Piła</string>
+    <string name="generator_level">Poziom</string>
+    <string name="generator_output">Głośniki</string>
+    <string name="generator_output_both">Oba</string>
+    <string name="generator_output_left">Lewy</string>
+    <string name="generator_output_right">Prawy</string>
+    <string name="generator_output_opposite">Prawy odwrócony</string>
+    <string name="generator_sweep_from">Od</string>
+    <string name="generator_sweep_to">Do</string>
+    <string name="generator_sweep_time">Czas</string>
+    <string name="generator_sweep_repeat">Powtarzaj</string>
+    <string name="generator_pink_title">Szum różowy</string>
+    <string name="generator_pink_text">Ma tyle samo energii w każdej oktawie, a jego widmo jest zbliżone do widma muzyki. Przydaje się do strojenia głośników i oceny akustyki pomieszczenia.</string>
+    <string name="generator_white_title">Szum biały</string>
+    <string name="generator_white_text">Ma tyle samo energii na każdej częstotliwości, dlatego brzmi jasno. Służy do sprawdzania toru sygnałowego.</string>
+    <string name="generator_phone_speaker_note">Przez głośnik telefonu prawie nie słychać tak niskiego tonu. Podłącz słuchawki lub zewnętrzny głośnik.</string>
+    <string name="generator_help_level_title">Poziom</string>
+    <string name="generator_help_level_text">0 dB to najwyższy poziom, przy którym telefon może odtworzyć sinusoidę bez zniekształceń. Generator zawsze zaczyna od −20 dB. Powoli zwiększaj głośność na wzmacniaczu. Sygnały testowe mogą uszkodzić słuch i głośniki wysokotonowe.</string>
+    <string name="generator_help_sweep_title">Sweep</string>
+    <string name="generator_help_sweep_text">Co sekundę ton wznosi się o tę samą liczbę oktaw. Po kolei słychać brzęczenie, rezonanse i zaniki dźwięku.</string>
+    <string name="generator_help_noise_title">Szum różowy i biały</string>
+    <string name="generator_help_noise_text">Odtwórz szum różowy i otwórz kartę „Widmo”. Jeśli system jest dobrze zestrojony, wykres w widoku „Słupki” będzie niemal płaski.</string>
+    <string name="generator_help_output_title">Głośniki</string>
+    <string name="generator_help_output_text">Wybierz kolejno „Lewy” i „Prawy”, aby sprawdzić, czy kable nie są zamienione miejscami. Po wybraniu opcji „Prawy odwrócony” dźwięk w połowie odległości między głośnikami powinien być cienki i pusty. Jeśli brzmi pełniej, jeden z głośników ma odwrotnie podłączone przewody.</string>
+    <string name="generator_help_tabs_title">Pomiar podczas odtwarzania</string>
+    <string name="generator_help_tabs_text">Po przejściu na inną kartę generator nadal odtwarza sygnał. Aby go zatrzymać, stuknij przycisk z głośnikiem u góry ekranu.</string>
+</resources>

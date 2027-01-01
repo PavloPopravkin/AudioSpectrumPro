@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from he.lproj/App.strings. Do not edit. -->
+<resources>
+    <string name="app_tab_spectrum">ספקטרום</string>
+    <string name="app_tab_levels">מפלסים</string>
+    <string name="app_tab_room">חדר</string>
+    <string name="app_tab_tuner">טיונר</string>
+    <string name="app_tab_generator">מחולל</string>
+    <string name="app_settings">הגדרות</string>
+    <string name="app_help">עזרה</string>
+    <string name="app_done">סיום</string>
+    <string name="app_cancel">ביטול</string>
+    <string name="app_share">שיתוף</string>
+    <string name="app_delete">מחיקה</string>
+    <string name="app_try_again">ניסיון נוסף</string>
+    <string name="app_continue_button">המשך</string>
+    <string name="app_mic_ask_title">לראות את הצלילים סביבך</string>
+    <string name="app_mic_ask_text">היישום מודד את הצלילים שנקלטים במיקרופון. הצלילים מעובדים בטלפון בלבד. הם לא מוקלטים ולא נשלחים לשום מקום.</string>
+    <string name="app_mic_denied_title">המיקרופון כבוי</string>
+    <string name="app_mic_denied_text">יש לאפשר ליישום Audio Spectrum Pro גישה למיקרופון בהגדרות הטלפון. המחולל פועל גם בלי מיקרופון.</string>
+    <string name="app_mic_failed_title">לא נקלט צליל מהמיקרופון</string>
+    <string name="app_mic_failed_text">ייתכן שיישום אחר משתמש במיקרופון. יש לסיים שיחות ולעצור הקלטות, ואז לנסות שוב.</string>
+    <string name="app_open_settings">פתיחת הגדרות הטלפון</string>
+    <string name="app_unit_hz">Hz</string>
+    <string name="app_unit_k_hz">kHz</string>
+    <string name="app_unit_d_b">dB</string>
+    <string name="app_unit_seconds">s</string>
+    <string name="app_language">שפה</string>
+    <string name="app_language_system">כמו בטלפון</string>
+    <string name="app_theme">ערכת נושא</string>
+    <string name="app_theme_system">כמו בטלפון</string>
+    <string name="app_theme_light">בהירה</string>
+    <string name="app_theme_dark">כהה</string>
+    <string name="app_theme_stage">במה</string>
+    <string name="app_theme_stage_note">ערכת הנושא ״במה״ מתאימה לאולמות חשוכים. האור האדום העמום לא מאיר את הפנים ולא מעייף את העיניים.</string>
+    <string name="app_statistics">שליחת נתונים אנונימיים</string>
+    <string name="app_statistics_note">נשלח רק מידע על המסכים והתכונות שבשימוש, על השפה ועל סוג המכשיר. אין איסוף של צלילים, שמות או נתוני מיקום. אין פרסומות.</string>
+    <string name="app_rate">דירוג היישום</string>
+    <string name="app_recommend">המלצה לחבר</string>
+    <string name="app_support">עזרה ויצירת קשר</string>
+    <string name="app_privacy_policy">מדיניות פרטיות</string>
+    <string name="app_stop_generator">עצירת המחולל</string>
+    <string name="app_microphone_usage">המיקרופון משמש למדידת ספקטרום הצליל, מפלס הקול, זמן ההדהוד בחדר וגובה הצליל. הצליל מעובד במכשיר בלבד, ללא הקלטה או שיתוף.</string>
+</resources>

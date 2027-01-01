@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from de.lproj/App.strings. Do not edit. -->
+<resources>
+    <string name="app_tab_spectrum">Spektrum</string>
+    <string name="app_tab_levels">Pegel</string>
+    <string name="app_tab_room">Raum</string>
+    <string name="app_tab_tuner">Stimmgerät</string>
+    <string name="app_tab_generator">Generator</string>
+    <string name="app_settings">Einstellungen</string>
+    <string name="app_help">Hilfe</string>
+    <string name="app_done">Fertig</string>
+    <string name="app_cancel">Abbrechen</string>
+    <string name="app_share">Teilen</string>
+    <string name="app_delete">Löschen</string>
+    <string name="app_try_again">Erneut versuchen</string>
+    <string name="app_continue_button">Weiter</string>
+    <string name="app_mic_ask_title">Sieh, was du hörst</string>
+    <string name="app_mic_ask_text">Die App misst den Schall über das Mikrofon. Der Ton bleibt auf deinem Smartphone. Er wird weder aufgezeichnet noch übertragen.</string>
+    <string name="app_mic_denied_title">Mikrofon ist aus</string>
+    <string name="app_mic_denied_text">Erlaube Audio Spectrum Pro in den Einstellungen den Zugriff auf das Mikrofon. Der Generator funktioniert auch ohne Mikrofon.</string>
+    <string name="app_mic_failed_title">Kein Mikrofonsignal</string>
+    <string name="app_mic_failed_text">Vielleicht nutzt eine andere App das Mikrofon. Beende laufende Anrufe und Aufnahmen und versuche es erneut.</string>
+    <string name="app_open_settings">Einstellungen öffnen</string>
+    <string name="app_unit_hz">Hz</string>
+    <string name="app_unit_k_hz">kHz</string>
+    <string name="app_unit_d_b">dB</string>
+    <string name="app_unit_seconds">s</string>
+    <string name="app_language">Sprache</string>
+    <string name="app_language_system">Wie im System</string>
+    <string name="app_theme">Darstellung</string>
+    <string name="app_theme_system">Wie im System</string>
+    <string name="app_theme_light">Hell</string>
+    <string name="app_theme_dark">Dunkel</string>
+    <string name="app_theme_stage">Bühne</string>
+    <string name="app_theme_stage_note">Im Modus „Bühne“ leuchtet das Display in gedämpftem Rot. Das schont im Dunkeln deine Augen und beleuchtet dein Gesicht nicht.</string>
+    <string name="app_statistics">Anonyme Statistiken senden</string>
+    <string name="app_statistics_note">Erfasst wird nur, welche Ansichten und Funktionen du nutzt, welche Sprache eingestellt ist und welchen Gerätetyp du verwendest. Keine Audiodaten, Namen oder Standortdaten. Keine Werbung.</string>
+    <string name="app_rate">App bewerten</string>
+    <string name="app_recommend">App weiterempfehlen</string>
+    <string name="app_support">Hilfe und Kontakt</string>
+    <string name="app_privacy_policy">Datenschutzrichtlinie</string>
+    <string name="app_stop_generator">Generator stoppen</string>
+    <string name="app_microphone_usage">Die App nutzt das Mikrofon, um Spektrum, Schallpegel, Nachhall im Raum und Tonhöhe zu messen. Der Ton wird auf diesem Gerät verarbeitet und weder aufgezeichnet noch weitergegeben.</string>
+</resources>

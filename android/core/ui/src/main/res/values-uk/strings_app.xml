@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from uk.lproj/App.strings. Do not edit. -->
+<resources>
+    <string name="app_tab_spectrum">Спектр</string>
+    <string name="app_tab_levels">Рівень</string>
+    <string name="app_tab_room">Кімната</string>
+    <string name="app_tab_tuner">Тюнер</string>
+    <string name="app_tab_generator">Генератор</string>
+    <string name="app_settings">Параметри</string>
+    <string name="app_help">Довідка</string>
+    <string name="app_done">Готово</string>
+    <string name="app_cancel">Скасувати</string>
+    <string name="app_share">Поділитися</string>
+    <string name="app_delete">Видалити</string>
+    <string name="app_try_again">Спробувати ще раз</string>
+    <string name="app_continue_button">Продовжити</string>
+    <string name="app_mic_ask_title">Побачте звуки навколо вас</string>
+    <string name="app_mic_ask_text">Програма вимірює звук, який уловлює мікрофон. Звук залишається на телефоні. Програма його не записує й нікуди не надсилає.</string>
+    <string name="app_mic_denied_title">Мікрофон вимкнено</string>
+    <string name="app_mic_denied_text">У параметрах телефона дозвольте програмі Audio Spectrum Pro доступ до мікрофона. Генератор працює і без мікрофона.</string>
+    <string name="app_mic_failed_title">Немає сигналу з мікрофона</string>
+    <string name="app_mic_failed_text">Можливо, мікрофон використовує інша програма. Завершіть виклик або зупиніть запис і спробуйте ще раз.</string>
+    <string name="app_open_settings">Відкрити Параметри</string>
+    <string name="app_unit_hz">Гц</string>
+    <string name="app_unit_k_hz">кГц</string>
+    <string name="app_unit_d_b">дБ</string>
+    <string name="app_unit_seconds">с</string>
+    <string name="app_language">Мова</string>
+    <string name="app_language_system">Як на телефоні</string>
+    <string name="app_theme">Тема</string>
+    <string name="app_theme_system">Як на телефоні</string>
+    <string name="app_theme_light">Світла</string>
+    <string name="app_theme_dark">Темна</string>
+    <string name="app_theme_stage">Сцена</string>
+    <string name="app_theme_stage_note">Тема \"Сцена\" приглушує яскравість екрана. М’яке червоне світло не освітлює обличчя й не втомлює очі в темряві.</string>
+    <string name="app_statistics">Надсилати анонімну статистику</string>
+    <string name="app_statistics_note">Лише дані про те, які екрани й функції ви використовуєте, а також про мову й тип пристрою. Без звуку, імен і даних про місце перебування. Без реклами.</string>
+    <string name="app_rate">Оцінити програму</string>
+    <string name="app_recommend">Порадити другу</string>
+    <string name="app_support">Довідка й контакти</string>
+    <string name="app_privacy_policy">Політика конфіденційності</string>
+    <string name="app_stop_generator">Зупинити генератор</string>
+    <string name="app_microphone_usage">Програма використовує мікрофон, щоб вимірювати спектр і рівень звуку, час реверберації в приміщенні та висоту тону. Звук обробляється на цьому пристрої, не записується й нікуди не передається.</string>
+</resources>

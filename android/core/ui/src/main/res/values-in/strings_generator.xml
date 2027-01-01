@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from id.lproj/Generator.strings. Do not edit. -->
+<resources>
+    <string name="generator_title">Generator</string>
+    <string name="generator_kind_tone">Nada</string>
+    <string name="generator_kind_sweep">Sapuan</string>
+    <string name="generator_kind_pink">Pink</string>
+    <string name="generator_kind_white">Putih</string>
+    <string name="generator_play">Putar</string>
+    <string name="generator_stop">Hentikan</string>
+    <string name="generator_frequency">Frekuensi</string>
+    <string name="generator_enter_frequency">Masukkan frekuensi</string>
+    <string name="generator_enter_frequency_note">20 hingga 20000 Hz</string>
+    <string name="generator_set">Atur</string>
+    <string name="generator_edit_hint">Ketuk untuk memasukkan angka</string>
+    <string name="generator_third_down">−⅓ okt</string>
+    <string name="generator_third_up">+⅓ okt</string>
+    <string name="generator_third_down_spoken">Turun sepertiga oktaf</string>
+    <string name="generator_third_up_spoken">Naik sepertiga oktaf</string>
+    <string name="generator_shape">Bentuk</string>
+    <string name="generator_shape_sine">Sinus</string>
+    <string name="generator_shape_square">Kotak</string>
+    <string name="generator_shape_triangle">Segitiga</string>
+    <string name="generator_shape_saw">Gigi gergaji</string>
+    <string name="generator_level">Level</string>
+    <string name="generator_output">Speaker</string>
+    <string name="generator_output_both">Keduanya</string>
+    <string name="generator_output_left">Kiri</string>
+    <string name="generator_output_right">Kanan</string>
+    <string name="generator_output_opposite">Kanan dibalik</string>
+    <string name="generator_sweep_from">Dari</string>
+    <string name="generator_sweep_to">Hingga</string>
+    <string name="generator_sweep_time">Durasi</string>
+    <string name="generator_sweep_repeat">Ulangi</string>
+    <string name="generator_pink_title">Derau merah muda</string>
+    <string name="generator_pink_text">Energinya sama di tiap oktaf, mirip dengan musik. Gunakan untuk menyetel speaker dan memeriksa akustik ruangan.</string>
+    <string name="generator_white_title">Derau putih</string>
+    <string name="generator_white_text">Energinya sama di tiap frekuensi sehingga terdengar cerah. Gunakan untuk memeriksa jalur sinyal.</string>
+    <string name="generator_phone_speaker_note">Pada frekuensi serendah ini, suara speaker ponsel nyaris tak terdengar. Sambungkan headphone atau speaker eksternal.</string>
+    <string name="generator_help_level_title">Level</string>
+    <string name="generator_help_level_text">Pada 0 dB, ponsel menghasilkan gelombang sinus paling keras tanpa distorsi. Generator selalu mulai pada −20 dB. Naikkan volume amplifier perlahan. Sinyal uji bisa merusak pendengaran dan tweeter.</string>
+    <string name="generator_help_sweep_title">Sapuan</string>
+    <string name="generator_help_sweep_text">Nada naik dengan jumlah oktaf yang sama tiap detik. Anda bisa mendengar bunyi berderak, resonansi, dan bagian yang nyaris senyap secara bergantian.</string>
+    <string name="generator_help_noise_title">Derau merah muda dan putih</string>
+    <string name="generator_help_noise_text">Putar derau merah muda, lalu buka Spektrum. Di tampilan Batang, sistem yang baik akan menunjukkan deretan batang yang sama tinggi.</string>
+    <string name="generator_help_output_title">Speaker</string>
+    <string name="generator_help_output_text">Pilih Kiri dan Kanan bergantian untuk memeriksa apakah kabel tertukar. Saat Anda memilih “Kanan dibalik”, suara di tengah kedua speaker seharusnya terdengar tipis dan berongga. Jika justru terdengar lebih penuh, polaritas kabel salah satu speaker terbalik.</string>
+    <string name="generator_help_tabs_title">Gunakan sambil mengukur</string>
+    <string name="generator_help_tabs_text">Sinyal tetap berbunyi saat Anda membuka tab lain. Ketuk tombol speaker di bagian atas untuk menghentikannya.</string>
+</resources>

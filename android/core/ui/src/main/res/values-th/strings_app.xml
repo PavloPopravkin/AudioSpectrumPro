@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from th.lproj/App.strings. Do not edit. -->
+<resources>
+    <string name="app_tab_spectrum">สเปกตรัม</string>
+    <string name="app_tab_levels">ระดับเสียง</string>
+    <string name="app_tab_room">ห้อง</string>
+    <string name="app_tab_tuner">จูนเนอร์</string>
+    <string name="app_tab_generator">สร้างสัญญาณ</string>
+    <string name="app_settings">การตั้งค่า</string>
+    <string name="app_help">วิธีใช้</string>
+    <string name="app_done">เสร็จสิ้น</string>
+    <string name="app_cancel">ยกเลิก</string>
+    <string name="app_share">แชร์</string>
+    <string name="app_delete">ลบ</string>
+    <string name="app_try_again">ลองอีกครั้ง</string>
+    <string name="app_continue_button">ดำเนินการต่อ</string>
+    <string name="app_mic_ask_title">มองเห็นเสียงรอบตัวคุณ</string>
+    <string name="app_mic_ask_text">แอปวัดเสียงที่ไมโครโฟนรับได้ โดยประมวลผลเสียงในโทรศัพท์เครื่องนี้เท่านั้น ไม่มีการบันทึกหรือส่งเสียงไปที่ใด</string>
+    <string name="app_mic_denied_title">ไมโครโฟนปิดอยู่</string>
+    <string name="app_mic_denied_text">ไปที่การตั้งค่าของโทรศัพท์ แล้วอนุญาตให้ Audio Spectrum Pro เข้าถึงไมโครโฟน คุณยังสร้างสัญญาณได้โดยไม่ต้องใช้ไมโครโฟน</string>
+    <string name="app_mic_failed_title">ไม่มีเสียงจากไมโครโฟน</string>
+    <string name="app_mic_failed_text">แอปอื่นอาจกำลังใช้ไมโครโฟนอยู่ ให้วางสายและปิดแอปบันทึกเสียง แล้วลองอีกครั้ง</string>
+    <string name="app_open_settings">เปิดการตั้งค่าโทรศัพท์</string>
+    <string name="app_unit_hz">Hz</string>
+    <string name="app_unit_k_hz">kHz</string>
+    <string name="app_unit_d_b">dB</string>
+    <string name="app_unit_seconds">s</string>
+    <string name="app_language">ภาษา</string>
+    <string name="app_language_system">ตามระบบ</string>
+    <string name="app_theme">ธีม</string>
+    <string name="app_theme_system">ตามระบบ</string>
+    <string name="app_theme_light">สว่าง</string>
+    <string name="app_theme_dark">มืด</string>
+    <string name="app_theme_stage">เวที</string>
+    <string name="app_theme_stage_note">ธีมเวทีใช้แสงสีแดงสลัว เหมาะกับสถานที่มืด แสงจากหน้าจอไม่ส่องหน้าคุณและไม่ทำให้ตาล้า</string>
+    <string name="app_statistics">ส่งสถิติแบบไม่ระบุตัวตน</string>
+    <string name="app_statistics_note">ส่งเฉพาะข้อมูลเกี่ยวกับหน้าจอและฟีเจอร์ที่คุณใช้ ภาษา และประเภทอุปกรณ์ ไม่ส่งเสียง ชื่อ หรือตำแหน่งที่ตั้ง ไม่มีโฆษณา</string>
+    <string name="app_rate">ให้คะแนนแอป</string>
+    <string name="app_recommend">แนะนำให้เพื่อน</string>
+    <string name="app_support">วิธีใช้และช่องทางติดต่อ</string>
+    <string name="app_privacy_policy">นโยบายความเป็นส่วนตัว</string>
+    <string name="app_stop_generator">หยุดสร้างสัญญาณ</string>
+    <string name="app_microphone_usage">แอปใช้ไมโครโฟนเพื่อวัดสเปกตรัม ระดับเสียง เสียงก้องในห้อง และความสูงต่ำของเสียง โดยประมวลผลเสียงบนอุปกรณ์นี้เท่านั้น ไม่มีการบันทึกหรือแชร์เสียง</string>
+</resources>

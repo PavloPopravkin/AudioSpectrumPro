@@ -1,0 +1,29 @@
+Audio Spectrum Pro menjadikan telefon atau tablet anda satu set alat pengukur bunyi: meter desibel, penganalisis spektrum, osiloskop, penala dan penjana nada. Sebaik sahaja anda membuka app, mikrofon mula mengesan bunyi. Dalam 1 saat, skrin memaparkan frekuensi paling kuat berserta not dan arasnya.
+
+App ini sesuai untuk anda yang mengadun bunyi semasa persembahan langsung, mengurus sistem bunyi di gereja atau pentas, bermain alat muzik, membuat rakaman di rumah atau sekadar ingin tahu betapa bisingnya sesuatu tempat.
+
+SPEKTRUM
+Semua frekuensi dari 20 Hz hingga 20 kHz dipaparkan sebagai lengkung berwarna yang bergerak lancar. Nada yang sama sentiasa diwakili oleh warna yang sama di seluruh app. Sentuh mana-mana titik pada lengkung untuk melihat bacaannya. Anda boleh membekukan paparan, menahan puncak atau mengekalkan satu lengkung untuk dibandingkan dengan lengkung seterusnya. Tukar kepada paparan 31 jalur 1/3 oktaf atau Osiloskop. Jika aras sesuatu frekuensi menonjol, app menunjukkan frekuensi itu, beza arasnya dan pelarasan EQ yang boleh anda cuba. App juga memberi amaran apabila sesuatu nada mula menghasilkan suap balik.
+
+ARAS BUNYI DAN KENYARINGAN
+Bacaan dalam dBA, dBC atau dBZ dipaparkan dengan angka besar, bersama nilai minimum, purata dan maksimum, sejarah bacaan serta tempoh mendengar yang selamat pada aras itu. Anda boleh menentukur meter menggunakan meter lain sebagai rujukan. Untuk rakaman dan penstriman, ukur kenyaringan mengikut piawaian EBU R 128. Lihat bacaan LUFS, julat kenyaringan dan puncak sebenar secara langsung atau daripada fail audio atau video yang telah siap.
+
+DENGUNG BILIK (RT60)
+Letakkan telefon dan ketik Ukur. Telefon memainkan sapuan frekuensi dan mengesan tindak balas bilik. Anda mendapat masa dengung untuk seluruh bilik dan setiap jalur oktaf, berserta penerangan ringkas tentang kesannya pada pertuturan dan muzik. Anda juga boleh bertepuk tangan atau meletupkan belon. Simpan bacaan bagi setiap bilik untuk membandingkan keadaan sebelum dan selepas.
+
+PENALA
+Tala gitar, bes, ukulele, biola, viola, cello, mandolin atau banjo, atau gunakan mod Kromatik. Penala boleh mengesan not hingga B rendah. Paparan cukup besar untuk dibaca apabila telefon diletakkan pada penyangga helaian muzik. Ketik tali untuk mendengar notnya. Pilih talaan alternatif, gunakan kapo dan tetapkan pic rujukan anda sendiri.
+
+PENJANA NADA
+Mainkan nada tulen dari 20 Hz hingga 20 kHz, sapuan frekuensi, hingar merah jambu atau hingar putih. Bunyi terus dimainkan semasa anda melihat spektrum supaya anda boleh menguji pembesar suara di situ juga.
+
+DIREKA UNTUK KERJA HARIAN
+- Tema gelap dan cerah serta tema Pentas berwarna merah tua supaya skrin tidak menyinari wajah anda di dewan yang gelap
+- Paparan potret dan landskap pada telefon serta susun atur khas untuk tablet
+- 46 bahasa
+- Berfungsi tanpa internet. Bunyi dianalisis pada peranti dan tidak pernah dirakam atau dihantar ke mana-mana
+- Percuma, tanpa iklan dan tanpa akaun
+
+Mikrofon telefon bukan alat pengukur yang diperakui. App menyatakan dengan jelas apabila bacaan hanyalah anggaran dan menerangkan cara mendapatkan bacaan yang lebih tepat.
+
+App ini bukan peranti perubatan dan tidak mendiagnosis, merawat, menyembuhkan atau mencegah sebarang keadaan perubatan. Jika anda bimbang tentang pendengaran anda, dapatkan nasihat doktor.

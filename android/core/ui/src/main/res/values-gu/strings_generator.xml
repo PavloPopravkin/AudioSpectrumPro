@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from gu.lproj/Generator.strings. Do not edit. -->
+<resources>
+    <string name="generator_title">જનરેટર</string>
+    <string name="generator_kind_tone">ટોન</string>
+    <string name="generator_kind_sweep">સ્વીપ</string>
+    <string name="generator_kind_pink">પિંક</string>
+    <string name="generator_kind_white">વ્હાઇટ</string>
+    <string name="generator_play">વગાડો</string>
+    <string name="generator_stop">બંધ કરો</string>
+    <string name="generator_frequency">ફ્રીક્વન્સી</string>
+    <string name="generator_enter_frequency">ફ્રીક્વન્સી દાખલ કરો</string>
+    <string name="generator_enter_frequency_note">20 થી 20000 Hz</string>
+    <string name="generator_set">સેટ કરો</string>
+    <string name="generator_edit_hint">સંખ્યા લખવા માટે ટૅપ કરો</string>
+    <string name="generator_third_down">−⅓ ઑક્ટે.</string>
+    <string name="generator_third_up">+⅓ ઑક્ટે.</string>
+    <string name="generator_third_down_spoken">એક તૃતીયાંશ ઑક્ટેવ નીચે</string>
+    <string name="generator_third_up_spoken">એક તૃતીયાંશ ઑક્ટેવ ઉપર</string>
+    <string name="generator_shape">તરંગનો આકાર</string>
+    <string name="generator_shape_sine">સાઇન</string>
+    <string name="generator_shape_square">સ્ક્વેર</string>
+    <string name="generator_shape_triangle">ટ્રાયેંગલ</string>
+    <string name="generator_shape_saw">સૉટૂથ</string>
+    <string name="generator_level">લેવલ</string>
+    <string name="generator_output">સ્પીકર</string>
+    <string name="generator_output_both">બંને</string>
+    <string name="generator_output_left">ડાબું</string>
+    <string name="generator_output_right">જમણું</string>
+    <string name="generator_output_opposite">જમણું ઊલટું</string>
+    <string name="generator_sweep_from">શરૂઆત</string>
+    <string name="generator_sweep_to">અંત</string>
+    <string name="generator_sweep_time">સમય</string>
+    <string name="generator_sweep_repeat">ફરી વગાડો</string>
+    <string name="generator_pink_title">પિંક નૉઇઝ</string>
+    <string name="generator_pink_text">દરેક ઑક્ટેવમાં સરખી ઊર્જા હોય છે, લગભગ સંગીતની જેમ. સ્પીકર સેટ કરવા અને રૂમમાં અવાજ કેવો સંભળાય છે તે તપાસવા વાપરો.</string>
+    <string name="generator_white_title">વ્હાઇટ નૉઇઝ</string>
+    <string name="generator_white_text">દરેક ફ્રીક્વન્સી પર સરખી ઊર્જા હોવાથી અવાજ તીણો લાગે છે. સિગ્નલનો માર્ગ તપાસવા વાપરો.</string>
+    <string name="generator_phone_speaker_note">આટલી ઓછી ફ્રીક્વન્સી પર ફોનના સ્પીકરમાંથી અવાજ ભાગ્યે જ સંભળાય છે. હેડફોન કે સ્પીકર જોડો.</string>
+    <string name="generator_help_level_title">લેવલ</string>
+    <string name="generator_help_level_text">ફોન પર સ્વચ્છ સાઇન ટોન માટે મહત્તમ લેવલ 0 dB છે. જનરેટર હંમેશાં −20 dB થી શરૂ થાય છે. ઍમ્પ્લિફાયરનું વૉલ્યુમ ધીમે ધીમે વધારો. ટેસ્ટ સિગ્નલથી કાન અને ટ્વીટરને નુકસાન થઈ શકે છે.</string>
+    <string name="generator_help_sweep_title">સ્વીપ</string>
+    <string name="generator_help_sweep_text">દર સેકંડે ટોન એકસરખી સંખ્યામાં ઑક્ટેવ ઉપર જાય છે. ખખડાટ, અનુનાદ અને જ્યાં અવાજ મંદ પડે છે એવી જગ્યાઓ એક પછી એક ઓળખી શકાય છે.</string>
+    <string name="generator_help_noise_title">પિંક અને વ્હાઇટ નૉઇઝ</string>
+    <string name="generator_help_noise_text">પિંક નૉઇઝ વગાડો અને સ્પેક્ટ્રમ ખોલો. સારી સિસ્ટમમાં બાર લગભગ એકસરખી ઊંચાઈના દેખાય છે.</string>
+    <string name="generator_help_output_title">સ્પીકર</string>
+    <string name="generator_help_output_text">કેબલની અદલાબદલી થઈ છે કે નહીં તે જાણવા વારાફરતી “ડાબું” અને “જમણું” પસંદ કરો. “જમણું ઊલટું” પસંદ કરતાં બંને સ્પીકરની વચ્ચે અવાજ પાતળો અને પોલો લાગવો જોઈએ. જો અવાજ વધુ ભરાવદાર લાગે તો એક સ્પીકરના તાર ઊલટા જોડાયેલા છે.</string>
+    <string name="generator_help_tabs_title">મીટર સાથે પણ ચાલે છે</string>
+    <string name="generator_help_tabs_text">બીજું ટૅબ ખોલો તો પણ સિગ્નલ વાગતું રહે છે. તેને બંધ કરવા ઉપરનું સ્પીકર બટન દબાવો.</string>
+</resources>

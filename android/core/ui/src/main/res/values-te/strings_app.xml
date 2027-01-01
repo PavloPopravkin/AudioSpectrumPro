@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from te.lproj/App.strings. Do not edit. -->
+<resources>
+    <string name="app_tab_spectrum">స్పెక్ట్రమ్</string>
+    <string name="app_tab_levels">స్థాయిలు</string>
+    <string name="app_tab_room">గది</string>
+    <string name="app_tab_tuner">ట్యూనర్</string>
+    <string name="app_tab_generator">జనరేటర్</string>
+    <string name="app_settings">సెట్టింగ్‌లు</string>
+    <string name="app_help">సహాయం</string>
+    <string name="app_done">పూర్తయింది</string>
+    <string name="app_cancel">రద్దు</string>
+    <string name="app_share">షేర్ చేయండి</string>
+    <string name="app_delete">తొలగించండి</string>
+    <string name="app_try_again">మళ్లీ ప్రయత్నించండి</string>
+    <string name="app_continue_button">కొనసాగించండి</string>
+    <string name="app_mic_ask_title">మీ చుట్టూ ఉన్న శబ్దాన్ని చూడండి</string>
+    <string name="app_mic_ask_text">మైక్రోఫోన్ ద్వారా అందే శబ్దాన్ని ఈ యాప్ కొలుస్తుంది. శబ్దాన్ని ఈ ఫోన్‌లోనే ప్రాసెస్ చేస్తుంది. దాన్ని రికార్డ్ చేయదు, ఎక్కడికీ పంపదు.</string>
+    <string name="app_mic_denied_title">మైక్రోఫోన్ ఆఫ్‌లో ఉంది</string>
+    <string name="app_mic_denied_text">ఫోన్ సెట్టింగ్‌లలో Audio Spectrum Proకి మైక్రోఫోన్ వాడేందుకు అనుమతివ్వండి. ఈ అనుమతి లేకున్నా జనరేటర్ పనిచేస్తుంది.</string>
+    <string name="app_mic_failed_title">మైక్రోఫోన్ నుంచి శబ్దం రావడం లేదు</string>
+    <string name="app_mic_failed_text">వేరే యాప్ మైక్రోఫోన్‌ను వాడుతుండవచ్చు. కాల్‌లను ముగించి, రికార్డింగ్ యాప్‌లను మూసివేసి మళ్లీ ప్రయత్నించండి.</string>
+    <string name="app_open_settings">ఫోన్ సెట్టింగ్‌లు తెరవండి</string>
+    <string name="app_unit_hz">Hz</string>
+    <string name="app_unit_k_hz">kHz</string>
+    <string name="app_unit_d_b">dB</string>
+    <string name="app_unit_seconds">s</string>
+    <string name="app_language">భాష</string>
+    <string name="app_language_system">ఫోన్ భాష</string>
+    <string name="app_theme">థీమ్</string>
+    <string name="app_theme_system">ఫోన్ థీమ్</string>
+    <string name="app_theme_light">లైట్</string>
+    <string name="app_theme_dark">డార్క్</string>
+    <string name="app_theme_stage">వేదిక</string>
+    <string name="app_theme_stage_note">వెలుతురు తక్కువగా ఉండే చోట్ల “వేదిక” థీమ్ మసక ఎరుపు కాంతిని ఇస్తుంది. స్క్రీన్ వెలుగు మీ ముఖంపై పడదు, కళ్లూ అలసిపోవు.</string>
+    <string name="app_statistics">మీ గుర్తింపు వెల్లడించకుండా గణాంకాలు పంపండి</string>
+    <string name="app_statistics_note">మీరు వాడే స్క్రీన్‌లు, ఫీచర్‌లు, భాష, పరికరం రకం గురించిన సమాచారం మాత్రమే పంపుతాం. శబ్దం, పేరు, లొకేషన్ పంపం. ప్రకటనలు ఉండవు.</string>
+    <string name="app_rate">యాప్‌కు రేటింగ్ ఇవ్వండి</string>
+    <string name="app_recommend">స్నేహితుడికి సిఫార్సు చేయండి</string>
+    <string name="app_support">సహాయం, సంప్రదింపు</string>
+    <string name="app_privacy_policy">గోప్యతా విధానం</string>
+    <string name="app_stop_generator">జనరేటర్‌ను ఆపండి</string>
+    <string name="app_microphone_usage">శబ్ద స్పెక్ట్రమ్, శబ్ద స్థాయి, గదిలో ప్రతిధ్వని, పిచ్ కొలవడానికి ఈ యాప్ మైక్రోఫోన్‌ను వాడుతుంది. శబ్దాన్ని ఈ పరికరంలోనే ప్రాసెస్ చేస్తుంది. దాన్ని రికార్డ్ చేయదు, ఎవరితోనూ షేర్ చేయదు.</string>
+</resources>

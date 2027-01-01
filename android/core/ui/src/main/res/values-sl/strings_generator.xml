@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from sl.lproj/Generator.strings. Do not edit. -->
+<resources>
+    <string name="generator_title">Generator</string>
+    <string name="generator_kind_tone">Ton</string>
+    <string name="generator_kind_sweep">Sweep</string>
+    <string name="generator_kind_pink">Rožnati</string>
+    <string name="generator_kind_white">Beli</string>
+    <string name="generator_play">Predvajaj</string>
+    <string name="generator_stop">Ustavi</string>
+    <string name="generator_frequency">Frekvenca</string>
+    <string name="generator_enter_frequency">Vnesite frekvenco</string>
+    <string name="generator_enter_frequency_note">Od 20 do 20 000 Hz</string>
+    <string name="generator_set">Nastavi</string>
+    <string name="generator_edit_hint">Tapnite za vnos števila</string>
+    <string name="generator_third_down">−⅓ okt.</string>
+    <string name="generator_third_up">+⅓ okt.</string>
+    <string name="generator_third_down_spoken">Tretjino oktave nižje</string>
+    <string name="generator_third_up_spoken">Tretjino oktave višje</string>
+    <string name="generator_shape">Valovna oblika</string>
+    <string name="generator_shape_sine">Sinusna</string>
+    <string name="generator_shape_square">Pravokotna</string>
+    <string name="generator_shape_triangle">Trikotna</string>
+    <string name="generator_shape_saw">Žagasta</string>
+    <string name="generator_level">Raven</string>
+    <string name="generator_output">Zvočniki</string>
+    <string name="generator_output_both">Oba</string>
+    <string name="generator_output_left">Levi</string>
+    <string name="generator_output_right">Desni</string>
+    <string name="generator_output_opposite">Desni (−)</string>
+    <string name="generator_sweep_from">Od</string>
+    <string name="generator_sweep_to">Do</string>
+    <string name="generator_sweep_time">Čas</string>
+    <string name="generator_sweep_repeat">Ponovi</string>
+    <string name="generator_pink_title">Rožnati šum</string>
+    <string name="generator_pink_text">V vsaki oktavi ima enako količino energije, zato je po spektru podoben glasbi. Uporabite ga za nastavitev zvočnikov in preverjanje akustike prostora.</string>
+    <string name="generator_white_title">Beli šum</string>
+    <string name="generator_white_text">Pri vsaki frekvenci ima enako količino energije, zato zveni svetlo. Uporabite ga za preverjanje signalne poti.</string>
+    <string name="generator_phone_speaker_note">Tako nizek ton se iz zvočnika telefona komaj sliši. Priključite slušalke ali zunanji zvočnik.</string>
+    <string name="generator_help_level_title">Raven</string>
+    <string name="generator_help_level_text">0 dB je najvišja raven, pri kateri lahko telefon predvaja sinusni ton brez popačenja. Generator vedno začne pri −20 dB. Glasnost na ojačevalniku povečujte počasi, saj lahko preizkusni signali poškodujejo sluh in visokotonce.</string>
+    <string name="generator_help_sweep_title">Sweep</string>
+    <string name="generator_help_sweep_text">Ton se vsako sekundo zviša za enako število oktav. Med dviganjem tona boste slišali, kje kaj rožlja, kje se pojavijo resonance in kje zvok oslabi.</string>
+    <string name="generator_help_noise_title">Rožnati in beli šum</string>
+    <string name="generator_help_noise_text">Predvajajte rožnati šum in odprite zavihek Spekter. Pri dobro nastavljenem sistemu so v prikazu Stolpci vsi stolpci približno enako visoki.</string>
+    <string name="generator_help_output_title">Zvočniki</string>
+    <string name="generator_help_output_text">Z možnostma Levi in Desni preverite, ali sta kabla zamenjana. Možnost »Desni (−)« obrne polariteto desnega kanala. Zvok na sredini med zvočnikoma naj bi bil takrat tanek in votel. Če je tako polnejši, je eden od zvočnikov priključen z obrnjeno polariteto.</string>
+    <string name="generator_help_tabs_title">Merjenje z generatorjem</string>
+    <string name="generator_help_tabs_text">Ko odprete drug zavihek, se signal še naprej predvaja. Ustavite ga z gumbom z ikono zvočnika na vrhu zaslona.</string>
+</resources>

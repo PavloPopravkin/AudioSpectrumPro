@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from bn.lproj/App.strings. Do not edit. -->
+<resources>
+    <string name="app_tab_spectrum">স্পেকট্রাম</string>
+    <string name="app_tab_levels">লেভেল</string>
+    <string name="app_tab_room">ঘর</string>
+    <string name="app_tab_tuner">টিউনার</string>
+    <string name="app_tab_generator">জেনারেটর</string>
+    <string name="app_settings">সেটিংস</string>
+    <string name="app_help">সহায়তা</string>
+    <string name="app_done">হয়েছে</string>
+    <string name="app_cancel">বাতিল</string>
+    <string name="app_share">শেয়ার করুন</string>
+    <string name="app_delete">মুছুন</string>
+    <string name="app_try_again">আবার চেষ্টা করুন</string>
+    <string name="app_continue_button">চালিয়ে যান</string>
+    <string name="app_mic_ask_title">চারপাশের শব্দ দেখুন</string>
+    <string name="app_mic_ask_text">অ্যাপটি মাইক্রোফোনে ধরা পড়া শব্দ মাপে। শব্দ এই ফোনেই থাকে। তা রেকর্ড করা হয় না বা কোথাও পাঠানো হয় না।</string>
+    <string name="app_mic_denied_title">মাইক্রোফোন বন্ধ আছে</string>
+    <string name="app_mic_denied_text">ফোনের সেটিংসে Audio Spectrum Pro-কে মাইক্রোফোন ব্যবহারের অনুমতি দিন। মাইক্রোফোন ছাড়াও জেনারেটর কাজ করে।</string>
+    <string name="app_mic_failed_title">মাইক্রোফোন থেকে শব্দ আসছে না</string>
+    <string name="app_mic_failed_text">অন্য কোনো অ্যাপ হয়তো মাইক্রোফোন ব্যবহার করছে। কল শেষ করে রেকর্ডার বন্ধ করুন। তারপর আবার চেষ্টা করুন।</string>
+    <string name="app_open_settings">ফোনের সেটিংস খুলুন</string>
+    <string name="app_unit_hz">Hz</string>
+    <string name="app_unit_k_hz">kHz</string>
+    <string name="app_unit_d_b">dB</string>
+    <string name="app_unit_seconds">s</string>
+    <string name="app_language">ভাষা</string>
+    <string name="app_language_system">ফোনের মতো</string>
+    <string name="app_theme">থিম</string>
+    <string name="app_theme_system">ফোনের মতো</string>
+    <string name="app_theme_light">লাইট</string>
+    <string name="app_theme_dark">ডার্ক</string>
+    <string name="app_theme_stage">মঞ্চ</string>
+    <string name="app_theme_stage_note">অন্ধকার জায়গায় ব্যবহারের জন্য ‘মঞ্চ’ থিমে মৃদু লাল আলো থাকে। এতে মুখে আলো পড়ে না, চোখেও চাপ পড়ে না।</string>
+    <string name="app_statistics">পরিচয় গোপন রেখে পরিসংখ্যান পাঠান</string>
+    <string name="app_statistics_note">শুধু কোন স্ক্রিন ও ফিচার ব্যবহার করা হয়, ভাষা এবং ডিভাইসের ধরন সম্পর্কে তথ্য পাঠানো হয়। শব্দ, নাম বা অবস্থান পাঠানো হয় না। কোনো বিজ্ঞাপন নেই।</string>
+    <string name="app_rate">অ্যাপটিকে রেটিং দিন</string>
+    <string name="app_recommend">বন্ধুকে অ্যাপটির কথা বলুন</string>
+    <string name="app_support">সহায়তা ও যোগাযোগ</string>
+    <string name="app_privacy_policy">গোপনীয়তা নীতি</string>
+    <string name="app_stop_generator">জেনারেটর বন্ধ করুন</string>
+    <string name="app_microphone_usage">শব্দের স্পেকট্রাম, লেভেল, পিচ ও ঘরের প্রতিধ্বনি মাপতে মাইক্রোফোন লাগে। শব্দ এই ডিভাইসেই বিশ্লেষণ করা হয়। তা রেকর্ড বা শেয়ার করা হয় না।</string>
+</resources>

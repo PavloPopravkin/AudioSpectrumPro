@@ -1,0 +1,1 @@
+Spectrum analyzer, decibel meter, instrument tuner, room echo and tone generator

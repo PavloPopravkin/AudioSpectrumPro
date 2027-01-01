@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from tr.lproj/App.strings. Do not edit. -->
+<resources>
+    <string name="app_tab_spectrum">Spektrum</string>
+    <string name="app_tab_levels">Seviyeler</string>
+    <string name="app_tab_room">Oda</string>
+    <string name="app_tab_tuner">Akort</string>
+    <string name="app_tab_generator">Üreteç</string>
+    <string name="app_settings">Ayarlar</string>
+    <string name="app_help">Yardım</string>
+    <string name="app_done">Bitti</string>
+    <string name="app_cancel">Vazgeç</string>
+    <string name="app_share">Paylaş</string>
+    <string name="app_delete">Sil</string>
+    <string name="app_try_again">Tekrar dene</string>
+    <string name="app_continue_button">Sürdür</string>
+    <string name="app_mic_ask_title">Çevrenizdeki sesleri görün</string>
+    <string name="app_mic_ask_text">Uygulama, mikrofonun aldığı sesleri ölçer. Sesler yalnızca bu telefonda işlenir, kaydedilmez ve hiçbir yere gönderilmez.</string>
+    <string name="app_mic_denied_title">Mikrofon kapalı</string>
+    <string name="app_mic_denied_text">Telefon ayarlarında Audio Spectrum Pro uygulamasına mikrofon erişimi verin. Üreteç mikrofon olmadan da çalışır.</string>
+    <string name="app_mic_failed_title">Mikrofondan ses gelmiyor</string>
+    <string name="app_mic_failed_text">Başka bir uygulama mikrofonu kullanıyor olabilir. Görüşmeleri sonlandırıp kayıt uygulamalarını kapatın ve tekrar deneyin.</string>
+    <string name="app_open_settings">Ayarlar’ı aç</string>
+    <string name="app_unit_hz">Hz</string>
+    <string name="app_unit_k_hz">kHz</string>
+    <string name="app_unit_d_b">dB</string>
+    <string name="app_unit_seconds">s</string>
+    <string name="app_language">Dil</string>
+    <string name="app_language_system">Telefonla aynı</string>
+    <string name="app_theme">Tema</string>
+    <string name="app_theme_system">Telefonla aynı</string>
+    <string name="app_theme_light">Açık</string>
+    <string name="app_theme_dark">Koyu</string>
+    <string name="app_theme_stage">Sahne</string>
+    <string name="app_theme_stage_note">Sahne teması karanlık salonlar için tasarlandı. Loş kırmızı ışık yüzünüzü aydınlatmaz, gözlerinizi yormaz.</string>
+    <string name="app_statistics">Anonim istatistik gönder</string>
+    <string name="app_statistics_note">Yalnızca kullanılan ekranlar ve özellikler, dil ve aygıt türü hakkında bilgi gönderilir. Ses, ad ve konum bilgisi toplanmaz. Reklam gösterilmez.</string>
+    <string name="app_rate">Uygulamayı puanla</string>
+    <string name="app_recommend">Arkadaşına öner</string>
+    <string name="app_support">Yardım ve iletişim</string>
+    <string name="app_privacy_policy">Gizlilik politikası</string>
+    <string name="app_stop_generator">Üreteci durdur</string>
+    <string name="app_microphone_usage">Mikrofon, sesin spektrumunu, seviyesini ve perdesini ölçmek ve odanın çınlama süresini belirlemek için kullanılır. Ses bu aygıtta işlenir, kaydedilmez ve paylaşılmaz.</string>
+</resources>

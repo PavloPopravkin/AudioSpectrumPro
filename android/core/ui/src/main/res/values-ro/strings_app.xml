@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from ro.lproj/App.strings. Do not edit. -->
+<resources>
+    <string name="app_tab_spectrum">Spectru</string>
+    <string name="app_tab_levels">Niveluri</string>
+    <string name="app_tab_room">Sală</string>
+    <string name="app_tab_tuner">Acordor</string>
+    <string name="app_tab_generator">Generator</string>
+    <string name="app_settings">Configurări</string>
+    <string name="app_help">Ajutor</string>
+    <string name="app_done">OK</string>
+    <string name="app_cancel">Renunțați</string>
+    <string name="app_share">Partajați</string>
+    <string name="app_delete">Ștergeți</string>
+    <string name="app_try_again">Reîncercați</string>
+    <string name="app_continue_button">Continuați</string>
+    <string name="app_mic_ask_title">Vedeți sunetele din jur</string>
+    <string name="app_mic_ask_text">Aplicația măsoară sunetul captat de microfon. Sunetul rămâne pe acest telefon. Aplicația nu îl înregistrează și nu îl trimite nicăieri.</string>
+    <string name="app_mic_denied_title">Microfonul este oprit</string>
+    <string name="app_mic_denied_text">În Configurări, permiteți aplicației Audio Spectrum Pro să acceseze microfonul. Generatorul funcționează și fără microfon.</string>
+    <string name="app_mic_failed_title">Microfonul nu captează sunet</string>
+    <string name="app_mic_failed_text">Este posibil ca altă aplicație să folosească microfonul. Încheiați apelurile, închideți aplicațiile de înregistrare și încercați din nou.</string>
+    <string name="app_open_settings">Deschideți Configurări</string>
+    <string name="app_unit_hz">Hz</string>
+    <string name="app_unit_k_hz">kHz</string>
+    <string name="app_unit_d_b">dB</string>
+    <string name="app_unit_seconds">s</string>
+    <string name="app_language">Limbă</string>
+    <string name="app_language_system">Limba telefonului</string>
+    <string name="app_theme">Temă</string>
+    <string name="app_theme_system">Tema telefonului</string>
+    <string name="app_theme_light">Luminoasă</string>
+    <string name="app_theme_dark">Întunecată</string>
+    <string name="app_theme_stage">Scenă</string>
+    <string name="app_theme_stage_note">Tema Scenă folosește o lumină roșie discretă, potrivită pentru sălile întunecate. Nu vă luminează fața și nu vă obosește ochii.</string>
+    <string name="app_statistics">Trimiteți statistici anonime</string>
+    <string name="app_statistics_note">Doar informații despre ecranele și funcțiile utilizate, limbă și tipul dispozitivului. Fără sunet, nume, date de localizare sau reclame.</string>
+    <string name="app_rate">Evaluați aplicația</string>
+    <string name="app_recommend">Recomandați aplicația unui prieten</string>
+    <string name="app_support">Ajutor și contact</string>
+    <string name="app_privacy_policy">Politica de confidențialitate</string>
+    <string name="app_stop_generator">Opriți generatorul</string>
+    <string name="app_microphone_usage">Aplicația folosește microfonul pentru a măsura spectrul sonor, nivelul sonor, timpul de reverberație al sălii și înălțimea sunetului. Sunetul este procesat pe acest dispozitiv, fără a fi înregistrat sau partajat.</string>
+</resources>

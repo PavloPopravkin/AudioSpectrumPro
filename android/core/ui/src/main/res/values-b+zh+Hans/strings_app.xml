@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from zh-Hans.lproj/App.strings. Do not edit. -->
+<resources>
+    <string name="app_tab_spectrum">频谱</string>
+    <string name="app_tab_levels">声级</string>
+    <string name="app_tab_room">室内声学</string>
+    <string name="app_tab_tuner">调音器</string>
+    <string name="app_tab_generator">信号发生器</string>
+    <string name="app_settings">设置</string>
+    <string name="app_help">帮助</string>
+    <string name="app_done">完成</string>
+    <string name="app_cancel">取消</string>
+    <string name="app_share">分享</string>
+    <string name="app_delete">删除</string>
+    <string name="app_try_again">重试</string>
+    <string name="app_continue_button">继续</string>
+    <string name="app_mic_ask_title">看见身边的声音</string>
+    <string name="app_mic_ask_text">本 App 测量麦克风采集的声音。声音仅在本机处理，不会录音，也不会发送到任何地方。</string>
+    <string name="app_mic_denied_title">麦克风已关闭</string>
+    <string name="app_mic_denied_text">请在手机的“设置”中允许 Audio Spectrum Pro 访问麦克风。无需麦克风也能使用信号发生器。</string>
+    <string name="app_mic_failed_title">麦克风未收到声音</string>
+    <string name="app_mic_failed_text">其他 App 可能正在使用麦克风。请结束通话并关闭录音 App，然后重试。</string>
+    <string name="app_open_settings">打开设置</string>
+    <string name="app_unit_hz">Hz</string>
+    <string name="app_unit_k_hz">kHz</string>
+    <string name="app_unit_d_b">dB</string>
+    <string name="app_unit_seconds">s</string>
+    <string name="app_language">语言</string>
+    <string name="app_language_system">跟随系统</string>
+    <string name="app_theme">主题</string>
+    <string name="app_theme_system">跟随系统</string>
+    <string name="app_theme_light">浅色</string>
+    <string name="app_theme_dark">深色</string>
+    <string name="app_theme_stage">舞台</string>
+    <string name="app_theme_stage_note">“舞台”主题适合光线昏暗的场地。屏幕发出微弱的红光，不会照亮你的脸，眼睛也不易疲劳。</string>
+    <string name="app_statistics">发送匿名统计数据</string>
+    <string name="app_statistics_note">只统计并发送界面和功能的使用情况、语言和设备类型。不收集声音、姓名或位置信息。无广告。</string>
+    <string name="app_rate">为 App 评分</string>
+    <string name="app_recommend">推荐给朋友</string>
+    <string name="app_support">帮助与联系</string>
+    <string name="app_privacy_policy">隐私政策</string>
+    <string name="app_stop_generator">停止信号发生器</string>
+    <string name="app_microphone_usage">麦克风用于测量频谱、声级、室内混响时间和音高。声音在本机处理，不会被录制或共享。</string>
+</resources>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from ar.lproj/Generator.strings. Do not edit. -->
+<resources>
+    <string name="generator_title">المولّد</string>
+    <string name="generator_kind_tone">نغمة</string>
+    <string name="generator_kind_sweep">مسح</string>
+    <string name="generator_kind_pink">وردي</string>
+    <string name="generator_kind_white">أبيض</string>
+    <string name="generator_play">تشغيل</string>
+    <string name="generator_stop">إيقاف</string>
+    <string name="generator_frequency">التردد</string>
+    <string name="generator_enter_frequency">أدخل التردد</string>
+    <string name="generator_enter_frequency_note">من 20 إلى 20000 Hz</string>
+    <string name="generator_set">تعيين</string>
+    <string name="generator_edit_hint">اضغط لإدخال رقم</string>
+    <string name="generator_third_down">‎−⅓ أوكتاف</string>
+    <string name="generator_third_up">‎+⅓ أوكتاف</string>
+    <string name="generator_third_down_spoken">خفض بمقدار ثلث أوكتاف</string>
+    <string name="generator_third_up_spoken">رفع بمقدار ثلث أوكتاف</string>
+    <string name="generator_shape">الشكل</string>
+    <string name="generator_shape_sine">جيبية</string>
+    <string name="generator_shape_square">مربّعة</string>
+    <string name="generator_shape_triangle">مثلثية</string>
+    <string name="generator_shape_saw">سنّ المنشار</string>
+    <string name="generator_level">المستوى</string>
+    <string name="generator_output">مكبّرات الصوت</string>
+    <string name="generator_output_both">كلاهما</string>
+    <string name="generator_output_left">الأيسر</string>
+    <string name="generator_output_right">الأيمن</string>
+    <string name="generator_output_opposite">عكس قطبية الأيمن</string>
+    <string name="generator_sweep_from">من</string>
+    <string name="generator_sweep_to">إلى</string>
+    <string name="generator_sweep_time">المدة</string>
+    <string name="generator_sweep_repeat">تكرار</string>
+    <string name="generator_pink_title">الضجيج الوردي</string>
+    <string name="generator_pink_text">تتوزّع الطاقة بالتساوي على الأوكتافات، كما في الموسيقى تقريبًا. استخدمه لضبط مكبّرات الصوت وفحص صوتيات الغرفة.</string>
+    <string name="generator_white_title">الضجيج الأبيض</string>
+    <string name="generator_white_text">تتساوى الطاقة عند كل الترددات، لذا يبدو صوته حادًا. استخدمه لفحص مسار الإشارة.</string>
+    <string name="generator_phone_speaker_note">عند هذا التردد المنخفض، بالكاد يُسمع صوت مكبّر الهاتف. وصّل سماعات رأس أو مكبّر صوت خارجيًا.</string>
+    <string name="generator_help_level_title">المستوى</string>
+    <string name="generator_help_level_text">أعلى مستوى لموجة جيبية يمكن للهاتف إخراجها بلا تشويه هو 0 dB. يبدأ المولّد دائمًا عند ‎−20 dB. ارفع مستوى صوت المضخّم تدريجيًا. قد تضرّ إشارات الاختبار بسمعك وتتلف مكبّرات الترددات العالية.</string>
+    <string name="generator_help_sweep_title">مسح</string>
+    <string name="generator_help_sweep_text">ترتفع النغمة بعدد ثابت من الأوكتافات كل ثانية. ستسمع الخشخشة والرنين وتلاحظ أين يخفت الصوت أو يكاد يختفي.</string>
+    <string name="generator_help_noise_title">الضجيج الوردي والأبيض</string>
+    <string name="generator_help_noise_text">شغّل الضجيج الوردي وافتح تبويب «الطيف». في وضع «أعمدة»، تكون الأعمدة متقاربة الارتفاع إذا كان النظام الصوتي جيدًا.</string>
+    <string name="generator_help_output_title">مكبّرات الصوت</string>
+    <string name="generator_help_output_text">اختر «الأيسر» ثم «الأيمن» للتأكد من توصيل كل كابل بالجهة الصحيحة. عند اختيار «عكس قطبية الأيمن»، يُفترض أن يبدو الصوت ضعيفًا وأجوف في المنتصف بين المكبّرين. إذا بدا أكثر امتلاءً، فهذا يعني أن قطبي أحد المكبّرين موصولان بالعكس.</string>
+    <string name="generator_help_tabs_title">التشغيل أثناء القياس</string>
+    <string name="generator_help_tabs_text">يستمر تشغيل الإشارة عند فتح تبويب آخر. اضغط على زر مكبّر الصوت في الأعلى لإيقافها.</string>
+</resources>

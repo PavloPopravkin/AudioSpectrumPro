@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from en.lproj/Generator.strings. Do not edit. -->
+<resources>
+    <string name="generator_title">Generator</string>
+    <!-- Four kinds of a test signal in one row of buttons: keep each to one short word. A steady tone. -->
+    <string name="generator_kind_tone">Tone</string>
+    <!-- A tone that rises from low to high. -->
+    <string name="generator_kind_sweep">Sweep</string>
+    <!-- Pink noise. -->
+    <string name="generator_kind_pink">Pink</string>
+    <!-- White noise. -->
+    <string name="generator_kind_white">White</string>
+    <string name="generator_play">Play</string>
+    <string name="generator_stop">Stop</string>
+    <string name="generator_frequency">Frequency</string>
+    <!-- Title of the dialog where a number is typed. -->
+    <string name="generator_enter_frequency">Enter a frequency</string>
+    <string name="generator_enter_frequency_note">From 20 to 20000 Hz</string>
+    <!-- Button of that dialog. -->
+    <string name="generator_set">Set</string>
+    <!-- VoiceOver: what a tap on the large number does. -->
+    <string name="generator_edit_hint">Tap to type a number</string>
+    <!-- Button: a third of an octave. "oct" = octave, short. -->
+    <string name="generator_third_down">−⅓ oct</string>
+    <string name="generator_third_up">+⅓ oct</string>
+    <!-- VoiceOver for the two buttons above. -->
+    <string name="generator_third_down_spoken">Down a third of an octave</string>
+    <string name="generator_third_up_spoken">Up a third of an octave</string>
+    <!-- Shape of the wave. -->
+    <string name="generator_shape">Shape</string>
+    <string name="generator_shape_sine">Sine</string>
+    <string name="generator_shape_square">Square</string>
+    <string name="generator_shape_triangle">Triangle</string>
+    <string name="generator_shape_saw">Sawtooth</string>
+    <!-- How loud the signal is. -->
+    <string name="generator_level">Level</string>
+    <!-- Which speakers play. -->
+    <string name="generator_output">Speakers</string>
+    <string name="generator_output_both">Both</string>
+    <string name="generator_output_left">Left</string>
+    <string name="generator_output_right">Right</string>
+    <!-- The right speaker gets the signal upside down (inverted polarity). -->
+    <string name="generator_output_opposite">Right inverted</string>
+    <!-- First frequency of a sweep. -->
+    <string name="generator_sweep_from">From</string>
+    <!-- Last frequency of a sweep. -->
+    <string name="generator_sweep_to">To</string>
+    <!-- How long one pass of the sweep takes. -->
+    <string name="generator_sweep_time">Time</string>
+    <!-- Switch: the sweep starts again when it has ended. -->
+    <string name="generator_sweep_repeat">Repeat</string>
+    <string name="generator_pink_title">Pink noise</string>
+    <string name="generator_pink_text">The same energy in every octave, close to music. For setting up speakers and looking at a room.</string>
+    <string name="generator_white_title">White noise</string>
+    <string name="generator_white_text">The same energy at every frequency, so it sounds bright. For checking a signal path.</string>
+    <!-- Warning while a low tone plays through the speaker of the phone. -->
+    <string name="generator_phone_speaker_note">The phone speaker is almost silent this low. Connect headphones or a speaker.</string>
+    <string name="generator_help_level_title">Level</string>
+    <string name="generator_help_level_text">0 dB is the loudest clean sine the phone can send out. The generator always starts at −20 dB. Turn the volume of the amplifier up slowly: test signals can damage ears and tweeters.</string>
+    <string name="generator_help_sweep_title">Sweep</string>
+    <string name="generator_help_sweep_text">The tone rises by the same number of octaves every second. Rattles, resonances and dead spots become audible one after another.</string>
+    <string name="generator_help_noise_title">Pink and white noise</string>
+    <string name="generator_help_noise_text">Play pink noise and open the spectrum: in the bars view a good system looks level.</string>
+    <string name="generator_help_output_title">Speakers</string>
+    <string name="generator_help_output_text">Left and right find a swapped cable. With \"Right inverted\" a pair must sound thin and hollow in the middle. If it sounds fuller that way, one speaker is wired the wrong way round.</string>
+    <string name="generator_help_tabs_title">Works beside the meters</string>
+    <string name="generator_help_tabs_text">The signal goes on when you open another tab. The speaker button at the top stops it.</string>
+</resources>

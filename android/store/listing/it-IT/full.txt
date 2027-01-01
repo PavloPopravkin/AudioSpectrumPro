@@ -1,0 +1,29 @@
+Audio Spectrum Pro trasforma il tuo telefono o tablet in un kit di strumenti per misurare il suono: fonometro in decibel, analizzatore di spettro, oscilloscopio, accordatore e generatore di toni. L’app si mette in ascolto appena la apri. In un secondo vedi la frequenza dominante, la nota corrispondente e il livello sonoro.
+
+È pensata per chi mixa dal vivo, cura l’audio in chiesa o sul palco, suona uno strumento, registra a casa o vuole semplicemente sapere quanto rumore c’è in un posto.
+
+SPETTRO
+Vedi tutte le frequenze da 20 Hz a 20 kHz su un grafico fluido a colori. Ogni tono ha sempre lo stesso colore in tutta l’app. Tocca un punto della curva per leggerne i valori. Puoi bloccare la curva, mantenere i picchi o conservare una curva per confrontarla con la successiva. Passa alle 31 bande di un terzo d’ottava o usa l’oscilloscopio nella vista Onda. Se una frequenza spicca sulle altre, l’app ti dice quale, di quanto e come provare a correggerla con l’equalizzatore. Ti avvisa anche ai primi segni di effetto Larsen.
+
+LIVELLO SONORO E LOUDNESS
+Il livello è indicato a grandi cifre in dBA, dBC o dBZ. Vedi anche il minimo, la media, il massimo, la cronologia e il tempo di ascolto sicuro per l’udito a quel livello. Puoi calibrare il fonometro con un altro strumento. Per le registrazioni e lo streaming puoi misurare la loudness secondo la norma EBU R 128. Vedi la loudness in LUFS, l’escursione e il true peak in tempo reale o per un file audio o video già pronto.
+
+RIVERBERO DELL’AMBIENTE (RT60)
+Appoggia il telefono e tocca “Misura”. Il telefono riproduce uno sweep e ascolta la risposta dell’ambiente. Vedi il tempo di riverbero complessivo e quello di ogni banda d’ottava. Una breve frase ti spiega cosa significa per il parlato e per la musica. Puoi anche battere le mani o far scoppiare un palloncino. Salva gli ambienti e confronta le misure prima e dopo.
+
+ACCORDATORE
+Chitarra, basso, ukulele, violino, viola, violoncello, mandolino, banjo e modalità cromatica, fino al si grave. Le indicazioni sono abbastanza grandi da poterle leggere anche dal leggio. Tocca una corda per sentirne la nota. Puoi scegliere accordature alternative, usare il capotasto e impostare il diapason di riferimento.
+
+GENERATORE DI TONI
+Un tono puro da 20 Hz a 20 kHz, uno sweep, rumore rosa e rumore bianco. Il generatore continua a suonare mentre osservi lo spettro, così puoi provare subito un diffusore.
+
+PENSATA PER IL LAVORO
+- Tema scuro, tema chiaro e tema Palco in rosso cupo, che non ti illumina il viso in una sala buia
+- Su telefono in verticale e in orizzontale, su tablet con un’interfaccia dedicata
+- 46 lingue
+- Funziona senza internet. Il suono viene analizzato sul dispositivo e non viene mai registrato né inviato
+- Gratis, senza pubblicità e senza account
+
+Il microfono del telefono non è uno strumento certificato. L’app indica chiaramente quando un valore è una stima e ti spiega come ottenere una misura più precisa.
+
+L’app non è un dispositivo medico e non diagnostica, tratta, cura o previene alcuna patologia. Se hai dubbi sul tuo udito, consulta un medico.

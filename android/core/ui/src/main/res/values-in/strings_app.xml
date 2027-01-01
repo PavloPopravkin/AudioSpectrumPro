@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from id.lproj/App.strings. Do not edit. -->
+<resources>
+    <string name="app_tab_spectrum">Spektrum</string>
+    <string name="app_tab_levels">Level</string>
+    <string name="app_tab_room">Ruangan</string>
+    <string name="app_tab_tuner">Tuner</string>
+    <string name="app_tab_generator">Generator</string>
+    <string name="app_settings">Pengaturan</string>
+    <string name="app_help">Bantuan</string>
+    <string name="app_done">Selesai</string>
+    <string name="app_cancel">Batalkan</string>
+    <string name="app_share">Bagikan</string>
+    <string name="app_delete">Hapus</string>
+    <string name="app_try_again">Coba lagi</string>
+    <string name="app_continue_button">Lanjutkan</string>
+    <string name="app_mic_ask_title">Lihat suara di sekitar Anda</string>
+    <string name="app_mic_ask_text">App mengukur suara yang ditangkap mikrofon. Suara hanya diproses di ponsel ini, tanpa direkam atau dikirim ke mana pun.</string>
+    <string name="app_mic_denied_title">Mikrofon mati</string>
+    <string name="app_mic_denied_text">Di Pengaturan, izinkan Audio Spectrum Pro mengakses mikrofon. Generator tetap bisa digunakan tanpa mikrofon.</string>
+    <string name="app_mic_failed_title">Tidak ada suara dari mikrofon</string>
+    <string name="app_mic_failed_text">Mikrofon mungkin sedang digunakan oleh app lain. Akhiri panggilan dan hentikan perekaman, lalu coba lagi.</string>
+    <string name="app_open_settings">Buka Pengaturan</string>
+    <string name="app_unit_hz">Hz</string>
+    <string name="app_unit_k_hz">kHz</string>
+    <string name="app_unit_d_b">dB</string>
+    <string name="app_unit_seconds">s</string>
+    <string name="app_language">Bahasa</string>
+    <string name="app_language_system">Ikuti ponsel</string>
+    <string name="app_theme">Tema</string>
+    <string name="app_theme_system">Ikuti ponsel</string>
+    <string name="app_theme_light">Terang</string>
+    <string name="app_theme_dark">Gelap</string>
+    <string name="app_theme_stage">Panggung</string>
+    <string name="app_theme_stage_note">Tema Panggung menggunakan cahaya merah redup di tempat gelap agar layar tidak menyinari wajah atau membuat mata lelah.</string>
+    <string name="app_statistics">Kirim statistik anonim</string>
+    <string name="app_statistics_note">App hanya mengirim data tentang layar dan fitur yang Anda gunakan, bahasa, serta jenis perangkat. Suara, nama, dan lokasi tidak dikirim. Tanpa iklan.</string>
+    <string name="app_rate">Nilai app</string>
+    <string name="app_recommend">Rekomendasikan kepada teman</string>
+    <string name="app_support">Bantuan dan kontak</string>
+    <string name="app_privacy_policy">Kebijakan privasi</string>
+    <string name="app_stop_generator">Hentikan generator</string>
+    <string name="app_microphone_usage">App menggunakan mikrofon untuk mengukur spektrum, level suara, waktu dengung ruangan, dan tinggi nada. Suara diproses di perangkat ini tanpa direkam atau dibagikan.</string>
+</resources>

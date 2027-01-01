@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/strings2android.py from vi.lproj/App.strings. Do not edit. -->
+<resources>
+    <string name="app_tab_spectrum">Phổ tần</string>
+    <string name="app_tab_levels">Mức âm</string>
+    <string name="app_tab_room">Phòng</string>
+    <string name="app_tab_tuner">Lên dây</string>
+    <string name="app_tab_generator">Máy phát</string>
+    <string name="app_settings">Cài đặt</string>
+    <string name="app_help">Trợ giúp</string>
+    <string name="app_done">Xong</string>
+    <string name="app_cancel">Hủy</string>
+    <string name="app_share">Chia sẻ</string>
+    <string name="app_delete">Xóa</string>
+    <string name="app_try_again">Thử lại</string>
+    <string name="app_continue_button">Tiếp tục</string>
+    <string name="app_mic_ask_title">Nhìn thấy âm thanh quanh bạn</string>
+    <string name="app_mic_ask_text">Ứng dụng đo âm thanh thu qua micrô. Âm thanh chỉ được xử lý trên điện thoại này, không được ghi lại hay gửi đi.</string>
+    <string name="app_mic_denied_title">Micrô đang tắt</string>
+    <string name="app_mic_denied_text">Trong Cài đặt, hãy cho phép Audio Spectrum Pro truy cập micrô. Bạn vẫn có thể dùng Máy phát mà không cần micrô.</string>
+    <string name="app_mic_failed_title">Micrô không thu được âm thanh</string>
+    <string name="app_mic_failed_text">Có thể ứng dụng khác đang dùng micrô. Hãy kết thúc cuộc gọi, dừng ghi âm rồi thử lại.</string>
+    <string name="app_open_settings">Mở Cài đặt</string>
+    <string name="app_unit_hz">Hz</string>
+    <string name="app_unit_k_hz">kHz</string>
+    <string name="app_unit_d_b">dB</string>
+    <string name="app_unit_seconds">s</string>
+    <string name="app_language">Ngôn ngữ</string>
+    <string name="app_language_system">Theo điện thoại</string>
+    <string name="app_theme">Chủ đề</string>
+    <string name="app_theme_system">Theo điện thoại</string>
+    <string name="app_theme_light">Sáng</string>
+    <string name="app_theme_dark">Tối</string>
+    <string name="app_theme_stage">Sân khấu</string>
+    <string name="app_theme_stage_note">Chủ đề Sân khấu dùng ánh sáng đỏ dịu ở nơi tối để màn hình không hắt sáng lên mặt hay làm mỏi mắt.</string>
+    <string name="app_statistics">Gửi thống kê ẩn danh</string>
+    <string name="app_statistics_note">Chỉ gửi thông tin về các màn hình và tính năng bạn sử dụng, ngôn ngữ và loại thiết bị. Không gửi âm thanh, tên hay vị trí. Không có quảng cáo.</string>
+    <string name="app_rate">Đánh giá ứng dụng</string>
+    <string name="app_recommend">Giới thiệu cho bạn bè</string>
+    <string name="app_support">Trợ giúp và liên hệ</string>
+    <string name="app_privacy_policy">Chính sách quyền riêng tư</string>
+    <string name="app_stop_generator">Dừng máy phát</string>
+    <string name="app_microphone_usage">Ứng dụng dùng micrô để đo phổ tần, mức âm, độ vang của phòng và cao độ. Âm thanh chỉ được xử lý trên thiết bị này, không được ghi lại hay chia sẻ.</string>
+</resources>

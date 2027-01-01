@@ -1,0 +1,29 @@
+Audio Spectrum Pro tekee puhelimesta tai tabletista monipuolisen äänenmittauslaitteen: siinä on desibelimittari, spektrianalysaattori, oskilloskooppi, viritin ja äänigeneraattori. Sovellus alkaa kuunnella heti, kun avaat sen. Sekunnin kuluessa näet voimakkaimman taajuuden, sitä vastaavan sävelen ja äänitason.
+
+Sovellus sopii sinulle, jos miksaat liveääntä, vastaat kirkon tai lavan äänentoistosta, soitat, äänität kotona tai haluat vain tietää, kuinka kova ääni ympärilläsi on.
+
+SPEKTRI
+Näet kaikki taajuudet 20 hertsistä 20 kilohertsiin sulavasti piirtyvänä värikäyränä. Sama sävel näkyy aina samalla värillä kaikkialla sovelluksessa. Kosketa mitä tahansa käyrän kohtaa nähdäksesi sen arvot. Voit pysäyttää käyrän, pitää huiput näkyvissä tai säilyttää yhden käyrän vertailua varten. Voit myös valita 31 terssikaistaa tai oskilloskoopin. Jos jokin taajuus korostuu, sovellus kertoo, mikä taajuus on kyseessä, kuinka paljon se korostuu ja mitä säätöä taajuuskorjaimessa kannattaa kokeilla. Saat varoituksen myös alkavasta kierrosta.
+
+ÄÄNITASO JA ÄÄNEKKYYS
+Näet äänitason isoin numeroin yksikössä dBA, dBC tai dBZ. Näet myös pienimmän ja suurimman arvon, keskiarvon, mittaushistorian ja kuulolle turvallisen kuunteluajan tällä tasolla. Voit kalibroida mittarin toisen mittarin avulla. Tallenteiden ja suoratoistolähetysten äänekkyyttä voit mitata EBU R 128 -suosituksen mukaan. Saat äänekkyyden LUFS-yksikköinä, vaihteluvälin ja true peak -arvon reaaliajassa tai valmiista ääni- tai videotiedostosta.
+
+HUONEEN JÄLKIKAIUNTA (RT60)
+Laske puhelin alustalle ja napauta Mittaa. Puhelin toistaa taajuuspyyhkäisyn ja kuuntelee, miten ääni vaimenee huoneessa. Näet koko huoneen jälkikaiunta-ajan ja kunkin oktaavikaistan jälkikaiunta-ajan erikseen. Sovellus kertoo selkeästi, mitä tulos merkitsee puheen ja musiikin kannalta. Voit mitata myös taputtamalla käsiä tai puhkaisemalla ilmapallon. Tallenna huoneet ja vertaa tuloksia ennen muutoksia ja niiden jälkeen.
+
+VIRITIN
+Viritä kitara, basso, ukulele, viulu, alttoviulu, sello, mandoliini tai banjo. Käytössäsi on myös kromaattinen viritin. Viritin tunnistaa sävelet matalaan H:hon (B) asti. Näytön lukemat erottuvat nuottitelineeltä asti. Napauta kieltä kuullaksesi sen sävelen. Voit käyttää vaihtoehtoisia virityksiä ja capoa sekä valita oman viritystaajuuden.
+
+GENERAATTORI
+Toista puhdas sävel 20 hertsistä 20 kilohertsiin, taajuuspyyhkäisy tai pinkkiä tai valkoista kohinaa. Ääni jatkuu, kun tarkastelet spektriä, joten voit testata kaiuttimen paikan päällä.
+
+TYÖKÄYTTÖÖN
+- Tumma ja vaalea teema sekä syvänpunainen Lava-teema, joka ei valaise kasvojasi pimeässä salissa
+- Puhelimessa pysty- ja vaakasuunta, tabletissa oma asettelu
+- 46 kieltä
+- Toimii ilman verkkoyhteyttä. Ääni analysoidaan laitteessa, eikä sitä koskaan tallenneta tai lähetetä mihinkään
+- Maksuton, ei mainoksia eikä käyttäjätiliä
+
+Puhelimen mikrofoni ei ole sertifioitu mittalaite. Sovellus kertoo suoraan, milloin lukema on arvio ja miten voit tarkentaa sitä.
+
+Sovellus ei ole lääkinnällinen laite, eikä se diagnosoi, hoida, paranna tai ehkäise mitään sairautta. Jos kuulosi huolestuttaa sinua, käänny lääkärin puoleen.
