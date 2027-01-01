@@ -181,7 +181,8 @@ fun <T> ChoiceMenu(selection: T?, choices: List<T>, name: @Composable (T) -> Str
         DropdownMenu(isOpen, { isOpen = false }, containerColor = palette.raised, shape = Space.block, tonalElevation = 0.dp, shadowElevation = 0.dp) {
             for (choice in choices) {
                 DropdownMenuItem(
-                    text = { AppText(name(choice)) },
+                    // A long name takes two lines: they keep off the next choice.
+                    text = { AppText(name(choice), Modifier.padding(vertical = Space.s)) },
                     trailingIcon = { if (choice == selection) AppIcon(R.drawable.ic_check, null, size = 18.dp) },
                     onClick = { isOpen = false; if (choice != selection) { haptics.tick(); onSelect(choice) } },
                     modifier = Modifier.semantics { this.selected = choice == selection },
