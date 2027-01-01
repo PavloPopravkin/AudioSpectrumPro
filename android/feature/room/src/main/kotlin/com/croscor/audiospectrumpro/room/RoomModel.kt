@@ -274,7 +274,7 @@ internal class RoomModel(
 
     fun delete(room: SavedRoom) {
         isDeleteFailed = !store.delete(room)
-        if (isDeleteFailed) env.haptics.failure()
+        if (isDeleteFailed) env.haptics.failure() else if (room.id == openedID) open(null)
     }
 
     // Demo

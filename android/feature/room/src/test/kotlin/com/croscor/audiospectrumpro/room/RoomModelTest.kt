@@ -199,6 +199,16 @@ class RoomModelTest {
         assertEquals(listOf("rt60_save", "rt60_save"), events.all)
         assertFalse(model.isSaveFailed)
     }
+
+    /** What was measured last comes back from underneath, without the room that stood beside the deleted one. */
+    @Test fun theComparisonGoesWithTheShownRoom() {
+        for ((name, seconds) in listOf("Hall" to 1.2, "Studio" to 0.3)) model.save(DecayFixture.measurement(seconds), name)
+        model.compare(model.store.rooms[1])
+        model.delete(model.opened!!)
+        assertEquals(listOf("Hall"), model.store.rooms.map { it.name })
+        assertNull(model.opened)
+        assertNull(model.compared)
+    }
 }
 
 /** Results without a measurement. */

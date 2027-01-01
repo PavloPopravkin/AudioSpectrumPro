@@ -6,6 +6,7 @@ import androidx.compose.runtime.setValue
 import org.json.JSONArray
 import org.json.JSONException
 import org.json.JSONObject
+import org.json.JSONTokener
 import java.io.File
 import java.io.FileOutputStream
 import java.io.IOException
@@ -78,7 +79,7 @@ private object RoomJson {
         // The shortest decimals that are still the same float.
         .put("curve", JSONArray(band.curve.map { it.toString().toDouble() }))
 
-    fun read(text: String): List<SavedRoom> = JSONArray(text).objects { room ->
+    fun read(text: String): List<SavedRoom> = whole(text).objects { room ->
         SavedRoom(
             name = room.getString("name"), id = room.getString("id"),
             measurement = RoomMeasurement(
@@ -87,6 +88,12 @@ private object RoomJson {
                 isOverloaded = room.getBoolean("isOverloaded"),
             ),
         )
+    }
+
+    /** JSONArray alone stops at the end of the list and keeps quiet about what follows. */
+    private fun whole(text: String): JSONArray {
+        val reader = JSONTokener(text)
+        return JSONArray(reader).also { if (reader.nextClean() != '\u0000') throw reader.syntaxError("more than one list") }
     }
 
     private fun band(json: JSONObject): BandDecay {

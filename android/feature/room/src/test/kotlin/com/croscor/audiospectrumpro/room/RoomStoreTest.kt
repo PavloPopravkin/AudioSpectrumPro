@@ -54,6 +54,15 @@ class RoomStoreTest {
         assertEquals("""[{"id":"1","name":"x"}]""", File(file.path + ".unreadable2").readText())
     }
 
+    @Test fun aFileWithMoreThanTheListIsKeptAside() {
+        RoomStore(file).add(SavedRoom("Hall", measurement))
+        file.appendText(" ")
+        assertEquals(1, RoomStore(file).rooms.size)
+        file.appendText("[]")
+        assertTrue(RoomStore(file).rooms.isEmpty())
+        assertTrue(File(file.path + ".unreadable").readText().endsWith(" []"))
+    }
+
     /** A folder in the place of the file stands in for a file that the phone does not give out. */
     @Test fun whatCouldNotBeReadIsNotWrittenOver() {
         val kept = File(file, "kept").apply { parentFile!!.mkdirs(); writeText("rooms") }
